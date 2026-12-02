@@ -449,6 +449,27 @@ class AutoMatrixLabel(unittest.TestCase):
         self.assertEqual(gh.added, ())
         self.assertNotIn("removed by the gate", out)  # nothing of the gate's was there to remove
 
+    def test_a_green_partial_matrix_supersedes_the_gates_label_too(self):
+        gh, code, out, _ = self.gate(["gate/matrix-partial", "gate/matrix-not-needed", "gate/review-passed"],
+                                     state={"gate/matrix-partial": "head1", mg.AUTO_NA: "head0"})
+        self.assertEqual(gh.removed, ["gate/matrix-not-needed"])
+        self.assertIn("`gate/matrix-partial` holds on this head", out)
+        self.assertEqual(code, 0)
+        gh, _, _, _ = self.gate(["gate/matrix-partial"], state={"gate/matrix-partial": "head1"})
+        self.assertEqual(gh.added, ())  # no second matrix label next to a partial one
+
+    def test_the_labeled_run_of_a_partial_matrix_supersedes_the_gates_label(self):
+        env = {"EVENT": "labeled", "EVENT_LABEL": "gate/matrix-partial", "EVENT_HEAD_SHA": "head1"}
+        gh, code, _, _ = self.gate(["gate/matrix-partial", "gate/matrix-not-needed", "gate/review-passed"],
+                                   state={mg.AUTO_NA: "head0"}, env=env)
+        self.assertEqual((gh.removed, code), (["gate/matrix-not-needed"], 0))
+
+    def test_a_held_full_matrix_supersedes_the_gates_label_next_to_a_stale_partial(self):
+        gh, code, _, _ = self.gate(["gate/matrix-passed", "gate/matrix-partial", "gate/matrix-not-needed", "gate/review-passed"],
+                                   state={"gate/matrix-passed": "head1", "gate/matrix-partial": "head0", mg.AUTO_NA: "head0"})
+        self.assertIn("gate/matrix-not-needed", gh.removed)
+        self.assertEqual(code, 0)
+
     def test_a_matrix_label_held_by_its_tree_is_not_doubled_by_the_gates_label(self):
         # a stacked PR rebased onto the same files: evaluate() keeps matrix-passed by tree, so the list must not add a
         # second matrix label (two of them are a red contradiction)
@@ -1283,6 +1304,35 @@ class Gate(unittest.TestCase):
                                  ["src/a.ts"], REVIEW_OK, {"gate/matrix-passed": "head1"})
         self.assertEqual(len(fail), 1)
         self.assertIn("found 2", fail[0])
+
+    def test_a_partial_matrix_on_its_head_is_enough_for_a_feature_pr(self):
+        rm, fail, st = mg.evaluate(Fake(), pull(["gate/matrix-partial", "gate/review-passed"]), ["src/a.ts"], REVIEW_OK, {},
+                                   event="labeled", event_label="gate/matrix-partial", event_head="head1")
+        self.assertEqual((rm, fail), ([], []))
+        self.assertEqual(st["gate/matrix-partial"]["sha"], "head1")
+
+    def test_a_partial_matrix_of_another_head_is_removed(self):
+        rm, fail, st = mg.evaluate(Fake(), pull(["gate/matrix-partial", "gate/review-passed"]), ["src/a.ts"], REVIEW_OK,
+                                   {"gate/matrix-partial": "head0"})
+        self.assertEqual(rm, ["gate/matrix-partial"])
+        self.assertIn("found 0", fail[0])
+        self.assertNotIn("gate/matrix-partial", st)
+
+    def test_partial_and_full_matrix_labels_together_are_a_failure(self):
+        _, fail, _ = mg.evaluate(Fake(), pull(["gate/matrix-passed", "gate/matrix-partial", "gate/review-passed"]), ["src/a.ts"],
+                                 REVIEW_OK, {"gate/matrix-passed": "head1", "gate/matrix-partial": "head1"})
+        self.assertEqual(len(fail), 1)
+        self.assertIn("found 2", fail[0])
+
+    def test_a_release_needs_the_full_matrix_not_a_partial_one(self):
+        p = pull(["gate/matrix-partial"], head="release/2026-12-02", base="master")
+        _, fail, _ = mg.evaluate(Fake(), p, ["src/a.ts"], [], {"gate/matrix-partial": "head1"})
+        self.assertEqual(len(fail), 1)
+        self.assertTrue(fail[0].startswith(mg.WAIT))
+        self.assertIn("a release needs the full matrix", fail[0])
+        _, fail, _ = mg.evaluate(Fake(), pull(["gate/matrix-passed"], head="release/2026-12-02", base="master"), ["src/a.ts"], [],
+                                 {"gate/matrix-passed": "head1"})
+        self.assertEqual(fail, [])
 
     def test_no_labels_lists_each_missing_requirement(self):
         _, fail, _ = mg.evaluate(Fake(), pull(), [SNAP], [], {})

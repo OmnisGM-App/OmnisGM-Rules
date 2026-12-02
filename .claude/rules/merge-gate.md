@@ -12,16 +12,17 @@ The ruleset of the default branch requires the `Merge gate` check
 | `gate/snapshots-approved` | the owner has looked at every changed screenshot baseline in the PR | **the owner only, by hand** | the gate once a commit of the PR itself changes a baseline after the approval; the owner |
 | `gate/snapshots-review-needed` | changed baselines wait for the owner's look | **the gate only** | the gate: approval on, or no baselines left |
 | `gate/matrix-passed` | the full Playwright matrix is green on the current head (`EXIT=0`, numbers in the PR body) | the agent or the owner, after the run on that head, with the head already pushed | the gate once the head differs from the one it was applied on |
+| `gate/matrix-partial` | the tests the coverage map selects are green on the current head, every project; not for a release | `matrix_run.sh` | as `gate/matrix-passed` |
 | `gate/matrix-not-needed` | the diff does not touch UI; the PR body or the gate's summary says so | the agent, the owner, or the gate per `.github/matrix-free-paths` | whoever adds UI; the gate: its own, and a hand-set one once later commits leave `matrix-free-paths` (not Dependabot's) |
 | `gate/review-passed` | the last auto-review round ended with 0 ❗ | **claude-review.yml only** | claude-review.yml on a round with ❗; anyone who wants another round (removing it starts one after a green CI) |
 | `gate/review-skipped` | the owner paused the review (Actions variable `REVIEW_PAUSED` = `true`): no rounds, `gate/review-passed` is not awaited | the gate; `omnisgm-review-pause on` | `omnisgm-review-pause off` (starts a round); the gate when no pause holds (starts none) |
 
-Required: the matrix pair (exactly one of the two) always; `gate/review-passed` unless the review is paused or the author is
+Required: exactly one matrix label always (a release: not `gate/matrix-partial`); `gate/review-passed` unless the review is paused or the author is
 dependabot or the PR is a release (`release/*` → `master` only; `dev` → `master` needs `gate/review-passed`; a `release/*`
 head being an empty commit on `dev` is not checked); `gate/snapshots-approved` when
 the PR changes any `*-snapshots/` file (not release PRs: approved in
 feature PRs). Dependabot gets `gate/matrix-not-needed` from `dependabot.yml`. Head-bound labels are bound to the
-head they were applied on (the gate's state comment): `gate/matrix-passed` applied on
+head they were applied on (the gate's state comment): `gate/matrix-passed` or `gate/matrix-partial` applied on
 another head is removed. `gate/snapshots-approved` is removed only when the PR's own commits since the approved head
 changed a `*-snapshots/` file (baselines a base merge brings do not count, a conflict resolution in one does); other fixes leave it
 standing, re-bound; on the same tree as the label was given on both labels stay, re-bound. With no head recorded (its `labeled` run was
@@ -82,7 +83,8 @@ so the verdict never waits for it. It runs `run_pr_checks.py` once per check gro
    Without `.claude/matrix.json`, by hand.
    Not for a release PR or a carried-over matrix (rule 3), nor for Dependabot (`gate/matrix-not-needed`).
 3. `gate/matrix-passed` only after the full matrix on the exact head you label, with the numbers
-   in the PR body, and only under "Failed and flaky tests" below; a partial or targeted run is not the matrix. `gate/matrix-not-needed` only when
+   in the PR body, and only under "Failed and flaky tests" below; a targeted run is not the matrix. `gate/matrix-partial`: the same for
+   the selected tests; only a full matrix carries over to a release. `gate/matrix-not-needed` only when
    no UI file is in the diff and the PR body (or the gate's summary) says so. Two release-only exceptions (Table), both because the labelled head has the very TREE the matrix ran on: (a) the matrix of the
    last feature PR counts for the `dev` head when that PR's head contained the `dev` it was squash-merged
    on and nothing matrix-relevant landed after it (when that PR used the FIXME carry-over below, the release
@@ -128,7 +130,7 @@ so the verdict never waits for it. It runs `run_pr_checks.py` once per check gro
 
 - **Who merges.** The agent merges its own PR itself once it
   is ready: CI and `Merge gate` green on the final head, `gate/review-passed` set by the workflow, an honest
-  matrix label (the full matrix on this head, or `gate/matrix-not-needed` with the one-line reason in the
+  matrix label (the full or, not for a release, the partial matrix on this head, or `gate/matrix-not-needed` with the one-line reason in the
   body or the gate's summary), every review thread answered and resolved, no round in flight. That covers PRs that edit the gate,
   the review workflow or the rules, and the release PR once the release skill's checklist holds (the release
   itself still STARTS on the owner's word — that is scheduling, not approval). The owner's hand is exactly one

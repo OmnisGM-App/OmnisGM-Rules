@@ -24,7 +24,7 @@ same way. The job's own status lives in its own run and is never hidden.
 Head-bound labels are bound to a HEAD SHA, not to a time (review of Table#1179, 3 rounds: committer
 dates are the author's clock, event lists lag, queued runs get superseded; no committer date is compared anywhere). The run of the `labeled`
 event records the head from its payload in a state comment on the PR; every later run compares that
-head with the live one: `gate/matrix-passed` goes on any difference, `gate/snapshots-approved` only when the
+head with the live one: `gate/matrix-passed` and `gate/matrix-partial` go on any difference, `gate/snapshots-approved` only when the
 PR's OWN commits since the bound head touched a `*-snapshots/` path (`GitHub.own_paths`: a base merge's baselines do not
 count, a conflict resolution in a baseline does; a push that leaves the baselines alone keeps the approval and re-binds
 it; history that cannot be compared removes it as before; an API error keeps it and the run waits). Each entry is `{"sha": head, "tree": the head's tree}` (an old entry that is a bare sha string reads as
@@ -32,7 +32,7 @@ it; history that cannot be compared removes it as before; an API error keeps it 
 drops commits already in the base, the stacked-PR case), both labels are kept and the sha is re-bound — the code
 the matrix ran on, and the baselines the owner looked at, are byte-for-byte the same; an unknown tree (an old entry,
 a failed read) never counts as equal, so the old rules apply. The base of the PR does not matter to any of this: a PR
-into another PR's branch (a stack) is held to the same labels as a PR into the default branch. A `gate/matrix-passed` without a recorded head is reported, never guessed — fail-closed: if its `labeled` run
+into another PR's branch (a stack) is held to the same labels as a PR into the default branch. A matrix-run label without a recorded head is reported, never guessed — fail-closed: if its `labeled` run
 itself was superseded in the concurrency queue, the label has to be removed and re-applied. A `gate/snapshots-approved`
 without a record (#91, Table#1759) is bound like a hand-set `gate/matrix-not-needed` (`timeline_bound`): to the last
 `committed` event of the timeline that GitHub had seen strictly before its last `labeled` event — the server's times on both sides:
@@ -78,6 +78,9 @@ LABEL_SNAP = os.environ.get("LABEL_SNAP", "gate/snapshots-approved")
 LABEL_SNAP_REVIEW = os.environ.get("LABEL_SNAP_REVIEW", "gate/snapshots-review-needed")
 LABEL_MATRIX_OK = os.environ.get("LABEL_MATRIX_OK", "gate/matrix-passed")
 LABEL_MATRIX_NA = os.environ.get("LABEL_MATRIX_NA", "gate/matrix-not-needed")
+# the tests a coverage map selects, on every project (claude-plugins#123); enough for any PR but a release
+LABEL_MATRIX_PART = os.environ.get("LABEL_MATRIX_PART", "gate/matrix-partial")
+MATRIX_RUNS = (LABEL_MATRIX_OK, LABEL_MATRIX_PART)  # head-bound labels of a matrix run
 LABEL_REVIEW = os.environ.get("LABEL_REVIEW", "gate/review-passed")
 LABEL_REVIEW_SKIPPED = os.environ.get("LABEL_REVIEW_SKIPPED", "gate/review-skipped")
 SNAPSHOT_RE = re.compile(os.environ.get("SNAPSHOT_RE", r"(^|/)[^/]+-snapshots/"))
@@ -441,9 +444,9 @@ def bound_entry(value) -> dict | None:
 
 
 def normalize_state(state: dict) -> dict:
-    """Head-bound entries (matrix-passed, snapshots-approved) as dicts; every other key (the gate's own markers) as is."""
+    """Head-bound entries (the matrix runs, snapshots-approved) as dicts; every other key (the gate's own markers) as is."""
     out = dict(state)
-    for name in (LABEL_MATRIX_OK, LABEL_SNAP):
+    for name in (*MATRIX_RUNS, LABEL_SNAP):
         if name in out:
             entry = bound_entry(out[name])
             if entry is None:
@@ -610,7 +613,7 @@ def auto_matrix(gh: GitHub, pull: dict, files: list[str], paths: list[str], even
                 event_head: str = "") -> tuple[dict, int | None, bool, str | None]:
     """Sets `gate/matrix-not-needed` itself when every path the PR touches is in MATRIX_FREE, read at the PR's BASE
     (a PR cannot widen its own list), and removes the label it set once the diff leaves the list, the list cannot be
-    read for a new head, or a `gate/matrix-passed` bound to this head replaces it; a label a person or an agent set is
+    read for a new head, or a matrix-run label (`gate/matrix-passed`, `gate/matrix-partial`) bound to this head replaces it; a label a person or an agent set is
     theirs (its last `labeled` event is not the workflow's) — it is only watched, see hand_matrix. Labels the gate applies with GITHUB_TOKEN start no workflow
     run, so `pull` is updated in place for this run's verdict. Returns (new state, state comment id, whether the state
     was already written, a line for the summary or None)."""
@@ -628,20 +631,23 @@ def auto_matrix(gh: GitHub, pull: dict, files: list[str], paths: list[str], even
         if (pull.get("user") or {}).get("login") in BOT_LOGINS:
             return state, comment_id, False, None  # Dependabot's label comes from dependabot.yml: nothing to bind
         return hand_matrix(gh, pull, state, comment_id, event, event_label, event_head)
-    matrix_ok = False
-    if LABEL_MATRIX_OK in labels:  # bound the way evaluate() binds it
+    matrix_ok = None
+    for run in MATRIX_RUNS:
+        if run not in labels:
+            continue
         seen = event_head or head  # a `labeled` run binds the payload head with its tree, as evaluate() records it
         entry = {"sha": seen, "tree": gh.tree(seen) if seen != head else None} \
-            if (event == "labeled" and event_label == LABEL_MATRIX_OK) \
-            else (bound_entry(state.get(LABEL_MATRIX_OK)) or {"sha": None, "tree": None})
+            if (event == "labeled" and event_label == run) \
+            else (bound_entry(state.get(run)) or {"sha": None, "tree": None})
         if entry["sha"] is None:
             return state, comment_id, False, None  # its `labeled` run has not recorded a head yet: that run decides
         # same tree on a moved head holds the label in evaluate() too, so it holds here (no second matrix label)
-        matrix_ok = entry["sha"] == head or (entry["tree"] is not None and gh.tree(head) == entry["tree"])
+        if entry["sha"] == head or (entry["tree"] is not None and gh.tree(head) == entry["tree"]):
+            matrix_ok = run
     free, note = False, None
     if matrix_ok:
         if auto:
-            note = f"`{LABEL_MATRIX_NA}` removed by the gate: `{LABEL_MATRIX_OK}` holds on this head."
+            note = f"`{LABEL_MATRIX_NA}` removed by the gate: `{matrix_ok}` holds on this head."
     elif len(files) >= FILES_CAP or pull.get("changed_files", len(files)) != len(files):
         note = f"`{MATRIX_FREE}` not applied: GitHub lists {len(files)} of {pull.get('changed_files')} changed files."
     else:
@@ -711,7 +717,7 @@ def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state
     remove: list[str] = []
     fail: list[str] = []
 
-    for name in (LABEL_MATRIX_OK, LABEL_SNAP):
+    for name in (*MATRIX_RUNS, LABEL_SNAP):
         if name not in labels:
             state.pop(name, None)
             continue
@@ -743,7 +749,7 @@ def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state
                 # commits already in the base); an unknown tree (None) is never equal to anything
                 if entry["tree"] is not None and gh.tree(head) == entry["tree"]:
                     state[name] = {"sha": head, "tree": entry["tree"]}
-                elif name == LABEL_MATRIX_OK:
+                elif name in MATRIX_RUNS:
                     print(f"::notice::`{name}` removed by the gate: it was applied on {entry['sha'][:7]}, the live head is {head[:7]}.")
                     remove.append(name)
                 else:
@@ -761,7 +767,7 @@ def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state
                     else:
                         state[name] = {"sha": head, "tree": gh.tree(head)}
             except (RuntimeError, ValueError, TypeError, KeyError) as e:  # an API error: the label and its binding stay, red
-                if name == LABEL_MATRIX_OK:
+                if name in MATRIX_RUNS:
                     raise
                 fail.append(f"{WAIT}`{name}` not re-checked on this head ({type(e).__name__}: {str(e)[:120]}) — re-run the gate.")
         elif entry != state.get(name):
@@ -830,11 +836,14 @@ def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state
     if nsnap and LABEL_SNAP not in labels:
         fail.append(f"{WAIT}{nsnap} screenshot baseline(s) changed in this PR — waiting for `{LABEL_SNAP}`. "
                     "Only a human (the owner) sets it after looking at the new images; an agent never does.")
-    n_matrix = (LABEL_MATRIX_OK in labels) + (LABEL_MATRIX_NA in labels)
+    n_matrix = sum(name in labels for name in (*MATRIX_RUNS, LABEL_MATRIX_NA))
     if n_matrix != 1 and not (copy_pr and n_matrix == 0):  # template copies: no UI, no matrix; a failed copy is blocked above
         fail.append(f"{WAIT if n_matrix == 0 else ''}exactly one of `{LABEL_MATRIX_OK}` (full Playwright matrix green on "
-                    f"head {head[:7]}) or `{LABEL_MATRIX_NA}` (diff does not touch UI — say so in the PR body) is required; "
-                    f"found {n_matrix}.")
+                    f"head {head[:7]}), `{LABEL_MATRIX_PART}` (the tests the coverage map selects, green on it) or "
+                    f"`{LABEL_MATRIX_NA}` (diff does not touch UI — say so in the PR body) is required; found {n_matrix}.")
+    elif LABEL_MATRIX_PART in labels and is_release(pull):
+        fail.append(f"{WAIT}a release needs the full matrix: `{LABEL_MATRIX_PART}` does not count here — run the full "
+                    f"matrix for `{LABEL_MATRIX_OK}`.")
     if not review_exempt(pull) and not review_ok and not review_paused() and not any(LABEL_REVIEW in f for f in fail):
         fail.append(f"{WAIT}waiting for `{LABEL_REVIEW}` — claude-review.yml sets it when a round ends with zero ❗; "
                     "it runs after CI on every push of a non-draft PR while the label is absent (removing the label starts a round too).")
