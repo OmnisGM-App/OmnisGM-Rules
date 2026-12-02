@@ -6,8 +6,7 @@ There is NO separate review lens for comments: comment cleanliness is the author
 mandatory before every push. Review catches only comments that lie about behaviour or a contract, and
 offers one thing — delete or fix the code, never add more text.
 
-Every extra phrase is a candidate review finding "the comment promises what the code does not hold", and that is how
-endless fix rounds are born.
+Every extra phrase is a candidate finding "the comment promises what the code does not hold".
 
 ## What a comment may say
 
@@ -56,17 +55,14 @@ Allowed (and only this):
 - File header — at most five lines: module purpose and its link (issue/doc). Not a changelog,
   not a list of "what we do NOT do here".
 - Guideline for a product code file: comments ≤10% of lines. `firestore.rules` ≤15%.
-  Exceeding it when adding a new file is a reason to reread and cut, not a reason
-  to justify.
+  Exceeding it in a new file means cut.
 - Tests: the case's motive goes in the test name (`it('…')`), not in a block above it. A comment in a test
   is allowed only for non-obvious data setup.
 
 ## How to fix per review
 
 Review found a false or forbidden comment → **delete** the comment or **fix the
-code** so the statement becomes true. Never add a caveat, a clarification,
-a second "actually" paragraph. Two versions of one explanation in one place are worse than
-none.
+code** so the statement becomes true. Never add a caveat or a second "actually" paragraph.
 
 ## Comment pass — a mandatory step before EVERY push
 
@@ -79,7 +75,7 @@ Done after code and tests, before the PR body and the decision list. For every f
    delete.
 3. **Verify the facts** of every remaining one: names and signatures exist, numbers match the
    code, the source (issue/doc/rules line) is named and correct, the trigger condition in an
-   error text equals the condition in the code.
+   error text equals the condition in the code. Prose the code ships is a comment too — tool and schema `description`s, form hints, locale values, a migration `description`, test titles: every example value passes the validator beside it (`stealth` vs `Stealth`), every «N or more» / «first match» / «nothing is written» is what the branch does; run the example through the real code.
 4. **Find twins**: grep the phrase you changed across the file and its neighbours — a surviving
    second version of the explanation is removed in the same commit.
 5. **Update** comments this edit turned into lies (the docstring above a
@@ -99,7 +95,7 @@ Done after code and tests, before the PR body and the decision list. For every f
    - `comment-numbers.sh` (b): a number with a unit in a comment (px, ms, %, KB, мс, строк, раз…) — each needs an executable source (a constant, a mixin, `useMediaQuery`), otherwise the number lies.
    - `comment-test-rationale.sh` (c): a comment block above a test case, across a blank line and a decorator, for `it.each`/`test.describe`/`describe.skip` and `def test_`; `CASE_FNS` adds test-case function names (the default covers vitest/playwright and the Rules helpers `check`/`eq`/`recognizes`).
    - `comment-share.sh` (d): the share of comment lines in each changed source file (budget ≤10 %, `rules` ≤15 %) — counted, not estimated.
-   - `docblock-wedge.sh <base>` (e): prints `file:line: under a docblock that is not its own` for each added declaration (indented too) that, walking up past the docblock, `//` lines and blank lines you added to the nearest UNCHANGED line, meets someone else's closing `*/` (a removed line in between resets it, so editing a documented signature is not flagged) — move your declaration above the old docblock or below the code it describes.
+   - `docblock-wedge.sh <base>` (e): prints `file:line: under a docblock that is not its own` for each added declaration (indented too) that, walking up past your added docblock, `//` and blank lines to the nearest UNCHANGED line, meets someone else's closing `*/` — move your declaration above the old docblock or below the code it describes.
 
    Plus one pass by eye over a ±20-line window around every hunk (`git diff -U20`): each comment on an UNCHANGED line there
    (docstrings, trailing `# …`, JSX `{/* */}` included) is held by a line of code or a test, or deleted; a locale key or
