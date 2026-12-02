@@ -20,13 +20,15 @@ name: Merge gate
 #   gate/snapshots-approved — required when the PR changes screenshot baselines;
 #                             set by a HUMAN (the owner) only, never by an agent.
 #   gate/matrix-passed      — the full Playwright matrix is green on the current head;
+#   gate/matrix-partial     — the tests the coverage map selects are green on the current head (all projects);
+#                             not enough for a release PR, which waits for gate/matrix-passed;
 #   gate/matrix-not-needed  — the diff does not touch UI (say so in the PR body; the gate sets it per .github/matrix-free-paths);
-#                             exactly one of the two matrix labels is required.
+#                             exactly one of the three matrix labels is required.
 #   gate/review-passed      — set by claude-review.yml when a round ends with 0 ❗;
 #                             not awaited while the Actions variable REVIEW_PAUSED is `true` (gate/review-skipped marks the PR).
 # Head-bound labels are bound to a HEAD SHA: the run of the `labeled` event records the head from its
 # payload in a state comment on the PR (`<!-- merge-gate-state … -->`), and every later run compares
-# it with the live head — `gate/matrix-passed` goes on any difference, `gate/snapshots-approved` only when
+# it with the live head — `gate/matrix-passed` and `gate/matrix-partial` go on any difference, `gate/snapshots-approved` only when
 # the PR's own commits since the bound head touched a baseline (a base merge with foreign baselines, or a
 # push that leaves the baselines alone, re-binds it; #91). `gate/snapshots-review-needed` is the gate's own
 # marker for "baselines wait for the owner's look" (never a failure by itself). Fail-closed: a
