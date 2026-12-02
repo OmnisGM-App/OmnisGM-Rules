@@ -94,9 +94,9 @@ so the verdict never waits for it. It runs `run_pr_checks.py` once per check gro
    `// FIXME(#N)` lines of "Failed and flaky tests" are written after the run, so they land in a commit the
    matrix never saw. When `git diff <matrix head> <live head>` consists only of comment lines inside the repo's
    Playwright test directory (no spec logic, baseline or product file), the matrix of `<matrix head>` counts for the
-   live head; the PR body names both SHAs. So do maps that run wrote, committed as written. Anything else in that diff means a new matrix. A fourth: a lower PR of a stack, its head an ancestor of the matrix head (`--stack`, "Stacked PRs"). The whole step —
+   live head; the PR body names both SHAs. So do the maps that run wrote, as written. Anything else in that diff means a new matrix. A fourth: a lower PR of a stack, its head an ancestor of the matrix head (`--stack`, "Stacked PRs"). The whole step —
    preconditions, run, numbers, label, carry-over — is the skill `omnisgm-matrix` of the omnisgm plugin
-   (`matrix_run.sh <PR#> [--carry <matrix head>]`, configured by the repo's `.claude/matrix.json`), not hand-run commands.
+   (`matrix_run.sh <PR#> [--stack] [--carry <matrix head>]`, configured by the repo's `.claude/matrix.json`), not hand-run commands.
 4. The gate is a status check, not a reviewer: a green gate is the condition, "How to merge" below says who
    merges (the agent itself; the owner's hand is only `gate/snapshots-approved` on changed baselines).
    Its colours: **green** = every required label holds on this head; **red** = either something is still
