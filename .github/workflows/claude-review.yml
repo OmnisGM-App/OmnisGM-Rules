@@ -7,6 +7,8 @@ name: Claude auto-review
 # replaced by a thin call `uses: …@master` + `secrets: inherit`.
 
 # Auto-review of PR commits (#443 process, skill omnisgm-review from the omnisgm plugin).
+# v2.66 (2026-12-02, claude-plugins#123): files marked `linguist-generated` (git attributes of the merge commit, the base's
+# when the PR changes no `.gitattributes`) leave 01-diff.patch, 04-files.txt and the fix diff (drop_generated.py, iter_state.py).
 # v2.65 (2026-11-25, claude-plugins#116): the review is published in English — the main-loop prompt and the body strings
 # of the `publish` job. Reviews posted before it stay Russian, so every reader of a body reads both languages.
 # v2.64 (2026-11-13, stacked PRs): a PR whose base is another PR's branch is reviewed like a PR into the default branch —
@@ -530,6 +532,9 @@ jobs:
             echo "RECALC: gh pr diff --name-only diverges from origin/${BASE}...HEAD^2 — working by git (Rules#309), add a caveat to the review header" >> "$OUT/INDEX.md"
           fi
           rm -f "$OUT/.files-truth" "$OUT/.files-gh"
+          # claude-plugins#123: files marked linguist-generated (coverage maps of Table#864) leave the diff and the file list.
+          if [ -f "$SKILL/scripts/drop_generated.py" ]; then python3 "$SKILL/scripts/drop_generated.py" "$OUT" "$BASE"
+          else echo "GENERATED: not filtered — the plugin ref has no drop_generated.py" >> "$OUT/INDEX.md"; fi
           python3 "$SKILL/scripts/slice_diff.py" "$OUT"
           python3 "$SKILL/scripts/digest_context.py" "$OUT"
           # v2.44: exports touched by the diff and their callers at the head — once per run
