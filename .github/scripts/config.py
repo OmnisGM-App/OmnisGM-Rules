@@ -203,3 +203,17 @@ SOURCES += [
                 for category, prefix, columns, en, ru, *titled in tables]}
     for lang in ("ru", "en") for resource, tables in _PRICE_TABLES.items()
 ]
+
+# Записи главы «Gameplay Toolbox» (#560): ресурс → (уровень заголовка записи, раздел EN, раздел RU); пары — `align_toolbox`.
+_TOOLBOX = {
+    "environmental-effects": (3, "Environmental Effects", "Эффекты окружающей среды"),
+    "contagions": (4, "Example Contagions", "Примеры заражений"),
+    "poisons": (4, "Sample Poisons", "Примеры ядов"),
+    "traps": (4, "Example Traps", "Примеры ловушек"),
+}
+TOOLBOX_RESOURCES = tuple(_TOOLBOX)
+SOURCES += [
+    {"ver": "srd52", "lang": lang, "type": "toolbox", "file": f"srd-5.2/{lang}/09_GameplayToolbox.md", "out": resource,
+     "level": level, "section": en if lang == "en" else ru}
+    for lang in ("ru", "en") for resource, (level, en, ru) in _TOOLBOX.items()
+]

@@ -15,3 +15,4 @@ from .daggerheart import (parse_ancestries, parse_communities, parse_domain_card
                           parse_adversaries, parse_environments, parse_dh_glossary)
 from .brp import parse_brp_skills, parse_brp_professions, parse_brp_spot_rules
 from .rule_lists import parse_table_terms, parse_languages, parse_price_tables
+from .toolbox import parse_toolbox

@@ -1363,6 +1363,47 @@ VEHICLE_SCHEMA = _price_table_schema("Vehicle", ["tack-and-drawn", "ship"], [
     "weight", "speed", "crew", "passengers", "cargo_tons", "ac", "hp", "damage_threshold", "cost"])
 SERVICE_SCHEMA = _price_table_schema("Service", ["food-and-drink", "lodging", "hireling", "spellcasting"], ["availability", "cost"])
 
+def _toolbox_schema(title: str, fields: dict) -> dict:
+    """Запись главы «Gameplay Toolbox» SRD 5.2 (#560): `source_line` — строка заголовка записи в файле главы."""
+    return {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "title": title,
+        "type": "object",
+        "properties": {
+            "slug": {"type": "string", "minLength": 1},
+            "name": {"type": "string", "minLength": 1},
+            "name_en": {"type": ["string", "null"]},
+            "source_line": {"type": "integer", "minimum": 1},
+            **fields,
+            "description_md": {"type": "string", "minLength": 1},
+        },
+        "required": ["slug", "name", "name_en", "source_line", *fields, "description_md"],
+        "additionalProperties": False,
+    }
+
+
+_TEXT = {"type": "string", "minLength": 1}
+POISON_SCHEMA = _toolbox_schema("Poison", {
+    "cost": _TEXT,
+    "poison_type": {"type": "string", "enum": ["contact", "ingested", "inhaled", "injury"]},
+})
+CONTAGION_SCHEMA = _toolbox_schema("Magical Contagion", {})
+TRAP_SCHEMA = _toolbox_schema("Trap", {
+    "tiers": {
+        "type": "array", "minItems": 1,
+        "items": {
+            "type": "object",
+            "properties": {"severity": {"type": "string", "enum": ["nuisance", "deadly"]},
+                           "levels": {"type": "string", "pattern": "^[0-9]+–[0-9]+$"}},
+            "required": ["severity", "levels"],
+            "additionalProperties": False,
+        },
+    },
+    "trigger": _TEXT,
+    "duration": _TEXT,
+})
+ENVIRONMENTAL_EFFECT_SCHEMA = _toolbox_schema("Environmental Effect", {})
+
 RESOURCE_SCHEMAS = {
     "spells": SPELL_SCHEMA,
     "monsters": MONSTER_SCHEMA,
@@ -1386,6 +1427,10 @@ RESOURCE_SCHEMAS = {
     "mounts": MOUNT_SCHEMA,
     "vehicles": VEHICLE_SCHEMA,
     "services": SERVICE_SCHEMA,
+    "poisons": POISON_SCHEMA,
+    "contagions": CONTAGION_SCHEMA,
+    "traps": TRAP_SCHEMA,
+    "environmental-effects": ENVIRONMENTAL_EFFECT_SCHEMA,
     # Daggerheart (имена не пересекаются с D&D).
     "ancestries": DH_SECTION_SCHEMA,
     "communities": DH_SECTION_SCHEMA,
