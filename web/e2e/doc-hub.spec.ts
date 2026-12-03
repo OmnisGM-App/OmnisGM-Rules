@@ -1,4 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
+import fs from 'node:fs';
+import path from 'node:path';
 
 // Хабы уровня документа (issue #230): /{lang}/{game}/{version}/.
 
@@ -43,6 +45,17 @@ test('хаб D&D 5.2 перечисляет главы, классы и комп
   // Число рядом с компендиумом берётся из meta.json того же API, что кормит сами страницы.
   const spells = page.locator('article li', { hasText: 'Заклинания (справочник)' });
   await expect(spells).toContainText('339');
+});
+
+test('хаб D&D 5.2: справочник Инструментария со суммой четырёх видов записей (#560)', async ({ page }) => {
+  const dir = path.resolve(process.cwd(), 'src/data/api/dnd/srd52/ru');
+  const sum = ['poisons', 'contagions', 'traps', 'environmental-effects']
+    .map((r) => JSON.parse(fs.readFileSync(path.join(dir, r, 'meta.json'), 'utf-8')).total as number)
+    .reduce((a, b) => a + b, 0);
+  await page.goto('/ru/dnd/srd-5.2/');
+  const line = page.locator('article li', { hasText: 'Инструментарий (справочник)' });
+  await expect(line.locator('a')).toHaveAttribute('href', '/ru/dnd/srd-5.2/gameplay-toolbox/all/');
+  await expect(line).toContainText(String(sum));
 });
 
 test('хаб не ведёт на noindex-страницы', async ({ page }) => {

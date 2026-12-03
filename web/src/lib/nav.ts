@@ -87,6 +87,7 @@ export const NAV: NavNode[] = [
         page('d52-magicitems-hub', 'Магические предметы (справочник)', 'Magic Items (Reference)', '/dnd/srd-5.2/magic-items/all/'),
         page('d52-monsters-hub', 'Монстры (справочник)', 'Monsters (Reference)', '/dnd/srd-5.2/monsters-a-z/all/'),
         page('d52-animals-hub', 'Животные (справочник)', 'Animals (Reference)', '/dnd/srd-5.2/animals/all/'),
+        page('d52-toolbox-hub', 'Инструментарий (справочник)', 'Gameplay Toolbox (Reference)', '/dnd/srd-5.2/gameplay-toolbox/all/'),
       ]),
     ]),
     group('d51', 'SRD 5.1 (5e, 2014)', 'SRD 5.1 (5e, 2014)', [

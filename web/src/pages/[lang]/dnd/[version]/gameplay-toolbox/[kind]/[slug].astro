@@ -1,0 +1,144 @@
+---
+import { marked } from 'marked';
+import { fromHtml } from 'hast-util-from-html';
+import { toHtml } from 'hast-util-to-html';
+import ReaderShell from '../../../../../../components/ReaderShell.astro';
+import EntityHead from '../../../../../../components/EntityHead.astro';
+import { autolinkTree } from '../../../../../../lib/rehype-entity-autolink.mjs';
+import { highlightKeywords } from '../../../../../../lib/keyword-highlight.mjs';
+import { glossRules } from '../../../../../../lib/rules-gloss.mjs';
+import rehypeWrapTables from '../../../../../../lib/rehype-wrap-tables.mjs';
+import { loadEntities, excerpt, VERSION_SLUG, type Entity } from '../../../../../../lib/entities';
+import { pageTitle } from '../../../../../../lib/page-title';
+import { TOOLBOX_KINDS, POISON_TYPE, trapTiersLabel, type ToolboxKind } from '../../../../../../lib/toolbox-kinds';
+
+// Страницы записей главы «Gameplay Toolbox» (#560): /{lang}/dnd/srd-5.2/gameplay-toolbox/{kind}/{slug}/.
+
+interface Sib { slug: string; name: string }
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const lang of ['en', 'ru'] as const) {
+    for (const kind of TOOLBOX_KINDS) {
+      const entities = loadEntities('srd52', lang, kind.res);
+      const siblings: Sib[] = entities.map((e) => ({ slug: e.slug, name: e.name }));
+      for (const entity of entities) {
+        paths.push({
+          params: { lang, version: VERSION_SLUG.srd52, kind: kind.seg, slug: entity.slug },
+          props: { entity, kind, lang, siblings },
+        });
+      }
+    }
+  }
+  return paths;
+}
+
+const { entity, kind, lang, siblings } = Astro.props as { entity: Entity; kind: ToolboxKind; lang: 'en' | 'ru'; siblings: Sib[] };
+const ver = 'srd52';
+const verSlug = VERSION_SLUG[ver];
+const t = (ru: string, en: string) => (lang === 'ru' ? ru : en);
+const pick = (pair: [string, string]) => (lang === 'ru' ? pair[0] : pair[1]);
+
+const tree = fromHtml(marked.parse((entity.description_md as string) ?? '', { async: false }), { fragment: true });
+autolinkTree(tree, { game: 'dnd', version: verSlug, lang, selfSlug: entity.slug });
+highlightKeywords(tree, { lang });
+glossRules(tree, { game: 'dnd', version: verSlug, lang });
+rehypeWrapTables()(tree);
+const bodyHtml = toHtml(tree);
+const description = excerpt(entity.description_md as string);
+
+const rows: [string, string][] = [];
+if (kind.res === 'poisons') {
+  rows.push([t('Цена', 'Price'), entity.cost as string]);
+  rows.push([t('Вид', 'Type'), pick(POISON_TYPE[entity.poison_type as string])]);
+}
+if (kind.res === 'traps') {
+  rows.push([t('Ловушка', 'Trap'), trapTiersLabel(entity.tiers as { severity: string; levels: string }[], lang)]);
+  rows.push([t('Триггер', 'Trigger'), entity.trigger as string]);
+  rows.push([t('Длительность', 'Duration'), entity.duration as string]);
+}
+
+const base = `/${lang}/dnd/${verSlug}/gameplay-toolbox`;
+const related = siblings.filter((s) => s.slug !== entity.slug);
+const upLink = { href: `${base}/`, ru: 'Инструментарий', en: 'Gameplay Toolbox' };
+const title = pageTitle({ name: entity.name, kind: pick(kind.one), lang, game: 'dnd', version: ver });
+---
+
+<ReaderShell
+  contentSource={{ game: 'dnd', ver, lang, resource: kind.res }}
+  entitySlug={entity.slug}
+  lang={lang}
+  currentId="d52-toolbox"
+  title={title}
+  searchTitle={entity.name}
+  description={description}
+  headings={[]}
+  upLink={upLink}
+>
+  <EntityHead alt={entity.name}>
+    <h1>
+      {entity.name}
+      <span class="ent-head-sub">
+        {lang === 'ru' && entity.name_en && <span class="ent-en">{entity.name_en}</span>}
+        <span class="item-meta-line">{pick(kind.one)}</span>
+      </span>
+    </h1>
+  </EntityHead>
+
+  {rows.length > 0 && (
+    <dl class="item-stat">
+      {rows.map(([dt, dd]) => (
+        <div class="item-row"><dt>{dt}</dt><dd>{dd}</dd></div>
+      ))}
+    </dl>
+  )}
+
+  <Fragment set:html={bodyHtml} />
+
+  {related.length > 0 && (
+    <nav class="ent-related" aria-label={t(`Ещё: ${pick(kind.section)}`, `More: ${pick(kind.section)}`)}>
+      <span class="ent-related-h">{t(`Ещё: ${pick(kind.section)}`, `More: ${pick(kind.section)}`)}</span>
+      <span class="ent-related-list">
+        {related.map((r) => <a href={`${base}/${kind.seg}/${r.slug}/`}>{r.name}</a>)}
+      </span>
+    </nav>
+  )}
+</ReaderShell>
+
+<style>
+  .ent-head-sub {
+    display: block; margin-top: 8px;
+    font-family: var(--font-body); font-weight: 400; letter-spacing: 0;
+  }
+  .ent-en {
+    font-family: var(--font-mono); font-size: 14px; font-weight: 400; letter-spacing: 0;
+    color: var(--og-text-muted);
+  }
+  .item-meta-line { font-style: italic; font-size: 14px; color: var(--og-text-muted); }
+  .ent-en + .item-meta-line::before { content: ' · '; font-style: normal; }
+
+  .item-stat {
+    margin: 0 0 24px; padding: 14px 16px; border: 1px solid var(--og-border); border-radius: 10px;
+    background: var(--og-bg-2); display: grid; gap: 8px;
+  }
+  .item-row { display: grid; grid-template-columns: 160px 1fr; gap: 12px; align-items: baseline; }
+  .item-row dt {
+    font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.6px; text-transform: uppercase;
+    color: var(--og-text-muted); font-weight: 600;
+  }
+  .item-row dd { margin: 0; color: var(--og-text-2); }
+
+  .ent-related { display: block; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--og-border); }
+  .ent-related-h {
+    display: block; font-size: 13px; text-transform: uppercase; letter-spacing: 1px;
+    color: var(--og-text-muted); margin-bottom: 10px;
+  }
+  .ent-related-list { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+
+  @media (max-width: 560px) {
+    .item-row { display: block; }
+    .item-row dt { display: inline; }
+    .item-row dt::after { content: ':\00a0'; }
+    .item-row dd { display: inline; }
+  }
+</style>

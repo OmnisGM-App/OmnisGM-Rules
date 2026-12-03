@@ -10,6 +10,7 @@ import {
 import { pageTitle } from '../lib/page-title';
 import { resourceTotal } from '../lib/entity-counts.mjs';
 import { loadEntities } from '../lib/entities';
+import { TOOLBOX_KINDS } from '../lib/toolbox-kinds';
 import { isIndexableGlossary } from '../lib/glossary-seo.mjs';
 import { pluralRu } from '../lib/plural.mjs';
 
@@ -57,6 +58,10 @@ const totalOf = (page: NavPage) => {
   // Варианты классовых умений (#379): страница на группу, а не на запись.
   if (segment === 'class-options') {
     return new Set(loadEntities(version, lang, 'class-options').map((e) => (e.feature as { key: string }).key)).size || null;
+  }
+  // Записи главы «Gameplay Toolbox» (#560): хаб на четыре ресурса.
+  if (segment === 'gameplay-toolbox') {
+    return TOOLBOX_KINDS.reduce((n, k) => n + (resourceTotal(game, version, lang, k.res) ?? 0), 0) || null;
   }
   return resourceTotal(game, version, lang, RESOURCE_OF_SEGMENT[segment] ?? segment);
 };
