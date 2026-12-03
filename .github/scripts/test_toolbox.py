@@ -92,7 +92,7 @@ ru_by = {r["slug"]: r for rows in ru.values() for r in rows}
 
 blood = by.get("assassin-s-blood", {})
 check((blood.get("name"), blood.get("cost"), blood.get("poison_type")) == ("Assassin's Blood", "150 GP", "ingested"), f"assassin's blood: {blood}")
-check(ru_by.get("assassin-s-blood", {}).get("cost") == "150 зм", f"RU assassin's blood cost: {ru_by.get('assassins-blood')}")
+check(ru_by.get("assassin-s-blood", {}).get("cost") == "150 зм", f"RU assassin's blood cost: {ru_by.get('assassin-s-blood')}")
 check(ru_by.get("midnight-tears", {}).get("cost") == "1 500 зм", "RU midnight tears: the cost as printed")
 check({r["poison_type"] for r in en.get("poisons", [])} == {"contact", "ingested", "inhaled", "injury"}, "poisons: all four types")
 for e, r in zip(en.get("poisons", []), ru.get("poisons", [])):
@@ -149,6 +149,12 @@ SAMPLE = "## Poison\n\n### Sample Poisons\n\nIntro.\n\n#### Odd Drop (10 GP)\n\n
 try:
     parse_toolbox(SAMPLE, "en", "poisons", "Sample Poisons", 4)
     check(False, "a poison without its italic kind line must raise")
+except ValueError:
+    pass
+
+try:
+    parse_toolbox("### Sample Poisons\n\n##### Note\n\n#### Drop (1 GP)\n\n*Contact Poison*\n\nText.\n", "en", "poisons", "Sample Poisons", 4)
+    check(False, "a deeper heading before the first entry must raise")
 except ValueError:
     pass
 

@@ -204,8 +204,7 @@ SOURCES += [
     for lang in ("ru", "en") for resource, tables in _PRICE_TABLES.items()
 ]
 
-# Записи главы «Gameplay Toolbox» (#560): ресурс → (уровень заголовка записи, раздел EN, раздел RU). Главы EN и RU
-# построчно параллельны: RU-запись получает слаг по позиции, и пара обязана стоять на одной строке (`align_toolbox`).
+# Записи главы «Gameplay Toolbox» (#560): ресурс → (уровень заголовка записи, раздел EN, раздел RU); пары — `align_toolbox`.
 _TOOLBOX = {
     "environmental-effects": (3, "Environmental Effects", "Эффекты окружающей среды"),
     "contagions": (4, "Example Contagions", "Примеры заражений"),

@@ -41,6 +41,8 @@ def _entries(lines: list[str], section: str, level: int) -> list[tuple[int, str,
             out.append((i + 1, m.group(2), []))
         elif out:
             out[-1][2].append(lines[i])
+        else:
+            raise ValueError(f"section «{section}»: heading «{m.group(2)}» before its first entry")
     return out
 
 
