@@ -34,7 +34,7 @@ from parsers import (parse_spells, parse_monsters, parse_magic_items,
                      parse_ancestries, parse_communities, parse_domain_cards,
                      parse_adversaries, parse_environments, parse_dh_glossary,
                      parse_brp_skills, parse_brp_professions, parse_brp_spot_rules,
-                     parse_table_terms, parse_languages, parse_price_tables)
+                     parse_table_terms, parse_languages, parse_price_tables, parse_toolbox)
 from parsers.base import slugify
 from schemas import RESOURCE_SCHEMAS, SYSTEM_SCHEMA
 from choices import SCHOOLS, attach_choices, build_choice_lists
@@ -227,6 +227,28 @@ def backfill_spell_area(all_data: dict) -> None:
         for s in ru:
             if s.get("area") is None and en_area.get(s["slug"]):
                 s["area"] = en_area[s["slug"]]
+
+
+def align_toolbox(all_data: dict, resources: tuple[str, ...]) -> list[str]:
+    """RU-записям главы «Gameplay Toolbox» (#560) — слаг и name_en EN-записи на той же строке файла.
+
+    Разное число записей или пара на разных строках — ошибка: позиционный слаг иначе достался бы чужой записи.
+    """
+    errors = []
+    for (ver, lang, resource), ru_entities in all_data.items():
+        if lang != "ru" or resource not in resources:
+            continue
+        en_entities = all_data.get((ver, "en", resource), [])
+        if len(en_entities) != len(ru_entities):
+            errors.append(f"{ver}/{resource}: EN {len(en_entities)} entries, RU {len(ru_entities)}")
+            continue
+        for r, e in zip(ru_entities, en_entities):
+            if r["source_line"] != e["source_line"]:
+                errors.append(f"{ver}/{resource}: RU «{r['name']}» at line {r['source_line']}, "
+                              f"EN «{e['name']}» at line {e['source_line']}")
+                continue
+            r["slug"], r["name_en"] = e["slug"], e["name"]
+    return errors
 
 
 def resolve_cross_refs(all_data: dict) -> None:
@@ -1096,6 +1118,9 @@ def main():
         elif entity_type == "price_tables":
             entities = parse_price_tables(text, lang, source["tables"])
             resource = out_resource
+        elif entity_type == "toolbox":
+            entities = parse_toolbox(text, lang, out_resource, source["section"], source["level"])
+            resource = out_resource
         elif entity_type == "ancestry":
             entities = parse_ancestries(text, lang)
             resource = "ancestries"
@@ -1173,6 +1198,12 @@ def main():
                 print(f"  {msg}", file=sys.stderr)
             sys.exit(1)
         inject_spell_subclasses(all_data)
+        toolbox_errors = align_toolbox(all_data, getattr(cfg, "TOOLBOX_RESOURCES", ()))
+        if toolbox_errors:
+            print("Error: записи главы «Gameplay Toolbox» EN/RU не в паре (#560):", file=sys.stderr)
+            for msg in toolbox_errors:
+                print(f"  {msg}", file=sys.stderr)
+            sys.exit(1)
 
     # Уникальность слагов внутри (ver, lang, resource): дубль = молчаливая перезапись
     # entity-страницы/JSON-роута другой сущностью (напр. срезание «(specialty)» слепляет
