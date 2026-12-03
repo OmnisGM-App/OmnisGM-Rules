@@ -22,6 +22,12 @@ for (const d of declared) {
   eq(`заголовок раздела ${d.res} = раздел парсера`, TOOLBOX_KINDS.find((k) => k.res === d.res)?.section, [d.ru, d.en]);
 }
 
+const parser = readFileSync(resolve(ROOT, '.github/scripts/parsers/toolbox.py'), 'utf8');
+/** @param {string} name */
+const pyValues = (name) => [...new Set([...(new RegExp(`^${name} = \\{([^}]*)\\}`, 'm').exec(parser)?.[1] ?? '').matchAll(/: "([a-z]+)"/g)].map((m) => m[1]))].sort();
+eq('ключи видов яда = значения парсера', Object.keys(POISON_TYPE).sort(), pyValues('POISON_TYPES'));
+eq('ключи ступеней ловушки = значения парсера', Object.keys(TRAP_SEVERITY).sort(), pyValues('SEVERITY'));
+
 for (const [i, lang] of /** @type {const} */ ([[0, 'ru'], [1, 'en']])) {
   const lines = readFileSync(resolve(ROOT, `src/dnd/srd-5.2/${lang}/09_GameplayToolbox.md`), 'utf8').split('\n');
   const italic = lines.map((l) => /^\*([^*].*)\*$/.exec(l)?.[1]).filter((l) => l !== undefined);
@@ -29,6 +35,8 @@ for (const [i, lang] of /** @type {const} */ ([[0, 'ru'], [1, 'en']])) {
   const poisonLines = italic.filter((l) => / (Poison|яд)$/.test(l));
   check(`${lang}: строки вида яда найдены`, poisonLines.length > 0);
   for (const l of poisonLines) check(`${lang}: вид яда «${l}» есть в подписях`, labels.includes(l));
+  const contagion = TOOLBOX_KINDS.find((k) => k.res === 'contagions')?.one[i] ?? '';
+  check(`${lang}: подпись заражения «${contagion}» стоит строкой в главе`, italic.includes(contagion));
 
   const severityOf = Object.fromEntries(Object.entries(TRAP_SEVERITY).map(([k, v]) => [v[i].toLowerCase(), k]));
   const trapLines = italic.filter((l) => /\((Levels|уровни) \d+–\d+\)$/.test(l));

@@ -55,7 +55,10 @@ const upLink = { href: `${base}/`, ru: 'Инструментарий (глава
   upLink={upLink}
 >
   <h1>{heading}</h1>
-  <p>{t(`${rows.length} записей главы «Инструментарий» D&D ${verLabel}.`, `${rows.length} D&D ${verLabel} Gameplay Toolbox entries.`)}</p>
+  <p>{t(
+    `${countPhrase(rows.length, lang, ['запись', 'записи', 'записей'], ['entry', 'entries'])} главы «Инструментарий» D&D ${verLabel}.`,
+    `${rows.length} D&D ${verLabel} Gameplay Toolbox ${pluralEn(rows.length, ['entry', 'entries'])}.`,
+  )}</p>
 
   <div class="rd-table-wrap">
     <table class="hub-table" data-sortable>
