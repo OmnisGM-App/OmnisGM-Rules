@@ -4,9 +4,7 @@
 export interface ToolboxKind {
   res: string;
   seg: string;
-  /** Подпись одной записи — для заголовка страницы. */
   one: [ru: string, en: string];
-  /** Заголовок раздела главы, откуда записи. */
   section: [ru: string, en: string];
 }
 
