@@ -238,7 +238,8 @@ async function parityChapters(request: APIRequestContext): Promise<string[]> {
         !/\/animals\/[^/]+\/$/.test(p) &&
         !/\/magic-items\/.+\/$/.test(p) &&
         !/\/equipment\/.+\/$/.test(p) &&
-        !/\/feats\/[^/]+\/$/.test(p),
+        !/\/feats\/[^/]+\/$/.test(p) &&
+        !/\/gameplay-toolbox\/[^/]+\/[^/]+\/$/.test(p),
     );
 }
 

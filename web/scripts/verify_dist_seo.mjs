@@ -17,6 +17,9 @@ const SAMPLE = [
   { type: 'monster', tail: 'dnd/srd-5.2/monsters-a-z/aboleth/' },
   { type: 'animal', tail: 'dnd/srd-5.2/animals/hippopotamus/' },
   { type: 'feat', tail: 'dnd/srd-5.2/feats/boon-of-fate/' },
+  // Один шаблон на четыре вида записей главы «Gameplay Toolbox» (#560): одна запись покрывает его <head>.
+  { type: 'toolbox-entry', tail: 'dnd/srd-5.2/gameplay-toolbox/traps/rolling-stone/' },
+  { type: 'toolbox-hub', tail: 'dnd/srd-5.2/gameplay-toolbox/all/' },
   { type: 'glossary', tail: 'dnd/srd-5.2/rules-glossary/' },
   { type: 'spell-hub-class', tail: 'dnd/srd-5.2/spells/class/wizard/' },
   { type: 'spell-hub-level', tail: 'dnd/srd-5.2/spells/level/3/' },

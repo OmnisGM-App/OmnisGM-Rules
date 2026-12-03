@@ -218,6 +218,10 @@ jobs:
         working-directory: web
         run: node scripts/test_dread_dice.mjs
 
+      - name: Unit — подписи записей главы «Gameplay Toolbox»
+        working-directory: web
+        run: node scripts/test_toolbox_kinds.mjs
+
       # Политика CSP (#325): пропажа хоста в ней не роняет ни сборку, ни e2e — она роняет чужой
       # скрипт в браузере посетителя. Так и вышло: Метрика шлёт хиты зарубежных посетителей на
       # mc.yandex.com, хоста в политике не было, и с перевода в enforce счётчик для них молчал.

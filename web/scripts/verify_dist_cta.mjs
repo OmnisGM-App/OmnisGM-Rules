@@ -25,7 +25,7 @@ const COMPENDIUM = [
   [`/en${D52}/rules-glossary/area-of-effect/cone`, `${APP}/rule/area-of-effect-cone`, 'd52-rulesterms-hub'],
 ];
 const FUNNEL = [
-  `/en${D52}/monsters-a-z/aboleth`, `/en${D52}/animals/wolf`, `/en${D52}/spells/all`,
+  `/en${D52}/monsters-a-z/aboleth`, `/en${D52}/animals/wolf`, `/en${D52}/spells/all`, `/ru${D52}/gameplay-toolbox/poisons/assassin-s-blood`,
   '/ru/dnd/srd-5.1/spells/fireball', '/en/dnd/srd-5.1/races/dwarf', '/ru/daggerheart/srd-1.0/ancestries/dwarf',
 ];
 
