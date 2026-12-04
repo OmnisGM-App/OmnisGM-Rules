@@ -23,9 +23,9 @@ head being an empty commit on `dev` is not checked); `gate/snapshots-approved` w
 the PR changes any `*-snapshots/` file (not release PRs: approved in
 feature PRs). Dependabot gets `gate/matrix-not-needed` from `dependabot.yml`. Head-bound labels are bound to the
 head they were applied on (the gate's state comment): `gate/matrix-passed` or `gate/matrix-partial` applied on
-another head is removed. `gate/snapshots-approved` is removed only when the PR's own commits since the approved head
-changed a `*-snapshots/` file (baselines a base merge brings do not count, a conflict resolution in one does); other fixes leave it
-standing, re-bound; on the same tree as the label was given on both labels stay, re-bound. With no head recorded (its `labeled` run was
+another head is removed. `gate/snapshots-approved` goes when the PR's own baselines changed since the approved head
+(a base merge's do not count, a conflict resolution in one does; after a rebase the blobs are compared) or cannot be told; otherwise it stays,
+re-bound, as both labels do on the same tree. With no head recorded (its `labeled` run was
 superseded) the gate binds it to the last commit GitHub saw before the label (its first branch check suite vs the label);
 none or a later force-push removes it; unreadable data waits. `gate/snapshots-review-needed` is only a navigation aid for the owner (find PRs awaiting a
 screenshot look), on while the PR has changed baselines and no approval. Strictly informational: never a failure, a WAIT or a block

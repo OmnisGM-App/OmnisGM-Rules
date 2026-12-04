@@ -27,7 +27,8 @@ event records the head from its payload in a state comment on the PR; every late
 head with the live one: `gate/matrix-passed` and `gate/matrix-partial` go on any difference, `gate/snapshots-approved` only when the
 PR's OWN commits since the bound head touched a `*-snapshots/` path (`GitHub.own_paths`: a base merge's baselines do not
 count, a conflict resolution in a baseline does; a push that leaves the baselines alone keeps the approval and re-binds
-it; history that cannot be compared removes it as before; an API error keeps it and the run waits). Each entry is `{"sha": head, "tree": the head's tree}` (an old entry that is a bare sha string reads as
+it; after a rewritten history (a rebase) it stays when every baseline the PR changes has the approved head's blob,
+`rebased_baselines`; otherwise, or when either head cannot be listed, it goes; an API error keeps it and the run waits). Each entry is `{"sha": head, "tree": the head's tree}` (an old entry that is a bare sha string reads as
 `{"sha": s, "tree": None}`): when the head moved but its TREE equals the recorded one (a retarget or a rebase that only
 drops commits already in the base, the stacked-PR case), both labels are kept and the sha is re-bound — the code
 the matrix ran on, and the baselines the owner looked at, are byte-for-byte the same; an unknown tree (an old entry,
@@ -311,6 +312,29 @@ class GitHub:
             out |= mine
         return sorted(out)
 
+    def own_snapshots(self, sha: str, base_ref: str) -> dict[str, str | None] | None:
+        """{path: blob} of the `*-snapshots/` files the PR changes at `sha`, against its merge-base with the live base tip (a
+        baseline the base brought is not listed; a removed one, or the old name of a renamed one, maps to None); None when
+        that cannot be told: the commit is gone (404/422) or `compare` lists COMPARE_FILES_CAP files (GitHub cuts it there).
+        Another API error propagates."""
+        tip = self.base_tip(base_ref)  # outside the guard, as in own_paths: an unreadable base waits, it does not drop the label
+        try:
+            pages = gh_json(f"repos/{self.repo}/compare/{tip}...{sha}", "--paginate")
+        except RuntimeError as e:
+            if "HTTP 404" in str(e) or "HTTP 422" in str(e):
+                return None
+            raise
+        files = {f["filename"]: f for page in pages or [] for f in page.get("files", [])}
+        if not pages or len(files) >= COMPARE_FILES_CAP:
+            return None
+        out: dict[str, str | None] = {}
+        for name, f in files.items():
+            if f.get("previous_filename") and SNAPSHOT_RE.search(f["previous_filename"]):
+                out.setdefault(f["previous_filename"], None)  # a copy's source may have its own row: its blob wins
+            if SNAPSHOT_RE.search(name):
+                out[name] = None if f.get("status") == "removed" else f.get("sha")
+        return out
+
     def first_seen(self, sha: str, ref: str) -> str | None:
         """When GitHub first saw a commit as a pushed head OF THE BRANCH `ref`: the earliest `created_at` of its check suites
         with `head_branch == ref` (the server's clock, a suite is created by the push; one made by a push of the same sha to
@@ -434,6 +458,19 @@ class GitHub:
         subprocess.run(["gh", "pr", "edit", self.pr, "--repo", self.repo, "--add-label", name], check=True)
 
 
+def rebased_baselines(gh: GitHub, bound: str, head: str, base_ref: str) -> str | None:
+    """After a rewritten history (a rebase, a force-push): None when every baseline the PR changes at `head` has the blob it
+    had at the approved `bound` (claude-plugins#136); otherwise the reason the approval goes."""
+    was, now = gh.own_snapshots(bound, base_ref), gh.own_snapshots(head, base_ref)
+    if was is None or now is None:
+        return (f"the commits since {bound[:7]} cannot be compared (history rewritten, or too many commits or files to list) "
+                "and the baselines of the two heads cannot be listed")
+    for path in sorted(now):
+        if path not in was or was[path] != now[path]:
+            return f"the commits since {bound[:7]} cannot be walked and the PR's baseline {path!r} differs from the approved head"
+    return None
+
+
 def bound_entry(value) -> dict | None:
     """A head-bound label's state entry as {"sha", "tree"}: the old form was the bare sha string (tree unknown)."""
     if isinstance(value, dict):
@@ -480,6 +517,7 @@ AUTO_NA = "auto:" + LABEL_MATRIX_NA          # state key: the gate applied the l
 HAND_NA = "hand:" + LABEL_MATRIX_NA          # state key: the head a hand-set label is bound to (its `labeled` run; with no record, the last commit of the timeline pushed before its `labeled`, see timeline_bound)
 COMPARE_CAP = 250                            # own_paths: unknown at this many own commits, or at this many files in a merge's diff against its base parent (FILES_CAP: in one commit)
 FILES_CAP = 3000                             # `pulls/{pr}/files` lists at most this many; `commits/{sha}` too (own_paths: unknown at this many files in one commit)
+COMPARE_FILES_CAP = 300                      # `compare/{a}...{b}` lists at most this many files
 
 
 def matrix_free(paths: list[str], spec: str | None) -> bool:
@@ -754,11 +792,13 @@ def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state
                     remove.append(name)
                 else:
                     # the approval covers the PR's own baselines: it goes only when the PR's OWN commits since the bound head
-                    # touched a `*-snapshots/` path (a base merge's baselines are not the PR's); history not comparable: goes
+                    # touched a `*-snapshots/` path (a base merge's baselines are not the PR's); a rewritten history: rebased_baselines
                     own = gh.own_paths(entry["sha"], head, base_ref)
-                    if own is None:
-                        print(f"::notice::`{name}` removed by the gate: the commits since {entry['sha'][:7]} cannot be compared "
-                              "(history rewritten, or too many commits or files to list). The owner sets it again.")
+                    gone = rebased_baselines(gh, entry["sha"], head, base_ref) if own is None else None
+                    if own is None and not gone:
+                        state[name] = {"sha": head, "tree": gh.tree(head)}
+                    elif own is None:
+                        print(f"::notice::`{name}` removed by the gate: {gone}. The owner sets it again.")
                         remove.append(name)
                     elif (hit := [f for f in own if SNAPSHOT_RE.search(f)]):
                         print(f"::notice::`{name}` removed by the gate: the PR's own commits since {entry['sha'][:7]} changed "

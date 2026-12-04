@@ -45,6 +45,14 @@ class Fake:
         if isinstance(self.own, Exception): raise self.own
         return None if self.own is None else list(self.own)
 
+    baselines = {}  # sha -> what own_snapshots returns ({path: blob}; missing: None, cannot be told; an Exception: raised)
+
+    def own_snapshots(self, sha, base_ref):
+        self.listed = getattr(self, "listed", []) + [(sha, base_ref)]
+        got = self.baselines.get(sha)
+        if isinstance(got, Exception): raise got
+        return None if got is None else dict(got)
+
     seen = {}      # sha -> when GitHub first saw it (None: no check suite, an Exception: raised); by default the commit's own date in timeline_events
 
     def first_seen(self, sha, ref):
@@ -1354,6 +1362,88 @@ class Gate(unittest.TestCase):
         self.assertEqual(rm, ["gate/snapshots-approved"])
         self.assertEqual(len(fail), 1)
         self.assertNotIn("gate/snapshots-approved", st)
+
+    def rebased(self, snaps):
+        fake = self.fake = Fake(own=None, trees={"head1": "t1"})
+        fake.baselines = snaps
+        with mock.patch("sys.stdout", new_callable=io.StringIO) as out:
+            rm, fail, st = mg.evaluate(fake, pull(["gate/snapshots-approved", "gate/matrix-not-needed", "gate/review-passed"]),
+                                       [SNAP], REVIEW_OK, {"gate/snapshots-approved": {"sha": "head0", "tree": "t0"}})
+        return rm, fail, st, out.getvalue()
+
+    def test_snapshot_approval_survives_a_rebase_when_the_prs_baselines_are_byte_identical(self):
+        rm, fail, st, _ = self.rebased({"head0": {SNAP: "b1", "e2e/x-snapshots/gone.png": None}, "head1": {SNAP: "b1"}})
+        self.assertEqual((rm, fail), ([], []))
+        self.assertEqual(self.fake.listed, [("head0", "dev"), ("head1", "dev")])
+        self.assertEqual(st["gate/snapshots-approved"], {"sha": "head1", "tree": "t1"})
+
+    def test_snapshot_approval_goes_after_a_rebase_that_changed_a_baseline_and_names_it(self):
+        rm, _, st, out = self.rebased({"head0": {SNAP: "b1"}, "head1": {SNAP: "b2"}})
+        self.assertEqual(rm, ["gate/snapshots-approved"])
+        self.assertNotIn("gate/snapshots-approved", st)
+        self.assertIn(f"the commits since head0 cannot be walked and the PR's baseline {SNAP!r} differs from the approved head", out)
+
+    def test_snapshot_approval_goes_after_a_rebase_that_adds_or_removes_a_baseline_the_owner_did_not_see_so(self):
+        new = "e2e/x-snapshots/new.png"
+        self.assertEqual(self.rebased({"head0": {SNAP: "b1"}, "head1": {SNAP: "b1", new: "b3"}})[0], ["gate/snapshots-approved"])
+        self.assertEqual(self.rebased({"head0": {SNAP: "b1"}, "head1": {SNAP: None}})[0], ["gate/snapshots-approved"])
+        self.assertEqual(self.rebased({"head0": {SNAP: "b1"}, "head1": {SNAP: "b1", "e2e/x-snapshots/base.png": None}})[0],
+                         ["gate/snapshots-approved"])
+
+    def test_snapshot_approval_goes_after_a_rebase_when_either_head_cannot_be_listed(self):
+        for snaps in ({"head1": {SNAP: "b1"}}, {"head0": {SNAP: "b1"}}):
+            rm, _, _, out = self.rebased(snaps)
+            self.assertEqual(rm, ["gate/snapshots-approved"])
+            self.assertIn("the baselines of the two heads cannot be listed", out)
+
+    def test_snapshot_approval_waits_when_listing_the_baselines_errors(self):
+        rm, fail, st, _ = self.rebased({"head0": RuntimeError("HTTP 502"), "head1": {SNAP: "b1"}})
+        self.assertEqual(rm, [])
+        self.assertIn("not re-checked on this head (RuntimeError: HTTP 502)", fail[0])
+        self.assertEqual(st["gate/snapshots-approved"], {"sha": "head0", "tree": "t0"})
+
+    def test_own_snapshots_lists_the_prs_baselines_against_the_live_base(self):
+        gh = mg.GitHub("o/r", "7")
+        first = {"files": [
+            {"filename": "e2e/a-snapshots/a.png", "status": "modified", "sha": "bX"},
+            {"filename": "e2e/a-snapshots/b.png", "status": "copied", "sha": "bB", "previous_filename": "e2e/a-snapshots/a.png"},
+            {"filename": "e2e/a-snapshots/n.png", "status": "renamed", "sha": "b4", "previous_filename": "src/old.ts"},
+            {"filename": "e2e/a-snapshots/x.png", "status": "modified", "sha": "b1"},
+        ]}
+        second = {"files": [
+            {"filename": "e2e/a-snapshots/y.png", "status": "removed", "sha": "b0"},
+            {"filename": "e2e/a-snapshots/z.png", "status": "renamed", "sha": "b2", "previous_filename": "e2e/a-snapshots/old.png"},
+            {"filename": "src/app.ts", "status": "modified", "sha": "s1"},
+        ]}
+        calls = []
+        def fake(*args, **_):
+            calls.append(args)
+            return {"commit": {"sha": "tip"}} if "branches/" in args[0] else [first, second]
+        with mock.patch.object(mg, "gh_json", side_effect=fake):
+            got = gh.own_snapshots("head1", "dev")
+        self.assertEqual(got, {"e2e/a-snapshots/a.png": "bX", "e2e/a-snapshots/b.png": "bB", "e2e/a-snapshots/n.png": "b4",
+                               "e2e/a-snapshots/x.png": "b1", "e2e/a-snapshots/y.png": None,
+                               "e2e/a-snapshots/old.png": None, "e2e/a-snapshots/z.png": "b2"})
+        self.assertEqual(calls[-1], ("repos/o/r/compare/tip...head1", "--paginate"))
+
+    def test_own_snapshots_is_unknown_at_the_compare_cap_or_for_a_gone_commit(self):
+        gh = mg.GitHub("o/r", "7")
+        def answer(compare):
+            def call(*args, **_):
+                if "branches/" in args[0]: return {"commit": {"sha": "tip"}}
+                if isinstance(compare, Exception): raise compare
+                return compare
+            return call
+        full = [{"files": [{"filename": f"f{i}", "status": "modified", "sha": "x"} for i in range(mg.COMPARE_FILES_CAP)]}]
+        for compare in (full, [], RuntimeError("gh api compare: HTTP 404"), RuntimeError("gh api compare: HTTP 422")):
+            with mock.patch.object(mg, "gh_json", side_effect=answer(compare)):
+                self.assertIsNone(gh.own_snapshots("head1", "dev"), compare)
+        with mock.patch.object(mg, "gh_json", side_effect=answer(RuntimeError("gh api compare: HTTP 502"))):
+            self.assertRaises(RuntimeError, gh.own_snapshots, "head0", "dev")
+        def no_base(*args, **_):
+            raise RuntimeError("gh api branches/dev: HTTP 404")
+        with mock.patch.object(mg, "gh_json", side_effect=no_base):
+            self.assertRaises(RuntimeError, gh.own_snapshots, "head0", "dev")
 
     def test_review_label_event_lag_is_retried(self):
         class Lagging(Fake):
