@@ -36,6 +36,7 @@ from parsers import (parse_spells, parse_monsters, parse_proficiency_by_cr, pars
                      parse_brp_skills, parse_brp_professions, parse_brp_spot_rules,
                      parse_table_terms, parse_languages, parse_price_tables, parse_toolbox)
 from parsers.base import slugify
+from parsers.spell import parse_area_51
 from schemas import RESOURCE_SCHEMAS, SYSTEM_SCHEMA
 from choices import SCHOOLS, attach_choices, build_choice_lists
 
@@ -1092,7 +1093,8 @@ def main():
         text = filepath.read_text(encoding="utf-8")
 
         if entity_type == "spell":
-            entities = parse_spells(text, heading_level, lang, after, SKIP_HEADINGS_SPELL)
+            entities = parse_spells(text, heading_level, lang, after, SKIP_HEADINGS_SPELL,
+                                     **({"area": parse_area_51} if ver == "srd51" else {}))
             resource = "spells"
         elif entity_type == "monster":
             proficiency = source.get("proficiency")

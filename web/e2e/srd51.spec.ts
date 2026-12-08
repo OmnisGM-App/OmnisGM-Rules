@@ -59,6 +59,18 @@ test('5.1 gloss-бакет отдаёт карточки терминов (не�
   expect(map['rules-terms/concentration']).toBeTruthy();
 });
 
+test('5.1 заклинание: строка области называет форму по-русски и ведёт в карточку своей редакции', async ({ page, request }) => {
+  await page.goto('/ru/dnd/srd-5.1/spells/fireball/');
+  const shape = page.locator('.spell-meta-row .gloss[data-hc="dnd/srd51/ru/areas-of-effect/sphere"]');
+  await expect(shape).toHaveText('Сфера');
+  await expect(shape.locator('xpath=..')).toHaveText('Сфера, радиус 20 футов');
+  const map = await (await request.get('/hc/dnd/srd51/ru.json')).json();
+  expect(map['areas-of-effect/sphere']?.name).toBe('Сфера');
+  await page.goto('/ru/dnd/srd-5.1/spells/teleport/');
+  await expect(page.locator('.spell-meta-row').first()).toBeVisible();
+  await expect(page.locator('.spell-meta-row .gloss[data-hc*="areas-of-effect"]')).toHaveCount(0);
+});
+
 test('5.1 rules-terms: канонические слаги 5.2 (глоссарий 5.1 кодирует аббревиатуру в имени)', async ({ request }) => {
   // Глоссарий 5.1 пишет ед.ч. и аббревиатуры («Armor Class (AC)») — канонизатор сводит их к слагам 5.2.
   const map = await (await request.get('/hc/dnd/srd51/ru.json')).json();
