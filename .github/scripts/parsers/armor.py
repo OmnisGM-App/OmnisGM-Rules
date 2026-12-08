@@ -175,20 +175,24 @@ def _parse_51_table(table_text: str, lang: str) -> list[dict]:
             cells.pop(0)
         while cells and cells[-1] == "":
             cells.pop()
-        if len(cells) < 6:
-            continue
-        if "---" in cells[0]:
+        if not cells:
             continue
         first = cells[0].strip()
-        if first.lower() in ("armor", "доспех"):
+
+        # Строка группы — одна заполненная ячейка: `**Light Armor**`, в EN у щита без звёздочек
+        # (`| Shield | | …`). Читается до проверки числа колонок.
+        if len(cells) == 1:
+            cat_name = first.strip("*").strip().lower()
+            if cat_name not in bold_map:
+                raise ValueError(f"armor: unknown group row «{first}»")
+            category = bold_map[cat_name]
             continue
 
-        # Check for bold category row
-        bold_match = re.match(r"\*\*(.+?)\*\*", first)
-        if bold_match:
-            cat_name = bold_match.group(1).strip().lower()
-            if cat_name in bold_map:
-                category = bold_map[cat_name]
+        if len(cells) < 6:
+            continue
+        if "---" in first:
+            continue
+        if first.lower() in ("armor", "доспех"):
             continue
 
         # SRD 5.1 columns: Armor | Cost | AC | Strength | Stealth | Weight
