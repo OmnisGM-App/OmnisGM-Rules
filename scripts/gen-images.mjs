@@ -65,9 +65,9 @@ const KINDS = {
     label: 'понятия правил',
     prompt: 'concepts',
     api: { dnd: ['actions', 'rules-terms', 'areas-of-effect', 'conditions'] },
-    // Страницы терминов и областей воздействия есть у 5.2, у 5.1 их нет; компендиум Table — тоже 2024; в 5.1
+    // Страницы действий, терминов и областей воздействия есть у 5.2, у 5.1 их нет; компендиум Table — тоже 2024; в 5.1
     // `rules-terms` к тому же несёт таблицу сокращений (AC, C, Cha.…). Состояния 5.1 со своими страницами — из `conditions`.
-    versions: { 'rules-terms': ['srd52'], 'areas-of-effect': ['srd52'] },
+    versions: { actions: ['srd52'], 'rules-terms': ['srd52'], 'areas-of-effect': ['srd52'] },
   },
   // Черты, мастерство и свойства оружия — знаки-эмблемы; виды с расами и предыстории — бюсты, как у существ.
   feats: { dir: 'feats', label: 'черты', prompt: 'concepts', api: { dnd: ['feats'] } },

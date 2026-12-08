@@ -33,8 +33,10 @@ def canonical_term_slug(name: str) -> str:
 _INLINE_DEF = re.compile(r"^\*\*_(.+?)\._\*\*", re.M)
 
 
-def parse_defs(text: str, section: str, inline: bool = False) -> list[dict]:
+def parse_defs(text: str, section: str, inline: bool = False, level: int = 4) -> list[dict]:
     """Собрать определения #### внутри секции ### {section}.
+
+    `level` — уровень заголовка определения, секция на уровень выше: 3 у действий SRD 5.1 (`## Actions in Combat`).
 
     `inline` — форма SRD 5.1: определение начинает абзац «**_Имя._** текст», секцию завершает заголовок
     любого уровня; секция без определений роняет сборку.
@@ -43,10 +45,11 @@ def parse_defs(text: str, section: str, inline: bool = False) -> list[dict]:
     (по позиции с EN) делается на уровне generate_api (порядок определений одинаков —
     построчный паритет).
     """
+    mark = "#" * (level - 1)
     lines = text.split("\n")
     start = None
     for i, line in enumerate(lines):
-        if line.strip() == f"### {section}":
+        if line.strip() == f"{mark} {section}":
             start = i + 1
             break
     if start is None:
@@ -57,13 +60,13 @@ def parse_defs(text: str, section: str, inline: bool = False) -> list[dict]:
     body = []
     for line in lines[start:]:
         # Заголовок уровня 1–3 завершает секцию; #### (уровень 4) остаётся внутри.
-        if re.match(r"^#{1,6} \S" if inline else r"^#{1,3} \S", line):
+        if re.match(r"^#{1,6} \S" if inline else rf"^#{{1,{level - 1}}} \S", line):
             break
         body.append(line)
 
     section_text = "\n".join(body)
     # parts: [pre, name1, body1, name2, body2, …]
-    parts = (_INLINE_DEF if inline else re.compile(r"^#### (.+)$", re.M)).split(section_text)
+    parts = (_INLINE_DEF if inline else re.compile(rf"^{'#' * level} (.+)$", re.M)).split(section_text)
     if inline and len(parts) < 3:
         raise ValueError(f"section «### {section}» has no «**_Name._**» definitions")
     defs = []

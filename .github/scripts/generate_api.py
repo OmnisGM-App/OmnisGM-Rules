@@ -1158,7 +1158,7 @@ def main():
             entities = parse_class_options(text, lang)
             resource = "class-options"
         elif entity_type == "glossary_defs":
-            entities = parse_defs(text, source["section"], inline=source.get("inline", False))
+            entities = parse_defs(text, source["section"], inline=source.get("inline", False), level=source.get("level", 4))
             resource = out_resource
         elif entity_type == "tagged_defs":
             entities = parse_tagged_defs(text, source["tags"])
