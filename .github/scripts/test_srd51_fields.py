@@ -91,8 +91,7 @@ check(len(slug_spell_refs(spell_data(["Бард"], ["Artificer"]))) == 2, "кл�
 check(len(slug_spell_refs(spell_data(["Бард", "Волшебник"], ["Bard"]))) == 1, "RU-заклинание с другим числом классов, чем у EN, не остановило сборку")
 VARIED = {
     "belt-of-giant-strength": ["rare", "very rare", "legendary"],
-    # TODO(#584): в тексте 5.1 у записи две фигурки из девяти; после починки — uncommon, rare, very rare.
-    "figurine-of-wondrous-power": ["rare"],
+    "figurine-of-wondrous-power": ["uncommon", "rare", "very rare"],
     "ioun-stone": ["rare", "very rare", "legendary"],
     "potion-of-giant-strength": ["uncommon", "rare", "very rare", "legendary"],
     "potion-of-healing": ["common", "uncommon", "rare", "very rare"],

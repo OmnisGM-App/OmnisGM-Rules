@@ -1194,8 +1194,9 @@ def main():
         rel = str(Path(src_root.name) / source["file"])  # dnd/srd-5.2/ru/07_Spells.md
         if rel not in sources_map.setdefault(key, []):
             sources_map[key].append(rel)
-        if source.get("proficiency"):
-            sources_map[key].append(str(Path(src_root.name) / source["proficiency"]))
+        extra = source.get("proficiency") and str(Path(src_root.name) / source["proficiency"])
+        if extra and extra not in sources_map[key]:
+            sources_map[key].append(extra)
         if key in all_data:
             all_data[key].extend(entities)
         else:

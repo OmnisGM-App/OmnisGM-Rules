@@ -59,7 +59,7 @@ SPELL_SCHEMA = {
             "type": "array",
             "items": {"type": "string"},
         },
-        # Слаги `classes` и `school` (#482): только у редакции с ресурсом классов (5.2).
+        # Слаги `classes` и `school` (#482); у редакции без ресурса классов — по EN-подписям заклинания (#577).
         "class_slugs": {"type": "array", "items": {"type": "string"}},
         "school_slug": {"type": "string", "enum": list(_choices.SCHOOLS)},
         "casting_time": {
@@ -306,7 +306,8 @@ MAGIC_ITEM_SCHEMA = {
             ],
         },
         # Все редкости из строки типа: одна — та же, что в `rarity`; несколько — у предметов «+1, +2
-        # или +3»; пусто — «редкость варьируется». `rarity` в двух последних случаях null.
+        # или +3» и у предметов, чья редкость варьируется по таблице или пометкам; пусто — варьируется без
+        # перечня. `rarity` в двух последних случаях null.
         "rarities": {
             "type": "array",
             "items": {"type": "string", "enum": _RARITY_ENUM},
