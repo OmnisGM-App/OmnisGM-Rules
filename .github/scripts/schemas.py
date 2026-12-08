@@ -1403,6 +1403,10 @@ TRAP_SCHEMA = _toolbox_schema("Trap", {
     "trigger": _TEXT,
     "duration": _TEXT,
 })
+# Ловушка SRD 5.1 (#582): ступеней, триггера и длительности редакция не печатает, вид — «Mechanical trap» / «Magic trap».
+TRAP_SCHEMA_51 = _toolbox_schema("Trap (SRD 5.1)", {"trap_type": {"type": "string", "enum": ["mechanical", "magic"]}})
+TRAP_SCHEMA = {"$schema": TRAP_SCHEMA["$schema"], "title": "Trap", "oneOf": [
+    {k: v for k, v in TRAP_SCHEMA.items() if k != "$schema"}, {k: v for k, v in TRAP_SCHEMA_51.items() if k != "$schema"}]}
 ENVIRONMENTAL_EFFECT_SCHEMA = _toolbox_schema("Environmental Effect", {})
 
 RESOURCE_SCHEMAS = {

@@ -1159,7 +1159,8 @@ def main():
             entities = parse_price_tables(text, lang, source["tables"])
             resource = out_resource
         elif entity_type == "toolbox":
-            entities = parse_toolbox(text, lang, out_resource, source["section"], source["level"])
+            entities = parse_toolbox(text, lang, out_resource, source["section"], source["level"],
+                                     source.get("price_table"), source.get("edition51", False))
             resource = out_resource
         elif entity_type == "ancestry":
             entities = parse_ancestries(text, lang)
