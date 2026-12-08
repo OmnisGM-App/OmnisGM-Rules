@@ -49,6 +49,10 @@ if (JSON.stringify(KINDS.rules.versions?.['rules-terms']) !== JSON.stringify(['s
   failed++;
   console.error('  ✗ rules-terms в очереди понятий должны браться только из srd52');
 }
+if (JSON.stringify(KINDS.rules.versions?.['areas-of-effect']) !== JSON.stringify(['srd52'])) {
+  failed++;
+  console.error('  ✗ areas-of-effect в очереди понятий должны браться только из srd52: у 5.1 страниц областей нет');
+}
 
 // Полнота порядка — дважды: независимый счёт ловит ослабленную orderProblems() (ранний `return null`).
 const problem = orderProblems();

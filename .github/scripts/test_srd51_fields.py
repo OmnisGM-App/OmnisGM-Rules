@@ -181,6 +181,12 @@ for slug, want in AREAS.items():
 check(sum(1 for a in areas["5.1"].values() if a) == 46, f"заклинаний 5.1 с областью: {sum(1 for a in areas['5.1'].values() if a)}")
 apart = {slug for slug, a in areas["5.1"].items() if a and areas["5.2"].get(slug) and areas["5.2"][slug] != a}
 check(apart == {"antimagic-field", "sleet-storm"}, f"область 5.1 расходится с парой 5.2: {sorted(apart)}")
+shapes = {lang: parse_defs((ROOT / "srd-5.1" / lang / "10_Spells.md").read_text(encoding="utf-8"), section)
+          for lang, section in (("en", "Areas of Effect"), ("ru", "Области воздействия"))}
+check([d["slug"] for d in shapes["en"]] == ["cone", "cube", "cylinder", "line", "sphere"] and len(shapes["ru"]) == 5,
+      f"формы области 5.1: {[d['slug'] for d in shapes['en']]}, RU {len(shapes['ru'])}")
+loose = {a[0] for a in areas["5.1"].values() if a} - {d["slug"] for d in shapes["en"]}
+check(not loose, f"форма области без определения в 5.1: {sorted(loose)}")
 check(parse_area_51("A 10-foot-radius, 40-foot-high cylinder.") == {"shape": "cylinder", "size_ft": 10, "radius": True},
       "цилиндр с высотой после радиуса не прочитан")
 check(parse_area_51("Any 5-foot cube of webs burns. Later a 30-foot cone.")["shape"] == "cone", "размер части эффекта принят за область")
