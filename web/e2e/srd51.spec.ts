@@ -71,6 +71,14 @@ test('5.1 заклинание: строка области называет ф�
   await expect(page.locator('.spell-meta-row .gloss[data-hc*="areas-of-effect"]')).toHaveCount(0);
 });
 
+test('5.1: действие боя в тексте заклинания открывает карточку с текстом своей редакции', async ({ page, request }) => {
+  await page.goto('/en/dnd/srd-5.1/spells/haste/');
+  await expect(page.locator('.gloss[data-hc="dnd/srd51/en/actions/use-an-object"]').first()).toHaveText('Use an Object');
+  const map = await (await request.get('/hc/dnd/srd51/en.json')).json();
+  expect(map['actions/dash']?.name).toBe('Dash');
+  expect(Object.keys(map).filter((k) => k.startsWith('actions/'))).toHaveLength(10);
+});
+
 test('5.1 rules-terms: канонические слаги 5.2 (глоссарий 5.1 кодирует аббревиатуру в имени)', async ({ request }) => {
   // Глоссарий 5.1 пишет ед.ч. и аббревиатуры («Armor Class (AC)») — канонизатор сводит их к слагам 5.2.
   const map = await (await request.get('/hc/dnd/srd51/ru.json')).json();

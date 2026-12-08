@@ -57,6 +57,7 @@ SOURCES = [
     {"ver": "srd51", "lang": "ru", "type": "background51", "file": "srd-5.1/ru/05_CharacterDetails.md", "section": "Предыстории"},
     {"ver": "srd51", "lang": "ru", "type": "glossary_defs","file": "srd-5.1/ru/09_Equipment.md",   "section": "Свойства оружия", "out": "weapon-properties", "inline": True},
     {"ver": "srd51", "lang": "ru", "type": "glossary_defs","file": "srd-5.1/ru/10_Spells.md",      "section": "Области воздействия", "out": "areas-of-effect"},
+    {"ver": "srd51", "lang": "ru", "type": "glossary_defs","file": "srd-5.1/ru/03_Combat.md",      "section": "Действия в бою", "out": "actions", "level": 3},
     {"ver": "srd51", "lang": "ru", "type": "section_tables","file": "srd-5.1/ru/16_Glossary/00_Glossary.md", "out": "rules-terms"},
     # SRD 5.1 EN
     {"ver": "srd51", "lang": "en", "type": "spell",      "file": "srd-5.1/en/10_Spells.md",       "h": 3},
@@ -72,6 +73,7 @@ SOURCES = [
     {"ver": "srd51", "lang": "en", "type": "background51", "file": "srd-5.1/en/05_CharacterDetails.md", "section": "Backgrounds"},
     {"ver": "srd51", "lang": "en", "type": "glossary_defs","file": "srd-5.1/en/09_Equipment.md",   "section": "Weapon Properties", "out": "weapon-properties", "inline": True},
     {"ver": "srd51", "lang": "en", "type": "glossary_defs","file": "srd-5.1/en/10_Spells.md",      "section": "Areas of Effect", "out": "areas-of-effect"},
+    {"ver": "srd51", "lang": "en", "type": "glossary_defs","file": "srd-5.1/en/03_Combat.md",      "section": "Actions in Combat", "out": "actions", "level": 3},
     {"ver": "srd51", "lang": "en", "type": "section_tables","file": "srd-5.1/en/16_Glossary/00_Glossary.md", "out": "rules-terms"},
 ]
 

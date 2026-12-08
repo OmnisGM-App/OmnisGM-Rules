@@ -193,7 +193,27 @@ check(parse_area_51("Any 5-foot cube of webs burns. Later a 30-foot cone.")["sha
 check(parse_area_51("First a 15-foot cone, then a 20-foot radius sphere.")["shape"] == "cone", "область взята не из первого упоминания")
 check(parse_area_51("") is None and parse_area_51(None) is None, "пустое описание дало область")
 
+# Действия боя 5.1 (#582): заголовки ### раздела «## Actions in Combat»; RU идёт в том же порядке.
+from config import SOURCES  # noqa: E402
+
+ACTIONS_51 = "attack cast-a-spell dash disengage dodge help hide ready search use-an-object".split()
+action_sources = {s["lang"]: s for s in SOURCES if s["ver"] == "srd51" and s.get("out") == "actions"}
+check(sorted(action_sources) == ["en", "ru"], f"источники действий 5.1: {sorted(action_sources)}")
+actions = {lang: parse_defs((ROOT / s["file"]).read_text(encoding="utf-8"), s["section"], level=s["level"])
+           for lang, s in action_sources.items()}
+check([d["slug"] for d in actions.get("en", [])] == ACTIONS_51, f"действия 5.1: {[d['slug'] for d in actions.get('en', [])]}")
+check([d["name"] for d in actions.get("ru", [])][:3] == ["Атака", "Сотворение заклинания", "Рывок"] and len(actions.get("ru", [])) == 10,
+      f"действия 5.1 RU: {[d['name'] for d in actions.get('ru', [])]}")
+check(all(d["description_md"] for rows in actions.values() for d in rows), "действие 5.1 без текста")
+last = (actions.get("en") or [{}])[-1].get("description_md", "")
+check(last.startswith("You normally interact with an object") and "Making an Attack" not in last and "#" not in last,
+      f"последнее действие 5.1 не кончается на границе раздела: {last[-80:]!r}")
+LEVELS = "## Top\n\nintro\n\n### A\n\none\n\n#### Inner\n\ndeep\n\n### B\n\ntwo\n\n## Next\n\n### C\n\nthree"
+check([(d["name"], d["description_md"]) for d in parse_defs(LEVELS, "Top", level=3)] == [("A", "one\n\n#### Inner\n\ndeep"), ("B", "two")],
+      f"уровень 3: {parse_defs(LEVELS, 'Top', level=3)}")
+check(parse_defs(LEVELS, "Top") == [], "уровень по умолчанию нашёл раздел «## Top»")
+
 if failures:
     print("\n".join(f"✗ {f}" for f in failures))
     sys.exit(1)
-print("✓ srd51 fields: монстры, заклинания, магические предметы, оружие, определения свойств")
+print("✓ srd51 fields: монстры, заклинания, магические предметы, оружие, определения свойств, действия боя")
