@@ -310,6 +310,40 @@ def resolve_cross_refs(all_data: dict) -> None:
                 entity["spells"] = resolved
 
 
+_ITALIC_RUN = re.compile(r"(?<!\*)\*([^*]+?)\*(?!\*)")
+
+
+def pair_item_spells(all_data: dict) -> list[str]:
+    """`magic-items.spells` одинаков в обоих языках (#577): EN — курсив и оборот «cast <заклинание редакции>»,
+    RU — список EN-записи с тем же слагом. Разное число курсивных фрагментов в текстах пары — ошибка:
+    курсив держит и этот список, и подсказки сайта."""
+    errors: list[str] = []
+    for (ver, lang, resource), items in all_data.items():
+        if lang != "en" or resource != "magic-items":
+            continue
+        names = {}
+        for spell in all_data.get((ver, "en", "spells"), []):
+            names[spell["name"].lower()] = spell["slug"]
+        cast = re.compile(r"\bcasts?\s+(?:the\s+)?(" + "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True)) + r")\b",
+                          re.IGNORECASE) if names else None
+        for item in items:
+            plain = item["description_md"].replace("*", "")
+            for found in (cast.findall(plain) if cast else []):
+                slug = names[found.lower()]
+                if slug not in item["spells"]:
+                    item["spells"].append(slug)
+        en = {i["slug"]: i for i in items}
+        for item in all_data.get((ver, "ru", "magic-items"), []):
+            pair = en.get(item["slug"])
+            if not pair:
+                continue
+            runs = [len(_ITALIC_RUN.findall(i["description_md"])) for i in (pair, item)]
+            if runs[0] != runs[1]:
+                errors.append(f"{ver}/magic-items/{item['slug']}: italic runs EN {runs[0]}, RU {runs[1]}")
+            item["spells"] = list(pair["spells"])
+    return errors
+
+
 def inject_spell_subclasses(all_data: dict) -> None:
     """`spells.subclasses` — подклассы, которые держат заклинание подготовленным (#367).
 
@@ -1300,6 +1334,7 @@ def main():
                 if (ver, lang, "classes") in sources_map:
                     sources_map[(ver, lang, "classes")].append(str(Path(src_root.name) / path))
         class_errors = (pair_gear_rows(all_data) + build_equipment_groups(all_data) + build_magic_item_groups(all_data)
+                        + pair_item_spells(all_data)
                         + attach_caster_shares(all_data, shares) + align_classes(all_data)
                         + resolve_always_prepared(all_data)
                         + align_class_options(all_data) + align_feat_prerequisites(all_data)
@@ -1307,7 +1342,7 @@ def main():
                         + build_backgrounds(all_data) + slug_spell_refs(all_data) + name_ammunition(all_data))
         class_errors = class_errors or build_choice_lists(all_data) or attach_choices(all_data)
         if class_errors:
-            print("Error: классы/подклассы/варианты умений/черты/виды/предыстории (#365, #374, #478, #413, #476):", file=sys.stderr)
+            print("Error: классы/подклассы/варианты умений/черты/виды/предыстории/предметы (#365, #374, #478, #413, #476, #577):", file=sys.stderr)
             for msg in class_errors:
                 print(f"  {msg}", file=sys.stderr)
             sys.exit(1)

@@ -141,6 +141,10 @@ jobs:
       - name: Unit — семейства магических предметов JSON API
         run: python3 .github/scripts/test_magic_item_families.py
 
+      # Списки заклинаний магических предметов (#577): RU равен EN, таблица без курсива читается по обороту cast.
+      - name: Unit — заклинания магических предметов JSON API
+        run: python3 .github/scripts/test_item_spells.py
+
       # Строка «тип, редкость» магического предмета: предмет с тремя редкостями получал последнюю найденную.
       - name: Unit — редкость магических предметов
         run: python3 .github/scripts/test_magic_item_parser.py
