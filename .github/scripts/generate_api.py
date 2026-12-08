@@ -131,7 +131,7 @@ _STAT_TABLE_FP = {"weapons": _weapon_fp, "armor": _armor_fp}
 _FP_COLLISION_RU_EN = {"Глефа": "Glaive", "Алебарда": "Halberd"}
 
 
-# Чем стреляет оружие SRD 5.1: таблица оружия редакции называет только дистанцию, боеприпас — строки
+# Чем стреляет оружие SRD 5.1: в ячейке таблицы оружия стоит дистанция без боеприпаса, сам он — строка
 # таблицы снаряжения (Arrows, Crossbow bolts, Sling bullets, Blowgun needles). Ключ — слаг оружия.
 AMMUNITION_51 = {
     "blowgun": ("Needle", "игла"), "crossbow-hand": ("Bolt", "болт"), "crossbow-heavy": ("Bolt", "болт"),
