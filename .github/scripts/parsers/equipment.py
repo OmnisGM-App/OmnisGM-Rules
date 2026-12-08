@@ -111,31 +111,26 @@ def _parse_51_cost_weight_table(text: str, table_marker: str) -> dict[str, dict]
     return result
 
 
-def _lookup_cost_weight(name: str, table_data: dict[str, dict]) -> tuple[str | None, str | None]:
-    """Look up cost and weight for a given item name in the table data."""
-    # Direct match
+def _lookup_key(name: str, table_data: dict[str, dict]) -> str | None:
+    """Ключ строки таблицы для имени предмета: точное имя, без точки, с другим апострофом, начало строки («tent» → «tent, two-person»)."""
     norm = name.lower().strip()
     if norm in table_data:
-        d = table_data[norm]
-        return d["cost"], d["weight"]
-
-    # Try without trailing period/punctuation
-    norm2 = norm.rstrip(".")
-    if norm2 in table_data:
-        d = table_data[norm2]
-        return d["cost"], d["weight"]
-
-    # Try with apostrophe variations
-    for key, d in table_data.items():
+        return norm
+    if norm.rstrip(".") in table_data:
+        return norm.rstrip(".")
+    for key in table_data:
         if key.replace("\u2019", "'") == norm.replace("\u2019", "'"):
-            return d["cost"], d["weight"]
-
-    # Fuzzy: table key starts with the item name (e.g. "tent" matches "tent, two-person")
-    for key, d in table_data.items():
+            return key
+    for key in table_data:
         if key.startswith(norm + ",") or key.startswith(norm + " "):
-            return d["cost"], d["weight"]
+            return key
+    return None
 
-    return None, None
+
+def _lookup_cost_weight(name: str, table_data: dict[str, dict]) -> tuple[str | None, str | None]:
+    """Look up cost and weight for a given item name in the table data."""
+    key = _lookup_key(name, table_data)
+    return (table_data[key]["cost"], table_data[key]["weight"]) if key else (None, None)
 
 
 # ---------------------------------------------------------------------------
@@ -225,6 +220,7 @@ def _parse_bold_italic_blocks(section_text: str, section: str,
         description_md = body.strip()
 
         items.append({
+            "_table_key": _lookup_key(name, table_data),
             "slug": slug,
             "name": name,
             "name_en": name_en,
@@ -274,7 +270,68 @@ def _parse_51_equipment(text: str, lang: str) -> list[dict]:
         tools_text = _extract_section_text(text, tools_start)
         items.extend(_parse_bold_italic_blocks(tools_text, "tools", tools_table, lang))
 
+    described = {(i["section"], i.pop("_table_key")) for i in items}
+    slugs = {(i["section"], i["name"].lower()): i["slug"] for i in items}
+    for section, markers in (("adventuring_gear", _AG_TABLE_MARKERS), ("tools", _TOOLS_TABLE_MARKERS)):
+        items.extend(_table_row_items(text, markers, section, described, slugs, lang))
     return items
+
+
+def _table_row_items(text: str, markers: list[str], section: str, described: set, slugs: dict, lang: str) -> list[dict]:
+    """Строки таблицы без своего абзаца — записи (#577); разновидность под строкой-категорией получает `group`.
+    `_row` — место строки в таблице: по нему generate_api даёт RU слаг от EN, а разновидности — текст категории."""
+    rows = next((r for r in (_table_rows(text, m) for m in markers) if r), [])
+    out, parent = [], None
+    for n, (raw, cost, weight) in enumerate(rows):
+        name = raw.lstrip("~").strip()
+        if raw.startswith("*"):
+            label = raw.strip("*").strip()
+            parent = slugs.get((section, label.lower()), slugify(label)) if lang == "en" else ""
+            continue
+        variety = raw.startswith("~")
+        parent = parent if variety else None
+        if cost == "*" or (not variety and (section, _normalize_table_name(raw)) in described):
+            continue
+        base, _, note = name.partition(" (")
+        quantity = int(note[:-1]) if note[:-1].isdigit() else None
+        name = _item_name(base, lang) + (f" ({note}" if note and quantity is None else "")
+        out.append({
+            "_row": (section, n),
+            "slug": slugify(_item_name(base, lang)) if lang == "en" else None,
+            "name": name,
+            "name_en": None,
+            "section": section,
+            "cost": cost,
+            "weight": None if weight in ("-", "—", "") else weight,
+            "ability": None,
+            "utilize": None,
+            "craft": [],
+            "variants": None,
+            "description_md": "",
+            "group": parent or None,
+            "tool_type": None,
+            "quantity": quantity,
+            "storage": None,
+        })
+    return out
+
+
+def _table_rows(text: str, table_marker: str) -> list[tuple[str, str, str]]:
+    """Строки таблицы «предмет | цена | вес» по порядку, со строками-категориями."""
+    idx = text.find(table_marker)
+    if idx == -1:
+        return []
+    rest = text[idx:]
+    end = re.search(r"\n## |\n\\\*|\nTable:|\nТаблица:", rest[1:])
+    rows = []
+    for line in (rest[:end.start() + 1] if end else rest).split("\n"):
+        if not line.strip().startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) < 3 or "---" in cells[0] or cells[0].lower() in ("item", "предмет"):
+            continue
+        rows.append((cells[0], cells[1], cells[2]))
+    return rows
 
 
 # ---------------------------------------------------------------------------

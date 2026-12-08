@@ -396,6 +396,60 @@ def slug_spell_refs(all_data: dict) -> list[str]:
 SITE_ONLY = {"equipment-groups", "magic-item-groups"}
 
 
+_COINS = {"зм": "gp", "см": "sp", "мм": "cp", "эм": "ep", "пм": "pp"}
+
+
+def _coin(text: str | None) -> str:
+    """Монета цены без языка: «зм» и «GP» — `gp`; текста без монеты — пустая строка."""
+    text = (text or "").lower()
+    return next((code for word, code in _COINS.items() if word in text), None) or \
+        next((code for code in _COINS.values() if code in text), "")
+
+
+def pair_gear_rows(all_data: dict) -> list[str]:
+    """Строки таблиц снаряжения SRD 5.1 (#577): RU-запись получает слаг, `name_en` и `group` от EN-строки на том же
+    месте таблицы; цена с монетой, вес и число в пачке обязаны совпасть. Разновидность получает текст своей
+    категории. Запись строки помечается `_api_only`: страниц сайта у неё нет (#586), см. `drop_api_only`."""
+    errors: list[str] = []
+
+    def facts(item):
+        digits = [re.sub(r"[^\d½¼]", "", str(item[k] or "")) for k in ("cost", "weight", "quantity")]
+        return (*digits, _coin(item["cost"]))
+
+    for (ver, lang, resource) in [k for k in all_data if k[1] == "en" and k[2] == "equipment"]:
+        en_items, ru_items = all_data[(ver, "en", resource)], all_data.get((ver, "ru", resource), [])
+        en, ru = ([i for i in items if "_row" in i] for items in (en_items, ru_items))
+        if not en and not ru:
+            continue
+        if [i["_row"] for i in en] != [i["_row"] for i in ru]:
+            odd = sorted({i["_row"] for i in en} ^ {i["_row"] for i in ru})
+            errors.append(f"{ver}/equipment: строки таблиц EN и RU не парны: {odd[:5]}")
+            continue
+        for e, r in zip(en, ru):
+            if facts(e) != facts(r):
+                errors.append(f"{ver}/ru/equipment: «{r['name']}» не сходится с EN «{e['name']}» по цене, весу или числу")
+            r["slug"], r["name_en"], r["group"] = e["slug"], e["name"], e["group"]
+        for items in (en_items, ru_items):
+            by_slug = {i["slug"]: i for i in items}
+            if len(by_slug) != len(items):
+                seen = [i["slug"] for i in items]
+                errors.append(f"{ver}/equipment: слаг встречается дважды: {sorted({x for x in seen if seen.count(x) > 1})}")
+            for item in items:
+                if item.pop("_row", None):
+                    item["_api_only"] = True
+                    if item["group"]:
+                        item["description_md"] = by_slug.get(item["group"], {}).get("description_md", "")
+    return errors
+
+
+def drop_api_only(all_data: dict, site_data: bool) -> None:
+    """Записи только для API (`_api_only`) в сборку сайта не идут: у них нет страниц, ссылок и подсказок."""
+    for key, entities in all_data.items():
+        marked = {id(e) for e in entities if e.pop("_api_only", False)}
+        if site_data and marked:
+            all_data[key] = [e for e in entities if id(e) not in marked]
+
+
 def build_magic_item_groups(all_data: dict) -> list[str]:
     """Семейства магических предметов 5.2 (#412): запись-семейство уходит из `magic-items` в
     `magic-item-groups` (только для страниц сайта), в `magic-items` остаются её разновидности с `group`.
@@ -442,14 +496,10 @@ def build_equipment_groups(all_data: dict) -> list[str]:
     и число в цене и весе обязаны совпасть — иначе RU-строка стоит не напротив своей EN.
     """
     errors: list[str] = []
-    coins = {"зм": "gp", "см": "sp", "мм": "cp", "эм": "ep", "пм": "pp"}
 
     def number(text):
         """Число и монета без языка: «1 зм» и «1 GP» равны, «1 см» и «1 GP» — нет."""
-        text = (text or "").lower()
-        unit = next((code for word, code in coins.items() if word in text), None) or \
-            next((code for code in coins.values() if code in text), "")
-        return re.sub(r"[^\d½¼.,]", "", text) + unit
+        return re.sub(r"[^\d½¼.,]", "", (text or "").lower()) + _coin(text)
 
     for (ver, lang, resource) in [k for k in all_data if k[2] == "equipment"]:
         items = all_data[(ver, lang, resource)]
@@ -1283,7 +1333,8 @@ def main():
             for lang in ("en", "ru"):
                 if (ver, lang, "classes") in sources_map:
                     sources_map[(ver, lang, "classes")].append(str(Path(src_root.name) / path))
-        class_errors = (build_equipment_groups(all_data) + build_magic_item_groups(all_data) + pair_item_spells(all_data)
+        class_errors = (pair_gear_rows(all_data) + build_equipment_groups(all_data) + build_magic_item_groups(all_data)
+                        + pair_item_spells(all_data)
                         + attach_caster_shares(all_data, shares) + align_classes(all_data)
                         + resolve_always_prepared(all_data)
                         + align_class_options(all_data) + align_feat_prerequisites(all_data)
@@ -1331,6 +1382,8 @@ def main():
             for msg in type_errors:
                 print(f"  {msg}", file=sys.stderr)
             sys.exit(1)
+
+    drop_api_only(all_data, args.site_data)
 
     # Картинки сущностей (#201): проставляем ДО валидации, чтобы схема проверила и их.
     img_count = attach_images(all_data, SYSTEM, Path(args.images_root), args.site_origin.rstrip("/"))
