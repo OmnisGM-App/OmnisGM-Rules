@@ -2,14 +2,16 @@
 """Гейт полей SRD 5.1, которые редакция печатает иначе, чем 5.2 (#577).
 
 Спасброски монстра 5.1 стоят строкой «Saving Throws», бонус мастерства — в таблице главы о монстрах;
-в API они лежат там же, где у 5.2. Слаги классов заклинания редакции без ресурса классов берутся из EN-подписей. Запуск: python3 .github/scripts/test_srd51_fields.py
+в API они лежат там же, где у 5.2. Слаги классов заклинания редакции без ресурса классов берутся из EN-подписей.
+Редкости предмета с «rarity varies» — из его описания. Запуск: python3 .github/scripts/test_srd51_fields.py
 """
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import SKIP_HEADINGS_MONSTER, SOURCES  # noqa: E402
-from parsers import parse_monsters, parse_proficiency_by_cr  # noqa: E402
+from parsers import parse_magic_items, parse_monsters, parse_proficiency_by_cr  # noqa: E402
+from parsers.magic_item import varied_rarities  # noqa: E402
 from generate_api import slug_spell_refs  # noqa: E402
 from parsers.monster import _apply_saving_throws  # noqa: E402
 
@@ -85,8 +87,28 @@ for lang in ("en", "ru"):
           f"{lang}: слаги заклинания {spell['class_slugs']}, {spell['school_slug']}")
 check(len(slug_spell_refs(spell_data(["Бард"], ["Artificer"]))) == 2, "класс, которого нет ни в одной редакции, не остановил сборку")
 check(len(slug_spell_refs(spell_data(["Бард", "Волшебник"], ["Bard"]))) == 1, "RU-заклинание с другим числом классов, чем у EN, не остановило сборку")
+VARIED = {
+    "belt-of-giant-strength": ["rare", "very rare", "legendary"],
+    # TODO(#584): в тексте 5.1 у записи две фигурки из девяти; после починки — uncommon, rare, very rare.
+    "figurine-of-wondrous-power": ["rare"],
+    "ioun-stone": ["rare", "very rare", "legendary"],
+    "potion-of-giant-strength": ["uncommon", "rare", "very rare", "legendary"],
+    "potion-of-healing": ["common", "uncommon", "rare", "very rare"],
+    "spell-scroll": ["common", "uncommon", "rare", "very rare", "legendary"],
+}
+for lang in ("en", "ru"):
+    source = next(s for s in SOURCES if s["ver"] == "srd51" and s["lang"] == lang and s["type"] == "magic_item")
+    items = parse_magic_items((ROOT / source["file"]).read_text(encoding="utf-8"), source["h"], lang, source.get("after"))
+    check(all(i["rarities"] for i in items), f"{lang}: предметы без редкости: {[i['name'] for i in items if not i['rarities']]}")
+    varied = {i["name_en"] or i["name"]: i["rarities"] for i in items if i["rarity"] is None}
+    by_slug = {name.lower().replace(" ", "-"): r for name, r in varied.items()}
+    for slug, rarities in VARIED.items():
+        check(by_slug.get(slug) == rarities, f"{lang}: {slug} — редкости {by_slug.get(slug)}, ожидались {rarities}")
+stops(lambda: varied_rarities("A potion with no table.", "en", "Potion"), "предмет с «rarity varies» без названной редкости")
+check(varied_rarities("| Type | Rarity |\n|---|---|\n| Hill | Rare |\n\nText (Legendary).\n\n| Rarity | Type |\n|---|---|\n| Common | x |", "en", "x")
+      == ["common", "rare", "legendary"], "редкости из двух таблиц и пометки в скобках не собрались по порядку")
 
 if failures:
     print("\n".join(f"✗ {f}" for f in failures))
     sys.exit(1)
-print("✓ srd51 fields: монстры и заклинания")
+print("✓ srd51 fields: монстры, заклинания, магические предметы")
