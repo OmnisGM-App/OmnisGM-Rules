@@ -1203,9 +1203,9 @@ The chime can be used ten times. After the tenth time, it cracks and becomes use
 
 This ring has 3 charges, and it regains 1d3 expended charges daily at dawn. While wearing the ring, you can use an action to expend 1 of its charges to cast one of the following spells:
 
-- Animal friendship (save DC 13)
-- Fear (save DC 13), targeting only beasts that have an Intelligence of 3 or lower
-- Speak with animals
+- *Animal friendship* (save DC 13)
+- *Fear* (save DC 13), targeting only beasts that have an Intelligence of 3 or lower
+- *Speak with animals*
 
 #### Ring of Protection
 
@@ -1831,12 +1831,12 @@ Table: Necklace of Prayer Beads
 
 | 1d20   | Bead of ...  | Spell                                         |
 |---|---|---|
-| 1-6   | Blessing     | Bless                                         |
-| 7-12  | Curing       | Cure wounds (2nd level) or lesser restoration |
-| 13-16 | Favor        | Greater restoration                           |
-| 17-18 | Smiting      | Branding smite                                |
-| 19    | Summons      | Planar ally                                   |
-| 20    | Wind walking | Wind walk                                     |
+| 1-6   | Blessing     | *Bless*                                       |
+| 7-12  | Curing       | *Cure wounds* (2nd level) or *lesser restoration* |
+| 13-16 | Favor        | *Greater restoration*                         |
+| 17-18 | Smiting      | *Branding smite*                              |
+| 19    | Summons      | *Planar ally*                                 |
+| 20    | Wind walking | *Wind walk*                                   |
 
 #### Necklace of Fireballs
 
@@ -2069,7 +2069,7 @@ The staff regains 1d6 + 4 expended charges daily at dawn. If you expend the last
 
 *Staff, Rare (Requires Attunement By a Bard, Cleric, Druid, Sorcerer, Warlock, or Wizard)*
 
-While holding this staff, you can use an action to expend 1 of its 10 charges to cast *charm person*, *command*, *or comprehend languages* from it using your spell save DC. The staff can also be used as a magic quarterstaff.
+While holding this staff, you can use an action to expend 1 of its 10 charges to cast *charm person*, *command*, or *comprehend languages* from it using your spell save DC. The staff can also be used as a magic quarterstaff.
 
 If you are holding the staff and fail a saving throw against an enchantment spell that targets only you, you can turn your failed save into a successful one. You can't use this property of the staff again until the next dawn. If you succeed on a save against an enchantment spell that targets only you, with or without the staff's intervention, you can use your reaction to expend 1 charge from the staff and turn the spell back on its caster as if you had cast the spell.
 
