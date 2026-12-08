@@ -244,6 +244,41 @@ def _parse_abilities_table_51(body: str, lang: str) -> dict:
     return abilities
 
 
+SAVE_ABILITIES = {
+    "str": "str", "dex": "dex", "con": "con", "int": "int", "wis": "wis", "cha": "cha",
+    "сил": "str", "лов": "dex", "тел": "con", "инт": "int", "мдр": "wis", "хар": "cha",
+}
+
+
+def _apply_saving_throws(abilities: dict, saves: list[str]) -> None:
+    """SRD 5.1 печатает бонусы спасбросков строкой, а не колонкой таблицы: «Dex +6, Wis +7»."""
+    for entry in saves:
+        m = re.fullmatch(r"(\S+)\s+([+\-−–])\s?(\d+)", entry)
+        key = SAVE_ABILITIES.get(m.group(1).lower()) if m else None
+        if key is None or key not in abilities:
+            raise ValueError(f"monsters: unreadable saving throw «{entry}»")
+        abilities[key]["save"] = int(m.group(3)) * (1 if m.group(2) == "+" else -1)
+
+
+def parse_proficiency_by_cr(text: str) -> dict[str, int]:
+    """Таблица «Proficiency Bonus by Challenge Rating» главы о монстрах SRD 5.1: ПО → бонус мастерства."""
+    start = re.search(r"^(?:Table: Proficiency Bonus by Challenge Rating|Таблица: Бонус мастерства по показателю опасности)$", text, re.MULTILINE)
+    if not start:
+        raise ValueError("monsters: no proficiency bonus table")
+    table: dict[str, int] = {}
+    for line in text[start.end():].lstrip("\n").split("\n"):
+        if not line.startswith("|"):
+            if table:
+                break
+            continue
+        m = re.fullmatch(r"\|\s*([\d/]+)\s*\|\s*\+(\d+)\s*\|", line.strip())
+        if m:
+            table[m.group(1)] = int(m.group(2))
+    if not table:
+        raise ValueError("monsters: empty proficiency bonus table")
+    return table
+
+
 def _parse_int(s: str) -> int:
     m = re.search(r"(\d+)", s)
     return int(m.group(1)) if m else 0
@@ -475,8 +510,12 @@ def _split_immunities(value: str, lang: str) -> tuple[list[str], list[str]]:
 
 
 def parse_monsters(text: str, heading_level: int, lang: str,
-                   after: str | None = None, skip_headings: set | None = None) -> list[dict]:
-    """Parse all monster/animal blocks from markdown text."""
+                   after: str | None = None, skip_headings: set | None = None,
+                   proficiency_by_cr: dict[str, int] | None = None) -> list[dict]:
+    """Parse all monster/animal blocks from markdown text.
+
+    `proficiency_by_cr` — для редакции, чей статблок не печатает бонус мастерства (SRD 5.1).
+    """
     blocks = split_blocks(text, heading_level, after)
     monsters = []
 
@@ -534,6 +573,8 @@ def parse_monsters(text: str, heading_level: int, lang: str,
 
         # Parse additional properties
         saves_raw = get_list_prop(body, ["Saving Throws", "Спасброски"]) or ""
+        if not is_52:
+            _apply_saving_throws(abilities, _parse_saving_throws(saves_raw))
         skills_raw = get_list_prop(body, ["Skills", "Навыки"]) or ""
         # RU-метки у редакций расходятся числом: 5.2 пишет «Сопротивления», 5.1 —
         # «Сопротивление к урону». Пока словарь знал только множественное, все четыре поля
@@ -562,6 +603,10 @@ def parse_monsters(text: str, heading_level: int, lang: str,
         # CR/ПО: not a standard list prop, it might be "- **CR** 10 (XP ...)" without colon
         cr_raw = get_list_prop(body, ["CR", "ПО", "Challenge", "Показатель опасности"]) or ""
         cr = _parse_cr(cr_raw, lang)
+        if cr["proficiency_bonus"] is None and proficiency_by_cr is not None:
+            if cr["value"] not in proficiency_by_cr:
+                raise ValueError(f"monsters: no proficiency bonus for challenge «{cr['value']}» ({name})")
+            cr["proficiency_bonus"] = proficiency_by_cr[cr["value"]]
 
         senses = _parse_senses(senses_raw, lang)
 

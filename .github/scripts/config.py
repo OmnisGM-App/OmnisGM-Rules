@@ -45,7 +45,8 @@ SOURCES = [
     {"ver": "srd52", "lang": "en", "type": "origin",       "file": "srd-5.2/en/04_CharacterOrigins.md", "section": "Background Descriptions", "out": "backgrounds"},
     # SRD 5.1 RU
     {"ver": "srd51", "lang": "ru", "type": "spell",      "file": "srd-5.1/ru/10_Spells.md",       "h": 3},
-    {"ver": "srd51", "lang": "ru", "type": "monster",     "file": "srd-5.1/ru/15_MonstersA-Z.md",  "h": 3},
+    {"ver": "srd51", "lang": "ru", "type": "monster",     "file": "srd-5.1/ru/15_MonstersA-Z.md",  "h": 3,
+     "proficiency": "srd-5.1/ru/14_Monsters.md"},
     {"ver": "srd51", "lang": "ru", "type": "magic_item",  "file": "srd-5.1/ru/13_MagicItems.md",   "h": 4},
     {"ver": "srd51", "lang": "ru", "type": "weapon",      "file": "srd-5.1/ru/09_Equipment.md",    "h": 0},
     {"ver": "srd51", "lang": "ru", "type": "armor",       "file": "srd-5.1/ru/09_Equipment.md",    "h": 0},
@@ -56,7 +57,8 @@ SOURCES = [
     {"ver": "srd51", "lang": "ru", "type": "section_tables","file": "srd-5.1/ru/16_Glossary/00_Glossary.md", "out": "rules-terms"},
     # SRD 5.1 EN
     {"ver": "srd51", "lang": "en", "type": "spell",      "file": "srd-5.1/en/10_Spells.md",       "h": 3},
-    {"ver": "srd51", "lang": "en", "type": "monster",     "file": "srd-5.1/en/15_MonstersA-Z.md",  "h": 3},
+    {"ver": "srd51", "lang": "en", "type": "monster",     "file": "srd-5.1/en/15_MonstersA-Z.md",  "h": 3,
+     "proficiency": "srd-5.1/en/14_Monsters.md"},
     {"ver": "srd51", "lang": "en", "type": "magic_item",  "file": "srd-5.1/en/13_MagicItems.md",   "h": 4},
     {"ver": "srd51", "lang": "en", "type": "weapon",      "file": "srd-5.1/en/09_Equipment.md",    "h": 0},
     {"ver": "srd51", "lang": "en", "type": "armor",       "file": "srd-5.1/en/09_Equipment.md",    "h": 0},

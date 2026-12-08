@@ -25,7 +25,7 @@ except ImportError:
 
 import importlib
 
-from parsers import (parse_spells, parse_monsters, parse_magic_items,
+from parsers import (parse_spells, parse_monsters, parse_proficiency_by_cr, parse_magic_items,
                      parse_weapons, parse_armor, parse_equipment,
                      parse_conditions, parse_feats, parse_races, parse_origins, structure_backgrounds,
                      structure_species,
@@ -1060,7 +1060,10 @@ def main():
             entities = parse_spells(text, heading_level, lang, after, SKIP_HEADINGS_SPELL)
             resource = "spells"
         elif entity_type == "monster":
-            entities = parse_monsters(text, heading_level, lang, after, SKIP_HEADINGS_MONSTER)
+            proficiency = source.get("proficiency")
+            entities = parse_monsters(
+                text, heading_level, lang, after, SKIP_HEADINGS_MONSTER,
+                parse_proficiency_by_cr((src_root / proficiency).read_text(encoding="utf-8")) if proficiency else None)
             resource = out_resource or "monsters"
         elif entity_type == "magic_item":
             entities = parse_magic_items(text, heading_level, lang, after, families=ver == "srd52")

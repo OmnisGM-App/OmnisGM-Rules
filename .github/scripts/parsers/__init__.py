@@ -1,5 +1,5 @@
 from .spell import parse_spells
-from .monster import parse_monsters
+from .monster import parse_monsters, parse_proficiency_by_cr
 from .magic_item import parse_magic_items
 from .weapon import parse_weapons
 from .armor import parse_armor
