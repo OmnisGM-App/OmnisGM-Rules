@@ -27,7 +27,7 @@ import importlib
 
 from parsers import (parse_spells, parse_monsters, parse_proficiency_by_cr, parse_magic_items,
                      parse_weapons, parse_armor, parse_equipment,
-                     parse_conditions, parse_feats, parse_races, parse_origins, structure_backgrounds,
+                     parse_conditions, parse_feats, parse_races, parse_origins, parse_backgrounds_51, structure_backgrounds,
                      structure_species,
                      parse_caster_shares, parse_class, parse_class_options, parse_subclasses, parse_multiclass_rules,
                      parse_defs, parse_tagged_defs, parse_untagged_defs, parse_section_tables,
@@ -537,6 +537,20 @@ def resolve_lineage_grants(all_data: dict) -> list[str]:
     return errors
 
 
+def pair_backgrounds_51(en: list[dict], ru: list[dict]) -> list[str]:
+    """Предыстории SRD 5.1 (#582): RU-запись получает слаг, `name_en`, слаги навыков и число языков из EN по позиции."""
+    if len(en) != len(ru):
+        return [f"srd51: backgrounds EN {len(en)}, RU {len(ru)}"]
+    errors = []
+    for source, bg in zip(en, ru):
+        if len(bg["skills"]["text"].split(",")) != len(source["skills"]["slugs"]):
+            errors.append(f"srd51/ru/{source['slug']}: навыков в RU «{bg['skills']['text']}» не столько, сколько в EN")
+        bg.update(slug=source["slug"], name_en=source["name"])
+        bg["skills"]["slugs"] = source["skills"]["slugs"]
+        bg["languages"]["choose"] = source["languages"]["choose"]
+    return errors
+
+
 def build_backgrounds(all_data: dict) -> list[str]:
     """Предыстории 5.2 структурой (#413): характеристики, черта, навыки и инструмент — кодами и слагами.
 
@@ -547,6 +561,9 @@ def build_backgrounds(all_data: dict) -> list[str]:
     for (ver, lang, resource) in [k for k in all_data if k[1] == "en" and k[2] == "backgrounds"]:
         en = all_data[(ver, "en", "backgrounds")]
         ru = all_data.get((ver, "ru", "backgrounds"), [])
+        if ver == "srd51":
+            errors += pair_backgrounds_51(en, ru)
+            continue
         try:
             structure_backgrounds(en, "en")
             structure_backgrounds(ru, "ru")
@@ -1128,6 +1145,9 @@ def main():
         elif entity_type == "origin":
             entities = parse_origins(text, source["section"], lang)
             resource = out_resource  # "species" / "backgrounds"
+        elif entity_type == "background51":
+            entities = parse_backgrounds_51(text, source["section"], lang)
+            resource = "backgrounds"
         elif entity_type == "class":
             entities = parse_class(text, lang)
             resource = "classes"

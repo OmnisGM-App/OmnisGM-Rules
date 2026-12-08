@@ -74,7 +74,7 @@ const KINDS = {
   masteries: { dir: 'masteries', label: 'мастерство оружия', prompt: 'concepts', api: { dnd: ['masteries'] } },
   // Расы 5.1 делят папку с видами 5.2: слаги совпадают (dwarf, elf), картинка у народа одна.
   species: { dir: 'species', label: 'виды и расы', prompt: 'creatures', api: { dnd: ['species', 'races'] } },
-  backgrounds: { dir: 'backgrounds', label: 'предыстории', prompt: 'creatures', api: { dnd: ['backgrounds'] } },
+  backgrounds: { dir: 'backgrounds', label: 'предыстории', prompt: 'creatures', api: { dnd: ['backgrounds'] }, versions: { backgrounds: ['srd52'] } },
   'weapon-properties': { dir: 'weapon-properties', label: 'свойства оружия', prompt: 'concepts', api: { dnd: ['weapon-properties'] } },
   gear: {
     dir: 'gear',

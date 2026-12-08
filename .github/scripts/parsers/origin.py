@@ -264,6 +264,61 @@ def structure_species(species: list[dict], lang: str, shape: list | None = None)
     return lineages, out_shape
 
 
+# --- Предыстории SRD 5.1 (#582) ---------------------------------------------------------------
+_BACKGROUND_FACTS_51 = {"en": ("Skill Proficiencies", "Languages", "Equipment"), "ru": ("Владение навыками", "Языки", "Снаряжение")}
+_FEATURE_51 = {"en": "Feature", "ru": "Умение"}
+_LANGUAGE_COUNT_51 = {"One": 1, "Two": 2}
+
+
+def parse_backgrounds_51(text: str, section: str, lang: str) -> list[dict]:
+    """Предыстории SRD 5.1: записи `### Имя` раздела `## section`, три факта и умение `#### Feature: Имя`.
+
+    Модель происхождения 2014: прибавок характеристик и черты у предыстории нет, есть языки на выбор и умение.
+    Слаги навыков и число языков — из EN-текста; RU получает их и свой слаг из EN по позиции (generate_api).
+    """
+    from .classes import SKILLS  # noqa: PLC0415 — общий словарь навыков
+    found = re.search(rf"(?m)^## {re.escape(section)}$", text)
+    if not found:
+        raise ValueError(f"section «{section}» not found")
+    body = text[found.end():]
+    end = re.search(r"(?m)^## ", body)
+    labels = _BACKGROUND_FACTS_51[lang]
+    out = []
+    for block in re.split(r"(?m)^### ", body[:end.start()] if end else body)[1:]:
+        name, _, rest = block.partition("\n")
+        name = name.strip()
+        pairs = re.findall(r"(?m)^\*\*(.+?):\*\*[ \t]*(.*)$", rest)
+        if [label for label, _ in pairs] != list(labels) or not all(value.strip() for _, value in pairs):
+            raise ValueError(f"{name}: background facts {[label for label, _ in pairs]}, expected {list(labels)}, each with a value")
+        skills, languages, equipment = (value.strip() for _, value in pairs)
+        parts = re.split(r"(?m)^#### ", rest)
+        features = [p for p in parts[1:] if p.startswith(_FEATURE_51[lang] + ":")]
+        if len(features) != 1:
+            raise ValueError(f"{name}: {len(features)} «{_FEATURE_51[lang]}:» headings, one expected")
+        feature_name, _, feature_text = features[0].partition("\n")
+        entry = {
+            "slug": slugify(name) if lang == "en" else None,
+            "name": name,
+            "name_en": None,
+            "description_md": rest.strip(),
+            "skills": {"text": skills, "slugs": None},
+            "languages": {"text": languages, "choose": None},
+            "equipment_md": equipment,
+            "feature": {"name": feature_name.split(":", 1)[1].strip(), "description_md": feature_text.strip()},
+        }
+        if lang == "en":
+            names = [n.strip() for n in skills.split(",")]
+            count = _LANGUAGE_COUNT_51.get(languages.split(" ", 1)[0])
+            if len(names) != 2 or any(n not in SKILLS for n in names):
+                raise ValueError(f"{name}: two known skills expected in {skills!r}")
+            if count is None or not languages.endswith("of your choice"):
+                raise ValueError(f"{name}: languages {languages!r} are not «N of your choice»")
+            entry["skills"]["slugs"] = [slugify(n) for n in names]
+            entry["languages"]["choose"] = count
+        out.append(entry)
+    return out
+
+
 # --- Предыстории структурой (#413) ------------------------------------------------------------
 _BACKGROUND_FACTS = {
     "en": ("Ability Scores", "Feat", "Skill Proficiencies", "Tool Proficiency", "Equipment"),

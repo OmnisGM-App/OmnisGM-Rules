@@ -7,7 +7,7 @@ from .equipment import parse_equipment
 from .condition import parse_conditions
 from .feat import parse_feats
 from .race import parse_races
-from .origin import parse_origins, structure_backgrounds, structure_species
+from .origin import parse_backgrounds_51, parse_origins, structure_backgrounds, structure_species
 from .classes import parse_caster_shares, parse_class, parse_class_options, parse_subclasses
 from .multiclass import parse_multiclass_rules
 from .glossary_defs import parse_defs, parse_tagged_defs, parse_untagged_defs, parse_section_tables

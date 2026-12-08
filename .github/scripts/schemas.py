@@ -1199,6 +1199,37 @@ BACKGROUND_SCHEMA = {
     "additionalProperties": False,
 }
 
+# Предыстория SRD 5.1 (#582), модель происхождения 2014: навыки, языки на выбор, снаряжение и умение;
+# прибавок характеристик, черты и инструмента у неё нет.
+BACKGROUND_SCHEMA_51 = {
+    "title": "Background (SRD 5.1)",
+    "type": "object",
+    "properties": {
+        "slug": {"type": "string", "minLength": 1},
+        "name": {"type": "string", "minLength": 1},
+        "name_en": {"type": ["string", "null"]},
+        "description_md": {"type": "string", "minLength": 1},
+        "skills": BACKGROUND_SCHEMA["properties"]["skills"],
+        "languages": {
+            "type": "object",
+            "properties": {"text": {"type": "string", "minLength": 1}, "choose": {"type": "integer", "minimum": 1}},
+            "required": ["text", "choose"],
+            "additionalProperties": False,
+        },
+        "equipment_md": {"type": "string", "minLength": 1},
+        "feature": {
+            "type": "object",
+            "properties": {"name": {"type": "string", "minLength": 1}, "description_md": {"type": "string", "minLength": 1}},
+            "required": ["name", "description_md"],
+            "additionalProperties": False,
+        },
+        "image": {"type": "string"},
+    },
+    "required": ["slug", "name", "name_en", "description_md", "skills", "languages", "equipment_md", "feature"],
+    "additionalProperties": False,
+}
+BACKGROUND_SCHEMA = {"$schema": BACKGROUND_SCHEMA["$schema"], "title": "Background", "oneOf": [
+    {k: v for k, v in BACKGROUND_SCHEMA.items() if k != "$schema"}, BACKGROUND_SCHEMA_51]}
 # Наследие вида (#413): вариант особенности вида, который игрок выбирает (дракон-предок, родословная
 # эльфа или гнома, наследие великанов, наследие исчадий). species — слаг вида; trait — имя особенности
 # вида, чьи это варианты; details — колонки строки таблицы наследий, пусто у наследия-абзаца.
