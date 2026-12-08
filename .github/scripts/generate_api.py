@@ -1291,7 +1291,7 @@ def main():
                         + build_backgrounds(all_data) + slug_spell_refs(all_data) + name_ammunition(all_data))
         class_errors = class_errors or build_choice_lists(all_data) or attach_choices(all_data)
         if class_errors:
-            print("Error: классы/подклассы/варианты умений/черты/виды/предыстории (#365, #374, #478, #413, #476):", file=sys.stderr)
+            print("Error: классы/подклассы/варианты умений/черты/виды/предыстории/предметы (#365, #374, #478, #413, #476, #577):", file=sys.stderr)
             for msg in class_errors:
                 print(f"  {msg}", file=sys.stderr)
             sys.exit(1)

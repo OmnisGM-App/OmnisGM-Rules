@@ -11,7 +11,7 @@ SCRIPTS = Path(__file__).resolve().parent
 ROOT = SCRIPTS.parents[1]
 sys.path.insert(0, str(SCRIPTS))
 import config  # noqa: E402
-from generate_api import pair_item_spells, resolve_cross_refs  # noqa: E402
+from generate_api import build_magic_item_groups, pair_item_spells, resolve_cross_refs  # noqa: E402
 from parsers import parse_magic_items, parse_spells  # noqa: E402
 
 failures = []
@@ -27,13 +27,14 @@ def parsed(ver, lang, kind):
     body = (ROOT / "src/dnd" / src["file"]).read_text(encoding="utf-8")
     if kind == "spell":
         return parse_spells(body, src["h"], lang)
-    return parse_magic_items(body, src["h"], lang, src.get("after"))
+    return parse_magic_items(body, src["h"], lang, src.get("after"), families=ver == "srd52")
 
 
 def corpus(ver):
     data = {(ver, lang, res): parsed(ver, lang, kind)
             for lang in ("en", "ru") for res, kind in (("spells", "spell"), ("magic-items", "magic_item"))}
     resolve_cross_refs(data)
+    eq(f"{ver}: семейства собраны", build_magic_item_groups(data), [])
     return data
 
 
@@ -51,9 +52,9 @@ for ver, total, carriers in (("srd51", 188, 77), ("srd52", 118, 72)):
     eq(f"{ver}: ссылок", (sum(map(len, en.values())), sum(1 for v in en.values() if v)), (total, carriers))
 
 LIVE = corpus("srd51")
-eq("5.1: таблица без курсива читается по обороту cast", refs(LIVE, "srd51", "en")["wand-of-wonder"], [])
+eq("5.1 Wand of Wonder: курсива в таблице нет", refs(LIVE, "srd51", "en")["wand-of-wonder"], [])
 pair_item_spells(LIVE)
-eq("5.1 Wand of Wonder", refs(LIVE, "srd51", "ru")["wand-of-wonder"],
+eq("5.1 Wand of Wonder: таблица читается по обороту cast", refs(LIVE, "srd51", "ru")["wand-of-wonder"],
    ["slow", "faerie-fire", "gust-of-wind", "detect-thoughts", "stinking-cloud", "lightning-bolt", "enlarge-reduce", "darkness",
     "fireball", "invisibility"])
 eq("5.1 Efreeti Bottle: «cast the wish spell»", refs(LIVE, "srd51", "en")["efreeti-bottle"], ["wish"])
@@ -79,6 +80,11 @@ eq("ссылка из курсива не удваивается",
    (["fireball"], ["fireball"], []))
 en, ru, errors = synthetic("Cast *light*.", "Наложите свет.")
 eq("разный курсив: ошибка называет предмет", errors, ["v/magic-items/rod: italic runs EN 1, RU 0"])
+data = corpus("srd52")
+for item in data[("srd52", "ru", "magic-items")]:
+    if item["slug"] == "armor-1":
+        item["description_md"] += " *курсив*"
+eq("разновидность семейства сверяется по курсиву", pair_item_spells(data), ["srd52/magic-items/armor-1: italic runs EN 0, RU 1"])
 eq("редакция без заклинаний: ошибок нет", synthetic("You cast fireball.", "х", spells=()), ([], [], []))
 
 if failures:
