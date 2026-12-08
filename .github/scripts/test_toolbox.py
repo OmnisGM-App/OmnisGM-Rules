@@ -51,12 +51,12 @@ def scanned(lines: list[str], title: str, level: int) -> list[int]:
     return out
 
 
-def parsed(lang: str) -> dict[str, list[dict]]:
+def parsed(lang: str, ver: str = "srd52") -> dict[str, list[dict]]:
     out: dict[str, list[dict]] = {}
     for s in SOURCES:
-        if s.get("type") == "toolbox" and s["lang"] == lang:
+        if s.get("type") == "toolbox" and s["lang"] == lang and s["ver"] == ver:
             text = (ROOT / s["file"]).read_text(encoding="utf-8")
-            out[s["out"]] = parse_toolbox(text, lang, s["out"], s["section"], s["level"])
+            out[s["out"]] = parse_toolbox(text, lang, s["out"], s["section"], s["level"], s.get("price_table"), s.get("edition51", False))
     return out
 
 
@@ -158,7 +158,61 @@ try:
 except ValueError:
     pass
 
+# SRD 5.1 (#582): числа — из ишьи; яды считаются по строкам таблицы цен, ловушки и болезни — по заголовкам.
+SCAN_51 = {"contagions": ("### Sample Diseases", "### Примеры болезней", 3), "traps": ("### Sample Traps", "### Примеры ловушек", 8)}
+en51, ru51 = parsed("en", "srd51"), parsed("ru", "srd51")
+data51 = {("srd51", "en", r): rows for r, rows in en51.items()} | {("srd51", "ru", r): rows for r, rows in ru51.items()}
+check(align_toolbox(data51, TOOLBOX_RESOURCES) == [], f"5.1 EN/RU pairs: {align_toolbox(data51, TOOLBOX_RESOURCES)}")
+check(sorted(en51) == sorted(ru51) == ["contagions", "poisons", "traps"], f"5.1 resources: {sorted(en51)}, {sorted(ru51)}")
+files51 = {lang: (ROOT / f"srd-5.1/{lang}/12_GamemasteringToolbox.md").read_text(encoding="utf-8").split("\n") for lang in ("en", "ru")}
+for resource, (title_en, title_ru, expected) in SCAN_51.items():
+    for lang, title, rows in (("en", title_en, en51.get(resource, [])), ("ru", title_ru, ru51.get(resource, []))):
+        heads = scanned(files51[lang], title, 4)
+        check(len(heads) == expected and [r["source_line"] for r in rows] == heads,
+              f"5.1 {resource} {lang}: entries at {[r['source_line'] for r in rows]}, headings at {heads}, the issue says {expected}")
+for lang, rows51 in (("en", en51), ("ru", ru51)):
+    for resource, rows in rows51.items():
+        for r in rows:
+            check(jsonschema.Draft7Validator(RESOURCE_SCHEMAS[resource]).is_valid(r), f"5.1 {resource} {lang}: «{r['name']}» does not match the schema")
+            check(not re.search(r"^\*[^*].*\*$", r["description_md"], re.M), f"5.1 {resource} {lang}: «{r['name']}»: the kind line stays in description_md")
+    bold = [i + 1 for i, line in enumerate(files51[lang]) if re.match(r"^\*\*_.+ \(.+\)\._\*\*", line)]
+    check(len(bold) == 14 and [r["source_line"] for r in rows51.get("poisons", [])] == bold, f"5.1 poisons {lang}: {len(bold)} paragraphs in the file")
+by51 = {r["slug"]: r for rows in en51.values() for r in rows}
+ru_by51 = {r["slug"]: r for rows in ru51.values() for r in rows}
+blood51 = by51.get("assassin-s-blood", {})
+check((blood51.get("cost"), blood51.get("poison_type")) == ("150 gp", "ingested"), f"5.1 assassin's blood: {blood51}")
+check((ru_by51.get("wyvern-poison", {}).get("cost"), ru_by51.get("wyvern-poison", {}).get("poison_type")) == ("1 200 зм", "injury")
+      or ru_by51.get("wyvern-poison", {}).get("cost", "").replace("\u202f", " ").replace(",", " ") == "1 200 зм", f"5.1 RU wyvern poison: {ru_by51.get('wyvern-poison')}")
+for e, r in zip(en51.get("poisons", []), ru51.get("poisons", [])):
+    check(e["poison_type"] == r["poison_type"] and re.sub(r"\D", "", e["cost"]) == re.sub(r"\D", "", r["cost"]),
+          f"5.1 poisons: «{r['name']}» {r['poison_type']} {r['cost']} vs «{e['name']}» {e['poison_type']} {e['cost']}")
+check([r["trap_type"] for r in en51.get("traps", [])] == [r["trap_type"] for r in ru51.get("traps", [])]
+      and [r["slug"] for r in en51.get("traps", []) if r["trap_type"] == "magic"] == ["fire-breathing-statue", "sphere-of-annihilation"],
+      f"5.1 traps: {[(r['slug'], r['trap_type']) for r in en51.get('traps', [])]}")
+check("Simple Pit" in by51.get("pits", {}).get("description_md", "") and "Spiked Pit" in by51.get("pits", {}).get("description_md", ""),
+      "5.1 pits: the four pits stay inside one entry")
+check(not jsonschema.Draft7Validator(RESOURCE_SCHEMAS["traps"]).is_valid({**by51.get("pits", {}), "trigger": "x"}),
+      "schema: a 5.1 trap with a 5.2 field must not validate")
+check(not jsonschema.Draft7Validator(RESOURCE_SCHEMAS["traps"]).is_valid({k: v for k, v in by.get("falling-net", {}).items() if k != "tiers"}),
+      "schema: a 5.2 trap without tiers must not validate")
+P51 = "### Sample Poisons\n\n**_Drop (Contact)._** Text.\n\nMore.\n\n## Next\n\nTable: List\n\n| Item | Type | Price |\n|---|---|---|\n| Drop | {kind} | 1 gp |\n{more}"
+good = parse_toolbox(P51.format(kind="Contact", more=""), "en", "poisons", "Sample Poisons", 4, "List", True)
+check([(r["slug"], r["cost"], r["poison_type"], r["description_md"]) for r in good] == [("drop", "1 gp", "contact", "Text.\n\nMore.")], f"5.1 poison sample: {good}")
+for label, sample in (("a poison whose table row names another type", P51.format(kind="Injury", more="")),
+                      ("a table row without a paragraph", P51.format(kind="Contact", more="| Other | Contact | 2 gp |\n")),
+                      ("an unknown poison type", P51.format(kind="Odd", more="").replace("(Contact)", "(Odd)"))):
+    try:
+        parse_toolbox(sample, "en", "poisons", "Sample Poisons", 4, "List", True)
+        check(False, f"5.1: {label} must raise")
+    except ValueError:
+        pass
+try:
+    parse_toolbox("### Sample Traps\n\n#### Net\n\n*Odd trap*\n\nText.\n", "en", "traps", "Sample Traps", 4, None, True)
+    check(False, "5.1: an unknown trap kind must raise")
+except ValueError:
+    pass
+
 if failures:
     print("\n".join(failures))
     sys.exit(1)
-print("toolbox: poisons, contagions, traps and environmental effects parse, RU entries match EN")
+print("toolbox: poisons, contagions, traps and environmental effects parse, RU entries match EN; SRD 5.1 poisons, diseases and traps too")

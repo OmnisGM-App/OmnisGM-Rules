@@ -3,6 +3,7 @@
 import re
 
 from .base import slugify
+from .rule_lists import _table
 
 HEADING = re.compile(r"^(#+) (.+?)\s*$")
 ITALIC = re.compile(r"^\*([^*].*)\*$")
@@ -74,8 +75,49 @@ def _trap_tiers(line: str, name: str) -> list[dict]:
     return tiers
 
 
-def parse_toolbox(text: str, lang: str, resource: str, section: str, level: int) -> list[dict]:
-    """Записи ресурса `resource` из раздела `section`; слаг — из EN-имени, RU получает его по позиции (`align_toolbox`)."""
+POISON_TYPES_51 = {"contact": "contact", "ingested": "ingested", "inhaled": "inhaled", "injury": "injury",
+                   "контактный": "contact", "проглатываемый": "ingested", "вдыхаемый": "inhaled", "ранящий": "injury"}
+TRAP_TYPES_51 = {"Mechanical trap": "mechanical", "Magic trap": "magic",
+                 "Механическая ловушка": "mechanical", "Магическая ловушка": "magic"}
+_POISON_51 = re.compile(r"^\*\*_(.+?) \((.+?)\)\._\*\*\s*(.*)$")
+
+
+def _poisons_51(text: str, lang: str, section: str, price_table: str) -> list[dict]:
+    """Яды SRD 5.1: запись — абзац «**_Имя (Тип)._** текст» раздела, цена — строка таблицы ядов с тем же именем."""
+    lines = text.split("\n")
+    start = next((i for i, line in enumerate(lines) if (m := HEADING.match(line)) and m.group(2) == section), None)
+    if start is None:
+        raise ValueError(f"section «{section}» not found")
+    prices = {row[0].lower(): (row[1].lower(), row[2]) for row in _table(text, price_table)}
+    out: list[dict] = []
+    for i in range(start + 1, len(lines)):
+        if HEADING.match(lines[i]):
+            break
+        m = _POISON_51.match(lines[i])
+        if m:
+            name, kind = m.group(1), m.group(2).lower()
+            if prices.get(name.lower(), (None,))[0] != kind:
+                raise ValueError(f"«{name}»: no row of this name and type in «{price_table}»")
+            if kind not in POISON_TYPES_51:
+                raise ValueError(f"«{name}»: poison type «{m.group(2)}» not recognised")
+            out.append({"slug": slugify(name) if lang == "en" else None, "name": name, "name_en": None, "source_line": i + 1,
+                        "cost": prices[name.lower()][1], "poison_type": POISON_TYPES_51[kind], "description_md": m.group(3)})
+        elif lines[i].strip() and out:
+            out[-1]["description_md"] += "\n\n" + lines[i].strip()
+    if len(out) != len(prices):
+        raise ValueError(f"«{section}»: {len(out)} poisons, {len(prices)} rows in «{price_table}»")
+    return out
+
+
+def parse_toolbox(text: str, lang: str, resource: str, section: str, level: int, price_table: str | None = None,
+                  edition51: bool = False) -> list[dict]:
+    """Записи ресурса `resource` из раздела `section`; слаг — из EN-имени, RU получает его по позиции (`align_toolbox`).
+
+    `edition51` — формы SRD 5.1: яд абзацем с ценой из таблицы `price_table`, у ловушки вид «Mechanical trap»
+    вместо ступеней, болезнь без строки вида.
+    """
+    if edition51 and resource == "poisons":
+        return _poisons_51(text, lang, section, price_table)
     out = []
     for line_no, heading, body in _entries(text.split("\n"), section, level):
         name, fields = heading, {}
@@ -88,10 +130,15 @@ def parse_toolbox(text: str, lang: str, resource: str, section: str, level: int)
             if kind not in POISON_TYPES:
                 raise ValueError(f"«{name}»: poison type «{kind}» not recognised")
             fields["poison_type"] = POISON_TYPES[kind]
-        elif resource == "contagions":
+        elif resource == "contagions" and not edition51:
             kind, body = _take_italic(body, name)
             if kind not in CONTAGION_LINES:
                 raise ValueError(f"«{name}»: contagion kind «{kind}» not recognised")
+        elif resource == "traps" and edition51:
+            kind, body = _take_italic(body, name)
+            if kind not in TRAP_TYPES_51:
+                raise ValueError(f"«{name}»: trap kind «{kind}» not recognised")
+            fields["trap_type"] = TRAP_TYPES_51[kind]
         elif resource == "traps":
             kind, body = _take_italic(body, name)
             fields["tiers"] = _trap_tiers(kind, name)

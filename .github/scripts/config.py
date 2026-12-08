@@ -218,6 +218,19 @@ _TOOLBOX = {
     "traps": (4, "Example Traps", "Примеры ловушек"),
 }
 TOOLBOX_RESOURCES = tuple(_TOOLBOX)
+# Те же ресурсы из главы «Gamemastering Toolbox» SRD 5.1 (#582): болезни 5.1 — пара заражений 5.2.
+_TOOLBOX_51 = {
+    "contagions": (4, "Sample Diseases", "Примеры болезней"),
+    "poisons": (4, "Sample Poisons", "Примеры ядов"),
+    "traps": (4, "Sample Traps", "Примеры ловушек"),
+}
+_POISON_TABLE_51 = {"en": "List of Poisons", "ru": "Список ядов"}
+SOURCES += [
+    {"ver": "srd51", "lang": lang, "type": "toolbox", "file": f"srd-5.1/{lang}/12_GamemasteringToolbox.md", "out": resource,
+     "level": level, "section": en if lang == "en" else ru, "edition51": True,
+     **({"price_table": _POISON_TABLE_51[lang]} if resource == "poisons" else {})}
+    for lang in ("ru", "en") for resource, (level, en, ru) in _TOOLBOX_51.items()
+]
 SOURCES += [
     {"ver": "srd52", "lang": lang, "type": "toolbox", "file": f"srd-5.2/{lang}/09_GameplayToolbox.md", "out": resource,
      "level": level, "section": en if lang == "en" else ru}
