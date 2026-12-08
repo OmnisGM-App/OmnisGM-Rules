@@ -178,50 +178,6 @@ You can also use an action to cast the *detect magic* spell from the orb without
 
 **_Destroying an Orb._** An *Orb of Dragonkind* appears fragile but is impervious to most damage, including the attacks and breath weapons of dragons. A *disintegrate* spell or one good hit from a +3 magic weapon is sufficient to destroy an orb, however.
 
-#### Avatar of Death
-
-*Medium Undead, Neutral Evil*
-
-**Armor Class** 20
-
-**Hit Points** half the hit point maximum of its summoner
-
-**Speed** 60 ft., fly 60 ft. (hover)
-
-| STR      | DEX      | CON      | INT      | WIS      | CHA      |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 16 (+3)  | 16 (+3)  | 16 (+3)  | 16 (+3)  | 16 (+3)  | 16 (+3)  |
-
-**Damage Immunities** necrotic, poison
-
-**Condition Immunities** charmed, frightened, paralyzed, petrified, poisoned, unconscious
-
-**Senses** darkvision 60 ft., truesight 60 ft., passive Perception 13
-
-**Languages** all languages known to its summoner
-
-**Challenge** - (0 XP)
-
-**_Incorporeal Movement._** The avatar can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object.
-
-**_Turning Immunity._** The avatar is immune to features that turn undead.
-
-##### Actions
-
-**_Reaping Scythe._** The avatar sweeps its spectral scythe through a creature within 5 feet of it, dealing 7 (1d8 + 3) slashing damage plus 4 (1d8) necrotic damage.
-
-**_Star._** Increase one of your ability scores by 2. The score can exceed 20 but can't exceed 24.
-
-**_Sun._** You gain 50,000 XP, and a wondrous item (which the GM determines randomly) appears in your hands.
-
-**_Talons._** Every magic item you wear or carry disintegrates. Artifacts in your possession aren't destroyed but do vanish.
-
-**_Throne._** You gain proficiency in the Persuasion skill, and you double your proficiency bonus on checks made with that skill. In addition, you gain rightful ownership of a small keep somewhere in the world. However, the keep is currently in the hands of monsters, which you must clear out before you can claim the keep as yours.
-
-**_Vizier._** At any time you choose within one year of drawing this card, you can ask a question in meditation and mentally receive a truthful answer to that question. Besides information, the answer helps you solve a puzzling problem or other dilemma. In other words, the knowledge comes with wisdom on how to apply it.
-
-**_The Void._** This black card spells disaster. Your soul is drawn from your body and contained in an object in a place of the GM's choice. One or more powerful beings guard the place. While your soul is trapped in this way, your body is incapacitated. A *wish* spell can't restore your soul, but the spell reveals the location of the object that holds it. You draw no more cards.
-
 #### Adamantine Armor
 
 *Armor (Medium or Heavy, but not Hide), Uncommon*
@@ -583,44 +539,6 @@ When you attack a creature that has at least one head with this weapon and roll 
 This glass jar, 3 inches in diameter, contains 1d4 + 1 doses of a thick mixture that smells faintly of aloe. The jar and its contents weigh ½ pound.
 
 As an action, one dose of the ointment can be swallowed or applied to the skin. The creature that receives it regains 2d8 + 2 hit points, ceases to be poisoned, and is cured of any disease.
-
-#### Giant Fly
-
-*Large Beast, Unaligned*
-
-**Armor Class** 11
-
-**Hit Points** 19 (3d10 + 3)
-
-**Speed** 30 ft., fly 60 ft.
-
-| STR      | DEX      | CON      | INT      | WIS      | CHA      |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 14 (+2)  | 13 (+1)  | 13 (+1)  | 2 (-4)   | 10 (+0)  | 3 (-4)   |
-
-**Senses** darkvision 60 ft., passive Perception 10
-
-**Languages** -
-
-**_Golden Lions (Rare)._** These gold statuettes of lions are always created in pairs. You can use one figurine or both simultaneously. Each can become a lion for up to 1 hour. Once a lion has been used, it can't be used again until 7 days have passed.
-
-**_Ivory Goats (Rare)._** These ivory statuettes of goats are always created in sets of three. Each goat looks unique and functions differently from the others. Their properties are as follows:
-
-- The *goat of traveling* can become a Large goat with the same statistics as a riding horse. It has 24 charges, and each hour or portion thereof it spends in beast form costs 1 charge. While it has charges, you can use it as often as you wish. When it runs out of charges, it reverts to a figurine and can't be used again until 7 days have passed, when it regains all its charges.
-- The *goat of travail* becomes a giant goat for up to 3 hours. Once it has been used, it can't be used again until 30 days have passed.
-- The *goat of terror* becomes a giant goat for up to 3 hours. The goat can't attack, but you can remove its horns and use them as weapons. One horn becomes a *+1 lance*, and the other becomes a *+2 longsword*. Removing a horn requires an action, and the weapons disappear and the horns return when the goat reverts to figurine form. In addition, the goat radiates a 30-foot radius aura of terror while you are riding it. Any creature hostile to you that starts its turn in the aura must succeed on a DC 15 Wisdom saving throw or be frightened of the goat for 1 minute, or until the goat reverts to figurine form. The frightened creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. Once it successfully saves against the effect, a creature is immune to the goat's aura for the next 24 hours. Once the figurine has been used, it can't be used again until 15 days have passed.
-
-**_Marble Elephant (Rare)._** This marble statuette is about 4 inches high and long. It can become an elephant for up to 24 hours. Once it has been used, it can't be used again until 7 days have passed.
-
-**_Obsidian Steed (Very Rare)._** This polished obsidian horse can become a nightmare for up to 24 hours. The nightmare fights only to defend itself. Once it has been used, it can't be used again until 5 days have passed.
-
-If you have a good alignment, the figurine has a 10 percent chance each time you use it to ignore your orders, including a command to revert to figurine form. If you mount the nightmare while it is ignoring your orders, you and the nightmare are instantly transported to a random location on the plane of Hades, where the nightmare reverts to figurine form.
-
-**_Onyx Dog (Rare)._** This onyx statuette of a dog can become a mastiff for up to 6 hours. The mastiff has an Intelligence of 8 and can speak Common. It also has darkvision out to a range of 60 feet and can see invisible creatures and objects within that range. Once it has been used, it can't be used again until 7 days have passed.
-
-**_Serpentine Owl (Rare)._** This serpentine statuette of an owl can become a giant owl for up to 8 hours. Once it has been used, it can't be used again until 2 days have passed. The owl can telepathically communicate with you at any range if you and it are on the same plane of existence.
-
-**_Silver Raven (Uncommon)._** This silver statuette of a raven can become a raven for up to 12 hours. Once it has been used, it can't be used again until 2 days have passed. While in raven form, the figurine allows you to cast the *animal messenger* spell on it at will.
 
 #### Eyes of the Eagle
 
@@ -1219,6 +1137,50 @@ Table: Deck of Many Things
 
 **_Skull._** You summon an avatar of death-a ghostly humanoid skeleton clad in a tattered black robe and carrying a spectral scythe. It appears in a space of the GM's choice within 10 feet of you and attacks you, warning all others that you must win the battle alone. The avatar fights until you die or it drops to 0 hit points, whereupon it disappears. If anyone tries to help you, the helper summons its own avatar of death. A creature slain by an avatar of death can't be restored to life.
 
+> #### Avatar of Death
+>
+> *Medium Undead, Neutral Evil*
+>
+> **Armor Class** 20
+>
+> **Hit Points** half the hit point maximum of its summoner
+>
+> **Speed** 60 ft., fly 60 ft. (hover)
+>
+> | STR      | DEX      | CON      | INT      | WIS      | CHA      |
+> |:---:|:---:|:---:|:---:|:---:|:---:|
+> | 16 (+3)  | 16 (+3)  | 16 (+3)  | 16 (+3)  | 16 (+3)  | 16 (+3)  |
+>
+> **Damage Immunities** necrotic, poison
+>
+> **Condition Immunities** charmed, frightened, paralyzed, petrified, poisoned, unconscious
+>
+> **Senses** darkvision 60 ft., truesight 60 ft., passive Perception 13
+>
+> **Languages** all languages known to its summoner
+>
+> **Challenge** - (0 XP)
+>
+> **_Incorporeal Movement._** The avatar can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object.
+>
+> **_Turning Immunity._** The avatar is immune to features that turn undead.
+>
+> ##### Actions
+>
+> **_Reaping Scythe._** The avatar sweeps its spectral scythe through a creature within 5 feet of it, dealing 7 (1d8 + 3) slashing damage plus 4 (1d8) necrotic damage.
+
+**_Star._** Increase one of your ability scores by 2. The score can exceed 20 but can't exceed 24.
+
+**_Sun._** You gain 50,000 XP, and a wondrous item (which the GM determines randomly) appears in your hands.
+
+**_Talons._** Every magic item you wear or carry disintegrates. Artifacts in your possession aren't destroyed but do vanish.
+
+**_Throne._** You gain proficiency in the Persuasion skill, and you double your proficiency bonus on checks made with that skill. In addition, you gain rightful ownership of a small keep somewhere in the world. However, the keep is currently in the hands of monsters, which you must clear out before you can claim the keep as yours.
+
+**_Vizier._** At any time you choose within one year of drawing this card, you can ask a question in meditation and mentally receive a truthful answer to that question. Besides information, the answer helps you solve a puzzling problem or other dilemma. In other words, the knowledge comes with wisdom on how to apply it.
+
+**_The Void._** This black card spells disaster. Your soul is drawn from your body and contained in an object in a place of the GM's choice. One or more powerful beings guard the place. While your soul is trapped in this way, your body is incapacitated. A *wish* spell can't restore your soul, but the spell reveals the location of the object that holds it. You draw no more cards.
+
 #### Well of Many Worlds
 
 *Wondrous Item, Legendary*
@@ -1800,6 +1762,44 @@ The creature exists for a duration specific to each figurine. At the end of the 
 **_Bronze Griffon (Rare)._** This bronze statuette is of a griffon rampant. It can become a griffon for up to 6 hours. Once it has been used, it can't be used again until 5 days have passed.
 
 **_Ebony Fly (Rare)._** This ebony statuette is carved in the likeness of a horsefly. It can become a giant fly for up to 12 hours and can be ridden as a mount. Once it has been used, it can't be used again until 2 days have passed.
+
+> #### Giant Fly
+>
+> *Large Beast, Unaligned*
+>
+> **Armor Class** 11
+>
+> **Hit Points** 19 (3d10 + 3)
+>
+> **Speed** 30 ft., fly 60 ft.
+>
+> | STR      | DEX      | CON      | INT      | WIS      | CHA      |
+> |:---:|:---:|:---:|:---:|:---:|:---:|
+> | 14 (+2)  | 13 (+1)  | 13 (+1)  | 2 (-4)   | 10 (+0)  | 3 (-4)   |
+>
+> **Senses** darkvision 60 ft., passive Perception 10
+>
+> **Languages** -
+
+**_Golden Lions (Rare)._** These gold statuettes of lions are always created in pairs. You can use one figurine or both simultaneously. Each can become a lion for up to 1 hour. Once a lion has been used, it can't be used again until 7 days have passed.
+
+**_Ivory Goats (Rare)._** These ivory statuettes of goats are always created in sets of three. Each goat looks unique and functions differently from the others. Their properties are as follows:
+
+- The *goat of traveling* can become a Large goat with the same statistics as a riding horse. It has 24 charges, and each hour or portion thereof it spends in beast form costs 1 charge. While it has charges, you can use it as often as you wish. When it runs out of charges, it reverts to a figurine and can't be used again until 7 days have passed, when it regains all its charges.
+- The *goat of travail* becomes a giant goat for up to 3 hours. Once it has been used, it can't be used again until 30 days have passed.
+- The *goat of terror* becomes a giant goat for up to 3 hours. The goat can't attack, but you can remove its horns and use them as weapons. One horn becomes a *+1 lance*, and the other becomes a *+2 longsword*. Removing a horn requires an action, and the weapons disappear and the horns return when the goat reverts to figurine form. In addition, the goat radiates a 30-foot radius aura of terror while you are riding it. Any creature hostile to you that starts its turn in the aura must succeed on a DC 15 Wisdom saving throw or be frightened of the goat for 1 minute, or until the goat reverts to figurine form. The frightened creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. Once it successfully saves against the effect, a creature is immune to the goat's aura for the next 24 hours. Once the figurine has been used, it can't be used again until 15 days have passed.
+
+**_Marble Elephant (Rare)._** This marble statuette is about 4 inches high and long. It can become an elephant for up to 24 hours. Once it has been used, it can't be used again until 7 days have passed.
+
+**_Obsidian Steed (Very Rare)._** This polished obsidian horse can become a nightmare for up to 24 hours. The nightmare fights only to defend itself. Once it has been used, it can't be used again until 5 days have passed.
+
+If you have a good alignment, the figurine has a 10 percent chance each time you use it to ignore your orders, including a command to revert to figurine form. If you mount the nightmare while it is ignoring your orders, you and the nightmare are instantly transported to a random location on the plane of Hades, where the nightmare reverts to figurine form.
+
+**_Onyx Dog (Rare)._** This onyx statuette of a dog can become a mastiff for up to 6 hours. The mastiff has an Intelligence of 8 and can speak Common. It also has darkvision out to a range of 60 feet and can see invisible creatures and objects within that range. Once it has been used, it can't be used again until 7 days have passed.
+
+**_Serpentine Owl (Rare)._** This serpentine statuette of an owl can become a giant owl for up to 8 hours. Once it has been used, it can't be used again until 2 days have passed. The owl can telepathically communicate with you at any range if you and it are on the same plane of existence.
+
+**_Silver Raven (Uncommon)._** This silver statuette of a raven can become a raven for up to 12 hours. Once it has been used, it can't be used again until 2 days have passed. While in raven form, the figurine allows you to cast the *animal messenger* spell on it at will.
 
 #### Circlet of Blasting
 
