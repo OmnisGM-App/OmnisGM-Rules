@@ -206,21 +206,26 @@ def _parse_51_table(table_text: str, lang: str) -> list[dict]:
             cells.pop(0)
         while cells and cells[-1] == "":
             cells.pop()
-        if len(cells) < 5:
-            continue
-        # Skip separator and header rows
-        if "---" in cells[0]:
+        if not cells:
             continue
         first = cells[0].strip()
-        if first.lower() in ("name", "название"):
-            continue
 
-        # Check for bold category row: **Simple Melee Weapons**
+        # Строка группы: **Simple Melee Weapons**. У неё одна непустая ячейка, поэтому она
+        # читается до проверки числа колонок.
         bold_match = re.match(r"\*\*(.+?)\*\*", first)
         if bold_match:
             cat_name = bold_match.group(1).strip().lower()
-            if cat_name in bold_map:
-                category, weapon_type = bold_map[cat_name]
+            if cat_name not in bold_map:
+                raise ValueError(f"weapons: unknown group row «{first}»")
+            category, weapon_type = bold_map[cat_name]
+            continue
+
+        if len(cells) < 5:
+            continue
+        # Skip separator and header rows
+        if "---" in first:
+            continue
+        if first.lower() in ("name", "название"):
             continue
 
         # SRD 5.1 columns: Name | Cost | Damage | Weight | Properties
