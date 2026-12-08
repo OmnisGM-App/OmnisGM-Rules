@@ -49,10 +49,8 @@ for version, chapter in ARMOR.items():
         armors = parse_armor((ROOT / version / lang / chapter).read_text(encoding="utf-8"), lang)
         groups = Counter(a["category"] for a in armors)
         check(dict(groups) == ARMOR_GROUPS, f"{version}/{lang}: группы доспехов {dict(groups)}, ожидались {ARMOR_GROUPS}")
-        # 5.2 отдаёт доспехи по алфавиту слагов, поэтому языки сверяются по слагу-позиции только в 5.1.
         per_lang[lang] = [a["category"] for a in armors]
-    if version == "srd-5.1":
-        check(per_lang["en"] == per_lang["ru"], f"{version}: группы доспехов EN и RU расходятся по позициям")
+    check(per_lang["en"] == per_lang["ru"], f"{version}: группы доспехов EN и RU расходятся по позициям")
 
 armor_51 = {a["slug"]: a["category"] for a in parse_armor((ROOT / "srd-5.1" / "en" / "09_Equipment.md").read_text(encoding="utf-8"), "en")}
 for slug, group in {"leather": "light", "breastplate": "medium", "plate": "heavy", "shield": "shield"}.items():
