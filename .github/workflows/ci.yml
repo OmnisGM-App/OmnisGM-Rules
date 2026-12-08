@@ -119,6 +119,10 @@ jobs:
       - name: Unit — таблицы цен главы «Equipment» JSON API
         run: python3 .github/scripts/test_price_tables.py
 
+      # Группы оружия и доспехов SRD 5.1 (#577): строка внутри таблицы задаёт группу следующих строк.
+      - name: Unit — группы оружия и доспехов JSON API
+        run: python3 .github/scripts/test_table_groups.py
+
       # Записи главы «Gameplay Toolbox» (#560): число записей сверяется со сканом файла SRD; RU-запись не на
       # строке своей EN-пары должна ронять сборку, а не получать чужой слаг.
       - name: Unit — записи главы «Gameplay Toolbox» JSON API
