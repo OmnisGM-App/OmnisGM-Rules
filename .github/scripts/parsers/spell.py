@@ -329,8 +329,37 @@ def _parse_duration(value: str, lang: str) -> dict:
     }
 
 
+_SHAPE_51 = r"(cone|cube|cylinder|line|sphere)"
+# Формы записи области в SRD 5.1 (#577): (выражение, группа формы, группа размера, размер — радиус).
+_AREA_FORMS_51 = (
+    (re.compile(r"(\d+)-foot[- ]radius,? (?:\d+-foot[- ](?:high|tall) )?(?:[a-z]+ )?" + _SHAPE_51 + r"\b"), 2, 1, True),
+    (re.compile(r"\d+-foot[- ](?:high|tall) (cylinder) with a (\d+)-foot radius"), 1, 2, True),
+    (re.compile(r"(\d+)-foot[- ]radius (centered) on"), None, 1, True),
+    (re.compile(r"(\d+)-foot " + _SHAPE_51 + r"\b"), 2, 1, False),
+    (re.compile(r"\b(line) (\d+) feet long"), 1, 2, False),
+)
+# Размер предмета или источника, а не области действия: «fit entirely inside a 10-foot cube».
+_NOT_AREA_51 = re.compile(r"(?:no larger than an?|fit entirely inside an?|contained within an?(?: single)?|disintegrates an?|that fills an?"
+                          r"|\bAny) $")
+
+
+def parse_area_51(desc_md: str) -> dict | None:
+    """Область действия из EN-описания SRD 5.1, в полях 5.2: самое раннее упоминание из `_AREA_FORMS_51`.
+
+    Радиус без слова формы («in a 20-foot radius centered on») — сфера, как у пары в 5.2.
+    """
+    found = []
+    for pattern, shape_group, size_group, radius in _AREA_FORMS_51:
+        for m in pattern.finditer(desc_md or ""):
+            if not _NOT_AREA_51.search(desc_md[:m.start()]):
+                shape = m.group(shape_group) if shape_group else "sphere"
+                found.append((m.start(), {"shape": shape, "size_ft": int(m.group(size_group)), "radius": radius}))
+                break
+    return min(found, key=lambda f: f[0])[1] if found else None
+
+
 def parse_spells(text: str, heading_level: int, lang: str,
-                 after: str | None = None, skip_headings: set | None = None) -> list[dict]:
+                 after: str | None = None, skip_headings: set | None = None, area=parse_area_from_desc) -> list[dict]:
     """Parse all spell blocks from markdown text.
 
     Returns a list of spell dictionaries.
@@ -399,7 +428,7 @@ def parse_spells(text: str, heading_level: int, lang: str,
             "components": components,
             "duration": duration,
             # area из EN-описания; для RU останется None и заполнится по слагу (backfill).
-            "area": parse_area_from_desc(desc_md) if lang == "en" else None,
+            "area": area(desc_md) if lang == "en" else None,
             "description_md": desc_md,
             "higher_levels_md": higher_md,
             "cantrip_upgrade_md": cantrip_md,

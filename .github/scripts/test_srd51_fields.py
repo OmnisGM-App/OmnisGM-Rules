@@ -12,7 +12,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import SKIP_HEADINGS_MONSTER, SOURCES  # noqa: E402
 from parsers import parse_magic_items, parse_monsters, parse_proficiency_by_cr, parse_weapons  # noqa: E402
 from parsers.magic_item import varied_rarities  # noqa: E402
-from parsers.spell import _parse_range  # noqa: E402
+from parsers.spell import _parse_range, parse_area_51, parse_spells  # noqa: E402
+from config import SKIP_HEADINGS_SPELL  # noqa: E402
 from parsers.glossary_defs import parse_defs  # noqa: E402
 from generate_api import AMMUNITION_51, name_ammunition, slug_spell_refs  # noqa: E402
 from parsers.monster import _apply_saving_throws  # noqa: E402
@@ -161,6 +162,30 @@ for broken in ("### Weapon Properties\n\nText only.", "### Other\n\n**_A._** tex
         pass
 check(parse_defs("### Other", "Properties") == [], "раздел формы 5.2 без заголовка перестал быть пустым списком")
 check([d["name"] for d in parse_defs("### Properties\n\n#### A\n\n**_B._** text", "Properties")] == ["A"], "форма 5.2 читает определения абзацем")
+
+AREAS = {
+    "fireball": ("sphere", 20, True), "cone-of-cold": ("cone", 60, False), "lightning-bolt": ("line", 100, False),
+    "web": ("cube", 20, False), "sleet-storm": ("cylinder", 40, True), "flame-strike": ("cylinder", 10, True),
+    "spike-growth": ("sphere", 20, True), "antimagic-field": ("sphere", 10, True), "hypnotic-pattern": ("cube", 30, False),
+    "teleport": None, "disintegrate": None, "antipathy-sympathy": None, "conjure-elemental": None, "fabricate": None,
+    "light": None, "earthquake": None, "alarm": None, "magic-missile": None,
+}
+areas = {}
+for ver, chapter, h in (("5.1", "10_Spells.md", 3), ("5.2", "07_Spells.md", 3)):
+    text = (ROOT / f"srd-{ver}" / "en" / chapter).read_text(encoding="utf-8")
+    extra = {"area": parse_area_51} if ver == "5.1" else {}
+    areas[ver] = {s["slug"]: s["area"] and (s["area"]["shape"], s["area"]["size_ft"], s["area"]["radius"])
+                  for s in parse_spells(text, h, "en", None, SKIP_HEADINGS_SPELL, **extra)}
+for slug, want in AREAS.items():
+    check(areas["5.1"].get(slug, "нет заклинания") == want, f"область {slug}: {areas['5.1'].get(slug, 'нет заклинания')}, ожидалась {want}")
+check(sum(1 for a in areas["5.1"].values() if a) == 46, f"заклинаний 5.1 с областью: {sum(1 for a in areas['5.1'].values() if a)}")
+apart = {slug for slug, a in areas["5.1"].items() if a and areas["5.2"].get(slug) and areas["5.2"][slug] != a}
+check(apart == {"antimagic-field", "sleet-storm"}, f"область 5.1 расходится с парой 5.2: {sorted(apart)}")
+check(parse_area_51("A 10-foot-radius, 40-foot-high cylinder.") == {"shape": "cylinder", "size_ft": 10, "radius": True},
+      "цилиндр с высотой после радиуса не прочитан")
+check(parse_area_51("Any 5-foot cube of webs burns. Later a 30-foot cone.")["shape"] == "cone", "размер части эффекта принят за область")
+check(parse_area_51("First a 15-foot cone, then a 20-foot radius sphere.")["shape"] == "cone", "область взята не из первого упоминания")
+check(parse_area_51("") is None and parse_area_51(None) is None, "пустое описание дало область")
 
 if failures:
     print("\n".join(f"✗ {f}" for f in failures))
