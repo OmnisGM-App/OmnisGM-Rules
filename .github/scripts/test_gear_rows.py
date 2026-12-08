@@ -4,8 +4,12 @@
 
 Запуск: python3 .github/scripts/test_gear_rows.py
 """
+import copy
+import json
 import re
+import subprocess
 import sys
+import tempfile
 from collections import Counter
 from pathlib import Path
 
@@ -14,7 +18,7 @@ import jsonschema
 SCRIPTS = Path(__file__).resolve().parent
 ROOT = SCRIPTS.parents[1]
 sys.path.insert(0, str(SCRIPTS))
-from generate_api import pair_gear_rows  # noqa: E402
+from generate_api import drop_api_only, pair_gear_rows  # noqa: E402
 from parsers import parse_equipment  # noqa: E402
 from schemas import RESOURCE_SCHEMAS  # noqa: E402
 
@@ -35,6 +39,9 @@ def build(en=None, ru=None):
 
 
 live, errors = build()
+site = copy.deepcopy(live)
+drop_api_only(live, False)
+drop_api_only(site, True)
 EN, RU = ({i["slug"]: i for i in live[("srd51", lang, "equipment")]} for lang in ("en", "ru"))
 eq("живой корпус: ошибок нет", errors, [])
 eq("записей", (len(live[("srd51", "en", "equipment")]), len(EN), len(RU)), (147, 147, 147))
@@ -60,10 +67,16 @@ eq("разновидность несёт текст категории", (EN["l
    (EN["musical-instrument"]["description_md"], RU["musical-instrument"]["description_md"]))
 eq("текст категории не пуст", (bool(EN["lute"]["description_md"]), bool(RU["alchemist-s-supplies"]["description_md"])), (True, True))
 eq("категория без абзаца: текста нет", (EN["arrows"]["description_md"], "ammunition" in EN), ("", False))
-eq("служебного ключа в записи нет", [s for s, i in {**EN, **RU}.items() if "_row" in i or "_table_key" in i], [])
+eq("служебного ключа в записи нет", [s for s, i in {**EN, **RU}.items() if [k for k in i if k.startswith("_")]], [])
+for lang in ("en", "ru"):
+    paged = site[("srd51", lang, "equipment")]
+    eq(f"сайт {lang}: строк таблиц нет, записи с абзацем целы",
+       (len(paged), [i["slug"] for i in paged if i["group"] or not i["description_md"] or [k for k in i if k.startswith("_")]]), (53, []))
 
 # Отказы: RU-таблица, которая не стоит напротив EN, не получает чужих слагов молча.
 _, errors = build(ru=re.sub(r"(\| Колокольчик +\| )1 зм", r"\g<1>2 зм", TEXT["ru"].replace("| Счёты ", "| Счёты (2) ", 1), count=1))
+_, coin = build(ru=re.sub(r"(\| Колокольчик +\| 1 )зм", r"\g<1>см", TEXT["ru"], count=1))
+eq("та же цифра другой монетой", coin, ["srd51/ru/equipment: «Колокольчик» не сходится с EN «Bell» по цене, весу или числу"])
 eq("другая цена или число: строки названы", errors,
    ["srd51/ru/equipment: «Счёты» не сходится с EN «Abacus» по цене, весу или числу",
     "srd51/ru/equipment: «Колокольчик» не сходится с EN «Bell» по цене, весу или числу"])
@@ -75,6 +88,15 @@ eq("то же число строк на других местах", [e[:50] for
    ["srd51/equipment: строки таблиц EN и RU не парны: ["])
 _, errors = build(en=TEXT["en"].replace("| Backpack  ", "| Abacus    ", 1))
 eq("два предмета с одним слагом", sorted(set(errors)), ["srd51/equipment: слаг встречается дважды: ['abacus']"])
+
+with tempfile.TemporaryDirectory() as out:
+    for flags, want in (([], 147), (["--site-data"], 53)):
+        run = subprocess.run([sys.executable, str(SCRIPTS / "generate_api.py"), "--src-root", str(ROOT / "src/dnd"),
+                              "--output-dir", f"{out}/{len(flags)}", *flags], capture_output=True, text=True)
+        eq(f"generate_api {' '.join(flags) or 'без флага'}: сборка прошла", run.returncode, 0)
+        counts = [len(json.loads((Path(out) / str(len(flags)) / "dnd/srd51" / lang / "equipment/all.json").read_text(encoding="utf-8")))
+                  for lang in ("en", "ru")]
+        eq(f"generate_api {' '.join(flags) or 'без флага'}: записей снаряжения 5.1", counts, [want, want])
 
 if failures:
     print(f"❌ gear-rows ({len(failures)}):")

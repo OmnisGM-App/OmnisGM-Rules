@@ -270,23 +270,23 @@ def _parse_51_equipment(text: str, lang: str) -> list[dict]:
         tools_text = _extract_section_text(text, tools_start)
         items.extend(_parse_bold_italic_blocks(tools_text, "tools", tools_table, lang))
 
-    described = {(i["section"], i.pop("_table_key")): i for i in list(items)}
+    described = {(i["section"], i.pop("_table_key")) for i in items}
+    slugs = {(i["section"], i["name"].lower()): i["slug"] for i in items}
     for section, markers in (("adventuring_gear", _AG_TABLE_MARKERS), ("tools", _TOOLS_TABLE_MARKERS)):
-        items.extend(_table_row_items(text, markers, section, described, lang))
+        items.extend(_table_row_items(text, markers, section, described, slugs, lang))
     return items
 
 
-def _table_row_items(text: str, markers: list[str], section: str, described: dict, lang: str) -> list[dict]:
+def _table_row_items(text: str, markers: list[str], section: str, described: set, slugs: dict, lang: str) -> list[dict]:
     """Строки таблицы без своего абзаца — записи (#577); разновидность под строкой-категорией получает `group`.
     `_row` — место строки в таблице: по нему generate_api даёт RU слаг от EN, а разновидности — текст категории."""
     rows = next((r for r in (_table_rows(text, m) for m in markers) if r), [])
-    by_name = {(sec, i["name"].lower()): i for (sec, _), i in described.items()}
     out, parent = [], None
     for n, (raw, cost, weight) in enumerate(rows):
         name = raw.lstrip("~").strip()
         if raw.startswith("*"):
             label = raw.strip("*").strip()
-            parent = (by_name.get((section, label.lower())) or {"slug": slugify(label)})["slug"] if lang == "en" else ""
+            parent = slugs.get((section, label.lower()), slugify(label)) if lang == "en" else ""
             continue
         variety = raw.startswith("~")
         parent = parent if variety else None
