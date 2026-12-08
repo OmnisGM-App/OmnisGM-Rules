@@ -2,7 +2,7 @@
 """Гейт полей SRD 5.1, которые редакция печатает иначе, чем 5.2 (#577).
 
 Спасброски монстра 5.1 стоят строкой «Saving Throws», бонус мастерства — в таблице главы о монстрах;
-в API они лежат там же, где у 5.2. Запуск: python3 .github/scripts/test_srd51_fields.py
+в API они лежат там же, где у 5.2. Слаги классов заклинания редакции без ресурса классов берутся из EN-подписей. Запуск: python3 .github/scripts/test_srd51_fields.py
 """
 import sys
 from pathlib import Path
@@ -10,6 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import SKIP_HEADINGS_MONSTER, SOURCES  # noqa: E402
 from parsers import parse_monsters, parse_proficiency_by_cr  # noqa: E402
+from generate_api import slug_spell_refs  # noqa: E402
 from parsers.monster import _apply_saving_throws  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2] / "src" / "dnd"
@@ -66,7 +67,26 @@ stops(lambda: _apply_saving_throws({"wis": {"score": 8, "mod": -1, "save": -1}},
 stops(lambda: parse_proficiency_by_cr("# Monsters\n\nno table here\n"), "глава без таблицы бонуса мастерства")
 stops(lambda: monsters("en", {"1": 2}), "показатель опасности вне таблицы")
 
+
+
+def spell_data(ru_classes: list[str], en_classes: list[str]) -> dict:
+    return {
+        ("srd52", "en", "classes"): [{"slug": "bard", "name": "Bard"}, {"slug": "wizard", "name": "Wizard"}],
+        ("srd51", "en", "spells"): [{"slug": "light", "school": "Evocation", "classes": en_classes}],
+        ("srd51", "ru", "spells"): [{"slug": "light", "school": "Воплощения", "classes": ru_classes}],
+    }
+
+
+data = spell_data(["Бард", "Волшебник"], ["Bard", "Wizard"])
+check(slug_spell_refs(data) == [], "заклинание редакции без ресурса классов: слаги не собрались")
+for lang in ("en", "ru"):
+    spell = data[("srd51", lang, "spells")][0]
+    check((spell["class_slugs"], spell["school_slug"]) == (["bard", "wizard"], "evocation"),
+          f"{lang}: слаги заклинания {spell['class_slugs']}, {spell['school_slug']}")
+check(len(slug_spell_refs(spell_data(["Бард"], ["Artificer"]))) == 2, "класс, которого нет ни в одной редакции, не остановил сборку")
+check(len(slug_spell_refs(spell_data(["Бард", "Волшебник"], ["Bard"]))) == 1, "RU-заклинание с другим числом классов, чем у EN, не остановило сборку")
+
 if failures:
     print("\n".join(f"✗ {f}" for f in failures))
     sys.exit(1)
-print("✓ srd51 fields: спасброски и бонус мастерства монстров")
+print("✓ srd51 fields: монстры и заклинания")

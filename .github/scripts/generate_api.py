@@ -304,20 +304,29 @@ def inject_spell_subclasses(all_data: dict) -> None:
 
 
 def slug_spell_refs(all_data: dict) -> list[str]:
-    """`class_slugs` и `school_slug` рядом с подписями `classes` и `school` (#482) — у редакции с ресурсом классов.
+    """`class_slugs` и `school_slug` рядом с подписями `classes` и `school` (#482, #577).
     Класс находится по имени в `classes` того же языка; школа RU — от EN-заклинания с тем же слагом."""
     errors: list[str] = []
+    known = {c["slug"] for (_, _, resource), classes in all_data.items() if resource == "classes" for c in classes}
     for (ver, lang, resource), spells in all_data.items():
-        if resource != "spells" or (ver, lang, "classes") not in all_data:
+        if resource != "spells":
             continue
-        by_name = {c["name"]: c["slug"] for c in all_data[(ver, lang, "classes")]}
-        en_school = {s["slug"]: s["school"] for s in all_data.get((ver, "en", "spells"), [])}
+        en_spells = {s["slug"]: s for s in all_data.get((ver, "en", "spells"), [])}
+        by_name = {c["name"]: c["slug"] for c in all_data.get((ver, lang, "classes"), [])}
         for spell in spells:
-            missing = [name for name in spell["classes"] if name not in by_name]
-            school = slugify(en_school.get(spell["slug"], ""))
+            en = en_spells.get(spell["slug"], {})
+            if by_name:
+                slugs = [by_name.get(name) for name in spell["classes"]]
+            else:
+                # Редакция без ресурса классов (SRD 5.1): слаг — из EN-подписи класса того же заклинания.
+                slugs = [slugify(name) for name in en.get("classes", [])]
+                if len(slugs) != len(spell["classes"]):
+                    slugs.append(None)
+            missing = [name for name, slug in zip(spell["classes"], slugs) if slug not in known] or slugs[len(spell["classes"]):]
+            school = slugify(en.get("school", ""))
             if missing or school not in SCHOOLS:
                 errors.append(f"{ver}/{lang}/spells/{spell['slug']}: класс {missing} или школа {school!r} не найдены")
-            spell["class_slugs"] = [by_name.get(name) for name in spell["classes"]]
+            spell["class_slugs"] = slugs
             spell["school_slug"] = school
     return errors
 
