@@ -79,7 +79,7 @@ eq("без флага 5.1 не режется", (len(plain), {i["group"] for i i
 # Отказы: RU-строка типа с другой редкостью или без одного бонуса не получает чужой слаг молча.
 ru_line = "*Доспех (лёгкий, средний или тяжёлый), редкий (+1), очень редкий (+2) или легендарный (+3)*"
 _, errors = build(False, ru=TEXT["ru"].replace(ru_line, ru_line.replace("очень редкий (+2)", "необычный (+2)"), 1))
-eq("другая редкость", errors, ["srd51/ru/magic-items: «Доспех +2» (armor-1-2-or-3, uncommon) не сходится с EN «Armor +2» (armor-1-2-or-3, very rare)"])
+eq("другая редкость", errors, ["srd51/ru/magic-items: «Доспех +2» (armor-1-2-or-3, +2, uncommon) не сходится с EN «Armor +2» (armor-1-2-or-3, +2, very rare)"])
 try:
     build(False, ru=TEXT["ru"].replace(ru_line, ru_line.replace(", очень редкий (+2)", ""), 1))
     eq("строка типа без бонуса +2 обязана ронять разбор", "прошла", "ValueError")

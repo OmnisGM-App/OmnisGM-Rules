@@ -458,13 +458,13 @@ def pair_bonus_items(all_data: dict) -> list[str]:
     бонус и редкость пары обязаны совпасть."""
     errors: list[str] = []
     for (ver, lang, resource) in [k for k in all_data if k[1] == "ru" and k[2] == "magic-items"]:
-        en, ru = ([i for i in all_data.get((ver, code, resource), []) if i.get("_api_only")] for code in ("en", "ru"))
+        en, ru = ([i for i in all_data.get((ver, code, resource), []) if i.get("_api_only") and i["bonus"]] for code in ("en", "ru"))
         if len(en) != len(ru):
             errors.append(f"{ver}/magic-items: разновидностей с бонусом EN {len(en)}, RU {len(ru)}")
             continue
         for e, r in zip(en, ru):
             if (r["group"], r["bonus"], r["rarity"]) != (e["group"], e["bonus"], e["rarity"]):
-                errors.append(f"{ver}/ru/magic-items: «{r['name']}» ({r['group']}, {r['rarity']}) не сходится с EN «{e['name']}» ({e['group']}, {e['rarity']})")
+                errors.append(f"{ver}/ru/magic-items: «{r['name']}» ({r['group']}, +{r['bonus']}, {r['rarity']}) не сходится с EN «{e['name']}» ({e['group']}, +{e['bonus']}, {e['rarity']})")
             r["slug"], r["name_en"] = e["slug"], e["name"]
     return errors
 
