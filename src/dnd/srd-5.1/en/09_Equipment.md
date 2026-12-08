@@ -511,7 +511,7 @@ Table: Adventuring Gear
 | Poison, basic (vial)         | 100 gp   | -            |
 | Pole (10-foot)               | 5 cp     | 7 lb.        |
 | Pot, iron                    | 2 gp     | 10 lb.       |
-| Potion of healing 5          | 0 gp     | ½ lb.      |
+| Potion of healing            | 50 gp    | ½ lb.      |
 | Pouch                        | 5 sp     | 1 lb.        |
 | Quiver                       | 1 gp     | 1 lb.        |
 | Ram, portable                | 4 gp     | 35 lb.       |
