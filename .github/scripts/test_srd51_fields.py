@@ -3,16 +3,17 @@
 
 Спасброски монстра 5.1 стоят строкой «Saving Throws», бонус мастерства — в таблице главы о монстрах;
 в API они лежат там же, где у 5.2. Слаги классов заклинания редакции без ресурса классов берутся из EN-подписей.
-Редкости предмета с «rarity varies» — из его описания. Запуск: python3 .github/scripts/test_srd51_fields.py
+Редкости предмета с «rarity varies» — из его описания. Свойства оружия — в записи 5.2, с названным боеприпасом. Запуск: python3 .github/scripts/test_srd51_fields.py
 """
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import SKIP_HEADINGS_MONSTER, SOURCES  # noqa: E402
-from parsers import parse_magic_items, parse_monsters, parse_proficiency_by_cr  # noqa: E402
+from parsers import parse_magic_items, parse_monsters, parse_proficiency_by_cr, parse_weapons  # noqa: E402
 from parsers.magic_item import varied_rarities  # noqa: E402
-from generate_api import slug_spell_refs  # noqa: E402
+from parsers.spell import _parse_range  # noqa: E402
+from generate_api import AMMUNITION_51, name_ammunition, slug_spell_refs  # noqa: E402
 from parsers.monster import _apply_saving_throws  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2] / "src" / "dnd"
@@ -107,8 +108,36 @@ for lang in ("en", "ru"):
 stops(lambda: varied_rarities("A potion with no table.", "en", "Potion"), "предмет с «rarity varies» без названной редкости")
 check(varied_rarities("| Type | Rarity |\n|---|---|\n| Hill | Rare |\n\nText (Legendary).\n\n| Rarity | Type |\n|---|---|\n| Common | x |", "en", "x")
       == ["common", "rare", "legendary"], "редкости из двух таблиц и пометки в скобках не собрались по порядку")
+PROPERTIES_EN = {"Ammunition", "Finesse", "Heavy", "Light", "Loading", "Reach", "Special", "Thrown", "Two-Handed", "Versatile"}
+weapons = {lang: parse_weapons((ROOT / "srd-5.1" / lang / "09_Equipment.md").read_text(encoding="utf-8"), lang) for lang in ("en", "ru")}
+heads = {p.split(" (")[0] for w in weapons["en"] for p in w["properties"]}
+check(heads == PROPERTIES_EN, f"свойства оружия 5.1: {sorted(heads)}")
+check(all(p[0].isupper() for w in weapons["ru"] for p in w["properties"]), "RU-свойство оружия 5.1 со строчной буквы")
+by_name = {w["name"]: w for w in weapons["en"]}
+check(by_name["Longbow"]["properties"] == ["Ammunition (Range 150/600)", "Heavy", "Two-Handed"], f"Longbow: {by_name['Longbow']['properties']}")
+check((by_name["Longbow"]["range_normal"], by_name["Longbow"]["range_long"]) == (150, 600), "Longbow: дистанция не прочитана")
+check(by_name["Dart"]["properties"] == ["Finesse", "Thrown (Range 20/60)"], f"Dart: {by_name['Dart']['properties']}")
+
+ammo = {("srd51", lang, "weapons"): [{"slug": slug, "properties": ["Loading", f"{label} (Range 80/320)"]} for slug in AMMUNITION_51]
+        for lang, label in (("en", "Ammunition"), ("ru", "Боеприпас"))}
+ammo[("srd52", "en", "weapons")] = [{"slug": "musket", "properties": ["Ammunition (Range 40/120; Bullet)"]}]
+check(name_ammunition(ammo) == [], "боеприпас объявленного оружия не назван")
+named = {lang: {w["slug"]: w["properties"][1] for w in ammo[("srd51", lang, "weapons")]} for lang in ("en", "ru")}
+check(named["en"]["longbow"] == "Ammunition (Range 80/320; Arrow)" and named["ru"]["sling"] == "Боеприпас (Range 80/320; снаряд)",
+      f"боеприпас в свойстве: {named['en']['longbow']}, {named['ru']['sling']}")
+check(ammo[("srd51", "en", "weapons")][0]["properties"][0] == "Loading", "свойство без боеприпаса изменено")
+check(ammo[("srd52", "en", "weapons")][0]["properties"] == ["Ammunition (Range 40/120; Bullet)"], "свойство с названным боеприпасом изменено")
+check(len(name_ammunition({("srd51", "en", "weapons"): [{"slug": "hand-cannon", "properties": ["Ammunition (Range 30/90)"]}]})) == 1,
+      "оружие с боеприпасом вне AMMUNITION_51 не остановило сборку")
+shooters = {w["name"].lower().replace(", ", "-").replace(" ", "-") for w in weapons["en"]
+            if any(p.startswith("Ammunition") for p in w["properties"])}
+check(shooters == set(AMMUNITION_51), f"оружие 5.1 с боеприпасом {sorted(shooters)} против объявленного {sorted(AMMUNITION_51)}")
+for ru, en in (("1 миля", "1 mile"), ("500 миль", "500 miles"), ("Видимость", "Sight")):
+    got, want = _parse_range(ru, "ru"), _parse_range(en, "en")
+    check((got["type"], got["distance_ft"]) == (want["type"], want["distance_ft"]) and want["type"] != "special",
+          f"дистанция «{ru}»: {got['type']}, {got['distance_ft']} против {want['type']}, {want['distance_ft']} у «{en}»")
 
 if failures:
     print("\n".join(f"✗ {f}" for f in failures))
     sys.exit(1)
-print("✓ srd51 fields: монстры, заклинания, магические предметы")
+print("✓ srd51 fields: монстры, заклинания, магические предметы, оружие")

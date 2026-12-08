@@ -74,6 +74,16 @@ def _split_properties(props_str: str) -> list[str]:
     return result
 
 
+def _property_51(prop: str, lang: str) -> str:
+    """Свойство оружия SRD 5.1 в записи 5.2: «two-handed» → «Two-Handed», «(range 20/60)» → «(Range 20/60)»."""
+    prop = prop[0].upper() + prop[1:]
+    if lang != "en":
+        return prop
+    head, sep, tail = prop.partition(" (")
+    head = "-".join(part[0].upper() + part[1:] for part in head.split("-"))
+    return head + sep + re.sub(r"^range ", "Range ", tail)
+
+
 def _parse_damage(damage_str: str, lang: str) -> tuple[str, str | None]:
     """Parse damage string like '1d8 Slashing' → ('1d8', 'Slashing').
 
@@ -236,7 +246,7 @@ def _parse_51_table(table_text: str, lang: str) -> list[dict]:
         props_raw = cells[4].strip() if len(cells) > 4 else ""
 
         dice, dtype = _parse_damage(damage_raw, lang)
-        properties = _split_properties(props_raw)
+        properties = [_property_51(p, lang) for p in _split_properties(props_raw)]
         range_n, range_l = _parse_range_from_props(properties)
 
         slug = slugify(name)

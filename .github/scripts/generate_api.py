@@ -131,6 +131,32 @@ _STAT_TABLE_FP = {"weapons": _weapon_fp, "armor": _armor_fp}
 _FP_COLLISION_RU_EN = {"Глефа": "Glaive", "Алебарда": "Halberd"}
 
 
+# Чем стреляет оружие SRD 5.1: таблица оружия редакции называет только дистанцию, боеприпас — строки
+# таблицы снаряжения (Arrows, Crossbow bolts, Sling bullets, Blowgun needles). Ключ — слаг оружия.
+AMMUNITION_51 = {
+    "blowgun": ("Needle", "игла"), "crossbow-hand": ("Bolt", "болт"), "crossbow-heavy": ("Bolt", "болт"),
+    "crossbow-light": ("Bolt", "болт"), "longbow": ("Arrow", "стрела"), "shortbow": ("Arrow", "стрела"),
+    "sling": ("Bullet", "снаряд"),
+}
+
+
+def name_ammunition(all_data: dict) -> list[str]:
+    """Свойство «Ammunition (Range 80/320)» без боеприпаса получает его в записи 5.2: «…; Arrow)» (#577)."""
+    errors: list[str] = []
+    for (ver, lang, resource), weapons in all_data.items():
+        if resource != "weapons":
+            continue
+        for weapon in weapons:
+            for i, prop in enumerate(weapon["properties"]):
+                if not re.match(r"(Ammunition|Боеприпас) \(", prop) or ";" in prop:
+                    continue
+                if weapon["slug"] not in AMMUNITION_51:
+                    errors.append(f"{ver}/{lang}/weapons/{weapon['slug']}: боеприпас оружия не объявлен в AMMUNITION_51")
+                    continue
+                weapon["properties"][i] = f"{prop[:-1]}; {AMMUNITION_51[weapon['slug']][lang != 'en']})"
+    return errors
+
+
 def align_stat_table_name_en(all_data: dict) -> None:
     """Проставить RU-оружию/доспехам name_en + канонический (англ.) слаг.
 
@@ -1202,7 +1228,7 @@ def main():
                         + resolve_always_prepared(all_data)
                         + align_class_options(all_data) + align_feat_prerequisites(all_data)
                         + build_species_lineages(all_data) + resolve_lineage_grants(all_data)
-                        + build_backgrounds(all_data) + slug_spell_refs(all_data))
+                        + build_backgrounds(all_data) + slug_spell_refs(all_data) + name_ammunition(all_data))
         class_errors = class_errors or build_choice_lists(all_data) or attach_choices(all_data)
         if class_errors:
             print("Error: классы/подклассы/варианты умений/черты/виды/предыстории (#365, #374, #478, #413, #476):", file=sys.stderr)
