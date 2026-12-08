@@ -362,6 +362,38 @@ def slug_spell_refs(all_data: dict) -> list[str]:
 SITE_ONLY = {"equipment-groups", "magic-item-groups"}
 
 
+def pair_gear_rows(all_data: dict) -> list[str]:
+    """Строки таблиц снаряжения SRD 5.1 (#577): RU-запись получает слаг, `name_en` и `group` от EN-строки на том же
+    месте таблицы; цена, вес и число в пачке обязаны совпасть. Разновидность получает текст своей категории."""
+    errors: list[str] = []
+
+    def facts(item):
+        return tuple(re.sub(r"[^\d½¼]", "", str(item[k] or "")) for k in ("cost", "weight", "quantity"))
+
+    for (ver, lang, resource) in [k for k in all_data if k[1] == "en" and k[2] == "equipment"]:
+        en_items, ru_items = all_data[(ver, "en", resource)], all_data.get((ver, "ru", resource), [])
+        en, ru = ([i for i in items if "_row" in i] for items in (en_items, ru_items))
+        if not en and not ru:
+            continue
+        if [i["_row"] for i in en] != [i["_row"] for i in ru]:
+            odd = sorted({i["_row"] for i in en} ^ {i["_row"] for i in ru})
+            errors.append(f"{ver}/equipment: строки таблиц EN и RU не парны: {odd[:5]}")
+            continue
+        for e, r in zip(en, ru):
+            if facts(e) != facts(r):
+                errors.append(f"{ver}/ru/equipment: «{r['name']}» не сходится с EN «{e['name']}» по цене, весу или числу")
+            r["slug"], r["name_en"], r["group"] = e["slug"], e["name"], e["group"]
+        for items in (en_items, ru_items):
+            by_slug = {i["slug"]: i for i in items}
+            if len(by_slug) != len(items):
+                seen = [i["slug"] for i in items]
+                errors.append(f"{ver}/equipment: слаг встречается дважды: {sorted({x for x in seen if seen.count(x) > 1})}")
+            for item in items:
+                if item.pop("_row", None) and item["group"]:
+                    item["description_md"] = by_slug.get(item["group"], {}).get("description_md", "")
+    return errors
+
+
 def build_magic_item_groups(all_data: dict) -> list[str]:
     """Семейства магических предметов 5.2 (#412): запись-семейство уходит из `magic-items` в
     `magic-item-groups` (только для страниц сайта), в `magic-items` остаются её разновидности с `group`.
@@ -1249,7 +1281,7 @@ def main():
             for lang in ("en", "ru"):
                 if (ver, lang, "classes") in sources_map:
                     sources_map[(ver, lang, "classes")].append(str(Path(src_root.name) / path))
-        class_errors = (build_equipment_groups(all_data) + build_magic_item_groups(all_data)
+        class_errors = (pair_gear_rows(all_data) + build_equipment_groups(all_data) + build_magic_item_groups(all_data)
                         + attach_caster_shares(all_data, shares) + align_classes(all_data)
                         + resolve_always_prepared(all_data)
                         + align_class_options(all_data) + align_feat_prerequisites(all_data)

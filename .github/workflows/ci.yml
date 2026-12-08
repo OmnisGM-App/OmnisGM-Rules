@@ -113,6 +113,10 @@ jobs:
       - name: Unit — группы снаряжения JSON API
         run: python3 .github/scripts/test_equipment_groups.py
 
+      # Строки таблиц снаряжения SRD 5.1 (#577): строка без абзаца — запись, RU получает слаг по месту в таблице.
+      - name: Unit — строки таблиц снаряжения 5.1 JSON API
+        run: python3 .github/scripts/test_gear_rows.py
+
       - name: Unit — теги Rules Glossary JSON API
         run: python3 .github/scripts/test_glossary_tags.py
 
