@@ -25,7 +25,7 @@ except ImportError:
 
 import importlib
 
-from parsers import (parse_spells, parse_monsters, parse_magic_items,
+from parsers import (parse_spells, parse_monsters, parse_proficiency_by_cr, parse_magic_items,
                      parse_weapons, parse_armor, parse_equipment,
                      parse_conditions, parse_feats, parse_races, parse_origins, structure_backgrounds,
                      structure_species,
@@ -129,6 +129,32 @@ _STAT_TABLE_FP = {"weapons": _weapon_fp, "armor": _armor_fp}
 # 5.1 Глефа/Алебарда — одинаковые стат-блоки, мастерства нет → fingerprint не разводит.
 # Новые коллизии ловит assert уникальности слагов (main) и требует явной записи здесь.
 _FP_COLLISION_RU_EN = {"Глефа": "Glaive", "Алебарда": "Halberd"}
+
+
+# Чем стреляет оружие SRD 5.1: в ячейке таблицы оружия стоит дистанция без боеприпаса, сам он — строка
+# таблицы снаряжения (Arrows, Crossbow bolts, Sling bullets, Blowgun needles). Ключ — слаг оружия.
+AMMUNITION_51 = {
+    "blowgun": ("Needle", "игла"), "crossbow-hand": ("Bolt", "болт"), "crossbow-heavy": ("Bolt", "болт"),
+    "crossbow-light": ("Bolt", "болт"), "longbow": ("Arrow", "стрела"), "shortbow": ("Arrow", "стрела"),
+    "sling": ("Bullet", "снаряд"),
+}
+
+
+def name_ammunition(all_data: dict) -> list[str]:
+    """Свойство «Ammunition (Range 80/320)» без боеприпаса получает его в записи 5.2: «…; Arrow)» (#577)."""
+    errors: list[str] = []
+    for (ver, lang, resource), weapons in all_data.items():
+        if resource != "weapons":
+            continue
+        for weapon in weapons:
+            for i, prop in enumerate(weapon["properties"]):
+                if not re.match(r"(Ammunition|Боеприпас) \(", prop) or ";" in prop:
+                    continue
+                if weapon["slug"] not in AMMUNITION_51:
+                    errors.append(f"{ver}/{lang}/weapons/{weapon['slug']}: боеприпас оружия не объявлен в AMMUNITION_51")
+                    continue
+                weapon["properties"][i] = f"{prop[:-1]}; {AMMUNITION_51[weapon['slug']][lang != 'en']})"
+    return errors
 
 
 def align_stat_table_name_en(all_data: dict) -> None:
@@ -304,20 +330,29 @@ def inject_spell_subclasses(all_data: dict) -> None:
 
 
 def slug_spell_refs(all_data: dict) -> list[str]:
-    """`class_slugs` и `school_slug` рядом с подписями `classes` и `school` (#482) — у редакции с ресурсом классов.
+    """`class_slugs` и `school_slug` рядом с подписями `classes` и `school` (#482, #577).
     Класс находится по имени в `classes` того же языка; школа RU — от EN-заклинания с тем же слагом."""
     errors: list[str] = []
+    known = {c["slug"] for (_, _, resource), classes in all_data.items() if resource == "classes" for c in classes}
     for (ver, lang, resource), spells in all_data.items():
-        if resource != "spells" or (ver, lang, "classes") not in all_data:
+        if resource != "spells":
             continue
-        by_name = {c["name"]: c["slug"] for c in all_data[(ver, lang, "classes")]}
-        en_school = {s["slug"]: s["school"] for s in all_data.get((ver, "en", "spells"), [])}
+        en_spells = {s["slug"]: s for s in all_data.get((ver, "en", "spells"), [])}
+        by_name = {c["name"]: c["slug"] for c in all_data.get((ver, lang, "classes"), [])}
         for spell in spells:
-            missing = [name for name in spell["classes"] if name not in by_name]
-            school = slugify(en_school.get(spell["slug"], ""))
+            en = en_spells.get(spell["slug"], {})
+            if by_name:
+                slugs = [by_name.get(name) for name in spell["classes"]]
+            else:
+                # Редакция без ресурса классов (SRD 5.1): слаг — из EN-подписи класса того же заклинания.
+                slugs = [slugify(name) for name in en.get("classes", [])]
+                if len(slugs) != len(spell["classes"]):
+                    slugs.append(None)
+            missing = [name for name, slug in zip(spell["classes"], slugs) if slug not in known] or slugs[len(spell["classes"]):]
+            school = slugify(en.get("school", ""))
             if missing or school not in SCHOOLS:
                 errors.append(f"{ver}/{lang}/spells/{spell['slug']}: класс {missing} или школа {school!r} не найдены")
-            spell["class_slugs"] = [by_name.get(name) for name in spell["classes"]]
+            spell["class_slugs"] = slugs
             spell["school_slug"] = school
     return errors
 
@@ -1060,7 +1095,10 @@ def main():
             entities = parse_spells(text, heading_level, lang, after, SKIP_HEADINGS_SPELL)
             resource = "spells"
         elif entity_type == "monster":
-            entities = parse_monsters(text, heading_level, lang, after, SKIP_HEADINGS_MONSTER)
+            proficiency = source.get("proficiency")
+            entities = parse_monsters(
+                text, heading_level, lang, after, SKIP_HEADINGS_MONSTER,
+                parse_proficiency_by_cr((src_root / proficiency).read_text(encoding="utf-8")) if proficiency else None)
             resource = out_resource or "monsters"
         elif entity_type == "magic_item":
             entities = parse_magic_items(text, heading_level, lang, after, families=ver == "srd52")
@@ -1156,6 +1194,9 @@ def main():
         rel = str(Path(src_root.name) / source["file"])  # dnd/srd-5.2/ru/07_Spells.md
         if rel not in sources_map.setdefault(key, []):
             sources_map[key].append(rel)
+        extra = source.get("proficiency") and str(Path(src_root.name) / source["proficiency"])
+        if extra and extra not in sources_map[key]:
+            sources_map[key].append(extra)
         if key in all_data:
             all_data[key].extend(entities)
         else:
@@ -1190,7 +1231,7 @@ def main():
                         + resolve_always_prepared(all_data)
                         + align_class_options(all_data) + align_feat_prerequisites(all_data)
                         + build_species_lineages(all_data) + resolve_lineage_grants(all_data)
-                        + build_backgrounds(all_data) + slug_spell_refs(all_data))
+                        + build_backgrounds(all_data) + slug_spell_refs(all_data) + name_ammunition(all_data))
         class_errors = class_errors or build_choice_lists(all_data) or attach_choices(all_data)
         if class_errors:
             print("Error: классы/подклассы/варианты умений/черты/виды/предыстории (#365, #374, #478, #413, #476):", file=sys.stderr)

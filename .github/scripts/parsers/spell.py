@@ -141,11 +141,11 @@ def _parse_range(value: str, lang: str) -> dict:
             rtype = "self"
         elif v_lower in ("касание",):
             rtype = "touch"
-        elif v_lower in ("зрение", "в пределах видимости"):
+        elif v_lower in ("зрение", "в пределах видимости", "видимость"):
             rtype = "sight"
         elif v_lower in ("без ограничений", "неограниченная"):
             rtype = "unlimited"
-        elif "фут" in v_lower or "миль" in v_lower:
+        elif "фут" in v_lower or "мил" in v_lower:
             rtype = "distance"
         else:
             rtype = "special"

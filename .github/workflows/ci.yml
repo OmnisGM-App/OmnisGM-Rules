@@ -123,6 +123,10 @@ jobs:
       - name: Unit — группы оружия и доспехов JSON API
         run: python3 .github/scripts/test_table_groups.py
 
+      # Поля, которые SRD 5.1 печатает иначе, чем 5.2 (#577): спасброски и бонус мастерства монстров.
+      - name: Unit — поля SRD 5.1 JSON API
+        run: python3 .github/scripts/test_srd51_fields.py
+
       # Записи главы «Gameplay Toolbox» (#560): число записей сверяется со сканом файла SRD; RU-запись не на
       # строке своей EN-пары должна ронять сборку, а не получать чужой слаг.
       - name: Unit — записи главы «Gameplay Toolbox» JSON API
@@ -186,6 +190,8 @@ jobs:
           python3 -c 'import json, sys; sys.exit(json.load(open(sys.argv[1]))["multiclass"]["prerequisite_score"] != 13)' \
             "$RUNNER_TEMP/api-validate/dnd/srd52/system.json"
           grep -q 'href="system.json"' "$RUNNER_TEMP/api-validate/dnd/srd52/index.html"
+          test -s "$RUNNER_TEMP/api-validate/dnd/srd51/system.json"
+          grep -q 'href="system.json"' "$RUNNER_TEMP/api-validate/dnd/srd51/index.html"
           # Daggerheart — те же схемы (schemas.py): ловит дрейф парсеров DH на PR
           # (в т.ч. level/recall доменных карт ≠ null). rules-terms без схемы (проза).
           python3 .github/scripts/generate_api.py --game daggerheart \

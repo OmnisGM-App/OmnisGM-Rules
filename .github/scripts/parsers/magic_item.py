@@ -134,6 +134,32 @@ _VARIETY_LEAD = re.compile(rf"^\*\*_(.+?) \(({_RARITY_ALT})\)\._\*\*\s*(.*)$", r
 _BONUS_LABEL = {"en": "Bonus", "ru": "Бонус"}
 
 
+RARITY_ORDER = ("common", "uncommon", "rare", "very rare", "legendary", "artifact")
+
+
+def varied_rarities(description_md: str, lang: str, where: str) -> list[str]:
+    """Редкости предмета, чья строка типа говорит «rarity varies» (#577): колонка «Rarity» его таблицы
+    или пометки в скобках у разновидностей («Obsidian Steed (Very Rare)»)."""
+    rarity_map = RARITIES_RU if lang == "ru" else RARITIES_EN
+    found: set[str] = set()
+    column = None
+    for line in description_md.split("\n"):
+        if not line.startswith("|"):
+            column = None
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if column is None:
+            column = next((i for i, c in enumerate(cells) if c in ("Rarity", "Редкость")), -1)
+        elif column >= 0 and column < len(cells) and cells[column].lower() in rarity_map:
+            found.add(rarity_map[cells[column].lower()])
+    for mark in re.findall(r"\(([^()]+)\)", description_md):
+        if mark.strip().lower() in rarity_map:
+            found.add(rarity_map[mark.strip().lower()])
+    if not found:
+        raise ValueError(f"{where}: rarity varies and no rarity is named in the description")
+    return [r for r in RARITY_ORDER if r in found]
+
+
 def _rarity(word: str, where: str) -> str:
     code = _RARITY_WORDS.get(word.strip().lower())
     if not code:
@@ -312,6 +338,8 @@ def parse_magic_items(text: str, heading_level: int, lang: str,
             items.append({**item, "_group": True})
             items.extend(_varieties(item, type_line, lang))
         else:
+            if not families and not item["rarities"]:
+                item["rarities"] = varied_rarities(description_md, lang, name)
             items.append(item)
 
     return items
