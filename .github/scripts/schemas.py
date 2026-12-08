@@ -1390,7 +1390,7 @@ def _price_table_schema(title: str, categories: list[str], fields: list[str]) ->
     }
 
 
-MOUNT_SCHEMA = _price_table_schema("Mount", ["mount"], ["carrying_capacity", "cost"])
+MOUNT_SCHEMA = _price_table_schema("Mount", ["mount"], ["speed", "carrying_capacity", "cost"])
 VEHICLE_SCHEMA = _price_table_schema("Vehicle", ["tack-and-drawn", "ship"], [
     "weight", "speed", "crew", "passengers", "cargo_tons", "ac", "hp", "damage_threshold", "cost"])
 SERVICE_SCHEMA = _price_table_schema("Service", ["food-and-drink", "lodging", "hireling", "spellcasting"], ["availability", "cost"])

@@ -214,6 +214,30 @@ SOURCES += [
     for lang in ("ru", "en") for resource, tables in _PRICE_TABLES.items()
 ]
 
+# Те же ресурсы в SRD 5.1 (#577): подпись строки-категории таблицы → категория её строк (None — категория таблицы).
+_PRICE_TABLES_51 = {
+    "mounts": [("mount", ["name", "cost", "speed", "carrying_capacity"], "Mounts and Other Animals", "Ездовые и другие животные", None)],
+    "vehicles": [
+        ("tack-and-drawn", ["name", "cost", "weight"], "Tack, Harness, and Drawn Vehicles", "Упряжь, сбруя и гужевой транспорт",
+         ({"Saddle": None}, {"Седло": None})),
+        ("ship", ["name", "cost", "speed"], "Waterborne Vehicles", "Водный транспорт", None),
+    ],
+    "services": [
+        ("food-and-drink", ["name", "cost"], "Food, Drink, and Lodging", "Еда, напитки и ночлег",
+         ({"Ale": None, "Inn stay (per day)": "lodging", "Meals (per day)": None, "Wine": None},
+          {"Эль": None, "Ночлег (за день)": "lodging", "Питание (за день)": None, "Вино": None})),
+        ("hireling", ["name", "cost"], "Services", "Услуги",
+         ({"Coach cab": None, "Hireling": None}, {"Экипаж": None, "Наёмник": None})),
+    ],
+}
+SOURCES += [
+    {"ver": "srd51", "lang": lang, "type": "price_tables", "file": f"srd-5.1/{lang}/09_Equipment.md", "out": resource,
+     "tables": [{"title": en if lang == "en" else ru, "category": category, "columns": columns,
+                 **({"groups": groups[lang == "ru"]} if groups else {})}
+                for category, columns, en, ru, groups in tables]}
+    for lang in ("ru", "en") for resource, tables in _PRICE_TABLES_51.items()
+]
+
 # Записи главы «Gameplay Toolbox» (#560): ресурс → (уровень заголовка записи, раздел EN, раздел RU); пары — `align_toolbox`.
 _TOOLBOX = {
     "environmental-effects": (3, "Environmental Effects", "Эффекты окружающей среды"),
