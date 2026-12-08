@@ -13,6 +13,7 @@ from config import SKIP_HEADINGS_MONSTER, SOURCES  # noqa: E402
 from parsers import parse_magic_items, parse_monsters, parse_proficiency_by_cr, parse_weapons  # noqa: E402
 from parsers.magic_item import varied_rarities  # noqa: E402
 from parsers.spell import _parse_range  # noqa: E402
+from parsers.glossary_defs import parse_defs  # noqa: E402
 from generate_api import AMMUNITION_51, name_ammunition, slug_spell_refs  # noqa: E402
 from parsers.monster import _apply_saving_throws  # noqa: E402
 
@@ -139,7 +140,30 @@ for ru, en in (("1 миля", "1 mile"), ("500 миль", "500 miles"), ("Вид
     check((got["type"], got["distance_ft"]) == (want["type"], want["distance_ft"]) and want["type"] != "special",
           f"дистанция «{ru}»: {got['type']}, {got['distance_ft']} против {want['type']}, {want['distance_ft']} у «{en}»")
 
+defs = {lang: parse_defs((ROOT / "srd-5.1" / lang / "09_Equipment.md").read_text(encoding="utf-8"), section, inline=True)
+        for lang, section in (("en", "Weapon Properties"), ("ru", "Свойства оружия"))}
+check([d["slug"] for d in defs["en"]] == ["ammunition", "finesse", "heavy", "light", "loading", "range", "reach", "special",
+                                          "thrown", "two-handed", "versatile"], f"определения свойств 5.1: {[d['slug'] for d in defs['en']]}")
+check(len(defs["ru"]) == len(defs["en"]) and all(d["description_md"] for lang in defs for d in defs[lang]),
+      "определения свойств 5.1: RU и EN разной длины или пустое описание")
+for lang in defs:
+    known = {d["name"].lower() for d in defs[lang]}
+    loose = {p.split(" (")[0].lower() for w in weapons[lang] for p in w["properties"]} - known
+    check(not loose, f"свойства оружия 5.1 без определения ({lang}): {sorted(loose)}")
+check("\n\n" in defs["en"][0]["description_md"] and "Improvised" not in defs["en"][-1]["description_md"].split("\n")[0]
+      and "####" not in defs["en"][-1]["description_md"], "границы определения: второй абзац потерян или захвачен следующий раздел")
+check(parse_defs("### Other\n\n**_A._** text", "Other", inline=True)[0] == {"slug": "a", "name": "A", "name_en": None, "description_md": "text"},
+      "определение абзацем не разобрано")
+for broken in ("### Weapon Properties\n\nText only.", "### Other\n\n**_A._** text"):
+    try:
+        parse_defs(broken, "Weapon Properties", inline=True)
+        check(False, "раздел без определений или без заголовка не остановил сборку")
+    except ValueError:
+        pass
+check(parse_defs("### Other", "Properties") == [], "раздел формы 5.2 без заголовка перестал быть пустым списком")
+check([d["name"] for d in parse_defs("### Properties\n\n#### A\n\n**_B._** text", "Properties")] == ["A"], "форма 5.2 читает определения абзацем")
+
 if failures:
     print("\n".join(f"✗ {f}" for f in failures))
     sys.exit(1)
-print("✓ srd51 fields: монстры, заклинания, магические предметы, оружие")
+print("✓ srd51 fields: монстры, заклинания, магические предметы, оружие, определения свойств")

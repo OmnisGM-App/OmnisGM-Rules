@@ -30,8 +30,14 @@ def canonical_term_slug(name: str) -> str:
     return _SLUG_ALIASES.get(base, base)
 
 
-def parse_defs(text: str, section: str) -> list[dict]:
+_INLINE_DEF = re.compile(r"^\*\*_(.+?)\._\*\*", re.M)
+
+
+def parse_defs(text: str, section: str, inline: bool = False) -> list[dict]:
     """Собрать определения #### внутри секции ### {section}.
+
+    `inline` — форма SRD 5.1: определение начинает абзац «**_Имя._** текст», секцию завершает заголовок
+    любого уровня; секция без определений роняет сборку.
 
     Возвращает [{slug, name, name_en, description_md}]. name_en=None — RU-выравнивание
     (по позиции с EN) делается на уровне generate_api (порядок определений одинаков —
@@ -44,18 +50,22 @@ def parse_defs(text: str, section: str) -> list[dict]:
             start = i + 1
             break
     if start is None:
+        if inline:
+            raise ValueError(f"no section «### {section}»")
         return []
 
     body = []
     for line in lines[start:]:
         # Заголовок уровня 1–3 завершает секцию; #### (уровень 4) остаётся внутри.
-        if re.match(r"^#{1,3} \S", line):
+        if re.match(r"^#{1,6} \S" if inline else r"^#{1,3} \S", line):
             break
         body.append(line)
 
     section_text = "\n".join(body)
     # parts: [pre, name1, body1, name2, body2, …]
-    parts = re.split(r"^#### (.+)$", section_text, flags=re.M)
+    parts = (_INLINE_DEF if inline else re.compile(r"^#### (.+)$", re.M)).split(section_text)
+    if inline and len(parts) < 3:
+        raise ValueError(f"section «### {section}» has no «**_Name._**» definitions")
     defs = []
     for j in range(1, len(parts), 2):
         name = parts[j].strip()
