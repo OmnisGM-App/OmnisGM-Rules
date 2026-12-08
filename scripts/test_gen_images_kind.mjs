@@ -49,6 +49,10 @@ if (JSON.stringify(KINDS.rules.versions?.['rules-terms']) !== JSON.stringify(['s
   failed++;
   console.error('  ✗ rules-terms в очереди понятий должны браться только из srd52');
 }
+if (JSON.stringify(KINDS.backgrounds.versions?.backgrounds) !== JSON.stringify(['srd52'])) {
+  failed++;
+  console.error('  ✗ backgrounds в очереди картинок должны браться из srd52: у предыстории 5.1 страницы нет (#582)');
+}
 if (JSON.stringify(KINDS.rules.versions?.['areas-of-effect']) !== JSON.stringify(['srd52'])) {
   failed++;
   console.error('  ✗ areas-of-effect в очереди понятий должны браться только из srd52: у 5.1 страниц областей нет');
