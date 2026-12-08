@@ -443,11 +443,30 @@ def pair_gear_rows(all_data: dict) -> list[str]:
 
 
 def drop_api_only(all_data: dict, site_data: bool) -> None:
-    """Записи только для API (`_api_only`) в сборку сайта не идут: у них нет страниц, ссылок и подсказок."""
+    """Записи только для API (`_api_only`) в сборку сайта не идут: у них нет страниц, ссылок и подсказок.
+    Записи только для сайта (`_site_only`) не идут в API: там их заменяют разновидности."""
     for key, entities in all_data.items():
-        marked = {id(e) for e in entities if e.pop("_api_only", False)}
-        if site_data and marked:
-            all_data[key] = [e for e in entities if id(e) not in marked]
+        api = {id(e) for e in entities if e.pop("_api_only", False)}
+        site = {id(e) for e in entities if e.pop("_site_only", False)}
+        dropped = api if site_data else site
+        if dropped:
+            all_data[key] = [e for e in entities if id(e) not in dropped]
+
+
+def pair_bonus_items(all_data: dict) -> list[str]:
+    """Разновидности «+1, +2, +3» SRD 5.1 (#577): RU получает слаг и `name_en` от EN по позиции; семейство,
+    бонус и редкость пары обязаны совпасть."""
+    errors: list[str] = []
+    for (ver, lang, resource) in [k for k in all_data if k[1] == "ru" and k[2] == "magic-items"]:
+        en, ru = ([i for i in all_data.get((ver, code, resource), []) if i.get("_api_only") and i["bonus"]] for code in ("en", "ru"))
+        if len(en) != len(ru):
+            errors.append(f"{ver}/magic-items: разновидностей с бонусом EN {len(en)}, RU {len(ru)}")
+            continue
+        for e, r in zip(en, ru):
+            if (r["group"], r["bonus"], r["rarity"]) != (e["group"], e["bonus"], e["rarity"]):
+                errors.append(f"{ver}/ru/magic-items: «{r['name']}» ({r['group']}, +{r['bonus']}, {r['rarity']}) не сходится с EN «{e['name']}» ({e['group']}, +{e['bonus']}, {e['rarity']})")
+            r["slug"], r["name_en"] = e["slug"], e["name"]
+    return errors
 
 
 def build_magic_item_groups(all_data: dict) -> list[str]:
@@ -1204,7 +1223,7 @@ def main():
                 parse_proficiency_by_cr((src_root / proficiency).read_text(encoding="utf-8")) if proficiency else None)
             resource = out_resource or "monsters"
         elif entity_type == "magic_item":
-            entities = parse_magic_items(text, heading_level, lang, after, families=ver == "srd52")
+            entities = parse_magic_items(text, heading_level, lang, after, families=ver == "srd52", bonus_families=ver == "srd51")
             resource = "magic-items"
         elif entity_type == "weapon":
             entities = parse_weapons(text, lang)
@@ -1334,7 +1353,7 @@ def main():
                 if (ver, lang, "classes") in sources_map:
                     sources_map[(ver, lang, "classes")].append(str(Path(src_root.name) / path))
         class_errors = (pair_gear_rows(all_data) + build_equipment_groups(all_data) + build_magic_item_groups(all_data)
-                        + pair_item_spells(all_data)
+                        + pair_bonus_items(all_data) + pair_item_spells(all_data)
                         + attach_caster_shares(all_data, shares) + align_classes(all_data)
                         + resolve_always_prepared(all_data)
                         + align_class_options(all_data) + align_feat_prerequisites(all_data)

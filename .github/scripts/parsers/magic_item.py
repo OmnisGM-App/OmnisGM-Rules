@@ -251,10 +251,12 @@ def _varieties(parent: dict, type_line: str, lang: str) -> list[dict]:
 
 def parse_magic_items(text: str, heading_level: int, lang: str,
                       after: str | None = None, skip_headings: set | None = None,
-                      families: bool = False) -> list[dict]:
+                      families: bool = False, bonus_families: bool = False) -> list[dict]:
     """Parse all magic item blocks from markdown text.
 
     `families` — резать семейства на разновидности (#412): только SRD 5.2, для неё они и объявлены.
+    `bonus_families` — SRD 5.1 (#577): запись «+1, +2, or +3» остаётся записью для страниц сайта (`_site_only`),
+    рядом с ней идут три её разновидности только для API (`_api_only`).
     """
     blocks = split_blocks(text, heading_level, after)
     items = []
@@ -340,6 +342,10 @@ def parse_magic_items(text: str, heading_level: int, lang: str,
         else:
             if not families and not item["rarities"]:
                 item["rarities"] = varied_rarities(description_md, lang, name)
-            items.append(item)
+            if bonus_families and MAGIC_FAMILIES.get(slug, ("", 0))[0] == "bonus":
+                items.append({**item, "_site_only": True})
+                items.extend({**variety, "_api_only": True} for variety in _varieties(item, type_line, lang))
+            else:
+                items.append(item)
 
     return items
