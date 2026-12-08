@@ -112,7 +112,9 @@ PROPERTIES_EN = {"Ammunition", "Finesse", "Heavy", "Light", "Loading", "Reach", 
 weapons = {lang: parse_weapons((ROOT / "srd-5.1" / lang / "09_Equipment.md").read_text(encoding="utf-8"), lang) for lang in ("en", "ru")}
 heads = {p.split(" (")[0] for w in weapons["en"] for p in w["properties"]}
 check(heads == PROPERTIES_EN, f"свойства оружия 5.1: {sorted(heads)}")
-check(all(p[0].isupper() for w in weapons["ru"] for p in w["properties"]), "RU-свойство оружия 5.1 со строчной буквы")
+ru_cells = {c.strip() for line in (ROOT / "srd-5.1" / "ru" / "09_Equipment.md").read_text(encoding="utf-8").split("\n")
+            if line.startswith("|") for c in line.strip("|").split("|")}
+check(all(", ".join(w["properties"]) in ru_cells for w in weapons["ru"] if w["properties"]), "RU-свойства оружия 5.1 отличаются от ячейки таблицы")
 by_name = {w["name"]: w for w in weapons["en"]}
 check(by_name["Longbow"]["properties"] == ["Ammunition (Range 150/600)", "Heavy", "Two-Handed"], f"Longbow: {by_name['Longbow']['properties']}")
 check((by_name["Longbow"]["range_normal"], by_name["Longbow"]["range_long"]) == (150, 600), "Longbow: дистанция не прочитана")

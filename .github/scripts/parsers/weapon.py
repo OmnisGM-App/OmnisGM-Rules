@@ -75,10 +75,11 @@ def _split_properties(props_str: str) -> list[str]:
 
 
 def _property_51(prop: str, lang: str) -> str:
-    """Свойство оружия SRD 5.1 в записи 5.2: «two-handed» → «Two-Handed», «(range 20/60)» → «(Range 20/60)»."""
-    prop = prop[0].upper() + prop[1:]
+    """EN-свойство оружия SRD 5.1 в записи 5.2: «two-handed» → «Two-Handed», «(range 20/60)» → «(Range 20/60)».
+    RU остаётся как в тексте, как и у 5.2."""
     if lang != "en":
         return prop
+    prop = prop[0].upper() + prop[1:]
     head, sep, tail = prop.partition(" (")
     head = "-".join(part[0].upper() + part[1:] for part in head.split("-"))
     return head + sep + re.sub(r"^range ", "Range ", tail)
