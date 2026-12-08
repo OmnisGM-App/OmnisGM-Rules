@@ -5,6 +5,7 @@ import re
 from .base import slugify
 
 _TITLE = re.compile(r"^(?:Table|Таблица): (.+)$")
+_GROUP_ROW = re.compile(r"^\*([^*]+)\*$")
 
 
 def _table(text: str, title: str) -> list[list[str]]:
@@ -67,6 +68,8 @@ def parse_price_tables(text: str, lang: str, tables: list[dict]) -> list[dict]:
     EN-ячейки с `prefix`; RU получает слаг и `name_en` по позиции строки (`align_positional_name_en`).
     `titled` — имя собирается из заголовка таблицы и ячейки, у ячейки-числа перед ней слово шапки колонки;
     `unit` — хвост заголовка («per Day»): уходит из имени в цену.
+    `groups` — таблица SRD 5.1 со строками-категориями: `{подпись «*Saddle*»: категория или None}`; строка «~ Exotic»
+    под подписью получает имя «Saddle - Exotic», скобка подписи («per day») уходит в цену. Подпись вне словаря — ошибка.
     """
     out = []
     for table in tables:
@@ -75,15 +78,34 @@ def parse_price_tables(text: str, lang: str, tables: list[dict]) -> list[dict]:
             raise ValueError(f"table «{title}» does not end with its unit «{unit}»")
         label = title[: -len(unit) - 1] if unit else title
         head, rows = _table_with_head(text, title)
+        groups, seen, group = table.get("groups"), set(), None
         for row in rows:
             if len(row) != len(table["columns"]):
                 raise ValueError(f"table «{title}»: {len(row)} cells, {len(table['columns'])} columns declared")
             cells = dict(zip(table["columns"], row))
             cell = cells.pop("name")
-            slug = slugify(f"{table.get('prefix', '')} {cell}") if lang == "en" else None
+            prefix, row_label, row_unit, category = table.get("prefix", ""), label, unit, table["category"]
+            if groups is not None:
+                if m := _GROUP_ROW.match(cell):
+                    if m.group(1) not in groups:
+                        raise ValueError(f"table «{title}»: group row «{m.group(1)}» is not declared")
+                    seen.add(m.group(1))
+                    base, _, tail = m.group(1).partition(" (")
+                    group = (base, tail.rstrip(")") or None, groups[m.group(1)] or category)
+                    continue
+                if cell.startswith("~"):
+                    if group is None:
+                        raise ValueError(f"table «{title}»: row «{cell}» stands under no group row")
+                    cell = cell[1:].strip()
+                    prefix, (row_label, row_unit, category) = group[0], group
+                else:
+                    group = None
+            slug = slugify(f"{prefix} {cell}") if lang == "en" else None
             fields = {key: None if value in ("—", "-", "") else value for key, value in cells.items()}
-            if unit and fields.get("cost"):
-                fields["cost"] = f"{fields['cost']} {unit.lower()}"
-            name = _titled_name(label, head[0], cell, lang) if table.get("titled") else cell
-            out.append({"slug": slug, "name": name, "name_en": None, "category": table["category"], **fields})
+            if row_unit and fields.get("cost"):
+                fields["cost"] = f"{fields['cost']} {row_unit.lower()}"
+            name = _titled_name(row_label, head[0], cell, lang) if table.get("titled") or group else cell
+            out.append({"slug": slug, "name": name, "name_en": None, "category": category, **fields})
+        if groups is not None and seen != set(groups):
+            raise ValueError(f"table «{title}»: declared group rows not found: {sorted(set(groups) - seen)}")
     return out
