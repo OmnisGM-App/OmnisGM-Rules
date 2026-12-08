@@ -65,7 +65,7 @@ const KINDS = {
     label: 'понятия правил',
     prompt: 'concepts',
     api: { dnd: ['actions', 'rules-terms', 'areas-of-effect', 'conditions'] },
-    // Страницы терминов и областей воздействия есть только у 5.2, компендиум Table — тоже 2024; в 5.1
+    // Страницы терминов и областей воздействия есть у 5.2, у 5.1 их нет; компендиум Table — тоже 2024; в 5.1
     // `rules-terms` к тому же несёт таблицу сокращений (AC, C, Cha.…). Состояния 5.1 со своими страницами — из `conditions`.
     versions: { 'rules-terms': ['srd52'], 'areas-of-effect': ['srd52'] },
   },

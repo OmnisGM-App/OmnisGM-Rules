@@ -67,6 +67,7 @@ test('5.1 заклинание: строка области называет ф�
   const map = await (await request.get('/hc/dnd/srd51/ru.json')).json();
   expect(map['areas-of-effect/sphere']?.name).toBe('Сфера');
   await page.goto('/ru/dnd/srd-5.1/spells/teleport/');
+  await expect(page.locator('.spell-meta-row').first()).toBeVisible();
   await expect(page.locator('.spell-meta-row .gloss[data-hc*="areas-of-effect"]')).toHaveCount(0);
 });
 
