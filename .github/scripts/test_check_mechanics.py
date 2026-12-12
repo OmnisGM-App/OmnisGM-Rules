@@ -120,6 +120,9 @@ eq("changed: a fresh file passes", changed("fresh", {f"{C52}/glow.json": file_of
    (0, ["mechanics --changed: 0 finding(s)"]))
 eq("changed: a file outside mechanics/ is not read", changed("outside", {"other/x.json": "{"}),
    (0, ["mechanics --changed: 0 finding(s)"]))
+eq("changed: a renamed file is checked under its new path",
+   changed("renamed", {f"{C52}/glow.json": None, f"{C52}/nope.json": file_of(GLOW)}, base={f"{C52}/glow.json": file_of(GLOW)}),
+   (1, [f"❌ {C52}/nope.json: «nope» is not a record of srd52/en/conditions", "mechanics --changed: 1 finding(s)"]))
 eq("changed: a deleted file passes", changed("deleted", {f"{C52}/glow.json": None}, base={f"{C52}/glow.json": file_of(GLOW)}),
    (0, ["mechanics --changed: 0 finding(s)"]))
 bad = changed("every violation", {

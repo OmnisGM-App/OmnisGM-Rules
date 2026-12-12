@@ -2,7 +2,7 @@
 """Mechanics files against a generated JSON API: the files a PR touches, and the whole tree.
 
   --changed <base>  every file under mechanics/ the PR adds or modifies: its path names a version and a resource with
-                    mechanics, the slug is an EN record of the API, `basedOn` is the hash of that record's rules text.
+                    mechanics, the slug is an EN record of the API, `basedOn` is the hash of that record's rules text (reviewed files too).
                     A deleted file passes here; --complete judges what is left. Exit 1 on any finding.
   --complete        every EN record of a resource with mechanics has a file, every file has a record, every unreviewed
                     file has a fresh `basedOn`. Report only, unless MECHANICS_COMPLETE is 'true': then exit 1 on a
@@ -58,7 +58,7 @@ def stale(item: dict, record: dict) -> str | None:
 
 def changed_paths(base: str, repo: Path) -> list[str]:
     run = subprocess.run(
-        ["git", "-C", str(repo), "diff", "--name-only", "--diff-filter=AM", f"{base}...HEAD", "--", "mechanics/"],
+        ["git", "-C", str(repo), "diff", "--name-only", "--no-renames", "--diff-filter=AM", f"{base}...HEAD", "--", "mechanics/"],
         capture_output=True, text=True)
     if run.returncode != 0:
         raise SystemExit(f"git diff against {base} failed: {run.stderr.strip()}")
