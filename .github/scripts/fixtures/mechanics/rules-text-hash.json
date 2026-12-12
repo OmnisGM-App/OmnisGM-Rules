@@ -1,0 +1,94 @@
+[
+  {
+    "why": "plain text keys",
+    "record": {
+      "slug": "a",
+      "name": "Ember Burst",
+      "description_md": "A burst of embers.",
+      "level": 3,
+      "image": "x.png"
+    },
+    "hash": "275e3b63ed446244"
+  },
+  {
+    "why": "non-ASCII and an astral character",
+    "record": {
+      "slug": "b",
+      "name": "Вспышка углей",
+      "description_md": "Пламя 🔥 и «кавычки» — тире"
+    },
+    "hash": "7bbf2bd95315e9f9"
+  },
+  {
+    "why": "quote, backslash, newline, tab, a control character",
+    "record": {
+      "slug": "c",
+      "name": "Q",
+      "description_md": "He said \"go\"\\ now\nnext\tcol\u0001end"
+    },
+    "hash": "f190a9446a0f4edc"
+  },
+  {
+    "why": "a nested null kept, a top-level null dropped",
+    "record": {
+      "slug": "d",
+      "name": "Ring",
+      "attunement": {
+        "required": true,
+        "by": null
+      },
+      "higher_levels_md": null
+    },
+    "hash": "e9baf86fa7d4265b"
+  },
+  {
+    "why": "a boolean false, an integer, a list, a nested object",
+    "record": {
+      "slug": "e",
+      "name": "Feat",
+      "benefits": [
+        {
+          "name": "Bonus",
+          "text_md": "Gain 2.",
+          "repeatable": false,
+          "count": 2,
+          "grants": {
+            "skills": [
+              "stealth",
+              "perception"
+            ]
+          }
+        }
+      ],
+      "prerequisite": {
+        "level": 4
+      }
+    },
+    "hash": "f0bc61a441b1eddd"
+  },
+  {
+    "why": "keys outside the pattern are dropped, *_md anywhere in the name counts",
+    "record": {
+      "slug": "f",
+      "name": "G",
+      "range": "60 feet",
+      "casting_time": "Action",
+      "duration": "Instantaneous",
+      "cantrip_upgrade_md": "More.",
+      "equipment_md": "None.",
+      "school": "Evocation",
+      "classes": [
+        "wizard"
+      ]
+    },
+    "hash": "bd6894f0c9c41d17"
+  },
+  {
+    "why": "an empty record of rules text",
+    "record": {
+      "slug": "g",
+      "level": 1
+    },
+    "hash": "44136fa355b3678a"
+  }
+]

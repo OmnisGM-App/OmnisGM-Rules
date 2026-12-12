@@ -1,0 +1,14 @@
+{
+  "srd52": {
+    "spells": "spell",
+    "magic-items": "item",
+    "feats": "feature",
+    "species": "feature",
+    "backgrounds": "feature",
+    "conditions": "condition"
+  },
+  "srd51": {
+    "spells": "spell",
+    "magic-items": "item"
+  }
+}

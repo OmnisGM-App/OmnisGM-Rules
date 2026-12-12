@@ -1,0 +1,85 @@
+"""Mechanics files: the sheet form of a record for both languages, under `mechanics/<game>/<srd dir>/<resource>/<slug>.json`.
+
+Read, validated and served as `/api/<game>/<ver>/mechanics/<resource>/all.json` by generate_api.py; the hash of the
+rules text a file was written for is `hash_rules_text` (the same canonical form as the importer that reads the API).
+"""
+
+import hashlib
+import json
+import re
+from pathlib import Path
+
+GROUPS_FILE = Path(__file__).resolve().parent / "mechanics_groups.json"
+DEFAULT_ROOT = Path(__file__).resolve().parents[2] / "mechanics"
+
+_RULES_TEXT = re.compile(r"(^name\Z|_md\Z|^benefits\Z|^prerequisite\Z|^casting_time\Z|^duration\Z|^range\Z|^attunement\Z)")
+
+
+def codex_groups() -> dict[str, dict[str, str]]:
+    """Version code → resource → group of every resource that has mechanics files."""
+    return json.loads(GROUPS_FILE.read_text(encoding="utf-8"))
+
+
+def version_dirs(sources: list[dict]) -> dict[str, str]:
+    """Source directory (`srd-5.2`) → version code (`srd52`), from the `file` prefixes of `cfg.SOURCES`."""
+    out: dict[str, str] = {}
+    for source in sources:
+        out[source["file"].split("/", 1)[0]] = source["ver"]
+    return out
+
+
+def _check_canonical(value, path: str) -> None:
+    if isinstance(value, float):
+        raise ValueError(f"{path}: a float has no single JSON spelling across the two hash implementations")
+    if isinstance(value, dict):
+        for key, item in value.items():
+            if not key.isascii():
+                raise ValueError(f"{path}: a non-ASCII key «{key}» sorts differently across the two hash implementations")
+            _check_canonical(item, f"{path}.{key}")
+    elif isinstance(value, list):
+        for i, item in enumerate(value):
+            _check_canonical(item, f"{path}[{i}]")
+
+
+def hash_rules_text(record: dict) -> str:
+    """sha256 of the rules-text keys (top-level nulls dropped), sorted keys, no spaces, non-ASCII as is; 16 hex."""
+    text = {k: v for k, v in record.items() if _RULES_TEXT.search(k) and v is not None}
+    _check_canonical(text, record.get("slug", "?"))
+    data = json.dumps(text, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+    return hashlib.sha256(data.encode("utf-8")).hexdigest()[:16]
+
+
+def group_errors(item: dict, ver: str, resource: str) -> list[str]:
+    """The contract group of a file must be the group of its resource in that version."""
+    want = codex_groups().get(ver, {}).get(resource)
+    got = (item.get("contract") or {}).get("group")
+    return [] if got == want else [f"contract.group «{got}» is not «{want}»"]
+
+
+def load_tree(root: Path, game: str, sources: list[dict]) -> dict[tuple[str, str], list[dict]]:
+    """(version, resource) → items (the file plus `slug`) for every resource with mechanics; an absent tree gives empty lists.
+
+    Raises ValueError on an unknown version directory, a resource without mechanics, a non-JSON entry or a file that
+    already holds `slug`.
+    """
+    groups = codex_groups()
+    out = {(ver, resource): [] for ver, resources in groups.items() for resource in resources}
+    base = root / game
+    if not base.is_dir():
+        return out
+    dirs = version_dirs(sources)
+    for ver_dir in sorted(base.iterdir()):
+        ver = dirs.get(ver_dir.name)
+        if ver is None or not ver_dir.is_dir():
+            raise ValueError(f"{ver_dir}: not a version directory of {game} ({', '.join(sorted(dirs))})")
+        for res_dir in sorted(ver_dir.iterdir()):
+            if (ver, res_dir.name) not in out or not res_dir.is_dir():
+                raise ValueError(f"{res_dir}: {ver} has no mechanics for «{res_dir.name}»")
+            for entry in sorted(res_dir.iterdir()):
+                if entry.suffix != ".json" or not entry.is_file():
+                    raise ValueError(f"{entry}: not a .json file")
+                data = json.loads(entry.read_text(encoding="utf-8"))
+                if not isinstance(data, dict) or "slug" in data:
+                    raise ValueError(f"{entry}: a mechanics file is an object without «slug» (the file name is the slug)")
+                out[(ver, res_dir.name)].append({**data, "slug": entry.stem})
+    return out

@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "basedOn": "aaaaaaaaaaaaaaaa",
+  "contract": {
+    "group": "condition",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "human",
+  "reviewed": true,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Dazzled",
+        "effects": []
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Ослеплён светом",
+        "effects": []
+      }
+    }
+  },
+  "run": {
+    "mode": "human",
+    "at": "2026-12-20"
+  }
+}
