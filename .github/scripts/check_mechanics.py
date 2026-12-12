@@ -6,7 +6,8 @@
                     A deleted file passes here; --complete judges what is left. Exit 1 on any finding.
   --complete        every EN record of a resource with mechanics has a file, every file has a record, every unreviewed
                     file has a fresh `basedOn`. Report only, unless MECHANICS_COMPLETE is 'true': then exit 1 on a
-                    finding, except when --labels holds `mechanics/waive-complete`.
+                    finding, except when --labels holds `mechanics/waive-complete`. A resource missing from the API
+                    dir or a broken tree exits 1 in both modes.
 
 Run: python3 .github/scripts/check_mechanics.py --api <dir from generate_api.py> (--changed <base> | --complete)
 """
