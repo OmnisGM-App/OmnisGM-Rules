@@ -1465,11 +1465,10 @@ def main():
     mechanics_tree: dict[tuple[str, str], list[dict]] = {}
     if SYSTEM == "dnd" and not args.site_data:
         try:
-            loaded = mechanics.load_tree(Path(args.mechanics_root), SYSTEM, SOURCES)
+            mechanics_tree = mechanics.load_tree(Path(args.mechanics_root), SYSTEM, SOURCES)
         except ValueError as exc:
             print(f"\nMechanics tree error: {exc}", file=sys.stderr)
             sys.exit(1)
-        mechanics_tree = {key: items for key, items in loaded.items() if key[0] in hierarchy}
         for (ver, resource), items in sorted(mechanics_tree.items()):
             label = f"{ver}/mechanics"
             if jsonschema is not None and not args.no_validate:

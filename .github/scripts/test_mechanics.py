@@ -119,13 +119,14 @@ with tempfile.TemporaryDirectory() as tmp:
     # --- the generator, in parallel runs on the real SRD sources ---
     bad_schema = {"srd-5.2/spells/broken.json": {**first, "format": 2}}
     wrong_group = {"srd-5.2/feats/odd.json": read("valid/srd52-spells-ember-burst.json")}
+    (tmp / "gen-dh" / "daggerheart" / "srd-1.0" / "cards").mkdir(parents=True)
     runs = {
         "tree": (["--mechanics-root", str(tree(tmp / "gen-ok", VALID))], "src/dnd"),
         "site": (["--mechanics-root", str(tmp / "gen-ok"), "--site-data"], "src/dnd"),
         "schema": (["--mechanics-root", str(tree(tmp / "gen-schema", bad_schema))], "src/dnd"),
         "group": (["--mechanics-root", str(tree(tmp / "gen-group", wrong_group))], "src/dnd"),
         "layout": (["--mechanics-root", str(tree(tmp / "gen-layout", {"srd-6.0/spells/a.json": first}))], "src/dnd"),
-        "dh": (["--game", "daggerheart", "--mechanics-root", str(tmp / "gen-ok")], "src/daggerheart"),
+        "dh": (["--game", "daggerheart", "--mechanics-root", str(tmp / "gen-dh")], "src/daggerheart"),
     }
     procs = {key: subprocess.Popen([sys.executable, str(SCRIPTS / "generate_api.py"), "--src-root", str(ROOT / src),
                                     "--output-dir", str(tmp / f"out-{key}"), *flags],
