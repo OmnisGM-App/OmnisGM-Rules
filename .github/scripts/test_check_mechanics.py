@@ -199,12 +199,16 @@ eq("complete: a switch value other than 'true' reports only", complete(DIRTY, en
 waived = complete(DIRTY, "--labels", "x, mechanics/waive-complete", env="true")
 eq("complete: the waiver label passes with the report", (waived[0], waived[1][-1]), (0, "mechanics --complete (enforced, waived): 3 finding(s)"))
 eq("complete: another label does not waive", complete(DIRTY, "--labels", "mechanics/waive", env="true")[0], 1)
+eq("complete: a label that only contains the waiver does not waive", complete(DIRTY, "--labels", "mechanics/waive-complete-later", env="true")[0], 1)
 clean = complete({"dnd/srd-5.2/conditions/glow.json": file_of(GLOW), "dnd/srd-5.2/conditions/hush.json": file_of(HUSH),
                   "dnd/srd-5.2/spells/fizz.json": file_of(FIZZ)}, env="true")
 eq("complete: a full fresh tree passes the switch", (clean[0], clean[1][-1]), (0, "mechanics --complete (enforced): 0 finding(s)"))
-many = {("srd52", "conditions"): [{"slug": f"c{i:02}", "name": f"C{i}"} for i in range(12)]}
-eq("complete: a long missing list is cut after ten", [line for line in complete({}, records=many)[1] if "no file" in line],
-   ["• srd52/conditions: no file for c00, c01, c02, c03, c04, c05, c06, c07, c08, c09 and 2 more"])
+many = {("srd52", "conditions"): [{"slug": f"c{i:02}", "name": f"C{i}"} for i in range(11)],
+        ("srd52", "spells"): [{"slug": f"s{i:02}", "name": f"S{i}"} for i in range(10)]}
+eq("complete: a missing list longer than ten is cut after ten, a list of ten is whole",
+   [line for line in complete({}, records=many)[1] if "no file" in line],
+   ["• srd52/spells: no file for s00, s01, s02, s03, s04, s05, s06, s07, s08, s09",
+    "• srd52/conditions: no file for c00, c01, c02, c03, c04, c05, c06, c07, c08, c09 and 1 more"])
 eq("complete: a broken tree fails", complete({"dnd/srd-9/x/y.json": {}})[0], 1)
 
 if failures:
