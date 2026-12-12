@@ -194,6 +194,8 @@ jobs:
         run: python3 .github/scripts/test_sync_recheck.py
       - name: Unit — mechanics files (hash, schema, API resource)
         run: python3 .github/scripts/test_mechanics.py
+      - name: Unit — mechanics files against the API (changed, complete)
+        run: python3 .github/scripts/test_check_mechanics.py
 
       - name: Validate JSON API schema
         run: |
@@ -213,6 +215,18 @@ jobs:
           # BRP — схемы skills/professions/spot-rules.
           python3 .github/scripts/generate_api.py --game brp \
             --src-root src/brp --output-dir "$RUNNER_TEMP/api-validate-brp"
+
+      # MECHANICS_COMPLETE 'true' turns the completeness report into a failure (a label mechanics/waive-complete passes).
+      - name: Mechanics files — changed files and completeness
+        env:
+          MECHANICS_COMPLETE: 'false'
+          PR_LABELS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          rc=0
+          python3 .github/scripts/check_mechanics.py --api "$RUNNER_TEMP/api-validate" --changed "origin/$BASE_REF" || rc=1
+          python3 .github/scripts/check_mechanics.py --api "$RUNNER_TEMP/api-validate" --complete --labels "$PR_LABELS" || rc=1
+          exit $rc
 
       # Инварианты сборки <meta description> markdown-страниц (#213): сниппет берётся из
       # вступления/структуры страницы, а не из служебной таблицы или куска CSS. На живом
