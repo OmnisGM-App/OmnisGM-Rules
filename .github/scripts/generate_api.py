@@ -37,7 +37,8 @@ from parsers import (parse_spells, parse_monsters, parse_proficiency_by_cr, pars
                      parse_table_terms, parse_languages, parse_price_tables, parse_toolbox)
 from parsers.base import slugify
 from parsers.spell import parse_area_51
-from schemas import RESOURCE_SCHEMAS, SYSTEM_SCHEMA
+from schemas import MECHANICS_SCHEMA, RESOURCE_SCHEMAS, SYSTEM_SCHEMA
+import mechanics
 from choices import SCHOOLS, attach_choices, build_choice_lists
 
 
@@ -1167,6 +1168,8 @@ def main():
     # какого файла собрана коллекция, живёт здесь, в SOURCES, — дублировать его в JS нельзя.
     parser.add_argument("--site-data", action="store_true",
                         help="Сборка сайта: писать и ресурсы, которых нет в публичном API (SITE_ONLY)")
+    parser.add_argument("--mechanics-root", default=str(mechanics.DEFAULT_ROOT),
+                        help="Root of the mechanics files (Table#2042); read for --game dnd")
     parser.add_argument("--emit-sources", default=None,
                         help="Path to write {ver/lang/resource: [source .md paths]} JSON")
     args = parser.parse_args()
@@ -1458,6 +1461,42 @@ def main():
         )
         file_count += 1
 
+    # Mechanics files (Table#2042): a resource of a Codex group without files is written as [].
+    mechanics_tree: dict[tuple[str, str], list[dict]] = {}
+    if SYSTEM == "dnd" and not args.site_data:
+        try:
+            mechanics_tree = mechanics.load_tree(Path(args.mechanics_root), SYSTEM, SOURCES)
+        except ValueError as exc:
+            print(f"\nMechanics tree error: {exc}", file=sys.stderr)
+            sys.exit(1)
+        for (ver, resource), items in sorted(mechanics_tree.items()):
+            label = f"{ver}/mechanics"
+            if jsonschema is not None and not args.no_validate:
+                validate_entities(items, MECHANICS_SCHEMA, resource, label)
+            for item in items:
+                errors = mechanics.file_errors(item, ver, resource)
+                if errors:
+                    print(f"\nMechanics error in {label} — {resource}, entity '{item['slug']}':\n  {errors[0]}", file=sys.stderr)
+                    sys.exit(1)
+            res_dir = system_dir / ver / "mechanics" / resource
+            write_json(res_dir / "all.json", items)
+            slugs = [e["slug"] for e in items]
+            write_json(res_dir / "meta.json", {"resource": resource, "total": len(slugs), "slugs": slugs})
+            write_index_html(res_dir / "index.html", f"{resource} — mechanics — {VERSION_NAMES.get(ver, ver)}",
+                             [{"href": "all.json", "label": "all.json", "badge": f"{len(slugs)} items"}],
+                             [{"href": "../../../../", "label": "api"}, {"href": "../../../", "label": SYSTEM},
+                              {"href": "../../", "label": VERSION_NAMES.get(ver, ver)},
+                              {"href": "../", "label": "mechanics"}, {"href": None, "label": resource}],
+                             schema=MECHANICS_SCHEMA)
+            file_count += 3
+        for ver in sorted({key[0] for key in mechanics_tree}):
+            resources = sorted(r for v, r in mechanics_tree if v == ver)
+            write_index_html(system_dir / ver / "mechanics" / "index.html", f"mechanics — {VERSION_NAMES.get(ver, ver)}",
+                             [{"href": f"{r}/", "label": r, "badge": str(len(mechanics_tree[(ver, r)]))} for r in resources],
+                             [{"href": "../../../", "label": "api"}, {"href": "../../", "label": SYSTEM},
+                              {"href": "../", "label": VERSION_NAMES.get(ver, ver)}, {"href": None, "label": "mechanics"}])
+            file_count += 1
+
     # --- Hierarchical meta.json + index.html files ---
 
     base_url = "."  # relative links
@@ -1518,6 +1557,8 @@ def main():
         links = [{"href": "system.json", "label": "system.json"}]
         for lang in sorted(langs):
             links.append({"href": f"{lang}/", "label": lang})
+        if any(v == ver for v, _ in mechanics_tree):
+            links.append({"href": "mechanics/", "label": "mechanics"})
 
         bc = [
             {"href": "../../", "label": "api"},

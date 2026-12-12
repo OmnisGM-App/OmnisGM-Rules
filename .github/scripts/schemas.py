@@ -1478,3 +1478,55 @@ RESOURCE_SCHEMAS = {
     "professions": BRP_SECTION_SCHEMA,
     "spot-rules": BRP_SECTION_SCHEMA,
 }
+
+# Mechanics file served as /api/dnd/<ver>/mechanics/<resource>/all.json (Table#2042). The inner shape of `sheet` is
+# the importer's contract and stays open here; the group of a resource and the calendar date are checked in code (`mechanics.file_errors`).
+_EMPTY = {"type": "object", "maxProperties": 0}
+MECHANICS_SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": ["slug", "format", "basedOn", "contract", "by", "reviewed", "status", "sheet", "run"],
+    "properties": {
+        "slug": {"type": "string", "minLength": 1},
+        "format": {"const": 1},
+        "basedOn": {"type": "string", "pattern": "^[0-9a-f]{16}$", "minLength": 16, "maxLength": 16},
+        "contract": {
+            "type": "object", "additionalProperties": False, "required": ["group", "version", "pack"],
+            "properties": {
+                "group": {"enum": ["spell", "item", "feature", "condition"]},
+                "version": {"type": "integer", "minimum": 1},
+                "pack": {"type": "integer", "minimum": 1},
+            },
+        },
+        "by": {"enum": ["codex", "human"]},
+        "reviewed": {"type": "boolean"},
+        "status": {"enum": ["done", "blocked"]},
+        "sheet": {
+            "type": "object", "additionalProperties": False, "required": ["en", "ru"],
+            "properties": {"en": {"type": "object"}, "ru": {"type": "object"}},
+        },
+        "answer": {"type": "object"},
+        "quotes": {"type": "array", "items": {
+            "type": "object", "additionalProperties": False, "required": ["value", "quote"],
+            "properties": {"value": {"type": "string"}, "quote": {"type": "string"}},
+        }},
+        "blocked": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "\\S"}},
+        "run": {
+            "type": "object", "additionalProperties": False, "required": ["mode", "at"],
+            "properties": {
+                "mode": {"enum": ["seed", "codex", "human"]},
+                "at": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+                "model": {"type": "string", "minLength": 1},
+                "effort": {"type": "string", "minLength": 1},
+            },
+        },
+    },
+    "allOf": [
+        {"if": {"properties": {"status": {"const": "blocked"}}},
+         "then": {"required": ["blocked"], "properties": {"sheet": {"properties": {"en": _EMPTY, "ru": _EMPTY}}}},
+         "else": {"not": {"required": ["blocked"]}}},
+        {"if": {"properties": {"by": {"const": "human"}}}, "then": {"properties": {"reviewed": {"const": True}}}},
+        {"if": {"properties": {"run": {"properties": {"mode": {"const": "codex"}}}}},
+         "then": {"properties": {"run": {"required": ["model"]}}}},
+    ],
+}

@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "basedOn": "bbbbbbbbbbbbbbbb",
+  "contract": {
+    "group": "item",
+    "version": 12,
+    "pack": 2
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-20"
+  }
+}

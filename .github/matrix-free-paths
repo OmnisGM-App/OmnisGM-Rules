@@ -3,4 +3,5 @@
 \.claude/.*
 \.github/(?!scripts/(?!test_)|actions/setup-web/).*
 documentation/.*
+mechanics/.*
 [^/]+\.md

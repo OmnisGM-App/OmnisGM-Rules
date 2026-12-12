@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "basedOn": "fedcba9876543210",
+  "contract": {
+    "group": "feature",
+    "version": 3,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    " "
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-20"
+  }
+}
