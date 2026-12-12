@@ -7,11 +7,13 @@ rules text a file was written for is `hash_rules_text` (the same canonical form 
 import hashlib
 import json
 import re
+from datetime import date
 from pathlib import Path
 
 GROUPS_FILE = Path(__file__).resolve().parent / "mechanics_groups.json"
 DEFAULT_ROOT = Path(__file__).resolve().parents[2] / "mechanics"
 
+_SLUG = re.compile(r"[a-z0-9-]+")
 _RULES_TEXT = re.compile(r"(^name\Z|_md\Z|^benefits\Z|^prerequisite\Z|^casting_time\Z|^duration\Z|^range\Z|^attunement\Z)")
 
 
@@ -49,11 +51,18 @@ def hash_rules_text(record: dict) -> str:
     return hashlib.sha256(data.encode("utf-8")).hexdigest()[:16]
 
 
-def group_errors(item: dict, ver: str, resource: str) -> list[str]:
-    """The contract group of a file must be the group of its resource in that version."""
+def file_errors(item: dict, ver: str, resource: str) -> list[str]:
+    """What the schema cannot see: the contract group of the file's resource and a real `run.at` date."""
+    errors = []
     want = codex_groups().get(ver, {}).get(resource)
     got = (item.get("contract") or {}).get("group")
-    return [] if got == want else [f"contract.group «{got}» is not «{want}»"]
+    if got != want:
+        errors.append(f"contract.group «{got}» is not «{want}»")
+    try:
+        date.fromisoformat((item.get("run") or {}).get("at", ""))
+    except (TypeError, ValueError):
+        errors.append("run.at: YYYY-MM-DD")
+    return errors
 
 
 def load_tree(root: Path, game: str, sources: list[dict]) -> dict[tuple[str, str], list[dict]]:
@@ -79,6 +88,8 @@ def load_tree(root: Path, game: str, sources: list[dict]) -> dict[tuple[str, str
                 if entry.suffix != ".json" or not entry.is_file():
                     raise ValueError(f"{entry}: not a .json file")
                 data = json.loads(entry.read_text(encoding="utf-8"))
+                if not _SLUG.fullmatch(entry.stem):
+                    raise ValueError(f"{entry}: a file name is a-z, 0-9 and -")
                 if not isinstance(data, dict) or "slug" in data:
                     raise ValueError(f"{entry}: a mechanics file is an object without «slug» (the file name is the slug)")
                 out[(ver, res_dir.name)].append({**data, "slug": entry.stem})

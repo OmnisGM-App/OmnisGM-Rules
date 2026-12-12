@@ -112,6 +112,169 @@
       "resource": "spells",
       "expect": "sheet.en: «actions» is not a spell field",
       "tableOnly": true
+    },
+    {
+      "file": "invalid/missing-format.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "missing «format»"
+    },
+    {
+      "file": "invalid/missing-contract.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "missing «contract»"
+    },
+    {
+      "file": "invalid/missing-by.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "missing «by»"
+    },
+    {
+      "file": "invalid/missing-reviewed.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "missing «reviewed»"
+    },
+    {
+      "file": "invalid/missing-status.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "missing «status»"
+    },
+    {
+      "file": "invalid/missing-sheet.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "missing «sheet»"
+    },
+    {
+      "file": "invalid/missing-run.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "missing «run»"
+    },
+    {
+      "file": "invalid/version-fraction.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "contract.version: a positive integer"
+    },
+    {
+      "file": "invalid/pack-fraction.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "contract.pack: a positive integer"
+    },
+    {
+      "file": "invalid/run-at-year-zero.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "run.at: YYYY-MM-DD"
+    },
+    {
+      "file": "invalid/basedOn-15-hex.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "basedOn: 16 lowercase hex"
+    },
+    {
+      "file": "invalid/contract-extra-key.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "contract: exactly group, version, pack"
+    },
+    {
+      "file": "invalid/pack-zero.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "contract.pack: a positive integer"
+    },
+    {
+      "file": "invalid/by-bot.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "by: codex or human"
+    },
+    {
+      "file": "invalid/reviewed-string.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "reviewed: true or false"
+    },
+    {
+      "file": "invalid/status-pending.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "status: done or blocked"
+    },
+    {
+      "file": "invalid/answer-list.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "answer: an object"
+    },
+    {
+      "file": "invalid/run-string.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "run: an object"
+    },
+    {
+      "file": "invalid/run-extra-key.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "run: unknown key «extra»"
+    },
+    {
+      "file": "invalid/run-mode-nightly.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "run.mode: seed, codex or human"
+    },
+    {
+      "file": "invalid/run-effort-number.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "run.effort: a string"
+    },
+    {
+      "file": "invalid/blocked-empty-lines.json",
+      "source": "srd52",
+      "resource": "feats",
+      "expect": "status: blocked needs blocked lines"
+    },
+    {
+      "file": "invalid/blocked-blank-line.json",
+      "source": "srd52",
+      "resource": "feats",
+      "expect": "status: blocked needs blocked lines"
+    },
+    {
+      "file": "invalid/sheet-ru-key-of-another-group.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "sheet.ru: «actions» is not a spell field",
+      "tableOnly": true
+    },
+    {
+      "file": "invalid/blocked-with-ru-sheet.json",
+      "source": "srd52",
+      "resource": "feats",
+      "expect": "status: blocked needs an empty sheet"
+    },
+    {
+      "file": "invalid/run-at-month.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "run.at: YYYY-MM-DD"
+    },
+    {
+      "file": "invalid/run-at-impossible-date.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "run.at: YYYY-MM-DD"
     }
   ]
 }

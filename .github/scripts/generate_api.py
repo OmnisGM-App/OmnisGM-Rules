@@ -1474,7 +1474,7 @@ def main():
             if jsonschema is not None and not args.no_validate:
                 validate_entities(items, MECHANICS_SCHEMA, resource, label)
             for item in items:
-                errors = mechanics.group_errors(item, ver, resource)
+                errors = mechanics.file_errors(item, ver, resource)
                 if errors:
                     print(f"\nMechanics error in {label} — {resource}, entity '{item['slug']}':\n  {errors[0]}", file=sys.stderr)
                     sys.exit(1)

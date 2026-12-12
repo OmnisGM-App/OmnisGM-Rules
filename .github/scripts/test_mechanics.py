@@ -61,10 +61,10 @@ eq("hash: a top-level null is dropped",
 for case in CASES["valid"]:
     data = {**read(case["file"]), "slug": "x"}
     eq(f"valid fixture {case['file']}: schema", schema_errors(data), [])
-    eq(f"valid fixture {case['file']}: group", mechanics.group_errors(data, case["source"], case["resource"]), [])
+    eq(f"valid fixture {case['file']}: group", mechanics.file_errors(data, case["source"], case["resource"]), [])
 for case in CASES["invalid"]:
     data = {**read(case["file"]), "slug": "x"}
-    caught = schema_errors(data) or mechanics.group_errors(data, case["source"], case["resource"])
+    caught = schema_errors(data) or mechanics.file_errors(data, case["source"], case["resource"])
     if case.get("tableOnly"):
         eq(f"invalid fixture {case['file']}: left to the importer", caught, [])
     elif not caught:
@@ -110,6 +110,7 @@ with tempfile.TemporaryDirectory() as tmp:
         ("srd51 resource without mechanics", {"srd-5.1/conditions/a.json": first}, "has no mechanics for «conditions»"),
         ("non-json entry", {"srd-5.2/spells/a.txt": "x"}, "not a .json file"),
         ("file with slug", {"srd-5.2/spells/a.json": {**first, "slug": "a"}}, "without «slug»"),
+        ("file name outside a-z0-9-", {"srd-5.2/spells/Fire.json": first}, "a file name is a-z, 0-9 and -"),
     ):
         try:
             mechanics.load_tree(tree(tmp / name.replace(" ", "-"), files), "dnd", config.SOURCES)

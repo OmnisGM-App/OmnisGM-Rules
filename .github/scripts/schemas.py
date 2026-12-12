@@ -1480,7 +1480,7 @@ RESOURCE_SCHEMAS = {
 }
 
 # Mechanics file served as /api/dnd/<ver>/mechanics/<resource>/all.json (Table#2042). The inner shape of `sheet` is
-# the importer's contract and stays open here; the group of a resource is checked in code (`mechanics.group_errors`).
+# the importer's contract and stays open here; the group of a resource and the calendar date are checked in code (`mechanics.file_errors`).
 _EMPTY = {"type": "object", "maxProperties": 0}
 MECHANICS_SCHEMA = {
     "type": "object",
@@ -1510,7 +1510,7 @@ MECHANICS_SCHEMA = {
             "type": "object", "additionalProperties": False, "required": ["value", "quote"],
             "properties": {"value": {"type": "string"}, "quote": {"type": "string"}},
         }},
-        "blocked": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "blocked": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "\\S"}},
         "run": {
             "type": "object", "additionalProperties": False, "required": ["mode", "at"],
             "properties": {
