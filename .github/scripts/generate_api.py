@@ -1169,7 +1169,7 @@ def main():
     parser.add_argument("--site-data", action="store_true",
                         help="Сборка сайта: писать и ресурсы, которых нет в публичном API (SITE_ONLY)")
     parser.add_argument("--mechanics-root", default=str(mechanics.DEFAULT_ROOT),
-                        help="Root of the mechanics files (Table#2042); read for --game dnd only")
+                        help="Root of the mechanics files (Table#2042); read for --game dnd")
     parser.add_argument("--emit-sources", default=None,
                         help="Path to write {ver/lang/resource: [source .md paths]} JSON")
     args = parser.parse_args()
@@ -1461,7 +1461,7 @@ def main():
         )
         file_count += 1
 
-    # Mechanics files (Table#2042): every resource of a Codex group is written, empty ones as [].
+    # Mechanics files (Table#2042): a resource of a Codex group without files is written as [].
     mechanics_tree: dict[tuple[str, str], list[dict]] = {}
     if SYSTEM == "dnd" and not args.site_data:
         try:
