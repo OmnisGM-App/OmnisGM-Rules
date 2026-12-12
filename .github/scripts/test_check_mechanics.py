@@ -236,6 +236,8 @@ no_api = complete({}, "--labels", "mechanics/waive-complete", env="true", skip={
 eq("complete: a resource missing from the API dir fails whatever the switch and the waiver", (no_api[0], no_api[1][-1]),
    (1, "mechanics --complete: the API dir is incomplete, 1 resource(s) missing"))
 eq("complete: … also with the switch off", complete({}, skip={("srd52", "conditions")})[0], 1)
+eq("complete: … the missing resource is named", [line.split(": ", 1)[1] for line in no_api[1] if line.startswith("❌")],
+   ["not in the API dir (run generate_api.py into it first)"])
 
 if failures:
     print(f"❌ check_mechanics ({len(failures)}):")
