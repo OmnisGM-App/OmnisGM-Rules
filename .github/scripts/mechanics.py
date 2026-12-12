@@ -55,12 +55,16 @@ def file_errors(item: dict, ver: str, resource: str) -> list[str]:
     """What the schema cannot see: the contract group of the file's resource and a real `run.at` date."""
     errors = []
     want = codex_groups().get(ver, {}).get(resource)
-    got = (item.get("contract") or {}).get("group")
+    contract, run = item.get("contract"), item.get("run")
+    got = contract.get("group") if isinstance(contract, dict) else None
     if got != want:
         errors.append(f"contract.group «{got}» is not «{want}»")
+    at = run.get("at") if isinstance(run, dict) else None
     try:
-        date.fromisoformat((item.get("run") or {}).get("at", ""))
-    except (TypeError, ValueError):
+        if not (isinstance(at, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", at)):
+            raise ValueError(at)
+        date.fromisoformat(at)
+    except ValueError:
         errors.append("run.at: YYYY-MM-DD")
     return errors
 
@@ -84,10 +88,13 @@ def load_tree(root: Path, game: str, sources: list[dict]) -> dict[tuple[str, str
         for res_dir in sorted(ver_dir.iterdir()):
             if (ver, res_dir.name) not in out or not res_dir.is_dir():
                 raise ValueError(f"{res_dir}: {ver} has no mechanics for «{res_dir.name}»")
-            for entry in sorted(res_dir.iterdir()):
+            for entry in sorted(res_dir.iterdir(), key=lambda p: p.stem):
                 if entry.suffix != ".json" or not entry.is_file():
                     raise ValueError(f"{entry}: not a .json file")
-                data = json.loads(entry.read_text(encoding="utf-8"))
+                try:
+                    data = json.loads(entry.read_text(encoding="utf-8"))
+                except ValueError as exc:
+                    raise ValueError(f"{entry}: {exc}") from exc
                 if not _SLUG.fullmatch(entry.stem):
                     raise ValueError(f"{entry}: a file name is a-z, 0-9 and -")
                 if not isinstance(data, dict) or "slug" in data:

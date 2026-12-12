@@ -54,6 +54,12 @@ for bad, why in (({"slug": "f", "name": "X", "range": 1.5}, "a float"), ({"slug"
         pass
 eq("hash: a key outside the pattern does not count",
    mechanics.hash_rules_text({"slug": "a", "name": "A", "level": 3}), mechanics.hash_rules_text({"slug": "b", "name": "A"}))
+eq("hash: a float and a non-ASCII key outside the rules text do not count",
+   mechanics.hash_rules_text({"slug": "w", "name": "A", "weight": 0.5, "é": 1}), mechanics.hash_rules_text({"slug": "w2", "name": "A"}))
+eq("schema: basedOn with a trailing newline", schema_errors({**read("valid/srd52-spells-ember-burst.json"), "slug": "x", "basedOn": "0123456789abcdef\n"}) != [], True)
+eq("file_errors: a run that is not an object", mechanics.file_errors({**read("valid/srd52-spells-ember-burst.json"), "run": "x"}, "srd52", "spells"), ["run.at: YYYY-MM-DD"])
+eq("file_errors: a contract that is not an object", mechanics.file_errors({**read("valid/srd52-spells-ember-burst.json"), "contract": "x"}, "srd52", "spells"), ["contract.group «None» is not «spell»"])
+eq("file_errors: the basic ISO date form", mechanics.file_errors({**read("valid/srd52-spells-ember-burst.json"), "run": {"mode": "seed", "at": "20261212"}}, "srd52", "spells"), ["run.at: YYYY-MM-DD"])
 eq("hash: a top-level null is dropped",
    mechanics.hash_rules_text({"name": "A", "range": None}), mechanics.hash_rules_text({"name": "A"}))
 
@@ -69,6 +75,9 @@ for case in CASES["invalid"]:
         eq(f"invalid fixture {case['file']}: left to the importer", caught, [])
     elif not caught:
         failures.append(f"invalid fixture {case['file']}: passes, want «{case['expect']}»")
+    if case["expect"].startswith("missing «"):
+        key = case["expect"].removeprefix("missing «").removesuffix("»")
+        eq(f"invalid fixture {case['file']}: the required rule fires", f"'{key}' is a required property" in schema_errors(data), True)
 eq("schema stays out of RESOURCE_SCHEMAS", "mechanics" in RESOURCE_SCHEMAS, False)
 
 # --- groups and version directories ---
@@ -94,6 +103,9 @@ for case in CASES["valid"]:
     VALID[f"{ver_dir}/{case['resource']}/{slug}.json"] = read(case["file"])
 
 VALID["srd-5.2/spells/acid-mist.json"] = VALID["srd-5.2/spells/ember-burst.json"]
+VALID["srd-5.2/spells/shield.json"] = VALID["srd-5.2/spells/ember-burst.json"]
+VALID["srd-5.2/spells/shield-of-faith.json"] = VALID["srd-5.2/spells/ember-burst.json"]
+SERVED = ["acid-mist", "ember-burst", "shield", "shield-of-faith"]
 
 with tempfile.TemporaryDirectory() as tmp:
     tmp = Path(tmp)
@@ -101,7 +113,7 @@ with tempfile.TemporaryDirectory() as tmp:
        mechanics.load_tree(tmp / "none", "dnd", config.SOURCES),
        {(ver, res): [] for ver, resources in GROUPS.items() for res in resources})
     loaded = mechanics.load_tree(tree(tmp / "ok", VALID), "dnd", config.SOURCES)
-    eq("load_tree: slug from the file name", [i["slug"] for i in loaded[("srd52", "spells")]], ["acid-mist", "ember-burst"])
+    eq("load_tree: slug from the file name", [i["slug"] for i in loaded[("srd52", "spells")]], SERVED)
     eq("load_tree: other resources stay empty", loaded[("srd52", "species")], [])
     first = next(iter(VALID.values()))
     for name, files, want in (
@@ -111,6 +123,10 @@ with tempfile.TemporaryDirectory() as tmp:
         ("non-json entry", {"srd-5.2/spells/a.txt": "x"}, "not a .json file"),
         ("file with slug", {"srd-5.2/spells/a.json": {**first, "slug": "a"}}, "without «slug»"),
         ("file name outside a-z0-9-", {"srd-5.2/spells/Fire.json": first}, "a file name is a-z, 0-9 and -"),
+        ("directory named x.json", {"srd-5.2/spells/x.json/y.txt": "x"}, "x.json: not a .json file"),
+        ("plain file as a resource", {"srd-5.2/spells": "x"}, "has no mechanics for «spells»"),
+        ("plain file as a version", {"srd-5.2": "x"}, "not a version directory"),
+        ("malformed json", {"srd-5.2/spells/bad.json": "{,"}, "bad.json: Expecting"),
     ):
         try:
             mechanics.load_tree(tree(tmp / name.replace(" ", "-"), files), "dnd", config.SOURCES)
@@ -135,7 +151,8 @@ with tempfile.TemporaryDirectory() as tmp:
                                     "--output-dir", str(tmp / f"out-{key}"), *flags],
                                    stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
              for key, (flags, src) in runs.items()}
-    done = {key: (p.wait(), p.communicate()[1]) for key, p in procs.items()}
+    errs = {key: p.communicate()[1] for key, p in procs.items()}
+    done = {key: (p.returncode, errs[key]) for key, p in procs.items()}
 
     out = tmp / "out-tree" / "dnd"
     eq("generator: the tree run passes", done["tree"][0], 0)
@@ -145,7 +162,7 @@ with tempfile.TemporaryDirectory() as tmp:
            written, sorted(f"{v}/mechanics/{r}/all.json" for v, rs in GROUPS.items() for r in rs))
         spells = json.loads((out / "srd52/mechanics/spells/all.json").read_text(encoding="utf-8"))
         eq("generator: files are served sorted, each with its slug", spells,
-           [{**VALID[f"srd-5.2/spells/{slug}.json"], "slug": slug} for slug in ("acid-mist", "ember-burst")])
+           [{**VALID[f"srd-5.2/spells/{slug}.json"], "slug": slug} for slug in SERVED])
         eq("generator: an empty resource is []", json.loads((out / "srd52/mechanics/species/all.json").read_text()), [])
         eq("generator: meta.json", json.loads((out / "srd51/mechanics/magic-items/meta.json").read_text()),
            {"resource": "magic-items", "total": 1, "slugs": ["plain-ring"]})

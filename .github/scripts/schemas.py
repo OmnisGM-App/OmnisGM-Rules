@@ -1489,7 +1489,7 @@ MECHANICS_SCHEMA = {
     "properties": {
         "slug": {"type": "string", "minLength": 1},
         "format": {"const": 1},
-        "basedOn": {"type": "string", "pattern": "^[0-9a-f]{16}$"},
+        "basedOn": {"type": "string", "pattern": "^[0-9a-f]{16}$", "minLength": 16, "maxLength": 16},
         "contract": {
             "type": "object", "additionalProperties": False, "required": ["group", "version", "pack"],
             "properties": {
