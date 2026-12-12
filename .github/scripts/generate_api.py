@@ -1478,7 +1478,6 @@ def main():
                 if errors:
                     print(f"\nMechanics error in {label} — {resource}, entity '{item['slug']}':\n  {errors[0]}", file=sys.stderr)
                     sys.exit(1)
-            items.sort(key=lambda e: e["slug"])
             res_dir = system_dir / ver / "mechanics" / resource
             write_json(res_dir / "all.json", items)
             slugs = [e["slug"] for e in items]

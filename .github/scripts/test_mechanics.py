@@ -93,13 +93,15 @@ for case in CASES["valid"]:
     ver_dir = {"srd52": "srd-5.2", "srd51": "srd-5.1"}[case["source"]]
     VALID[f"{ver_dir}/{case['resource']}/{slug}.json"] = read(case["file"])
 
+VALID["srd-5.2/spells/acid-mist.json"] = VALID["srd-5.2/spells/ember-burst.json"]
+
 with tempfile.TemporaryDirectory() as tmp:
     tmp = Path(tmp)
     eq("load_tree: an absent tree gives every Codex resource empty",
        mechanics.load_tree(tmp / "none", "dnd", config.SOURCES),
        {(ver, res): [] for ver, resources in GROUPS.items() for res in resources})
     loaded = mechanics.load_tree(tree(tmp / "ok", VALID), "dnd", config.SOURCES)
-    eq("load_tree: slug from the file name", [i["slug"] for i in loaded[("srd52", "spells")]], ["ember-burst"])
+    eq("load_tree: slug from the file name", [i["slug"] for i in loaded[("srd52", "spells")]], ["acid-mist", "ember-burst"])
     eq("load_tree: other resources stay empty", loaded[("srd52", "species")], [])
     first = next(iter(VALID.values()))
     for name, files, want in (
@@ -141,7 +143,8 @@ with tempfile.TemporaryDirectory() as tmp:
         eq("generator: every Codex resource is written",
            written, sorted(f"{v}/mechanics/{r}/all.json" for v, rs in GROUPS.items() for r in rs))
         spells = json.loads((out / "srd52/mechanics/spells/all.json").read_text(encoding="utf-8"))
-        eq("generator: the file is served with its slug", spells, [{**VALID["srd-5.2/spells/ember-burst.json"], "slug": "ember-burst"}])
+        eq("generator: files are served sorted, each with its slug", spells,
+           [{**VALID[f"srd-5.2/spells/{slug}.json"], "slug": slug} for slug in ("acid-mist", "ember-burst")])
         eq("generator: an empty resource is []", json.loads((out / "srd52/mechanics/species/all.json").read_text()), [])
         eq("generator: meta.json", json.loads((out / "srd51/mechanics/magic-items/meta.json").read_text()),
            {"resource": "magic-items", "total": 1, "slugs": ["plain-ring"]})
