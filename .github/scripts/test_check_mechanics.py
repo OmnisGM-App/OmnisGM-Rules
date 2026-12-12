@@ -152,8 +152,8 @@ eq("changed: a file that is not an object", changed("list", {f"{C52}/glow.json":
    (1, [f"❌ {C52}/glow.json: not a JSON object", "mechanics --changed: 1 finding(s)"]))
 missing_api = changed("no api", {f"{C52}/glow.json": file_of(GLOW), f"{C52}/hush.json": file_of(HUSH)}, skip={("srd52", "conditions")})
 eq("changed: a resource missing from the API dir is one root cause", missing_api[0], 1)
-eq("changed: … named once", [line.split(": ", 1)[1] for line in missing_api[1][:-1]],
-   ["not in the API dir (run generate_api.py into it first)"])
+eq("changed: … named once", [line.endswith(f"{os.sep.join(('dnd', 'srd52', 'en', 'conditions', 'all.json'))}: not in the API dir (run generate_api.py into it first)")
+                              for line in missing_api[1][:-1]], [True])
 ZAP = {"slug": "zap", "name": "Zap", "range": 1.5}
 eq("changed: a float in the rules text is a finding, not a crash",
    changed("float", {"mechanics/dnd/srd-5.2/spells/zap.json": {"basedOn": "0" * 16}}, records={("srd52", "spells"): [ZAP]}),
@@ -236,8 +236,8 @@ no_api = complete({}, "--labels", "mechanics/waive-complete", env="true", skip={
 eq("complete: a resource missing from the API dir fails whatever the switch and the waiver", (no_api[0], no_api[1][-1]),
    (1, "mechanics --complete: the API dir is incomplete, 1 resource(s) missing"))
 eq("complete: … also with the switch off", complete({}, skip={("srd52", "conditions")})[0], 1)
-eq("complete: … the missing resource is named", [line.split(": ", 1)[1] for line in no_api[1] if line.startswith("❌")],
-   ["not in the API dir (run generate_api.py into it first)"])
+eq("complete: … the missing resource is named", [line.endswith(f"{os.sep.join(('dnd', 'srd52', 'en', 'conditions', 'all.json'))}: not in the API dir (run generate_api.py into it first)")
+                                                 for line in no_api[1] if line.startswith("❌")], [True])
 
 if failures:
     print(f"❌ check_mechanics ({len(failures)}):")
