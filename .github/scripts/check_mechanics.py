@@ -57,6 +57,8 @@ def stale(item: dict, record: dict) -> str | None:
 
 
 def changed_paths(base: str, repo: Path) -> list[str]:
+    if not base:
+        raise SystemExit("--changed: an empty base ref")
     run = subprocess.run(
         ["git", "-C", str(repo), "diff", "--name-only", "--no-renames", "--diff-filter=AM", f"{base}...HEAD", "--", "mechanics/"],
         capture_output=True, text=True)
@@ -120,7 +122,7 @@ def check_complete(root: Path, api: Api) -> tuple[list[str], list[str]]:
             findings.append(f"{ver}/{resource}: no file for {shown}")
         findings += [f"{ver}/{resource}/{slug}: a file without a record" for slug in orphan]
         findings += [f"{ver}/{resource}/{slug}: {why}" for slug, why in old]
-    return summary, api.missing + findings
+    return summary, findings
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -133,7 +135,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--labels", default="", help="comma-separated labels of the PR")
     args = parser.parse_args(argv)
     api = Api(args.api)
-    if args.changed:
+    if args.changed is not None:
         repo = args.root.resolve().parent
         findings = check_changed(changed_paths(args.changed, repo), repo, api)
         for line in findings:
@@ -144,6 +146,11 @@ def main(argv: list[str] | None = None) -> int:
         summary, findings = check_complete(args.root, api)
     except ValueError as err:
         print(f"❌ mechanics tree: {err}")
+        return 1
+    if api.missing:
+        for line in api.missing:
+            print(f"❌ {line}")
+        print(f"mechanics --complete: the API dir is incomplete, {len(api.missing)} resource(s) missing")
         return 1
     for line in summary:
         print(line)

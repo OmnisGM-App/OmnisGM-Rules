@@ -161,6 +161,23 @@ eq("changed: a float in the rules text is a finding, not a crash",
         "mechanics --changed: 1 finding(s)"]))
 tmp = Path(tempfile.mkdtemp())
 try:
+    repo = repo_with(tmp, {f"{C52}/glow.json": file_of(HUSH)}, {"other/y.txt": "y"})
+    git(repo, "checkout", "-q", "base")
+    write(repo, {f"{C52}/glow.json": file_of(GLOW)})
+    git(repo, "commit", "-qam", "base moves on")
+    git(repo, "checkout", "-q", "main")
+    eq("changed: a file the base rewrote after the fork is not the PR's",
+       run("--api", str(api_dir(tmp)), "--root", str(repo / "mechanics"), "--changed", "base"),
+       (0, ["mechanics --changed: 0 finding(s)"]))
+    try:
+        run("--api", str(api_dir(tmp)), "--root", str(repo / "mechanics"), "--changed", "")
+        failures.append("changed: an empty base: no error")
+    except SystemExit as err:
+        eq("changed: an empty base fails loudly", str(err), "--changed: an empty base ref")
+finally:
+    shutil.rmtree(tmp)
+tmp = Path(tempfile.mkdtemp())
+try:
     repo = repo_with(tmp, {}, {})
     try:
         run("--api", str(api_dir(tmp)), "--root", str(repo / "mechanics"), "--changed", "no-such-base")
@@ -172,12 +189,12 @@ finally:
 
 
 # --- --complete ---
-def complete(files, *extra, env=None, records=API):
+def complete(files, *extra, env=None, records=API, skip=()):
     tmp = Path(tempfile.mkdtemp())
     try:
         root = tmp / "mechanics"
         write(tmp, {f"mechanics/{rel}": body for rel, body in files.items()})
-        return run("--api", str(api_dir(tmp, records)), "--root", str(root), "--complete", *extra, env=env)
+        return run("--api", str(api_dir(tmp, records, skip)), "--root", str(root), "--complete", *extra, env=env)
     finally:
         shutil.rmtree(tmp)
 
@@ -215,6 +232,10 @@ eq("complete: a missing list longer than ten is cut after ten, a list of ten is 
    ["• srd52/spells: no file for s00, s01, s02, s03, s04, s05, s06, s07, s08, s09",
     "• srd52/conditions: no file for c00, c01, c02, c03, c04, c05, c06, c07, c08, c09 and 1 more"])
 eq("complete: a broken tree fails", complete({"dnd/srd-9/x/y.json": {}})[0], 1)
+no_api = complete({}, "--labels", "mechanics/waive-complete", env="true", skip={("srd52", "conditions")})
+eq("complete: a resource missing from the API dir fails whatever the switch and the waiver", (no_api[0], no_api[1][-1]),
+   (1, "mechanics --complete: the API dir is incomplete, 1 resource(s) missing"))
+eq("complete: … also with the switch off", complete({}, skip={("srd52", "conditions")})[0], 1)
 
 if failures:
     print(f"❌ check_mechanics ({len(failures)}):")

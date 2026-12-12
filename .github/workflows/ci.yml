@@ -223,8 +223,10 @@ jobs:
           PR_LABELS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
           BASE_REF: ${{ github.base_ref }}
         run: |
-          python3 .github/scripts/check_mechanics.py --api "$RUNNER_TEMP/api-validate" --complete --labels "$PR_LABELS"
-          python3 .github/scripts/check_mechanics.py --api "$RUNNER_TEMP/api-validate" --changed "origin/$BASE_REF"
+          rc=0
+          python3 .github/scripts/check_mechanics.py --api "$RUNNER_TEMP/api-validate" --changed "origin/$BASE_REF" || rc=1
+          python3 .github/scripts/check_mechanics.py --api "$RUNNER_TEMP/api-validate" --complete --labels "$PR_LABELS" || rc=1
+          exit $rc
 
       # Инварианты сборки <meta description> markdown-страниц (#213): сниппет берётся из
       # вступления/структуры страницы, а не из служебной таблицы или куска CSS. На живом
