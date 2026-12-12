@@ -198,6 +198,8 @@ eq("complete: switch on fails on a finding", complete(DIRTY, env="true")[0], 1)
 eq("complete: a switch value other than 'true' reports only", complete(DIRTY, env="True")[0], 0)
 waived = complete(DIRTY, "--labels", "x, mechanics/waive-complete", env="true")
 eq("complete: the waiver label passes with the report", (waived[0], waived[1][-1]), (0, "mechanics --complete (enforced, waived): 3 finding(s)"))
+eq("complete: with the switch off the waiver label changes nothing",
+   complete(DIRTY, "--labels", "mechanics/waive-complete")[1][-1], "mechanics --complete (report only): 3 finding(s)")
 eq("complete: another label does not waive", complete(DIRTY, "--labels", "mechanics/waive", env="true")[0], 1)
 eq("complete: a label that only contains the waiver does not waive", complete(DIRTY, "--labels", "mechanics/waive-complete-later", env="true")[0], 1)
 clean = complete({"dnd/srd-5.2/conditions/glow.json": file_of(GLOW), "dnd/srd-5.2/conditions/hush.json": file_of(HUSH),
