@@ -490,6 +490,38 @@ def parse_caster_shares(text: str) -> dict[str, str]:
     return out
 
 
+_ARRAY_HEADER = ["Class", "Str.", "Dex.", "Con.", "Int.", "Wis.", "Cha."]
+_ARRAY_CAPTION = "Table: Standard Array by Class"
+
+
+def parse_standard_arrays(text: str) -> dict[str, dict[str, int]]:
+    """EN class name → ability code → score, from the «Standard Array by Class» table of the character creation chapter.
+
+    Raises ValueError when the table is missing, its header differs, a row is not six integers
+    or a row is not the same six scores as the first one."""
+    lines = text.split("\n")
+    if lines.count(_ARRAY_CAPTION) != 1:
+        raise ValueError(f"Standard Array by Class: {lines.count(_ARRAY_CAPTION)} tables")
+    rows = []
+    for line in lines[lines.index(_ARRAY_CAPTION) + 1:]:
+        if line.startswith("|"):
+            rows.append([cell.strip() for cell in line.strip("|").split("|")])
+        elif rows:
+            break
+    if not rows or rows[0] != _ARRAY_HEADER:
+        raise ValueError(f"Standard Array by Class: header {rows[:1]}")
+    out = {}
+    for name, *cells in rows[2:]:
+        if len(cells) != 6 or not all(cell.isdigit() for cell in cells):
+            raise ValueError(f"Standard Array by Class: «{name}» is not six scores")
+        out[name] = dict(zip(ABILITY_CODES.values(), map(int, cells)))
+    scores = sorted(next(iter(out.values()), {}).values())
+    uneven = [name for name, row in out.items() if sorted(row.values()) != scores]
+    if not out or uneven:
+        raise ValueError(f"Standard Array by Class: rows with other scores {uneven}")
+    return out
+
+
 def _subclass_starts(lines: list[str], lang: str) -> list[tuple[int, str, str]]:
     out = []
     for i, line in enumerate(lines):
