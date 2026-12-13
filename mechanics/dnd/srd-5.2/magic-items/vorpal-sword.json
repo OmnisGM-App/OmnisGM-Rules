@@ -3,7 +3,7 @@
   "basedOn": "0e2ae086fd69312f",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -131,8 +131,131 @@
       ]
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 3,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 3,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": true
+        },
+        "defence": null,
+        "op": "addPart",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": {
+          "dice": "30",
+          "bonus": null,
+          "type": "Slashing",
+          "save": null,
+          "on": "natural20"
+        }
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "+3 bonus"
+    },
+    {
+      "value": "0",
+      "quote": "an extra 30 Slashing damage"
+    },
+    {
+      "value": "30",
+      "quote": "extra 30 Slashing damage"
+    },
+    {
+      "value": "20",
+      "quote": "roll a 20 on the d20"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the weapon ignores Resistance to Slashing damage",
+      "reason": "Ignoring a target's resistance is not represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "roll a 20 on the d20 for the attack roll, you cut off one of the creature's heads. The creature dies if it can't survive without the lost head",
+      "reason": "Decapitation and death triggered by a natural 20 cannot be tracked.",
+      "kind": "crit"
+    },
+    {
+      "quote": "If the creature has Legendary Resistance, it can expend one daily use of that trait to avoid losing its head, taking the extra damage instead",
+      "reason": "The target's expenditure of Legendary Resistance cannot be tracked.",
+      "kind": "crit"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

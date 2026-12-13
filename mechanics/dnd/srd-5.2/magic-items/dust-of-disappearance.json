@@ -3,7 +3,7 @@
   "basedOn": "efdd4fcb4037301b",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "throw-dust",
-          "name": "Throw the Dust",
+          "name": "Throw Dust",
           "actionType": "action",
           "roll": "none",
-          "summary": "Throw the dust into the air.",
+          "summary": "You and creatures and objects in the emanation become Invisible.",
           "range": {
             "kind": "self"
           },
@@ -49,7 +49,7 @@
           "name": "Подбросить пыль",
           "actionType": "action",
           "roll": "none",
-          "summary": "Подбросить пыль в воздух.",
+          "summary": "Вы, а также существа и объекты в эманации становитесь невидимыми.",
           "range": {
             "kind": "self"
           },
@@ -75,8 +75,81 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "throw-dust",
+        "name": {
+          "en": "Throw Dust",
+          "ru": "Подбросить пыль"
+        },
+        "summary": {
+          "en": "You and creatures and objects in the emanation become Invisible.",
+          "ru": "Вы, а также существа и объекты в эманации становитесь невидимыми."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "self",
+          "normal": 10,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": {
+      "name": {
+        "en": "Invisible",
+        "ru": "Невидимый"
+      },
+      "effects": [],
+      "clearsOn": [
+        "attackRoll"
+      ],
+      "conditions": [
+        "Invisible"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "There is enough of it for one use."
+    },
+    {
+      "value": "10",
+      "quote": "10-foot Emanation"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "deals damage, or casts a spell",
+      "reason": "The status cannot track these additional ending events.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

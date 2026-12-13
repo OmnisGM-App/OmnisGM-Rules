@@ -3,58 +3,33 @@
   "basedOn": "eec1ad703330a800",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "affix-horseshoe",
-          "name": "Affix a Horseshoe",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Touch a horseshoe to a horse's or similar creature's hoof to affix it.",
-          "range": {
-            "kind": "touch"
-          }
-        },
-        {
-          "key": "remove-horseshoe",
-          "name": "Remove a Horseshoe",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Remove a horseshoe."
-        }
-      ]
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "affix-horseshoe",
-          "name": "Прикрепить подкову",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Коснуться подковой копыта лошади или похожего существа, чтобы прикрепить её.",
-          "range": {
-            "kind": "touch"
-          }
-        },
-        {
-          "key": "remove-horseshoe",
-          "name": "Снять подкову",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Снять подкову."
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "travel for up to 12 hours a day without gaining Exhaustion levels from extended travel",
+      "reason": "The extended travel limit cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

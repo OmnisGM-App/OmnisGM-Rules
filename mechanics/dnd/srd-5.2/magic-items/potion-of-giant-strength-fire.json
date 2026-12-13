@@ -3,7 +3,7 @@
   "basedOn": "5a909d59cc96db51",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,10 @@
     "en": {
       "actions": [
         {
-          "key": "drink-potion",
-          "name": "Drink the potion",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Your Strength score changes to 25 for 1 hour, unless your Strength is already equal to or greater than 25."
+          "key": "drink",
+          "name": "Drink",
+          "actionType": "other",
+          "roll": "none"
         }
       ],
       "status": {
@@ -25,7 +24,7 @@
         "effects": [
           {
             "target": "abilities.str.score",
-            "op": "set",
+            "op": "setMin",
             "value": 0,
             "terms": [
               {
@@ -39,11 +38,10 @@
     "ru": {
       "actions": [
         {
-          "key": "drink-potion",
-          "name": "Выпить зелье",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Значение вашей Силы изменяется до 25 на 1 час, если только ваша Сила уже не равна 25 или не превышает это значение."
+          "key": "drink",
+          "name": "Выпить",
+          "actionType": "other",
+          "roll": "none"
         }
       ],
       "status": {
@@ -51,7 +49,7 @@
         "effects": [
           {
             "target": "abilities.str.score",
-            "op": "set",
+            "op": "setMin",
             "value": 0,
             "terms": [
               {
@@ -63,8 +61,66 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink",
+          "ru": "Выпить"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Giant Strength",
+        "ru": "Сила великана"
+      },
+      "effects": [
+        {
+          "target": "abilities.str.score",
+          "roll": null,
+          "defence": null,
+          "op": "setMin",
+          "value": 25,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "25",
+      "quote": "**Str.:** 25"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

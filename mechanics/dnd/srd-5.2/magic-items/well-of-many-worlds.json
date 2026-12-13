@@ -3,7 +3,7 @@
   "basedOn": "9489cfc0a06c9a1d",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "open-portal",
-          "name": "Open the Portal",
+          "name": "Open Portal",
           "actionType": "action",
           "roll": "none",
-          "summary": "You unfold the Well of Many Worlds and place it on a solid surface, forming a portal.",
+          "summary": "Unfold the cloth on a solid surface to open a portal to another world or plane.",
           "cost": {
             "amount": 1
           }
@@ -36,7 +36,7 @@
           "name": "Открыть портал",
           "actionType": "action",
           "roll": "none",
-          "summary": "Вы разворачиваете Колодец многих миров и размещаете его на твёрдой поверхности, создавая портал.",
+          "summary": "Разверните ткань на твёрдой поверхности, чтобы открыть портал в другой мир или план.",
           "cost": {
             "amount": 1
           }
@@ -49,8 +49,59 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "open-portal",
+        "name": {
+          "en": "Open Portal",
+          "ru": "Открыть портал"
+        },
+        "summary": {
+          "en": "Unfold the cloth on a solid surface to open a portal to another world or plane.",
+          "ru": "Разверните ткань на твёрдой поверхности, чтобы открыть портал в другой мир или план."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "1d8 hours",
+        "ru": "1d8 часов"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once the *Well of Many Worlds* has opened a portal, it can't do so again for 1d8 hours."
+    },
+    {
+      "value": "1d8",
+      "quote": "1d8 hours"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

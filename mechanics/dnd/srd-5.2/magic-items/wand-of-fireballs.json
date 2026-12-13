@@ -3,7 +3,7 @@
   "basedOn": "9cd5260f2434cc89",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "cast-fireball",
-          "name": "Cast Fireball",
+          "key": "fireball",
+          "name": "Fireball",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -25,14 +25,20 @@
       ],
       "uses": {
         "max": 7,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
       }
     },
     "ru": {
       "actions": [
         {
-          "key": "cast-fireball",
-          "name": "Сотворить Огненный шар",
+          "key": "fireball",
+          "name": "Огненный шар",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -43,12 +49,87 @@
       ],
       "uses": {
         "max": 7,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "fireball",
+        "name": {
+          "en": "Fireball",
+          "ru": "Огненный шар"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": 3
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 7,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6+1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "7",
+      "quote": "This wand has 7 charges."
+    },
+    {
+      "value": "1",
+      "quote": "For 1 charge"
+    },
+    {
+      "value": "3",
+      "quote": "no more than 3 charges"
+    },
+    {
+      "value": "1d6+1",
+      "quote": "1d6 + 1"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast *Fireball* (save DC 15)",
+      "reason": "The wand casts a spell with a specified save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "For 1 charge, you cast the level 3 version of the spell. You can increase the spell's level by 1 for each additional charge you expend.",
+      "reason": "The spell level depends on charges spent.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
+      "reason": "The destruction roll is not tracked.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

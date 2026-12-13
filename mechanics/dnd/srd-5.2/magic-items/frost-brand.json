@@ -3,7 +3,7 @@
   "basedOn": "043657246ea8d845",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -11,22 +11,6 @@
   "status": "done",
   "sheet": {
     "en": {
-      "actions": [
-        {
-          "key": "extinguish-flames",
-          "name": "Extinguish Flames",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Extinguish all nonmagical flames within 30 feet of yourself.",
-          "range": {
-            "kind": "distance",
-            "normal": 30
-          },
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
       "effects": [
         {
           "roll": {
@@ -59,22 +43,6 @@
       }
     },
     "ru": {
-      "actions": [
-        {
-          "key": "extinguish-flames",
-          "name": "Погасить пламя",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Погасить всё немагическое пламя в пределах 30 футов от себя.",
-          "range": {
-            "kind": "distance",
-            "normal": 30
-          },
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
       "effects": [
         {
           "roll": {
@@ -107,8 +75,93 @@
       }
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": true
+        },
+        "defence": null,
+        "op": "addPart",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": {
+          "dice": "1d6",
+          "bonus": null,
+          "type": "Cold",
+          "save": null,
+          "on": null
+        }
+      },
+      {
+        "target": null,
+        "roll": null,
+        "defence": {
+          "kind": "resistance",
+          "against": "Fire",
+          "except": null
+        },
+        "op": "set",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "1 hour",
+        "ru": "1 час"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d6",
+      "quote": "1d6 Cold damage"
+    },
+    {
+      "value": "1",
+      "quote": "Once used, this property can't be used again for 1 hour."
+    },
+    {
+      "value": "1 hour",
+      "quote": "1 hour"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

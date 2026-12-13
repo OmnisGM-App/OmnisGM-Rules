@@ -3,7 +3,7 @@
   "basedOn": "5d66327075e7f191",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Cast Web",
           "actionType": "other",
           "roll": "none",
+          "summary": "Expend 1 charge to cast Web (save DC 13).",
           "cost": {
             "amount": 1
           }
@@ -24,7 +25,13 @@
       ],
       "uses": {
         "max": 7,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
       }
     },
     "ru": {
@@ -34,6 +41,7 @@
           "name": "Сотворить Паутину",
           "actionType": "other",
           "roll": "none",
+          "summary": "Израсходуйте 1 заряд, чтобы сотворить Паутину (СЛ спасброска 13).",
           "cost": {
             "amount": 1
           }
@@ -41,12 +49,81 @@
       ],
       "uses": {
         "max": 7,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "cast-web",
+        "name": {
+          "en": "Cast Web",
+          "ru": "Сотворить Паутину"
+        },
+        "summary": {
+          "en": "Expend 1 charge to cast Web (save DC 13).",
+          "ru": "Израсходуйте 1 заряд, чтобы сотворить Паутину (СЛ спасброска 13)."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 7,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6+1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "7",
+      "quote": "This wand has 7 charges."
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    },
+    {
+      "value": "1d6+1",
+      "quote": "The wand regains 1d6 + 1 expended charges daily at dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast *Web* (save DC 13) from it",
+      "reason": "The item casts a spell with a specified save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
+      "reason": "The last-charge destruction roll is not represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

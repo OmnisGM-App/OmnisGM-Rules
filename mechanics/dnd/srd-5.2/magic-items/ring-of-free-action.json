@@ -3,7 +3,7 @@
   "basedOn": "a036ab34a9477447",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,33 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Difficult Terrain doesn't cost you extra movement",
+      "reason": "The sheet cannot represent ignoring the extra movement cost of Difficult Terrain.",
+      "kind": "movement"
+    },
+    {
+      "quote": "magic can neither reduce any of your Speeds",
+      "reason": "The sheet cannot represent protection against speed reductions caused by magic.",
+      "kind": "movement"
+    },
+    {
+      "quote": "nor cause you to have the Paralyzed or Restrained condition",
+      "reason": "The sheet cannot represent immunity to these conditions specifically when caused by magic.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

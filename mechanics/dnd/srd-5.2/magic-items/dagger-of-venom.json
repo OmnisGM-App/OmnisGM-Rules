@@ -3,7 +3,7 @@
   "basedOn": "a09e86689d196e5a",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "coat-with-poison",
-          "name": "Coat the Blade with Poison",
+          "key": "coat-blade",
+          "name": "Coat the Blade",
           "actionType": "bonus",
           "roll": "none",
           "cost": {
@@ -60,10 +60,13 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       },
       "status": {
-        "name": "Poison Coating",
+        "name": "Poisoned Blade",
         "effects": [
           {
             "roll": {
@@ -91,7 +94,7 @@
     "ru": {
       "actions": [
         {
-          "key": "coat-with-poison",
+          "key": "coat-blade",
           "name": "Покрыть клинок ядом",
           "actionType": "bonus",
           "roll": "none",
@@ -138,10 +141,13 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       },
       "status": {
-        "name": "Покрытие ядом",
+        "name": "Клинок, покрытый ядом",
         "effects": [
           {
             "roll": {
@@ -167,8 +173,164 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "coat-blade",
+        "name": {
+          "en": "Coat the Blade",
+          "ru": "Покрыть клинок ядом"
+        },
+        "summary": null,
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": {
+      "name": {
+        "en": "Poisoned Blade",
+        "ru": "Клинок, покрытый ядом"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "addPart",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": {
+            "dice": "2d10",
+            "bonus": null,
+            "type": "Poison",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "onSuccess": "none"
+            },
+            "on": null
+          }
+        }
+      ],
+      "clearsOn": [
+        "hit"
+      ],
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "a +1 bonus"
+    },
+    {
+      "value": "2d10",
+      "quote": "2d10 Poison damage"
+    },
+    {
+      "value": "15",
+      "quote": "DC 15 Constitution saving throw"
+    },
+    {
+      "value": "0",
+      "quote": "2d10 Poison damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "have the Poisoned condition for 1 minute",
+      "reason": "The condition is applied to the creature hit on a failed save.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

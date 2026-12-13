@@ -3,7 +3,7 @@
   "basedOn": "0eca26fca4c9637d",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "transform-into-snake",
-          "name": "Transform into Giant Constrictor Snake",
+          "key": "giant-constrictor-snake",
+          "name": "Giant Constrictor Snake",
           "actionType": "action",
           "roll": "none",
+          "summary": "Throw the staff into an unoccupied space, where it becomes a Giant Constrictor Snake.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -35,10 +36,11 @@
     "ru": {
       "actions": [
         {
-          "key": "transform-into-snake",
-          "name": "Превратиться в гигантского удава",
+          "key": "giant-constrictor-snake",
+          "name": "Гигантский удав",
           "actionType": "action",
           "roll": "none",
+          "summary": "Бросьте посох в свободное пространство, где он превращается в гигантского удава.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -55,8 +57,63 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "giant-constrictor-snake",
+        "name": {
+          "en": "Giant Constrictor Snake",
+          "ru": "Гигантский удав"
+        },
+        "summary": {
+          "en": "Throw the staff into an unoccupied space, where it becomes a Giant Constrictor Snake.",
+          "ru": "Бросьте посох в свободное пространство, где он превращается в гигантского удава."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 10,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "1 hour",
+        "ru": "1 час"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10",
+      "quote": "an unoccupied space within 10 feet of you"
+    },
+    {
+      "value": "1",
+      "quote": "you can't use the staff's property again for 1 hour"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

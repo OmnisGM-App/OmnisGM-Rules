@@ -3,7 +3,7 @@
   "basedOn": "81609ec729a9cf45",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,13 +13,17 @@
     "en": {
       "actions": [
         {
-          "key": "animate-figurine",
-          "name": "Animate Figurine",
+          "key": "summon-lion",
+          "name": "Summon Lion",
           "actionType": "action",
           "roll": "none",
+          "summary": "Throw one figurine or both simultaneously to summon lions for up to 1 hour.",
           "range": {
             "kind": "distance",
             "normal": 60
+          },
+          "cost": {
+            "amount": 1
           }
         }
       ],
@@ -32,13 +36,17 @@
     "ru": {
       "actions": [
         {
-          "key": "animate-figurine",
-          "name": "Оживить фигурку",
+          "key": "summon-lion",
+          "name": "Призвать льва",
           "actionType": "action",
           "roll": "none",
+          "summary": "Бросьте одну фигурку или обе одновременно, чтобы призвать львов на срок до 1 часа.",
           "range": {
             "kind": "distance",
             "normal": 60
+          },
+          "cost": {
+            "amount": 1
           }
         }
       ],
@@ -49,8 +57,73 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "summon-lion",
+        "name": {
+          "en": "Summon Lion",
+          "ru": "Призвать льва"
+        },
+        "summary": {
+          "en": "Throw one figurine or both simultaneously to summon lions for up to 1 hour.",
+          "ru": "Бросьте одну фигурку или обе одновременно, чтобы призвать львов на срок до 1 часа."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "7 days",
+        "ru": "7 дней"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "60",
+      "quote": "within 60 feet of yourself"
+    },
+    {
+      "value": "1",
+      "quote": "Once a lion has been used"
+    },
+    {
+      "value": "7 days",
+      "quote": "until 7 days have passed"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You can use one figurine or both simultaneously.",
+      "reason": "Each figurine has its own use and recharge; both can be activated together.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

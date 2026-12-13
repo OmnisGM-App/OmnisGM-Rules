@@ -3,7 +3,7 @@
   "basedOn": "aa9c4b56bda621a5",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -16,13 +16,44 @@
           "key": "fire-opal-flames",
           "name": "Fire Opal Flames",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cause a weapon you are holding to burst into flames."
         },
         {
-          "key": "cast-spell",
-          "name": "Spells",
+          "key": "daylight",
+          "name": "Daylight",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fireball",
+          "name": "Fireball",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "prismatic-spray",
+          "name": "Prismatic Spray",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "wall-of-fire",
+          "name": "Wall of Fire",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "effects": [
@@ -61,13 +92,44 @@
           "key": "fire-opal-flames",
           "name": "Пламя огненного опала",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Заставьте оружие, которое вы держите, вспыхнуть пламенем."
         },
         {
-          "key": "cast-spell",
-          "name": "Заклинания",
+          "key": "daylight",
+          "name": "Дневной свет",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fireball",
+          "name": "Огненный шар",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "prismatic-spray",
+          "name": "Радужные брызги",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "wall-of-fire",
+          "name": "Огненная стена",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "effects": [
@@ -101,8 +163,208 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "fire-opal-flames",
+        "name": {
+          "en": "Fire Opal Flames",
+          "ru": "Пламя огненного опала"
+        },
+        "summary": {
+          "en": "Cause a weapon you are holding to burst into flames.",
+          "ru": "Заставьте оружие, которое вы держите, вспыхнуть пламенем."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "daylight",
+        "name": {
+          "en": "Daylight",
+          "ru": "Дневной свет"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "fireball",
+        "name": {
+          "en": "Fireball",
+          "ru": "Огненный шар"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "prismatic-spray",
+        "name": {
+          "en": "Prismatic Spray",
+          "ru": "Радужные брызги"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-fire",
+        "name": {
+          "en": "Wall of Fire",
+          "ru": "Огненная стена"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": null,
+        "defence": {
+          "kind": "resistance",
+          "against": "Fire",
+          "except": null
+        },
+        "op": "add",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Fire Opal Flames",
+        "ru": "Пламя огненного опала"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "addPart",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": {
+            "dice": "1d6",
+            "bonus": null,
+            "type": "Fire",
+            "save": null,
+            "on": null
+          }
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "using one of the helm's gems of the specified type"
+    },
+    {
+      "value": "1d6",
+      "quote": "the target takes an extra 1d6 Fire damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "1d10 diamonds, 2d10 rubies, 3d10 fire opals, and 4d10 opals",
+      "reason": "The helm has separate randomly determined stocks of gems.",
+      "kind": "charges"
+    },
+    {
+      "quote": "Any Undead that starts its turn in that area takes 1d6 Radiant damage.",
+      "reason": "Recurring damage affects other creatures.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "As long as the helm has at least one fire opal",
+      "reason": "The flame property depends on a remaining gem.",
+      "kind": "charges"
+    },
+    {
+      "quote": "As long as the helm has at least one ruby",
+      "reason": "The resistance depends on a remaining gem.",
+      "kind": "charges"
+    },
+    {
+      "quote": "You can cast one of the following spells (save DC 18), using one of the helm's gems of the specified type as a component: *Daylight* (opal), *Fireball* (fire opal), *Prismatic Spray* (diamond), or *Wall of Fire* (ruby).",
+      "reason": "The helm casts spells using separate gem stocks.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Roll 1d20 if you are wearing the helm and take Fire damage as a result of failing a saving throw against a spell.",
+      "reason": "The conditional roll and its consequences are not tracked.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Each creature within a 60 foot Emanation originating from you must succeed on a DC 17 Dexterity saving throw or be struck by a beam, taking Radiant damage equal to the number of gems in the helm.",
+      "reason": "Triggered damage depends on the remaining number of gems.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

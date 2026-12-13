@@ -3,7 +3,7 @@
   "basedOn": "f414f882b26e3eac",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Preservation",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Turn a failed saving throw against a Necromancy spell or harmful effect from an Undead into a success.",
+          "summary": "Expend a charge to turn a failed saving throw against a Necromancy spell or a harmful effect originating from an Undead into a success.",
           "cost": {
             "amount": 1
           }
@@ -63,7 +63,7 @@
           "name": "Сохранение",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Превратить проваленный спасбросок против заклинания школы Некромантии или вредоносного эффекта от Нежити в успех.",
+          "summary": "Израсходуйте заряд, чтобы превратить проваленный спасбросок против заклинания школы Некромантии или вредоносного эффекта, исходящего от Нежити, в успех.",
           "cost": {
             "amount": 1
           }
@@ -103,8 +103,113 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "preservation",
+        "name": {
+          "en": "Preservation",
+          "ru": "Сохранение"
+        },
+        "summary": {
+          "en": "Expend a charge to turn a failed saving throw against a Necromancy spell or a harmful effect originating from an Undead into a success.",
+          "ru": "Израсходуйте заряд, чтобы превратить проваленный спасбросок против заклинания школы Некромантии или вредоносного эффекта, исходящего от Нежити, в успех."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": "ac",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "saves.str",
+            "saves.dex",
+            "saves.con",
+            "saves.int",
+            "saves.wis",
+            "saves.cha"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 12,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "You gain a +1 bonus to Armor Class."
+    },
+    {
+      "value": "12",
+      "quote": "The scarab has 12 charges."
+    },
+    {
+      "value": "0",
+      "quote": "You have Advantage on saving throws against spells."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "turn the failed save into a successful one",
+      "reason": "The reaction turns a failed saving throw into a success; this transformation is not represented by an action.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

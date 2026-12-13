@@ -3,7 +3,7 @@
   "basedOn": "5dae646f6b685ff3",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -11,76 +11,72 @@
   "status": "done",
   "sheet": {
     "en": {
-      "actions": [
+      "effects": [
         {
-          "key": "orbit-stone",
-          "name": "Orbit the Stone",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Toss the stone into the air so it orbits your head and confers its benefit."
-        },
-        {
-          "key": "stow-stones",
-          "name": "Stow Ioun Stones",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Seize and stow any number of orbiting Ioun Stones."
+          "target": "abilities.int.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
         }
-      ],
-      "status": {
-        "name": "Orbiting",
-        "effects": [
-          {
-            "target": "abilities.int.score",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 2
-              }
-            ],
-            "cap": 20
-          }
-        ]
-      }
+      ]
     },
     "ru": {
-      "actions": [
+      "effects": [
         {
-          "key": "orbit-stone",
-          "name": "Запустить камень на орбиту",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Подбросить камень в воздух, чтобы он кружил вокруг головы и давал преимущество."
-        },
-        {
-          "key": "stow-stones",
-          "name": "Убрать камни Иуна",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Схватить и убрать любое число камней Иуна, кружащих вокруг головы."
+          "target": "abilities.int.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
         }
-      ],
-      "status": {
-        "name": "На орбите",
-        "effects": [
-          {
-            "target": "abilities.int.score",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 2
-              }
-            ],
-            "cap": 20
-          }
-        ]
-      }
+      ]
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": "abilities.int.score",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": 20,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2",
+      "quote": "Intelligence increases by 2"
+    },
+    {
+      "value": "20",
+      "quote": "maximum of 20"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "05a3e4fb2b826d07",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,60 +13,69 @@
     "en": {
       "actions": [
         {
-          "key": "throw-figurine",
-          "name": "Throw the figurine",
+          "key": "animate-figurine",
+          "name": "Animate Figurine",
           "actionType": "action",
           "roll": "none",
-          "summary": "The figurine becomes the creature specified in its description.",
           "range": {
             "kind": "distance",
             "normal": 60
           }
-        },
-        {
-          "key": "remove-horn",
-          "name": "Remove a horn",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Remove a horn and use it as a weapon."
         }
-      ],
-      "uses": {
-        "max": 24,
-        "used": 0,
-        "manual": "7 days"
-      }
+      ]
     },
     "ru": {
       "actions": [
         {
-          "key": "throw-figurine",
-          "name": "Бросить фигурку",
+          "key": "animate-figurine",
+          "name": "Оживить фигурку",
           "actionType": "action",
           "roll": "none",
-          "summary": "Фигурка становится существом, указанным в её описании.",
           "range": {
             "kind": "distance",
             "normal": 60
           }
-        },
-        {
-          "key": "remove-horn",
-          "name": "Снять рог",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Снять рог и использовать его как оружие."
         }
-      ],
-      "uses": {
-        "max": 24,
-        "used": 0,
-        "manual": "7 дней"
-      }
+      ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "animate-figurine",
+        "name": {
+          "en": "Animate Figurine",
+          "ru": "Оживить фигурку"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "60",
+      "quote": "within 60 feet"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

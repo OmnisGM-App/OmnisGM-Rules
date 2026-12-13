@@ -3,7 +3,7 @@
   "basedOn": "eeb7e2f3c525a393",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,7 +14,7 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink the Potion",
+          "name": "Drink Potion",
           "actionType": "other",
           "roll": "none"
         }
@@ -31,8 +31,40 @@
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink Potion",
+          "ru": "Выпить зелье"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you gain the \"reduce\" effect of the *Enlarge/Reduce* spell for 1d4 hours",
+      "reason": "The potion applies a spell effect.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

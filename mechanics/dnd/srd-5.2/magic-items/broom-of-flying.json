@@ -3,7 +3,7 @@
   "basedOn": "68d04a539a5f26cc",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,66 +13,119 @@
     "en": {
       "actions": [
         {
-          "key": "activate-broom",
-          "name": "Activate Broom",
+          "key": "hover",
+          "name": "Hover",
           "actionType": "action",
           "roll": "none"
         },
         {
-          "key": "send-broom",
-          "name": "Send Broom",
+          "key": "send",
+          "name": "Send the Broom",
           "actionType": "action",
-          "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 1
-          }
+          "roll": "none"
         },
         {
-          "key": "recall-broom",
-          "name": "Recall Broom",
+          "key": "recall",
+          "name": "Recall the Broom",
           "actionType": "action",
-          "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 1
-          }
+          "roll": "none"
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "activate-broom",
-          "name": "Активировать метлу",
+          "key": "hover",
+          "name": "Парение",
           "actionType": "action",
           "roll": "none"
         },
         {
-          "key": "send-broom",
+          "key": "send",
           "name": "Отправить метлу",
           "actionType": "action",
-          "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 1
-          }
+          "roll": "none"
         },
         {
-          "key": "recall-broom",
+          "key": "recall",
           "name": "Вернуть метлу",
           "actionType": "action",
-          "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 1
-          }
+          "roll": "none"
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "hover",
+        "name": {
+          "en": "Hover",
+          "ru": "Парение"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "send",
+        "name": {
+          "en": "Send the Broom",
+          "ru": "Отправить метлу"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "recall",
+        "name": {
+          "en": "Recall the Broom",
+          "ru": "Вернуть метлу"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "It has a Fly Speed of 50 feet. It can carry up to 400 pounds, but its Fly Speed becomes 30 feet while carrying over 200 pounds.",
+      "reason": "The broom's speed and carrying capacity are not the holder's statistics.",
+      "kind": "movement"
+    },
+    {
+      "quote": "within 1 mile of you",
+      "reason": "The distance is stated in miles rather than the feet used by the range field.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

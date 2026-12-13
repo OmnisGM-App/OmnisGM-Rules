@@ -3,7 +3,7 @@
   "basedOn": "e9e8df7176166465",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,74 +13,163 @@
     "en": {
       "actions": [
         {
-          "key": "activate-mirror",
-          "name": "Activate the Mirror",
+          "key": "activate",
+          "name": "Activate",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          }
+          "summary": "Activate the mirror while it hangs on a vertical surface and you are within 5 feet."
         },
         {
-          "key": "communicate-with-prisoner",
-          "name": "Communicate with a Trapped Creature",
+          "key": "contact-prisoner",
+          "name": "Contact a Trapped Creature",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          }
+          "summary": "Name a trapped creature or a cell to communicate with its occupant."
         },
         {
-          "key": "free-creature",
+          "key": "free-prisoner",
           "name": "Free a Trapped Creature",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          }
+          "summary": "Use the second command word to free one trapped creature."
         }
-      ]
+      ],
+      "status": {
+        "name": "Activated",
+        "effects": []
+      }
     },
     "ru": {
       "actions": [
         {
-          "key": "activate-mirror",
-          "name": "Активировать зеркало",
+          "key": "activate",
+          "name": "Активировать",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          }
+          "summary": "Активируйте зеркало, пока оно висит на вертикальной поверхности и вы находитесь в пределах 5 футов от него."
         },
         {
-          "key": "communicate-with-prisoner",
-          "name": "Общаться с заключённым существом",
+          "key": "contact-prisoner",
+          "name": "Связаться с заключённым существом",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          }
+          "summary": "Назовите заключённое существо или отсек, чтобы общаться с его обитателем."
         },
         {
-          "key": "free-creature",
+          "key": "free-prisoner",
           "name": "Освободить заключённое существо",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          }
+          "summary": "Произнесите второе командное слово, чтобы освободить одно заключённое существо."
         }
-      ]
+      ],
+      "status": {
+        "name": "Активировано",
+        "effects": []
+      }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "activate",
+        "name": {
+          "en": "Activate",
+          "ru": "Активировать"
+        },
+        "summary": {
+          "en": "Activate the mirror while it hangs on a vertical surface and you are within 5 feet.",
+          "ru": "Активируйте зеркало, пока оно висит на вертикальной поверхности и вы находитесь в пределах 5 футов от него."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "contact-prisoner",
+        "name": {
+          "en": "Contact a Trapped Creature",
+          "ru": "Связаться с заключённым существом"
+        },
+        "summary": {
+          "en": "Name a trapped creature or a cell to communicate with its occupant.",
+          "ru": "Назовите заключённое существо или отсек, чтобы общаться с его обитателем."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "free-prisoner",
+        "name": {
+          "en": "Free a Trapped Creature",
+          "ru": "Освободить заключённое существо"
+        },
+        "summary": {
+          "en": "Use the second command word to free one trapped creature.",
+          "ru": "Произнесите второе командное слово, чтобы освободить одно заключённое существо."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Activated",
+        "ru": "Активировано"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Any creature other than you that sees its reflection in the activated mirror while within 30 feet of the mirror must succeed on a DC 15 Charisma saving throw or be trapped",
+      "reason": "The activated mirror triggers a saving throw and traps other creatures.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "A creature that knows the mirror's nature makes the save with Advantage, and Constructs succeed on the save automatically.",
+      "reason": "The saving throw has target-specific exceptions.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "one of the mirror's twelve extradimensional cells",
+      "reason": "The mirror has twelve cells for trapped creatures.",
+      "kind": "count"
+    },
+    {
+      "quote": "Any creature within 10 feet of the gate and not behind Total Cover is sucked through it to a random location on the Astral Plane.",
+      "reason": "The gate moves other creatures to another plane.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

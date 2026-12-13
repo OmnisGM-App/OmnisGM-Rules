@@ -3,7 +3,7 @@
   "basedOn": "b614803364401bea",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -51,8 +51,66 @@
       ]
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": true
+        },
+        "defence": null,
+        "op": "addPart",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": {
+          "dice": "2d6",
+          "bonus": null,
+          "type": "Radiant",
+          "save": null,
+          "on": null
+        }
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2d6",
+      "quote": "an extra 2d6 Radiant damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "If the target has 25 Hit Points or fewer after taking this damage, it must succeed on a DC 15 Wisdom saving throw or be destroyed.",
+      "reason": "The conditional saving throw and destruction cannot be attached to the damage part.",
+      "kind": "rider"
+    },
+    {
+      "quote": "On a successful save, the creature has the Frightened condition until the end of your next turn.",
+      "reason": "The condition is applied to the target on a successful save.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

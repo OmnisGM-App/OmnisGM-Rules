@@ -3,7 +3,7 @@
   "basedOn": "6dc81e816a36a147",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,17 +17,17 @@
           "name": "Regain Hit Points",
           "actionType": "action",
           "roll": "none",
-          "summary": "Regain Hit Points while wearing the pendant.",
-          "range": {
-            "kind": "self"
-          },
+          "summary": "Regain 2d4 + 2 Hit Points.",
           "damageParts": [
             {
               "dice": "2d4",
               "type": "Healing",
               "bonus": 2
             }
-          ]
+          ],
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "effects": [
@@ -50,27 +50,30 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
       "actions": [
         {
           "key": "regain-hit-points",
-          "name": "Восстановить хиты",
+          "name": "Восстановление хитов",
           "actionType": "action",
           "roll": "none",
-          "summary": "Восстановить хиты, пока вы носите кулон.",
-          "range": {
-            "kind": "self"
-          },
+          "summary": "Восстановите 2d4 + 2 хита.",
           "damageParts": [
             {
               "dice": "2d4",
               "type": "Healing",
               "bonus": 2
             }
-          ]
+          ],
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "effects": [
@@ -93,12 +96,105 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "regain-hit-points",
+        "name": {
+          "en": "Regain Hit Points",
+          "ru": "Восстановление хитов"
+        },
+        "summary": {
+          "en": "Regain 2d4 + 2 Hit Points.",
+          "ru": "Восстановите 2d4 + 2 хита."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [
+          {
+            "dice": "2d4",
+            "bonus": 2,
+            "type": "Healing"
+          }
+        ],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "saves.str",
+            "saves.dex",
+            "saves.con",
+            "saves.int",
+            "saves.wis",
+            "saves.cha"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2d4",
+      "quote": "2d4 + 2 Hit Points"
+    },
+    {
+      "value": "2",
+      "quote": "2d4 + 2 Hit Points"
+    },
+    {
+      "value": "1",
+      "quote": "Once used"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

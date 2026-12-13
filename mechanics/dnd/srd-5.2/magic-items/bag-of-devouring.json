@@ -3,7 +3,7 @@
   "basedOn": "1ce5d0e5488bcfe9",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,14 +17,17 @@
           "name": "Escape the Bag",
           "actionType": "action",
           "roll": "none",
-          "summary": "A creature inside the bag can take an action to try to escape with a successful DC 15 Strength (Athletics) check."
+          "summary": "A creature inside the bag can attempt to escape with a DC 15 Strength (Athletics) check."
         },
         {
-          "key": "pull-out",
+          "key": "pull-creature-out",
           "name": "Pull a Creature Out",
           "actionType": "action",
           "roll": "none",
-          "summary": "Another creature can take an action to reach into the bag to pull a creature out with a successful DC 20 Strength (Athletics) check."
+          "summary": "Reach into the bag and attempt to pull a creature out with a DC 20 Strength (Athletics) check.",
+          "range": {
+            "kind": "touch"
+          }
         }
       ]
     },
@@ -35,20 +38,96 @@
           "name": "Выбраться из сумки",
           "actionType": "action",
           "roll": "none",
-          "summary": "Существо внутри сумки может действием попытаться выбраться успешной проверкой Силы (Атлетика) со СЛ 15."
+          "summary": "Существо внутри сумки может попытаться выбраться проверкой Силы (Атлетика) со СЛ 15."
         },
         {
-          "key": "pull-out",
+          "key": "pull-creature-out",
           "name": "Вытащить существо",
           "actionType": "action",
           "roll": "none",
-          "summary": "Другое существо может действием засунуть руку в сумку, чтобы вытащить существо успешной проверкой Силы (Атлетика) со СЛ 20."
+          "summary": "Засуньте руку в сумку и попытайтесь вытащить существо проверкой Силы (Атлетика) со СЛ 20.",
+          "range": {
+            "kind": "touch"
+          }
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "escape",
+        "name": {
+          "en": "Escape the Bag",
+          "ru": "Выбраться из сумки"
+        },
+        "summary": {
+          "en": "A creature inside the bag can attempt to escape with a DC 15 Strength (Athletics) check.",
+          "ru": "Существо внутри сумки может попытаться выбраться проверкой Силы (Атлетика) со СЛ 15."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "pull-creature-out",
+        "name": {
+          "en": "Pull a Creature Out",
+          "ru": "Вытащить существо"
+        },
+        "summary": {
+          "en": "Reach into the bag and attempt to pull a creature out with a DC 20 Strength (Athletics) check.",
+          "ru": "Засуньте руку в сумку и попытайтесь вытащить существо проверкой Силы (Атлетика) со СЛ 20."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "touch",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "there is a 50 percent chance that the creature is pulled inside the bag",
+      "reason": "The chance of being pulled inside is not represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "a successful DC 15 Strength (Athletics) check",
+      "reason": "The action's ability check and DC cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "a successful DC 20 Strength (Athletics) check",
+      "reason": "The action's ability check and DC cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "Any creature that starts its turn inside the bag is devoured, its body destroyed.",
+      "reason": "The turn-start effect cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

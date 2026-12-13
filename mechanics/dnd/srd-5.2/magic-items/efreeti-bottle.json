@@ -3,22 +3,121 @@
   "basedOn": "ec2e2eb4b152e85c",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "remove-stopper",
+          "name": "Remove the Stopper",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Remove the stopper to release smoke and bring forth an efreeti.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "remove-stopper",
+          "name": "Вынуть пробку",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Выньте пробку, чтобы выпустить дым и вызвать ифрита.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0
+      }
+    }
   },
-  "blocked": [
-    "quote check: quote «If the bottle is opened a fourth time» does not contain «4»",
-    "quote check: «4» has no quote from the text"
+  "answer": {
+    "actions": [
+      {
+        "key": "remove-stopper",
+        "name": {
+          "en": "Remove the Stopper",
+          "ru": "Вынуть пробку"
+        },
+        "summary": {
+          "en": "Remove the stopper to release smoke and bring forth an efreeti.",
+          "ru": "Выньте пробку, чтобы выпустить дым и вызвать ифрита."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 4,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "The first time the bottle is opened"
+    },
+    {
+      "value": "4",
+      "quote": "If the bottle is opened a fourth time"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The first time the bottle is opened, the GM rolls on the following table to determine what happens.",
+      "reason": "The initial table roll and its variable outcomes are not represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "The stopper can't be removed for 24 hours.",
+      "reason": "The conditional delay between openings cannot be represented by the uses recharge fields.",
+      "kind": "recharge"
+    },
+    {
+      "quote": "After fighting for 5 rounds, the efreeti disappears, and the bottle loses its magic.",
+      "reason": "This outcome ends the item's uses early.",
+      "kind": "charges"
+    },
+    {
+      "quote": "It disappears when it grants the wish or after 1 hour, and the bottle loses its magic.",
+      "reason": "This outcome ends the item's uses early.",
+      "kind": "charges"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

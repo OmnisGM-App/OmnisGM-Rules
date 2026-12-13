@@ -3,7 +3,7 @@
   "basedOn": "69f6bb971b893d63",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "dominate-beast",
-          "name": "Cast Dominate Beast",
+          "name": "Dominate Beast",
           "actionType": "other",
           "roll": "none",
+          "summary": "Cast Dominate Beast on a Beast that has a Swim Speed; save DC 15.",
           "cost": {
             "amount": 1
           }
@@ -36,9 +37,10 @@
       "actions": [
         {
           "key": "dominate-beast",
-          "name": "Сотворить «Подчинение зверя»",
+          "name": "Подчинение зверя",
           "actionType": "other",
           "roll": "none",
+          "summary": "Сотворите «Подчинение зверя» на зверя, имеющего скорость плавания; СЛ спасброска 15.",
           "cost": {
             "amount": 1
           }
@@ -55,8 +57,66 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "dominate-beast",
+        "name": {
+          "en": "Dominate Beast",
+          "ru": "Подчинение зверя"
+        },
+        "summary": {
+          "en": "Cast Dominate Beast on a Beast that has a Swim Speed; save DC 15.",
+          "ru": "Сотворите «Подчинение зверя» на зверя, имеющего скорость плавания; СЛ спасброска 15."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "has 3 charges"
+    },
+    {
+      "value": "1d3",
+      "quote": "regains 1d3 expended charges daily at dawn"
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast *Dominate Beast* (save DC 15) from it on a Beast that has a Swim Speed",
+      "reason": "The item casts a spell with a specified save DC and target restriction.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "54a06383e87486d5",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,16 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "orbit-stone",
-          "name": "Orbit the Ioun Stone",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
           "key": "cancel-spell",
           "name": "Cancel a Spell",
           "actionType": "reaction",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cancel a spell of level 4 or lower cast by a creature you can see."
         }
       ],
       "uses": {
@@ -33,16 +28,11 @@
     "ru": {
       "actions": [
         {
-          "key": "orbit-stone",
-          "name": "Запустить камень на орбиту",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
           "key": "cancel-spell",
-          "name": "Отменить заклинание",
+          "name": "Отмена заклинания",
           "actionType": "reaction",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Отмените заклинание 4-го уровня или ниже, сотворённое существом, которое вы видите."
         }
       ],
       "uses": {
@@ -51,8 +41,58 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "cancel-spell",
+        "name": {
+          "en": "Cancel a Spell",
+          "ru": "Отмена заклинания"
+        },
+        "summary": {
+          "en": "Cancel a spell of level 4 or lower cast by a creature you can see.",
+          "ru": "Отмените заклинание 4-го уровня или ниже, сотворённое существом, которое вы видите."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 20,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "20",
+      "quote": "Once the stone has canceled 20 levels of spells"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cancel a spell of level 4 or lower",
+      "reason": "The spell-level limit and variable number of spell levels spent from the stone's budget cannot be represented on the action.",
+      "kind": "charges"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

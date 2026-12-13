@@ -3,7 +3,7 @@
   "basedOn": "2c2580e13d9b5f87",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,26 +13,63 @@
     "en": {
       "actions": [
         {
-          "key": "cast-disguise-self",
-          "name": "Cast Disguise Self",
+          "key": "disguise-self",
+          "name": "Disguise Self",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cast Disguise Self while wearing the hat."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "cast-disguise-self",
-          "name": "Сотворить Маскировку",
+          "key": "disguise-self",
+          "name": "Маскировка",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Сотворите заклинание «Маскировка», пока носите шляпу."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "disguise-self",
+        "name": {
+          "en": "Disguise Self",
+          "ru": "Маскировка"
+        },
+        "summary": {
+          "en": "Cast Disguise Self while wearing the hat.",
+          "ru": "Сотворите заклинание «Маскировка», пока носите шляпу."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you can cast the *Disguise Self* spell",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

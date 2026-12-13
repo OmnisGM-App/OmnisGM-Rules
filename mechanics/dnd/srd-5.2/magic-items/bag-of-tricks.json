@@ -3,7 +3,7 @@
   "basedOn": "52e3af97eab01c66",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,21 +14,17 @@
       "actions": [
         {
           "key": "pull-and-throw",
-          "name": "Pull and Throw a Fuzzy Object",
+          "name": "Pull and Throw",
           "actionType": "action",
           "roll": "none",
-          "summary": "Pull a fuzzy object from the bag and throw it up to 20 feet.",
-          "range": {
-            "kind": "distance",
-            "normal": 20
-          },
+          "summary": "Pull a fuzzy object from the bag and throw it up to 20 feet; it transforms into a creature.",
           "cost": {
             "amount": 1
           }
         },
         {
           "key": "command-creature",
-          "name": "Command the Creature",
+          "name": "Command Creature",
           "actionType": "bonus",
           "roll": "none",
           "summary": "Command how the creature moves and what action it takes on its next turn."
@@ -36,21 +32,20 @@
       ],
       "uses": {
         "max": 3,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
       "actions": [
         {
           "key": "pull-and-throw",
-          "name": "Вытащить и бросить пушистый предмет",
+          "name": "Вытащить и бросить",
           "actionType": "action",
           "roll": "none",
-          "summary": "Вытащить пушистый предмет из сумки и бросить его на расстояние до 20 футов.",
-          "range": {
-            "kind": "distance",
-            "normal": 20
-          },
+          "summary": "Вытащите пушистый предмет из сумки и бросьте его на расстояние до 20 футов; он превратится в существо.",
           "cost": {
             "amount": 1
           }
@@ -60,17 +55,98 @@
           "name": "Приказать существу",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Приказать, как существо перемещается и какое действие совершает в свой следующий ход."
+          "summary": "Прикажите, как существо перемещается и какое действие совершает в свой следующий ход."
         }
       ],
       "uses": {
         "max": 3,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "pull-and-throw",
+        "name": {
+          "en": "Pull and Throw",
+          "ru": "Вытащить и бросить"
+        },
+        "summary": {
+          "en": "Pull a fuzzy object from the bag and throw it up to 20 feet; it transforms into a creature.",
+          "ru": "Вытащите пушистый предмет из сумки и бросьте его на расстояние до 20 футов; он превратится в существо."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "command-creature",
+        "name": {
+          "en": "Command Creature",
+          "ru": "Приказать существу"
+        },
+        "summary": {
+          "en": "Command how the creature moves and what action it takes on its next turn.",
+          "ru": "Прикажите, как существо перемещается и какое действие совершает в свой следующий ход."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "1"
+    },
+    {
+      "value": "3",
+      "quote": "Once three fuzzy objects have been pulled from the bag"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "throw it up to 20 feet",
+      "reason": "The distance an object can be thrown is not an action target range in the sheet.",
+      "kind": "other"
+    },
+    {
+      "quote": "rolling on the table that corresponds to the bag's color",
+      "reason": "The creature determined by a table roll is not represented.",
+      "kind": "choice"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

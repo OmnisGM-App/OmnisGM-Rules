@@ -3,7 +3,7 @@
   "basedOn": "b2f6bbbed70cbd03",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "use-dust",
-          "name": "Use Dust",
+          "key": "throw-dust",
+          "name": "Throw Dust",
           "actionType": "action",
           "roll": "save",
+          "summary": "Creatures in the emanation make a Constitution saving throw.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -35,7 +36,7 @@
         "used": 0
       },
       "status": {
-        "name": "Sneezing Uncontrollably",
+        "name": "Sneezing and Choking",
         "effects": [
           {
             "op": "giveCondition",
@@ -58,10 +59,11 @@
     "ru": {
       "actions": [
         {
-          "key": "use-dust",
-          "name": "Использовать пыль",
+          "key": "throw-dust",
+          "name": "Подбросить пыль",
           "actionType": "action",
           "roll": "save",
+          "summary": "Существа в эманации совершают спасбросок Телосложения.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -80,7 +82,7 @@
         "used": 0
       },
       "status": {
-        "name": "Безудержное чихание",
+        "name": "Чихание и удушье",
         "effects": [
           {
             "op": "giveCondition",
@@ -101,8 +103,102 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "throw-dust",
+        "name": {
+          "en": "Throw Dust",
+          "ru": "Подбросить пыль"
+        },
+        "summary": {
+          "en": "Creatures in the emanation make a Constitution saving throw.",
+          "ru": "Существа в эманации совершают спасбросок Телосложения."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "self",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": {
+      "name": {
+        "en": "Sneezing and Choking",
+        "ru": "Чихание и удушье"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Incapacitated"
+      ],
+      "turnRoll": null,
+      "repeatSave": {
+        "ability": "con",
+        "dc": 15,
+        "at": "turnEnd"
+      },
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "There is enough of it for one use."
+    },
+    {
+      "value": "30",
+      "quote": "30-foot Emanation"
+    },
+    {
+      "value": "15",
+      "quote": "DC 15 Constitution saving throw"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Constructs, Elementals, Oozes, Plants, and Undead succeed on the save automatically.",
+      "reason": "Automatic success for specific creature types cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "is suffocating",
+      "reason": "Suffocation is not a supported condition.",
+      "kind": "condition"
+    },
+    {
+      "quote": "The effect also ends on any creature targeted by a *Lesser Restoration* spell.",
+      "reason": "The spell ending the status cannot be tracked.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

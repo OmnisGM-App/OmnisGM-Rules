@@ -3,7 +3,7 @@
   "basedOn": "feff67a113cb86a1",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,73 +14,156 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink the Potion",
-          "actionType": "action",
+          "name": "Drink Potion",
+          "actionType": "other",
           "roll": "none"
         }
       ],
-      "effects": [
-        {
-          "target": "speed.climb",
-          "op": "setBase",
-          "value": 0,
-          "terms": [
-            {
-              "stat": "speed"
-            }
-          ]
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "checks.str",
-              "skills.Athletics"
+      "status": {
+        "name": "Potion of Climbing",
+        "effects": [
+          {
+            "target": "speed.climb",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "stat": "speed"
+              }
             ]
           },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        }
-      ]
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Athletics"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
     },
     "ru": {
       "actions": [
         {
           "key": "drink",
           "name": "Выпить зелье",
-          "actionType": "action",
+          "actionType": "other",
           "roll": "none"
         }
       ],
+      "status": {
+        "name": "Зелье лазания",
+        "effects": [
+          {
+            "target": "speed.climb",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "stat": "speed"
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Athletics"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink Potion",
+          "ru": "Выпить зелье"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Potion of Climbing",
+        "ru": "Зелье лазания"
+      },
       "effects": [
         {
           "target": "speed.climb",
+          "roll": null,
+          "defence": null,
           "op": "setBase",
           "value": 0,
-          "terms": [
-            {
-              "stat": "speed"
-            }
-          ]
+          "dice": null,
+          "stat": "speed",
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
         },
         {
+          "target": null,
           "roll": {
             "kind": "stat",
+            "tags": null,
             "statId": [
-              "checks.str",
               "skills.Athletics"
-            ]
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
           },
+          "defence": null,
           "op": "advantage",
           "value": 0,
-          "when": "optional"
+          "dice": null,
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
         }
-      ]
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
     }
   },
+  "quotes": [],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "a6307f971e90d0c1",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -61,8 +61,79 @@
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "trap-creature",
+        "name": {
+          "en": "Trap Creature",
+          "ru": "Заключить существо"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "wis",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "release-creature",
+        "name": {
+          "en": "Release Creature",
+          "ru": "Освободить существо"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "17",
+      "quote": "DC 17 Wisdom saving throw"
+    },
+    {
+      "value": "60",
+      "quote": "within 60 feet"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "If the target has been trapped by the flask before, it has Advantage on the save.",
+      "reason": "The target's conditional Advantage cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "The flask can hold only one creature at a time.",
+      "reason": "The flask's creature capacity is not tracked.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

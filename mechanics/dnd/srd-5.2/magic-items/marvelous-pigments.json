@@ -3,7 +3,7 @@
   "basedOn": "2fe49772b58d31c5",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "paint",
-          "name": "Paint objects and terrain features",
+          "name": "Paint",
           "actionType": "other",
           "roll": "none",
+          "summary": "Expend a pot of pigment to paint objects and terrain features that become real after 10 minutes.",
           "cost": {
             "amount": 1
           }
@@ -34,9 +35,10 @@
       "actions": [
         {
           "key": "paint",
-          "name": "Нарисовать объекты и элементы ландшафта",
+          "name": "Рисование",
           "actionType": "other",
           "roll": "none",
+          "summary": "Расходуйте горшочек краски, чтобы нарисовать объекты и элементы ландшафта, которые становятся реальными через 10 минут.",
           "cost": {
             "amount": 1
           }
@@ -51,8 +53,56 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "paint",
+        "name": {
+          "en": "Paint",
+          "ru": "Рисование"
+        },
+        "summary": {
+          "en": "Expend a pot of pigment to paint objects and terrain features that become real after 10 minutes.",
+          "ru": "Расходуйте горшочек краски, чтобы нарисовать объекты и элементы ландшафта, которые становятся реальными через 10 минут."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": "1d4",
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d4",
+      "quote": "1d4 pots of pigment"
+    },
+    {
+      "value": "1",
+      "quote": "expending 1 pot of pigment"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

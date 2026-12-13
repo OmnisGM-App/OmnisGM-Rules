@@ -3,7 +3,7 @@
   "basedOn": "4b218d1af4b2deb7",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,16 +13,18 @@
     "en": {
       "actions": [
         {
-          "key": "play-pipes",
-          "name": "Play the pipes",
+          "key": "play",
+          "name": "Play the Pipes",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Play the pipes to sway nearby swarms of rats."
         },
         {
           "key": "call-swarms",
-          "name": "Call forth swarms",
+          "name": "Call Swarms",
           "actionType": "bonus",
           "roll": "none",
+          "summary": "While playing, expend charges to call one swarm of rats per charge, if enough rats are nearby.",
           "cost": {
             "min": 1,
             "max": 3
@@ -42,16 +44,18 @@
     "ru": {
       "actions": [
         {
-          "key": "play-pipes",
+          "key": "play",
           "name": "Играть на свирели",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Играть на свирели, чтобы подчинить находящиеся поблизости рои крыс."
         },
         {
           "key": "call-swarms",
-          "name": "Призывать рои",
+          "name": "Призвать рои",
           "actionType": "bonus",
           "roll": "none",
+          "summary": "Во время игры израсходуйте заряды, чтобы призвать по одному рою крыс за заряд, если поблизости достаточно крыс.",
           "cost": {
             "min": 1,
             "max": 3
@@ -69,8 +73,85 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "play",
+        "name": {
+          "en": "Play the Pipes",
+          "ru": "Играть на свирели"
+        },
+        "summary": {
+          "en": "Play the pipes to sway nearby swarms of rats.",
+          "ru": "Играть на свирели, чтобы подчинить находящиеся поблизости рои крыс."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "call-swarms",
+        "name": {
+          "en": "Call Swarms",
+          "ru": "Призвать рои"
+        },
+        "summary": {
+          "en": "While playing, expend charges to call one swarm of rats per charge, if enough rats are nearby.",
+          "ru": "Во время игры израсходуйте заряды, чтобы призвать по одному рою крыс за заряд, если поблизости достаточно крыс."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": 3
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "The pipes have 3 charges"
+    },
+    {
+      "value": "1d3",
+      "quote": "regain 1d3 expended charges daily at dawn"
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 to 3 charges"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Whenever a **Swarm of Rats** that isn't under another creature's control comes within 30 feet of you while you are playing the pipes, the swarm makes a DC 15 Wisdom saving throw.",
+      "reason": "The save is triggered when an eligible swarm comes within range while the pipes are playing.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

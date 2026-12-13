@@ -3,7 +3,7 @@
   "basedOn": "aed23a6080db23e4",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -41,6 +41,7 @@
           "name": "Protective Aura",
           "actionType": "action",
           "roll": "none",
+          "summary": "Plant the rod to create its protective aura.",
           "cost": {
             "amount": 1
           }
@@ -70,82 +71,10 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
-      },
-      "status": {
-        "name": "Protective Aura",
-        "effects": [
-          {
-            "target": "ac",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "target": "saves.str",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "target": "saves.dex",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "target": "saves.con",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "target": "saves.int",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "target": "saves.wis",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "target": "saves.cha",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          }
-        ]
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
@@ -179,6 +108,7 @@
           "name": "Защитная аура",
           "actionType": "action",
           "roll": "none",
+          "summary": "Воткните жезл в землю, чтобы создать защитную ауру.",
           "cost": {
             "amount": 1
           }
@@ -208,87 +138,188 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
-      },
-      "status": {
-        "name": "Защитная аура",
-        "effects": [
-          {
-            "target": "ac",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "target": "saves.str",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "target": "saves.dex",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "target": "saves.con",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "target": "saves.int",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "target": "saves.wis",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "target": "saves.cha",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          }
-        ]
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "detect-evil-and-good",
+        "name": {
+          "en": "Detect Evil and Good",
+          "ru": "Обнаружение добра и зла"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "detect-magic",
+        "name": {
+          "en": "Detect Magic",
+          "ru": "Обнаружение магии"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "detect-poison-and-disease",
+        "name": {
+          "en": "Detect Poison and Disease",
+          "ru": "Обнаружение яда и болезни"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "see-invisibility",
+        "name": {
+          "en": "See Invisibility",
+          "ru": "Видение невидимого"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "protective-aura",
+        "name": {
+          "en": "Protective Aura",
+          "ru": "Защитная аура"
+        },
+        "summary": {
+          "en": "Plant the rod to create its protective aura.",
+          "ru": "Воткните жезл в землю, чтобы создать защитную ауру."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "skills.Perception"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "initiative"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once used, this property can't be used again until the next dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "While holding the rod, you can cast the following spells from it:",
+      "reason": "The rod casts the listed spells.",
+      "kind": "spell"
+    },
+    {
+      "quote": "While in that Bright Light, you and your allies gain a +1 bonus to Armor Class and saving throws",
+      "reason": "The aura's situational bonuses also apply to other creatures and depend on their location.",
+      "kind": "other"
+    },
+    {
+      "quote": "can sense the location of any Invisible creature that is also in the Bright Light",
+      "reason": "This location sense applies only within the aura's bright light.",
+      "kind": "sense"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "dd557d3263a0b1c3",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,11 +17,11 @@
           "name": "Animate Shield",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Cause the Shield to animate and hover in your space to protect you as if you were wielding it, leaving your hands free."
+          "summary": "Animate the shield so it protects you while leaving your hands free."
         }
       ],
       "status": {
-        "name": "Animated",
+        "name": "Animated Shield",
         "effects": [],
         "clearsOn": "incapacitated"
       }
@@ -33,18 +33,60 @@
           "name": "Оживить щит",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Оживить Щит, чтобы он парил в вашем пространстве и защищал вас, словно вы им владеете, оставляя ваши руки свободными."
+          "summary": "Оживите щит, чтобы он защищал вас, оставляя руки свободными."
         }
       ],
       "status": {
-        "name": "Оживлённый",
+        "name": "Анимированный щит",
         "effects": [],
         "clearsOn": "incapacitated"
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "animate",
+        "name": {
+          "en": "Animate Shield",
+          "ru": "Оживить щит"
+        },
+        "summary": {
+          "en": "Animate the shield so it protects you while leaving your hands free.",
+          "ru": "Оживите щит, чтобы он защищал вас, оставляя руки свободными."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Animated Shield",
+        "ru": "Анимированный щит"
+      },
+      "effects": [],
+      "clearsOn": [
+        "incapacitated"
+      ],
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

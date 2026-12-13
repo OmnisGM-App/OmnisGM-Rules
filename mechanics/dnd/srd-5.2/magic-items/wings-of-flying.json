@@ -3,7 +3,7 @@
   "basedOn": "e25a5a23a6fc7235",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "activate-wings",
-          "name": "Activate the Wings",
+          "key": "wings",
+          "name": "Wings",
           "actionType": "action",
           "roll": "none",
+          "summary": "Turn the cloak into wings for 1 hour.",
           "cost": {
             "amount": 1
           }
@@ -28,7 +29,7 @@
         "manual": "1d12 hours"
       },
       "status": {
-        "name": "Wings Active",
+        "name": "Wings",
         "effects": [
           {
             "target": "speed.fly",
@@ -46,10 +47,11 @@
     "ru": {
       "actions": [
         {
-          "key": "activate-wings",
-          "name": "Активировать крылья",
+          "key": "wings",
+          "name": "Крылья",
           "actionType": "action",
           "roll": "none",
+          "summary": "Превратите плащ в крылья на 1 час.",
           "cost": {
             "amount": 1
           }
@@ -61,7 +63,7 @@
         "manual": "1d12 часов"
       },
       "status": {
-        "name": "Крылья активны",
+        "name": "Крылья",
         "effects": [
           {
             "target": "speed.fly",
@@ -77,8 +79,90 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "wings",
+        "name": {
+          "en": "Wings",
+          "ru": "Крылья"
+        },
+        "summary": {
+          "en": "Turn the cloak into wings for 1 hour.",
+          "ru": "Превратите плащ в крылья на 1 час."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "1d12 hours",
+        "ru": "1d12 часов"
+      }
+    },
+    "status": {
+      "name": {
+        "en": "Wings",
+        "ru": "Крылья"
+      },
+      "effects": [
+        {
+          "target": "speed.fly",
+          "roll": null,
+          "defence": null,
+          "op": "setBase",
+          "value": 60,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "The wings lasts for 1 hour"
+    },
+    {
+      "value": "60",
+      "quote": "Fly Speed of 60 feet"
+    },
+    {
+      "value": "1d12",
+      "quote": "1d12 hours"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

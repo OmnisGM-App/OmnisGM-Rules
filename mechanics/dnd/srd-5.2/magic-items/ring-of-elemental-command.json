@@ -3,7 +3,7 @@
   "basedOn": "62912faa680f3865",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -28,10 +28,171 @@
           }
         },
         {
-          "key": "cast-spell",
-          "name": "Spellcasting",
+          "key": "chain-lightning",
+          "name": "Chain Lightning",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Air ring.",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "feather-fall",
+          "name": "Feather Fall",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Air ring."
+        },
+        {
+          "key": "gust-of-wind",
+          "name": "Gust of Wind",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Air ring.",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "wind-wall",
+          "name": "Wind Wall",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Air ring.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "earthquake",
+          "name": "Earthquake",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Earth ring.",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "stone-shape",
+          "name": "Stone Shape",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Earth ring.",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "stoneskin",
+          "name": "Stoneskin",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Earth ring.",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "wall-of-stone",
+          "name": "Wall of Stone",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Earth ring.",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "burning-hands",
+          "name": "Burning Hands",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Fire ring.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fireball",
+          "name": "Fireball",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Fire ring.",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "fire-storm",
+          "name": "Fire Storm",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Fire ring.",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "wall-of-fire",
+          "name": "Wall of Fire",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Fire ring.",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "create-or-destroy-water",
+          "name": "Create or Destroy Water",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Water ring.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "ice-storm",
+          "name": "Ice Storm",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Water ring.",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "tsunami",
+          "name": "Tsunami",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Water ring.",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "wall-of-ice",
+          "name": "Wall of Ice",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Water ring.",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "water-walk",
+          "name": "Water Walk",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Water ring.",
+          "cost": {
+            "amount": 2
+          }
         }
       ],
       "effects": [
@@ -85,10 +246,171 @@
           }
         },
         {
-          "key": "cast-spell",
-          "name": "Сотворение заклинаний",
+          "key": "chain-lightning",
+          "name": "Цепная молния",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Кольцо воздуха.",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "feather-fall",
+          "name": "Падение пёрышком",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо воздуха."
+        },
+        {
+          "key": "gust-of-wind",
+          "name": "Порыв ветра",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо воздуха.",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "wind-wall",
+          "name": "Стена ветра",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо воздуха.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "earthquake",
+          "name": "Землетрясение",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо земли.",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "stone-shape",
+          "name": "Изменение формы камня",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо земли.",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "stoneskin",
+          "name": "Каменная кожа",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо земли.",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "wall-of-stone",
+          "name": "Каменная стена",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо земли.",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "burning-hands",
+          "name": "Огненные руки",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо огня.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fireball",
+          "name": "Огненный шар",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо огня.",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "fire-storm",
+          "name": "Огненная буря",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо огня.",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "wall-of-fire",
+          "name": "Стена огня",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо огня.",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "create-or-destroy-water",
+          "name": "Сотворение или уничтожение воды",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо воды.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "ice-storm",
+          "name": "Град",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо воды.",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "tsunami",
+          "name": "Цунами",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо воды.",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "wall-of-ice",
+          "name": "Стена льда",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо воды.",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "water-walk",
+          "name": "Хождение по воде",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Кольцо воды.",
+          "cost": {
+            "amount": 2
+          }
         }
       ],
       "effects": [
@@ -125,8 +447,480 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "elemental-compulsion",
+        "name": {
+          "en": "Elemental Compulsion",
+          "ru": "Принуждение стихий"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "wis",
+          "dcFrom": null,
+          "dc": 18,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "chain-lightning",
+        "name": {
+          "en": "Chain Lightning",
+          "ru": "Цепная молния"
+        },
+        "summary": {
+          "en": "Air ring.",
+          "ru": "Кольцо воздуха."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "feather-fall",
+        "name": {
+          "en": "Feather Fall",
+          "ru": "Падение пёрышком"
+        },
+        "summary": {
+          "en": "Air ring.",
+          "ru": "Кольцо воздуха."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 0,
+        "costMax": null
+      },
+      {
+        "key": "gust-of-wind",
+        "name": {
+          "en": "Gust of Wind",
+          "ru": "Порыв ветра"
+        },
+        "summary": {
+          "en": "Air ring.",
+          "ru": "Кольцо воздуха."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "wind-wall",
+        "name": {
+          "en": "Wind Wall",
+          "ru": "Стена ветра"
+        },
+        "summary": {
+          "en": "Air ring.",
+          "ru": "Кольцо воздуха."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "earthquake",
+        "name": {
+          "en": "Earthquake",
+          "ru": "Землетрясение"
+        },
+        "summary": {
+          "en": "Earth ring.",
+          "ru": "Кольцо земли."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "stone-shape",
+        "name": {
+          "en": "Stone Shape",
+          "ru": "Изменение формы камня"
+        },
+        "summary": {
+          "en": "Earth ring.",
+          "ru": "Кольцо земли."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "stoneskin",
+        "name": {
+          "en": "Stoneskin",
+          "ru": "Каменная кожа"
+        },
+        "summary": {
+          "en": "Earth ring.",
+          "ru": "Кольцо земли."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-stone",
+        "name": {
+          "en": "Wall of Stone",
+          "ru": "Каменная стена"
+        },
+        "summary": {
+          "en": "Earth ring.",
+          "ru": "Кольцо земли."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "burning-hands",
+        "name": {
+          "en": "Burning Hands",
+          "ru": "Огненные руки"
+        },
+        "summary": {
+          "en": "Fire ring.",
+          "ru": "Кольцо огня."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "fireball",
+        "name": {
+          "en": "Fireball",
+          "ru": "Огненный шар"
+        },
+        "summary": {
+          "en": "Fire ring.",
+          "ru": "Кольцо огня."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "fire-storm",
+        "name": {
+          "en": "Fire Storm",
+          "ru": "Огненная буря"
+        },
+        "summary": {
+          "en": "Fire ring.",
+          "ru": "Кольцо огня."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 4,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-fire",
+        "name": {
+          "en": "Wall of Fire",
+          "ru": "Стена огня"
+        },
+        "summary": {
+          "en": "Fire ring.",
+          "ru": "Кольцо огня."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "create-or-destroy-water",
+        "name": {
+          "en": "Create or Destroy Water",
+          "ru": "Сотворение или уничтожение воды"
+        },
+        "summary": {
+          "en": "Water ring.",
+          "ru": "Кольцо воды."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "ice-storm",
+        "name": {
+          "en": "Ice Storm",
+          "ru": "Град"
+        },
+        "summary": {
+          "en": "Water ring.",
+          "ru": "Кольцо воды."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "tsunami",
+        "name": {
+          "en": "Tsunami",
+          "ru": "Цунами"
+        },
+        "summary": {
+          "en": "Water ring.",
+          "ru": "Кольцо воды."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-ice",
+        "name": {
+          "en": "Wall of Ice",
+          "ru": "Стена льда"
+        },
+        "summary": {
+          "en": "Water ring.",
+          "ru": "Кольцо воды."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "water-walk",
+        "name": {
+          "en": "Water Walk",
+          "ru": "Хождение по воде"
+        },
+        "summary": {
+          "en": "Water ring.",
+          "ru": "Кольцо воды."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": null,
+          "statId": null,
+          "incoming": true,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "disadvantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 5,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d4+1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "0",
+      "quote": "Feather Fall (0 charges)"
+    },
+    {
+      "value": "18",
+      "quote": "DC 18 Wisdom saving throw"
+    },
+    {
+      "value": "60",
+      "quote": "within 60 feet of yourself"
+    },
+    {
+      "value": "5",
+      "quote": "The ring has 5 charges"
+    },
+    {
+      "value": "1d4+1",
+      "quote": "regains 1d4 + 1 expended charges daily at dawn"
+    },
+    {
+      "value": "3",
+      "quote": "Chain Lightning (3 charges)"
+    },
+    {
+      "value": "2",
+      "quote": "Gust of Wind (2 charges)"
+    },
+    {
+      "value": "1",
+      "quote": "Wind Wall (1 charge)"
+    },
+    {
+      "value": "4",
+      "quote": "Fire Storm (4 charges)"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the Elemental has the Charmed condition until the start your next turn",
+      "reason": "The condition applies to the target on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "additional properties corresponding to the ring's linked Elemental Plane",
+      "reason": "The linked plane determines additional defenses, movement, and other benefits.",
+      "kind": "choice"
+    },
+    {
+      "quote": "you can cast a spell from it",
+      "reason": "The available spells depend on the linked plane and have a specified save DC.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

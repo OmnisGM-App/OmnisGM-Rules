@@ -3,7 +3,7 @@
   "basedOn": "ca1fff780495d97f",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,14 @@
     "en": {
       "actions": [
         {
-          "key": "cast-scroll-spell",
-          "name": "Cast the Scroll's Spell",
+          "key": "cast",
+          "name": "Cast Spell",
           "actionType": "other",
           "roll": "none",
-          "summary": "If the spell is on your spell list, you can read the scroll and cast its spell without Material components."
+          "summary": "Read the scroll to cast its spell, using the spell's normal casting time.",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "uses": {
@@ -28,11 +31,14 @@
     "ru": {
       "actions": [
         {
-          "key": "cast-scroll-spell",
-          "name": "Сотворить заклинание со свитка",
+          "key": "cast",
+          "name": "Сотворить заклинание",
           "actionType": "other",
           "roll": "none",
-          "summary": "Если заклинание есть в вашем списке заклинаний, вы можете прочитать свиток и сотворить его заклинание без Материальных компонентов."
+          "summary": "Прочитайте свиток, чтобы сотворить его заклинание с обычным временем накладывания.",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "uses": {
@@ -41,8 +47,73 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "cast",
+        "name": {
+          "en": "Cast Spell",
+          "ru": "Сотворить заклинание"
+        },
+        "summary": {
+          "en": "Read the scroll to cast its spell, using the spell's normal casting time.",
+          "ru": "Прочитайте свиток, чтобы сотворить его заклинание с обычным временем накладывания."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "bears the words of a single spell"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you can read the scroll and cast its spell",
+      "reason": "The spell depends on the scroll.",
+      "kind": "spell"
+    },
+    {
+      "quote": "you make an ability check using your spellcasting ability to determine whether you cast the spell. The DC equals 10 plus the spell's level",
+      "reason": "The conditional ability check and its variable DC cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "The level of the spell on the scroll determines the spell's saving throw DC and attack bonus",
+      "reason": "The spell's save DC and attack bonus depend on its level.",
+      "kind": "spell"
+    },
+    {
+      "quote": "the copier must succeed on an Intelligence (Arcana) check with a DC equal to 10 plus the spell's level",
+      "reason": "The copying check has a variable DC.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,22 +3,140 @@
   "basedOn": "bd50daf4d708825b",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "throw-beads",
+          "name": "Throw Beads",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Detach and throw one or more beads, detonating as a level 3 Fireball.",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d6",
+          "bonus": 3
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "throw-beads",
+          "name": "Метнуть бусины",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Отсоедините и метните одну или несколько бусин, которые взрываются как Огненный шар 3-го уровня.",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d6",
+          "bonus": 3
+        }
+      }
+    }
   },
-  "blocked": [
-    "quote check: quote «a bead» does not contain «1»",
-    "quote check: «1» has no quote from the text"
+  "answer": {
+    "actions": [
+      {
+        "key": "throw-beads",
+        "name": {
+          "en": "Throw Beads",
+          "ru": "Метнуть бусины"
+        },
+        "summary": {
+          "en": "Detach and throw one or more beads, detonating as a level 3 Fireball.",
+          "ru": "Отсоедините и метните одну или несколько бусин, которые взрываются как Огненный шар 3-го уровня."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": "1d6+3",
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d6+3",
+      "quote": "1d6 + 3"
+    },
+    {
+      "value": "60",
+      "quote": "up to 60 feet"
+    },
+    {
+      "value": "1",
+      "quote": "the first"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the bead detonates as a level 3 *Fireball* (save DC 15)",
+      "reason": "The bead casts Fireball.",
+      "kind": "spell"
+    },
+    {
+      "quote": "increase the damage of the *Fireball* by 1d6 for each bead after the first (maximum 12d6)",
+      "reason": "The spell's extra damage depends on the number of beads thrown.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "You can hurl multiple beads, or even the whole necklace, at one time",
+      "reason": "The number of beads spent can vary.",
+      "kind": "charges"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

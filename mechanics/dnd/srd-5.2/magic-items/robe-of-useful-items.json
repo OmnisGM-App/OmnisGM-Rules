@@ -3,7 +3,7 @@
   "basedOn": "22a750f02fde83c4",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -16,7 +16,8 @@
           "key": "detach-patch",
           "name": "Detach a Patch",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Detach a patch to turn it into the object or creature it represents."
         }
       ]
     },
@@ -26,13 +27,59 @@
           "key": "detach-patch",
           "name": "Оторвать заплатку",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Оторвите заплатку, чтобы она стала объектом или существом, которое представляет."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "detach-patch",
+        "name": {
+          "en": "Detach a Patch",
+          "ru": "Оторвать заплатку"
+        },
+        "summary": {
+          "en": "Detach a patch to turn it into the object or creature it represents.",
+          "ru": "Оторвите заплатку, чтобы она стала объектом или существом, которое представляет."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The robe has two of each of the following patches:",
+      "reason": "The separate stocks of each kind of patch cannot be tracked as one use pool.",
+      "kind": "charges"
+    },
+    {
+      "quote": "the robe has 4d4 other patches",
+      "reason": "The randomly determined additional patches and their individual contents cannot be tracked as a single use pool.",
+      "kind": "charges"
+    },
+    {
+      "quote": "The GM chooses the patches or determines them randomly by rolling on the following table.",
+      "reason": "The available patch contents are chosen or determined separately.",
+      "kind": "choice"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

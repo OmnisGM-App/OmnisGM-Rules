@@ -3,7 +3,7 @@
   "basedOn": "1a25cf1a2c2899f0",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "use-wand",
-          "name": "Use the Wand",
+          "key": "wand-of-wonder",
+          "name": "Wand of Wonder",
           "actionType": "action",
           "roll": "none",
-          "summary": "Choose a point within 120 feet; the wand determines a spell or magical effect there.",
+          "summary": "Expend 1 charge and choose a point; roll on the Wand of Wonder Effects table.",
           "range": {
             "kind": "distance",
             "normal": 120
@@ -41,11 +41,11 @@
     "ru": {
       "actions": [
         {
-          "key": "use-wand",
-          "name": "Использовать палочку",
+          "key": "wand-of-wonder",
+          "name": "Волшебная палочка чудес",
           "actionType": "action",
           "roll": "none",
-          "summary": "Выберите точку в пределах 120 футов; палочка определяет заклинание или магический эффект в этой точке.",
+          "summary": "Израсходуйте 1 заряд и выберите точку; бросьте по таблице «Эффекты волшебной палочки чудес».",
           "range": {
             "kind": "distance",
             "normal": 120
@@ -67,8 +67,114 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "wand-of-wonder",
+        "name": {
+          "en": "Wand of Wonder",
+          "ru": "Волшебная палочка чудес"
+        },
+        "summary": {
+          "en": "Expend 1 charge and choose a point; roll on the Wand of Wonder Effects table.",
+          "ru": "Израсходуйте 1 заряд и выберите точку; бросьте по таблице «Эффекты волшебной палочки чудес»."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 120,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 7,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6+1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "7",
+      "quote": "This wand has 7 charges."
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    },
+    {
+      "value": "120",
+      "quote": "a point within 120 feet of yourself"
+    },
+    {
+      "value": "1d6+1",
+      "quote": "The wand regains 1d6 + 1 expended charges daily at dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "That location becomes the point of origin of a spell or other magical effect determined by rolling on the Wand of Wonder Effects table.",
+      "reason": "The randomly determined effects cannot be represented as one action.",
+      "kind": "other"
+    },
+    {
+      "quote": "Spells cast from the wand have a save DC of 15.",
+      "reason": "The wand casts spells with a specified save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If a spell's maximum range is normally less than 120 feet, it becomes 120 feet when cast from the wand.",
+      "reason": "The spell range alteration is not represented.",
+      "kind": "reach"
+    },
+    {
+      "quote": "If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into dust and is destroyed.",
+      "reason": "The last-charge destruction roll is not represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "you have the Stunned condition until the start of your next turn",
+      "reason": "A randomly selected outcome applies a condition to the holder.",
+      "kind": "condition"
+    },
+    {
+      "quote": "you take 1d6 Psychic damage",
+      "reason": "Damage to the holder is a randomly selected outcome.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Each creature in the area must succeed on a DC 15 Constitution saving throw or have the Blinded condition for 1 minute. A creature repeats the save at the end of each of its turns, ending the effect on itself on a success.",
+      "reason": "A randomly selected outcome applies a condition and repeat save to creatures.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Each gem deals 1 Bludgeoning damage, and the total damage of the gems is divided equally among all creatures in the Line.",
+      "reason": "Randomly generated damage is divided among creatures.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "On a failed save, the creature has the Restrained condition and begins to turn to stone. While Restrained in this way, the creature repeats the save at the end of its next turn. On a successful save, the effect ends. On a failed save, the creature has the Petrified condition instead of the Restrained condition.",
+      "reason": "A randomly selected outcome applies conditions and a subsequent save to a target.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

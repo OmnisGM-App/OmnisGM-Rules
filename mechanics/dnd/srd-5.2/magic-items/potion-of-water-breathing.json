@@ -3,7 +3,7 @@
   "basedOn": "01bd70144f2a6a61",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink the Potion",
-          "actionType": "action",
-          "roll": "none"
+          "name": "Drink",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Breathe underwater for 24 hours."
         }
       ]
     },
@@ -24,15 +25,51 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
-          "actionType": "action",
-          "roll": "none"
+          "name": "Выпить",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Дышите под водой в течение 24 часов."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink",
+          "ru": "Выпить"
+        },
+        "summary": {
+          "en": "Breathe underwater for 24 hours.",
+          "ru": "Дышите под водой в течение 24 часов."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "You can breathe underwater for 24 hours after drinking this potion.",
+      "reason": "The schema has no field for underwater breathing.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

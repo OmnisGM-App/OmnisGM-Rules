@@ -3,7 +3,7 @@
   "basedOn": "74ea3ba611f96fdd",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "use-gem",
-          "name": "Use the Gem",
+          "key": "peer-through-gem",
+          "name": "Peer Through the Gem",
           "actionType": "action",
           "roll": "none",
-          "summary": "Expend 1 charge to gain Truesight out to 120 feet when peering through the gem.",
+          "summary": "For 10 minutes, gain Truesight out to 120 feet when peering through the gem.",
           "cost": {
             "amount": 1
           }
@@ -31,31 +31,16 @@
             "dice": "1d3"
           }
         }
-      },
-      "status": {
-        "name": "Truesight through the Gem",
-        "effects": [
-          {
-            "target": "senses.truesight",
-            "op": "setBase",
-            "value": 0,
-            "terms": [
-              {
-                "const": 120
-              }
-            ]
-          }
-        ]
       }
     },
     "ru": {
       "actions": [
         {
-          "key": "use-gem",
-          "name": "Использовать самоцвет",
+          "key": "peer-through-gem",
+          "name": "Посмотреть сквозь самоцвет",
           "actionType": "action",
           "roll": "none",
-          "summary": "Израсходовать 1 заряд, чтобы получить истинное зрение на 120 футов, глядя сквозь самоцвет.",
+          "summary": "В течение 10 минут вы обладаете Истинным зрением на 120 футов, когда смотрите сквозь самоцвет.",
           "cost": {
             "amount": 1
           }
@@ -69,26 +54,69 @@
             "dice": "1d3"
           }
         }
-      },
-      "status": {
-        "name": "Истинное зрение сквозь самоцвет",
-        "effects": [
-          {
-            "target": "senses.truesight",
-            "op": "setBase",
-            "value": 0,
-            "terms": [
-              {
-                "const": 120
-              }
-            ]
-          }
-        ]
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "peer-through-gem",
+        "name": {
+          "en": "Peer Through the Gem",
+          "ru": "Посмотреть сквозь самоцвет"
+        },
+        "summary": {
+          "en": "For 10 minutes, gain Truesight out to 120 feet when peering through the gem.",
+          "ru": "В течение 10 минут вы обладаете Истинным зрением на 120 футов, когда смотрите сквозь самоцвет."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "This gem has 3 charges."
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    },
+    {
+      "value": "1d3",
+      "quote": "1d3"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "For the next 10 minutes, you have Truesight out to 120 feet when you peer through the gem.",
+      "reason": "The sense works only while peering through the gem.",
+      "kind": "sense"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

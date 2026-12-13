@@ -3,7 +3,7 @@
   "basedOn": "1a5762ca30fa1178",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,9 +17,6 @@
           "name": "Insect Cloud",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "self"
-          },
           "cost": {
             "amount": 1
           }
@@ -61,9 +58,6 @@
           "name": "Облако насекомых",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "self"
-          },
           "cost": {
             "amount": 1
           }
@@ -99,8 +93,108 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "insect-cloud",
+        "name": {
+          "en": "Insect Cloud",
+          "ru": "Облако насекомых"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "giant-insect",
+        "name": {
+          "en": "Giant Insect",
+          "ru": "Гигантское насекомое"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 4,
+        "costMax": null
+      },
+      {
+        "key": "insect-plague",
+        "name": {
+          "en": "Insect Plague",
+          "ru": "Нашествие насекомых"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 10,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6+4"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10",
+      "quote": "This staff has 10 charges"
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    },
+    {
+      "value": "4",
+      "quote": "| Giant Insect  | 4           |"
+    },
+    {
+      "value": "5",
+      "quote": "| Insect Plague | 5           |"
+    },
+    {
+      "value": "1d6+4",
+      "quote": "The staff regains 1d6 + 4 expended charges daily at dawn"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you can cast one of the spells on the following table from it",
+      "reason": "The staff casts the listed spells.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the last charge, roll 1d20. On a 1, a swarm of insects consumes and destroys the staff, then disperses.",
+      "reason": "The last charge triggers a roll that can destroy the staff.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

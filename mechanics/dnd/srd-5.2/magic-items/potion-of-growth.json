@@ -3,7 +3,7 @@
   "basedOn": "1a32cc556a4459ff",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "drink-potion",
-          "name": "Drink Potion",
+          "key": "drink",
+          "name": "Drink",
           "actionType": "other",
           "roll": "none"
         }
@@ -23,16 +23,48 @@
     "ru": {
       "actions": [
         {
-          "key": "drink-potion",
-          "name": "Выпить зелье",
+          "key": "drink",
+          "name": "Выпить",
           "actionType": "other",
           "roll": "none"
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink",
+          "ru": "Выпить"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you gain the \"enlarge\" effect of the *Enlarge/Reduce* spell",
+      "reason": "The spell effect is not specified in the item text.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

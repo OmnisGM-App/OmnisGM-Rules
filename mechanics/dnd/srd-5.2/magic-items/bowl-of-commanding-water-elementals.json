@@ -3,7 +3,7 @@
   "basedOn": "42acd1962b10f2aa",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,7 +14,7 @@
       "actions": [
         {
           "key": "summon-water-elemental",
-          "name": "Summon a Water Elemental",
+          "name": "Summon Water Elemental",
           "actionType": "action",
           "roll": "none",
           "cost": {
@@ -24,14 +24,17 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
       "actions": [
         {
           "key": "summon-water-elemental",
-          "name": "Призвать Водяного элементаля",
+          "name": "Призвать водяного элементаля",
           "actionType": "action",
           "roll": "none",
           "cost": {
@@ -41,12 +44,56 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "summon-water-elemental",
+        "name": {
+          "en": "Summon Water Elemental",
+          "ru": "Призвать водяного элементаля"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "The bowl can't be used this way again until the next dawn."
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

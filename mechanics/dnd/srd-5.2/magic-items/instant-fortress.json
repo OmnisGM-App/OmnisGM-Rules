@@ -3,7 +3,7 @@
   "basedOn": "1472e20c07e250ac",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,38 +13,101 @@
     "en": {
       "actions": [
         {
-          "key": "expand",
-          "name": "Expand the Fortress",
+          "key": "create-tower",
+          "name": "Create the Tower",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Place the statuette and speak the command word to create a tower."
         },
         {
           "key": "open-door",
           "name": "Open the Door",
           "actionType": "bonus",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Command the tower's door to open."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "expand",
-          "name": "Развернуть крепость",
+          "key": "create-tower",
+          "name": "Создать башню",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Поставить статуэтку и произнести командное слово, чтобы создать башню."
         },
         {
           "key": "open-door",
           "name": "Открыть дверь",
           "actionType": "bonus",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Приказать двери башни открыться."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "create-tower",
+        "name": {
+          "en": "Create the Tower",
+          "ru": "Создать башню"
+        },
+        "summary": {
+          "en": "Place the statuette and speak the command word to create a tower.",
+          "ru": "Поставить статуэтку и произнести командное слово, чтобы создать башню."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "open-door",
+        "name": {
+          "en": "Open the Door",
+          "ru": "Открыть дверь"
+        },
+        "summary": {
+          "en": "Command the tower's door to open.",
+          "ru": "Приказать двери башни открыться."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The roof, the door, and the walls each have AC 20; HP 100; Immunity to Bludgeoning, Piercing, and Slashing damage except that which is dealt by siege equipment; and Resistance to all other damage.",
+      "reason": "The tower's statistics and defenses are not the bearer's.",
+      "kind": "other"
+    },
+    {
+      "quote": "The door opens only at your command, which you can issue as a Bonus Action. It is immune to the *Knock* spell and similar magic.",
+      "reason": "The tower door's spell immunity cannot be represented.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "312f7a453e7c8ce8",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -95,8 +95,112 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "cure-wounds",
+        "name": {
+          "en": "Cure Wounds",
+          "ru": "Лечение ран"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": 4
+      },
+      {
+        "key": "lesser-restoration",
+        "name": {
+          "en": "Lesser Restoration",
+          "ru": "Малое восстановление"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "mass-cure-wounds",
+        "name": {
+          "en": "Mass Cure Wounds",
+          "ru": "Массовое исцеление ран"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 10,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6+4"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10",
+      "quote": "This staff has 10 charges."
+    },
+    {
+      "value": "1d6+4",
+      "quote": "The staff regains 1d6 + 4 expended charges daily at dawn."
+    },
+    {
+      "value": "1",
+      "quote": "1 charge per spell level"
+    },
+    {
+      "value": "4",
+      "quote": "maximum 4 for a level 4 spell"
+    },
+    {
+      "value": "2",
+      "quote": "| Lesser Restoration | 2                                                        |"
+    },
+    {
+      "value": "5",
+      "quote": "| Mass Cure Wounds   | 5                                                        |"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you can cast one of the spells on the following table from it, using your spellcasting ability modifier",
+      "reason": "The staff casts spells using the holder's spellcasting ability modifier.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the last charge, roll 1d20. On a 1, the staff vanishes in a flash of light, lost forever.",
+      "reason": "The loss roll is not represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

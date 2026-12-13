@@ -3,7 +3,7 @@
   "basedOn": "ba97257e4a087183",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Clap of Thunder",
           "actionType": "action",
           "roll": "save",
+          "summary": "Create a cone that can knock creatures prone and damages unattended nonmagical objects.",
           "save": {
             "ability": "str",
             "dc": 15,
@@ -24,35 +25,22 @@
           },
           "range": {
             "kind": "self"
-          },
-          "damageParts": [
-            {
-              "dice": "3d8",
-              "type": "Thunder"
-            }
-          ]
+          }
         },
         {
           "key": "earthquake",
           "name": "Earthquake",
           "actionType": "action",
           "roll": "save",
+          "summary": "Create a seismic disturbance that damages structures, can knock creatures prone, and can open a fissure.",
           "save": {
             "ability": "dex",
             "dc": 20,
             "onSuccess": "none"
           },
-          "damageParts": [
-            {
-              "dice": "",
-              "type": "Bludgeoning",
-              "terms": [
-                {
-                  "const": 50
-                }
-              ]
-            }
-          ],
+          "range": {
+            "kind": "self"
+          },
           "cost": {
             "amount": 1
           }
@@ -82,7 +70,8 @@
           "part": {
             "dice": "1d8",
             "type": "Thunder"
-          }
+          },
+          "when": "optional"
         },
         {
           "roll": {
@@ -103,7 +92,10 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
@@ -113,6 +105,7 @@
           "name": "Раскат грома",
           "actionType": "action",
           "roll": "save",
+          "summary": "Создайте конус, который может сбить существ с ног и наносит урон немагическим предметам, которые никто не носит и не несёт.",
           "save": {
             "ability": "str",
             "dc": 15,
@@ -120,35 +113,22 @@
           },
           "range": {
             "kind": "self"
-          },
-          "damageParts": [
-            {
-              "dice": "3d8",
-              "type": "Thunder"
-            }
-          ]
+          }
         },
         {
           "key": "earthquake",
           "name": "Землетрясение",
           "actionType": "action",
           "roll": "save",
+          "summary": "Создайте сейсмическое возмущение, которое повреждает строения, может сбить существ с ног и открыть разлом.",
           "save": {
             "ability": "dex",
             "dc": 20,
             "onSuccess": "none"
           },
-          "damageParts": [
-            {
-              "dice": "",
-              "type": "Bludgeoning",
-              "terms": [
-                {
-                  "const": 50
-                }
-              ]
-            }
-          ],
+          "range": {
+            "kind": "self"
+          },
           "cost": {
             "amount": 1
           }
@@ -178,7 +158,8 @@
           "part": {
             "dice": "1d8",
             "type": "Thunder"
-          }
+          },
+          "when": "optional"
         },
         {
           "roll": {
@@ -199,12 +180,223 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "clap-of-thunder",
+        "name": {
+          "en": "Clap of Thunder",
+          "ru": "Раскат грома"
+        },
+        "summary": {
+          "en": "Create a cone that can knock creatures prone and damages unattended nonmagical objects.",
+          "ru": "Создайте конус, который может сбить существ с ног и наносит урон немагическим предметам, которые никто не носит и не несёт."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "str",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "earthquake",
+        "name": {
+          "en": "Earthquake",
+          "ru": "Землетрясение"
+        },
+        "summary": {
+          "en": "Create a seismic disturbance that damages structures, can knock creatures prone, and can open a fissure.",
+          "ru": "Создайте сейсмическое возмущение, которое повреждает строения, может сбить существ с ног и открыть разлом."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": null,
+          "dc": 20,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": "abilities.str.score",
+        "roll": null,
+        "defence": null,
+        "op": "setMin",
+        "value": 20,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": true
+        },
+        "defence": null,
+        "op": "addPart",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": {
+          "dice": "1d8",
+          "bonus": null,
+          "type": "Thunder",
+          "save": null,
+          "on": null
+        }
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": true
+        },
+        "defence": null,
+        "op": "addPart",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": {
+          "dice": "3d8",
+          "bonus": null,
+          "type": "Thunder",
+          "save": null,
+          "on": null
+        }
+      }
+    ],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "20",
+      "quote": "your Strength is 20"
+    },
+    {
+      "value": "1d8",
+      "quote": "an extra 1d8 Thunder damage"
+    },
+    {
+      "value": "3d8",
+      "quote": "an extra 3d8 Thunder damage"
+    },
+    {
+      "value": "15",
+      "quote": "DC 15 Strength saving throw"
+    },
+    {
+      "value": "1",
+      "quote": "Once you use this property, it can't be used again until the next dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Each creature in the Cone must succeed on a DC 15 Strength saving throw or have the Prone condition.",
+      "reason": "The action applies a condition to targets on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Nonmagical objects in the Cone that aren't being worn or carried take 3d8 Thunder damage.",
+      "reason": "The damage applies to unattended nonmagical objects only.",
+      "kind": "other"
+    },
+    {
+      "quote": "Structures in contact with the ground in that area take 50 Bludgeoning damage",
+      "reason": "The damage applies to structures only.",
+      "kind": "other"
+    },
+    {
+      "quote": "each creature on the ground in that area must succeed on a DC 20 Dexterity saving throw or have the Prone condition",
+      "reason": "The action applies a condition to targets on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "If that creature is also concentrating, it must succeed on a DC 20 Constitution saving throw, or its Concentration is broken.",
+      "reason": "The action calls for an additional conditional saving throw.",
+      "kind": "other"
+    },
+    {
+      "quote": "Any creature on a spot where the fissure opens must make a DC 20 Dexterity saving throw, falling into the fissure on a failed save or moving with the fissure's edge on a successful one.",
+      "reason": "The fissure calls for an additional saving throw and moves creatures.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

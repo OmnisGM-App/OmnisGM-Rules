@@ -3,7 +3,7 @@
   "basedOn": "68bc4c286892e8ef",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Arrow of Transport",
           "actionType": "action",
           "roll": "none",
+          "summary": "Fire an energy arrow at a willing creature or eligible object and teleport it to an unoccupied space you can see within 10 feet of you.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -27,6 +28,7 @@
           "name": "Energy Ladder",
           "actionType": "action",
           "roll": "none",
+          "summary": "Fire energy arrows at a wall to form a magical ladder.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -72,9 +74,7 @@
           "roll": {
             "kind": "action",
             "tags": [
-              "attack",
-              "ranged",
-              "weapon"
+              "attack"
             ],
             "own": true
           },
@@ -94,6 +94,7 @@
           "name": "Стрела переноса",
           "actionType": "action",
           "roll": "none",
+          "summary": "Выпустите энергетическую стрелу в согласное существо или подходящий объект и телепортируйте цель в свободное пространство, которое вы видите в пределах 10 футов от себя.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -104,6 +105,7 @@
           "name": "Энергетическая лестница",
           "actionType": "action",
           "roll": "none",
+          "summary": "Выпустите энергетические стрелы в стену, чтобы создать магическую лестницу.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -149,9 +151,7 @@
           "roll": {
             "kind": "action",
             "tags": [
-              "attack",
-              "ranged",
-              "weapon"
+              "attack"
             ],
             "own": true
           },
@@ -165,8 +165,168 @@
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "arrow-of-transport",
+        "name": {
+          "en": "Arrow of Transport",
+          "ru": "Стрела переноса"
+        },
+        "summary": {
+          "en": "Fire an energy arrow at a willing creature or eligible object and teleport it to an unoccupied space you can see within 10 feet of you.",
+          "ru": "Выпустите энергетическую стрелу в согласное существо или подходящий объект и телепортируйте цель в свободное пространство, которое вы видите в пределах 10 футов от себя."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "energy-ladder",
+        "name": {
+          "en": "Energy Ladder",
+          "ru": "Энергетическая лестница"
+        },
+        "summary": {
+          "en": "Fire energy arrows at a wall to form a magical ladder.",
+          "ru": "Выпустите энергетические стрелы в стену, чтобы создать магическую лестницу."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": true
+        },
+        "defence": null,
+        "op": "typeChoice",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": [
+          "Force"
+        ],
+        "defaultType": "Force",
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "+1 bonus to attack rolls and damage rolls"
+    },
+    {
+      "value": "0",
+      "quote": "deals Force damage instead of Piercing damage"
+    },
+    {
+      "value": "60",
+      "quote": "within 60 feet of yourself"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "If the arrow hits, the target must succeed on a DC 15 Strength saving throw or have the Restrained condition for 1 minute.",
+      "reason": "The attack rider applies a condition after a saving throw.",
+      "kind": "rider"
+    },
+    {
+      "quote": "As an action, a creature Restrained by an arrow can make a DC 20 Strength (Athletics) check to try to break the restraint",
+      "reason": "The target's check to end the restraint is not represented.",
+      "kind": "condition"
+    },
+    {
+      "quote": "The arrow teleports the target to an unoccupied space you can see within 10 feet of you.",
+      "reason": "Teleportation of the target is not represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "0dd14bf5d1aa8871",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,32 +14,14 @@
       "actions": [
         {
           "key": "redirect-attack",
-          "name": "Redirect the Attack",
+          "name": "Redirect Attack",
           "actionType": "reaction",
           "roll": "none",
+          "summary": "Become the target of a ranged attack made against a target within 5 feet of you.",
           "range": {
             "kind": "distance",
             "normal": 5
           }
-        }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "incoming": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "when": [
-            "optional",
-            "withShield"
-          ]
         }
       ]
     },
@@ -47,38 +29,64 @@
       "actions": [
         {
           "key": "redirect-attack",
-          "name": "Перенаправить атаку",
+          "name": "Перенаправление атаки",
           "actionType": "reaction",
           "roll": "none",
+          "summary": "Станьте целью дальнобойной атаки, совершённой по цели в пределах 5 футов от вас.",
           "range": {
             "kind": "distance",
             "normal": 5
           }
         }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "incoming": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "when": [
-            "optional",
-            "withShield"
-          ]
-        }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "redirect-attack",
+        "name": {
+          "en": "Redirect Attack",
+          "ru": "Перенаправление атаки"
+        },
+        "summary": {
+          "en": "Become the target of a ranged attack made against a target within 5 feet of you.",
+          "ru": "Станьте целью дальнобойной атаки, совершённой по цели в пределах 5 футов от вас."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 5,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "5",
+      "quote": "within 5 feet of you"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "a +2 bonus to Armor Class against ranged attack rolls",
+      "reason": "A situational AC bonus against one kind of attack cannot be represented as a sheet-number effect.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

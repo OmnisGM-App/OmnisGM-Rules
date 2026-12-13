@@ -3,58 +3,38 @@
   "basedOn": "46a174114f6978e9",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "incoming": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "dice": {
-                "count": 2,
-                "die": 8
-              },
-              "times": -1
-            }
-          ]
-        }
-      ]
-    },
-    "ru": {
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "incoming": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "dice": {
-                "count": 2,
-                "die": 8
-              },
-              "times": -1
-            }
-          ]
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "the ring reduces the damage you take by 2d8",
+      "reason": "The sheet cannot represent this reduction to incoming Cold damage.",
+      "kind": "other"
+    },
+    {
+      "quote": "you and everything you wear and carry are unharmed by temperatures of 0 degrees Fahrenheit or lower",
+      "reason": "Protection against environmental temperatures is not represented.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

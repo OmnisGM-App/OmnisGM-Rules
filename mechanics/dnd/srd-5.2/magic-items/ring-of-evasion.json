@@ -3,7 +3,7 @@
   "basedOn": "51119bc28fbd6dad",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "expend-charge-to-succeed",
-          "name": "Expend a Charge to Succeed",
+          "key": "evasion",
+          "name": "Evasion",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "When you fail a Dexterity saving throw while wearing the ring, you can expend 1 charge to succeed instead.",
+          "summary": "When you fail a Dexterity saving throw, succeed instead.",
           "cost": {
             "amount": 1
           }
@@ -36,11 +36,11 @@
     "ru": {
       "actions": [
         {
-          "key": "expend-charge-to-succeed",
-          "name": "Израсходовать заряд, чтобы преуспеть",
+          "key": "evasion",
+          "name": "Уклонение",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Когда вы проваливаете спасбросок Ловкости, нося кольцо, вы можете израсходовать 1 заряд, чтобы вместо этого преуспеть.",
+          "summary": "Когда вы проваливаете спасбросок Ловкости, вместо этого преуспейте.",
           "cost": {
             "amount": 1
           }
@@ -57,8 +57,66 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "evasion",
+        "name": {
+          "en": "Evasion",
+          "ru": "Уклонение"
+        },
+        "summary": {
+          "en": "When you fail a Dexterity saving throw, succeed instead.",
+          "ru": "Когда вы проваливаете спасбросок Ловкости, вместо этого преуспейте."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "This ring has 3 charges"
+    },
+    {
+      "value": "1d3",
+      "quote": "regains 1d3 expended charges daily at dawn"
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "succeed on that save instead",
+      "reason": "The reaction turns a failed Dexterity save into a success.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

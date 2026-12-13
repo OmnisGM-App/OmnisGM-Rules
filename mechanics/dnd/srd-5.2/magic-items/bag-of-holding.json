@@ -3,7 +3,7 @@
   "basedOn": "80ee5eba8acec545",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -16,7 +16,8 @@
           "key": "retrieve-item",
           "name": "Retrieve an Item",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Retrieve an item from the bag."
         }
       ]
     },
@@ -26,13 +27,54 @@
           "key": "retrieve-item",
           "name": "Извлечь предмет",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Извлеките предмет из сумки."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "retrieve-item",
+        "name": {
+          "en": "Retrieve an Item",
+          "ru": "Извлечь предмет"
+        },
+        "summary": {
+          "en": "Retrieve an item from the bag.",
+          "ru": "Извлеките предмет из сумки."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The bag holds enough air for 10 minutes of breathing, divided by the number of breathing creatures inside.",
+      "reason": "The shared air supply is not tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "Any creature within a 10-foot-radius Sphere centered on the gate is sucked through it to a random location on the Astral Plane.",
+      "reason": "The gate transports creatures to another location.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

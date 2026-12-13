@@ -3,7 +3,7 @@
   "basedOn": "1a69e47d9fc370c1",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "cast-jump",
-          "name": "Cast Jump",
+          "key": "jump",
+          "name": "Jump",
           "actionType": "other",
           "roll": "none",
-          "summary": "You cast Jump from the ring, targeting only yourself.",
+          "summary": "Cast Jump, targeting only yourself.",
           "range": {
             "kind": "self"
           }
@@ -27,11 +27,11 @@
     "ru": {
       "actions": [
         {
-          "key": "cast-jump",
-          "name": "Сотворить Прыжок",
+          "key": "jump",
+          "name": "Прыжок",
           "actionType": "other",
           "roll": "none",
-          "summary": "Вы сотворяете Прыжок из кольца, нацеливаясь только на себя.",
+          "summary": "Сотворите «Прыжок», нацелившись только на себя.",
           "range": {
             "kind": "self"
           }
@@ -39,8 +39,47 @@
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "jump",
+        "name": {
+          "en": "Jump",
+          "ru": "Прыжок"
+        },
+        "summary": {
+          "en": "Cast Jump, targeting only yourself.",
+          "ru": "Сотворите «Прыжок», нацелившись только на себя."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you can cast *Jump* from it",
+      "reason": "The item casts a spell whose mechanics are not specified in the item text.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

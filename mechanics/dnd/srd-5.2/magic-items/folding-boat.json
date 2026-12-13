@@ -3,7 +3,7 @@
   "basedOn": "09bdbd48621e3946",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,56 +13,90 @@
     "en": {
       "actions": [
         {
-          "key": "first-command-word",
+          "key": "rowboat",
           "name": "First Command Word",
           "actionType": "action",
           "roll": "none",
-          "summary": "The box unfolds into a Rowboat."
+          "summary": "Unfold the box into a Rowboat."
         },
         {
-          "key": "second-command-word",
+          "key": "keelboat",
           "name": "Second Command Word",
           "actionType": "action",
           "roll": "none",
-          "summary": "The box unfolds into a Keelboat."
-        },
-        {
-          "key": "third-command-word",
-          "name": "Third Command Word",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "The Folding Boat folds back into a box if no creatures are aboard."
+          "summary": "Unfold the box into a Keelboat."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "first-command-word",
+          "key": "rowboat",
           "name": "Первое командное слово",
           "actionType": "action",
           "roll": "none",
-          "summary": "Ящик разворачивается в гребную лодку."
+          "summary": "Разверните ящик в гребную лодку."
         },
         {
-          "key": "second-command-word",
+          "key": "keelboat",
           "name": "Второе командное слово",
           "actionType": "action",
           "roll": "none",
-          "summary": "Ящик разворачивается в килевую лодку."
-        },
-        {
-          "key": "third-command-word",
-          "name": "Третье командное слово",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Складная лодка складывается обратно в ящик, если на борту нет существ."
+          "summary": "Разверните ящик в килевую лодку."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "rowboat",
+        "name": {
+          "en": "First Command Word",
+          "ru": "Первое командное слово"
+        },
+        "summary": {
+          "en": "Unfold the box into a Rowboat.",
+          "ru": "Разверните ящик в гребную лодку."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "keelboat",
+        "name": {
+          "en": "Second Command Word",
+          "ru": "Второе командное слово"
+        },
+        "summary": {
+          "en": "Unfold the box into a Keelboat.",
+          "ru": "Разверните ящик в килевую лодку."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

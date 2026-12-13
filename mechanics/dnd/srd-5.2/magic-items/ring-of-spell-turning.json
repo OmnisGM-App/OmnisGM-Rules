@@ -3,7 +3,7 @@
   "basedOn": "7a065c6f0f32a673",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -16,8 +16,7 @@
           "key": "deflect-spell",
           "name": "Deflect Spell",
           "actionType": "reaction",
-          "roll": "none",
-          "summary": "Deflect a spell that targeted only you and didn't create an area of effect back at its caster."
+          "roll": "none"
         }
       ],
       "effects": [
@@ -25,61 +24,11 @@
           "roll": {
             "kind": "stat",
             "statId": [
-              "saves.str"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.dex"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.con"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.int"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.wis"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
               "saves.cha"
             ]
           },
@@ -93,10 +42,9 @@
       "actions": [
         {
           "key": "deflect-spell",
-          "name": "Отразить заклинание",
+          "name": "Отражение заклинания",
           "actionType": "reaction",
-          "roll": "none",
-          "summary": "Реакцией отразить обратно в заклинателя заклинание, нацеленное только на вас и не создающее области воздействия."
+          "roll": "none"
         }
       ],
       "effects": [
@@ -104,61 +52,11 @@
           "roll": {
             "kind": "stat",
             "statId": [
-              "saves.str"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.dex"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.con"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.int"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.wis"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
               "saves.cha"
             ]
           },
@@ -169,8 +67,77 @@
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "deflect-spell",
+        "name": {
+          "en": "Deflect Spell",
+          "ru": "Отражение заклинания"
+        },
+        "summary": null,
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "saves.str",
+            "saves.dex",
+            "saves.con",
+            "saves.int",
+            "saves.wis",
+            "saves.cha"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "If you succeed on the save for a spell of level 7 or lower, the spell has no effect on you.",
+      "reason": "Conditional immunity to a spell after a successful save cannot be represented.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "the caster must make a saving throw against the spell using their own spell save DC",
+      "reason": "The reflected spell's save depends on the caster's spell and DC.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

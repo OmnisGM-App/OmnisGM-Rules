@@ -3,7 +3,7 @@
   "basedOn": "b7371353ee325a8c",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "entangle-creature",
-          "name": "Entangle a creature",
+          "key": "entangle",
+          "name": "Entangle",
           "actionType": "action",
           "roll": "save",
           "save": {
@@ -26,26 +26,14 @@
             "kind": "distance",
             "normal": 20
           }
-        },
-        {
-          "key": "repeat-entanglement-command",
-          "name": "Repeat the entanglement command",
-          "actionType": "bonus",
-          "roll": "none"
-        },
-        {
-          "key": "coil-rope-in-hand",
-          "name": "Coil the rope in your hand",
-          "actionType": "reaction",
-          "roll": "none"
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "entangle-creature",
-          "name": "Опутать существо",
+          "key": "entangle",
+          "name": "Опутать",
           "actionType": "action",
           "roll": "save",
           "save": {
@@ -57,24 +45,72 @@
             "kind": "distance",
             "normal": 20
           }
-        },
-        {
-          "key": "repeat-entanglement-command",
-          "name": "Повторить приказ об опутывании",
-          "actionType": "bonus",
-          "roll": "none"
-        },
-        {
-          "key": "coil-rope-in-hand",
-          "name": "Свернуть верёвку в руке",
-          "actionType": "reaction",
-          "roll": "none"
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "entangle",
+        "name": {
+          "en": "Entangle",
+          "ru": "Опутать"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 20,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "15",
+      "quote": "DC 15 Dexterity saving throw"
+    },
+    {
+      "value": "20",
+      "quote": "within 20 feet of yourself"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The target must succeed on a DC 15 Dexterity saving throw or have the Restrained condition.",
+      "reason": "The condition applies to a target on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "A target Restrained by the rope can take an action to make its choice of a DC 15 Strength (Athletics) or Dexterity (Acrobatics) check.",
+      "reason": "The target can make a choice of checks to escape.",
+      "kind": "other"
+    },
+    {
+      "quote": "The rope has AC 20, HP 20, and Immunity to Poison and Psychic damage. It regains 1 Hit Point every 5 minutes as long as it has at least 1 Hit Point.",
+      "reason": "The rope's own defenses, hit points, and regeneration are not character statistics.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

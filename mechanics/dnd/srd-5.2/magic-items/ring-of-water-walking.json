@@ -3,7 +3,7 @@
   "basedOn": "5d032ef69731760c",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Water Walk",
           "actionType": "other",
           "roll": "none",
+          "summary": "Cast Water Walk, targeting only yourself.",
           "range": {
             "kind": "self"
           }
@@ -30,6 +31,7 @@
           "name": "Хождение по воде",
           "actionType": "other",
           "roll": "none",
+          "summary": "Сотворите «Хождение по воде», нацеливаясь только на себя.",
           "range": {
             "kind": "self"
           }
@@ -37,8 +39,47 @@
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "water-walk",
+        "name": {
+          "en": "Water Walk",
+          "ru": "Хождение по воде"
+        },
+        "summary": {
+          "en": "Cast Water Walk, targeting only yourself.",
+          "ru": "Сотворите «Хождение по воде», нацеливаясь только на себя."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you cast *Water Walk* from it",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

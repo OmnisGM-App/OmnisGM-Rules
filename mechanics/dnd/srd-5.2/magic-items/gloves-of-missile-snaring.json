@@ -3,7 +3,7 @@
   "basedOn": "fd675c6b854ad6d5",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Reduce Damage",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Reduce the damage by 1d10 plus your Dexterity modifier if you have a free hand."
+          "summary": "When hit by a Ranged or Thrown weapon attack, use a free hand to reduce its damage by 1d10 plus your Dexterity modifier. If the damage is reduced to 0, you can catch sufficiently small ammunition or the weapon."
         }
       ]
     },
@@ -28,13 +28,48 @@
           "name": "Снизить урон",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Снизить урон на 1d10 плюс ваш модификатор Ловкости, если у вас есть свободная рука."
+          "summary": "Когда по вам попадает атака дальнобойным или метательным оружием, свободной рукой снизьте урон на 1d10 плюс модификатор Ловкости. Если урон снижен до 0, вы можете поймать достаточно маленький боеприпас или оружие."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "reduce-damage",
+        "name": {
+          "en": "Reduce Damage",
+          "ru": "Снизить урон"
+        },
+        "summary": {
+          "en": "When hit by a Ranged or Thrown weapon attack, use a free hand to reduce its damage by 1d10 plus your Dexterity modifier. If the damage is reduced to 0, you can catch sufficiently small ammunition or the weapon.",
+          "ru": "Когда по вам попадает атака дальнобойным или метательным оружием, свободной рукой снизьте урон на 1d10 плюс модификатор Ловкости. Если урон снижен до 0, вы можете поймать достаточно маленький боеприпас или оружие."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "reduce the damage by 1d10 plus your Dexterity modifier",
+      "reason": "The action cannot represent this damage reduction.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

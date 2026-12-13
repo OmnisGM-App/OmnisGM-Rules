@@ -3,7 +3,7 @@
   "basedOn": "57f240ac56fd1b03",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -16,14 +16,15 @@
           "key": "first-command-word",
           "name": "First Command Word",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "The gem sheds light until you repeat the command word as a Bonus Action or use another function of the gem."
         },
         {
           "key": "second-command-word",
           "name": "Second Command Word",
           "actionType": "action",
           "roll": "save",
-          "ability": "con",
+          "summary": "Fire a beam at a creature; on a failed save, it has the Blinded condition for 1 minute and repeats the save at the end of each turn.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -42,7 +43,7 @@
           "name": "Third Command Word",
           "actionType": "action",
           "roll": "save",
-          "ability": "con",
+          "summary": "Creatures in a cone make saves as if struck by the beam.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -67,14 +68,15 @@
           "key": "first-command-word",
           "name": "Первое командное слово",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Самоцвет испускает свет, пока вы бонусным действием не повторите командное слово или не используете другую функцию самоцвета."
         },
         {
           "key": "second-command-word",
           "name": "Второе командное слово",
           "actionType": "action",
           "roll": "save",
-          "ability": "con",
+          "summary": "Луч поражает существо; при провале спасброска оно получает состояние «Ослеплённый» на 1 минуту и повторяет спасбросок в конце каждого своего хода.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -93,7 +95,7 @@
           "name": "Третье командное слово",
           "actionType": "action",
           "roll": "save",
-          "ability": "con",
+          "summary": "Существа в конусе совершают спасбросок, как если бы их поразил луч.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -113,8 +115,130 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "first-command-word",
+        "name": {
+          "en": "First Command Word",
+          "ru": "Первое командное слово"
+        },
+        "summary": {
+          "en": "The gem sheds light until you repeat the command word as a Bonus Action or use another function of the gem.",
+          "ru": "Самоцвет испускает свет, пока вы бонусным действием не повторите командное слово или не используете другую функцию самоцвета."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "second-command-word",
+        "name": {
+          "en": "Second Command Word",
+          "ru": "Второе командное слово"
+        },
+        "summary": {
+          "en": "Fire a beam at a creature; on a failed save, it has the Blinded condition for 1 minute and repeats the save at the end of each turn.",
+          "ru": "Луч поражает существо; при провале спасброска оно получает состояние «Ослеплённый» на 1 минуту и повторяет спасбросок в конце каждого своего хода."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "third-command-word",
+        "name": {
+          "en": "Third Command Word",
+          "ru": "Третье командное слово"
+        },
+        "summary": {
+          "en": "Creatures in a cone make saves as if struck by the beam.",
+          "ru": "Существа в конусе совершают спасбросок, как если бы их поразил луч."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 50,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "50",
+      "quote": "This prism has 50 charges."
+    },
+    {
+      "value": "1",
+      "quote": "You expend 1 charge"
+    },
+    {
+      "value": "60",
+      "quote": "within 60 feet"
+    },
+    {
+      "value": "15",
+      "quote": "DC 15 Constitution saving throw"
+    },
+    {
+      "value": "5",
+      "quote": "You expend 5 charges"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The creature must succeed on a DC 15 Constitution saving throw or have the Blinded condition for 1 minute. The creature repeats the save at the end of each of its turns, ending the effect on itself on a success.",
+      "reason": "The failed-save condition and repeated save apply to a target.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

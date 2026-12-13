@@ -3,7 +3,7 @@
   "basedOn": "a680dc2bcffca611",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,9 +17,12 @@
           "name": "Create Swan Boat",
           "actionType": "action",
           "roll": "none",
-          "summary": "Touch a body of water at least 60 feet in diameter to create the boat.",
+          "summary": "Touch the token to a body of water at least 60 feet in diameter to create a swan boat.",
           "range": {
             "kind": "touch"
+          },
+          "cost": {
+            "amount": 1
           }
         },
         {
@@ -27,9 +30,13 @@
           "name": "Command Boat",
           "actionType": "action",
           "roll": "none",
-          "summary": "Command the boat to move or turn up to 90 degrees."
+          "summary": "While on the boat, command it to move or turn up to 90 degrees."
         }
-      ]
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
     },
     "ru": {
       "actions": [
@@ -38,23 +45,97 @@
           "name": "Создать лебединую лодку",
           "actionType": "action",
           "roll": "none",
-          "summary": "Коснуться водоёма диаметром не менее 60 футов, чтобы создать лодку.",
+          "summary": "Коснитесь талисманом водоёма диаметром не менее 60 футов, чтобы создать лебединую лодку.",
           "range": {
             "kind": "touch"
+          },
+          "cost": {
+            "amount": 1
           }
         },
         {
           "key": "command-boat",
-          "name": "Управить лодкой",
+          "name": "Приказать лодке",
           "actionType": "action",
           "roll": "none",
-          "summary": "Приказать лодке двигаться или повернуть на угол до 90 градусов."
+          "summary": "Находясь на лодке, прикажите ей двигаться или повернуть на угол до 90 градусов."
         }
-      ]
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "create-boat",
+        "name": {
+          "en": "Create Swan Boat",
+          "ru": "Создать лебединую лодку"
+        },
+        "summary": {
+          "en": "Touch the token to a body of water at least 60 feet in diameter to create a swan boat.",
+          "ru": "Коснитесь талисманом водоёма диаметром не менее 60 футов, чтобы создать лебединую лодку."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "touch",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "command-boat",
+        "name": {
+          "en": "Command Boat",
+          "ru": "Приказать лодке"
+        },
+        "summary": {
+          "en": "While on the boat, command it to move or turn up to 90 degrees.",
+          "ru": "Находясь на лодке, прикажите ей двигаться или повернуть на угол до 90 градусов."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "single-use effect"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

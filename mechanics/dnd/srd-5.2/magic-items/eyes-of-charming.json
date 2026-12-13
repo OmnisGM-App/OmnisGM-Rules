@@ -3,7 +3,7 @@
   "basedOn": "9ce6e671e8dad777",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,44 +13,102 @@
     "en": {
       "actions": [
         {
-          "key": "cast-charm-person",
-          "name": "Cast Charm Person",
+          "key": "charm-person",
+          "name": "Charm Person",
           "actionType": "other",
           "roll": "none",
-          "summary": "Expend charges to cast Charm Person.",
+          "summary": "Expend charges to cast Charm Person; each additional charge increases the spell's level by one.",
           "cost": {
-            "min": 1,
-            "max": 3
+            "amount": 1
           }
         }
       ],
       "uses": {
         "max": 3,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
       "actions": [
         {
-          "key": "cast-charm-person",
-          "name": "Сотворить Очарование личности",
+          "key": "charm-person",
+          "name": "Очарование личности",
           "actionType": "other",
           "roll": "none",
-          "summary": "Израсходовать заряды, чтобы сотворить Очарование личности.",
+          "summary": "Израсходуйте заряды, чтобы сотворить «Очарование личности»; каждый дополнительный заряд повышает уровень заклинания на один.",
           "cost": {
-            "min": 1,
-            "max": 3
+            "amount": 1
           }
         }
       ],
       "uses": {
         "max": 3,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "charm-person",
+        "name": {
+          "en": "Charm Person",
+          "ru": "Очарование личности"
+        },
+        "summary": {
+          "en": "Expend charges to cast Charm Person; each additional charge increases the spell's level by one.",
+          "ru": "Израсходуйте заряды, чтобы сотворить «Очарование личности»; каждый дополнительный заряд повышает уровень заклинания на один."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "all"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "They have 3 charges."
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 or more charges"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast *Charm Person* (save DC 13)",
+      "reason": "The item casts a spell with a specified save DC.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "1ab202097601e333",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink the Potion",
+          "name": "Drink",
           "actionType": "other",
           "roll": "none",
-          "summary": "Gain the effect of Haste for 1 minute."
+          "summary": "Gain the effect of Haste for 1 minute without concentration or its ending lethargy."
         }
       ]
     },
@@ -25,16 +25,51 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
+          "name": "Выпить",
           "actionType": "other",
           "roll": "none",
-          "summary": "Получить эффект Ускорения на 1 минуту."
+          "summary": "Получите эффект Ускорения на 1 минуту без концентрации и последующей апатии."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink",
+          "ru": "Выпить"
+        },
+        "summary": {
+          "en": "Gain the effect of Haste for 1 minute without concentration or its ending lethargy.",
+          "ru": "Получите эффект Ускорения на 1 минуту без концентрации и последующей апатии."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you gain the effect of the *Haste* spell",
+      "reason": "The potion grants a spell's effect.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

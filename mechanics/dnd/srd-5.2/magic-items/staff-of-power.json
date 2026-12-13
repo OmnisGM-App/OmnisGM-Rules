@@ -3,7 +3,7 @@
   "basedOn": "fdbb6b6c9952e683",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "cast-cone-of-cold",
-          "name": "Cast Cone of Cold",
+          "key": "cone-of-cold",
+          "name": "Cone of Cold",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -22,8 +22,8 @@
           }
         },
         {
-          "key": "cast-fireball",
-          "name": "Cast Fireball",
+          "key": "fireball",
+          "name": "Fireball (level 5 version)",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -31,8 +31,8 @@
           }
         },
         {
-          "key": "cast-globe-of-invulnerability",
-          "name": "Cast Globe of Invulnerability",
+          "key": "globe-of-invulnerability",
+          "name": "Globe of Invulnerability",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -40,8 +40,8 @@
           }
         },
         {
-          "key": "cast-hold-monster",
-          "name": "Cast Hold Monster",
+          "key": "hold-monster",
+          "name": "Hold Monster",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -49,8 +49,8 @@
           }
         },
         {
-          "key": "cast-levitate",
-          "name": "Cast Levitate",
+          "key": "levitate",
+          "name": "Levitate",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -58,8 +58,8 @@
           }
         },
         {
-          "key": "cast-lightning-bolt",
-          "name": "Cast Lightning Bolt",
+          "key": "lightning-bolt",
+          "name": "Lightning Bolt (level 5 version)",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -67,8 +67,8 @@
           }
         },
         {
-          "key": "cast-magic-missile",
-          "name": "Cast Magic Missile",
+          "key": "magic-missile",
+          "name": "Magic Missile",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -76,8 +76,8 @@
           }
         },
         {
-          "key": "cast-ray-of-enfeeblement",
-          "name": "Cast Ray of Enfeeblement",
+          "key": "ray-of-enfeeblement",
+          "name": "Ray of Enfeeblement",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -85,8 +85,8 @@
           }
         },
         {
-          "key": "cast-wall-of-force",
-          "name": "Cast Wall of Force",
+          "key": "wall-of-force",
+          "name": "Wall of Force",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -154,23 +154,6 @@
           ]
         },
         {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack",
-              "spell"
-            ],
-            "slot": "test"
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ]
-        },
-        {
           "target": "saves.str",
           "op": "add",
           "value": 0,
@@ -229,6 +212,23 @@
               "const": 2
             }
           ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
         }
       ],
       "uses": {
@@ -245,8 +245,8 @@
     "ru": {
       "actions": [
         {
-          "key": "cast-cone-of-cold",
-          "name": "Сотворить Конус холода",
+          "key": "cone-of-cold",
+          "name": "Конус холода",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -254,8 +254,8 @@
           }
         },
         {
-          "key": "cast-fireball",
-          "name": "Сотворить Огненный шар",
+          "key": "fireball",
+          "name": "Огненный шар (версия 5-го уровня)",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -263,8 +263,8 @@
           }
         },
         {
-          "key": "cast-globe-of-invulnerability",
-          "name": "Сотворить Сферу неуязвимости",
+          "key": "globe-of-invulnerability",
+          "name": "Сфера неуязвимости",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -272,8 +272,8 @@
           }
         },
         {
-          "key": "cast-hold-monster",
-          "name": "Сотворить Удержание чудовища",
+          "key": "hold-monster",
+          "name": "Удержание чудовища",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -281,8 +281,8 @@
           }
         },
         {
-          "key": "cast-levitate",
-          "name": "Сотворить Левитацию",
+          "key": "levitate",
+          "name": "Левитация",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -290,8 +290,8 @@
           }
         },
         {
-          "key": "cast-lightning-bolt",
-          "name": "Сотворить Молнию",
+          "key": "lightning-bolt",
+          "name": "Молния (версия 5-го уровня)",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -299,8 +299,8 @@
           }
         },
         {
-          "key": "cast-magic-missile",
-          "name": "Сотворить Магическую стрелу",
+          "key": "magic-missile",
+          "name": "Магическая стрела",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -308,8 +308,8 @@
           }
         },
         {
-          "key": "cast-ray-of-enfeeblement",
-          "name": "Сотворить Луч ослабления",
+          "key": "ray-of-enfeeblement",
+          "name": "Луч ослабления",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -317,8 +317,8 @@
           }
         },
         {
-          "key": "cast-wall-of-force",
-          "name": "Сотворить Стену силы",
+          "key": "wall-of-force",
+          "name": "Стена силы",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -386,23 +386,6 @@
           ]
         },
         {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack",
-              "spell"
-            ],
-            "slot": "test"
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ]
-        },
-        {
           "target": "saves.str",
           "op": "add",
           "value": 0,
@@ -461,6 +444,23 @@
               "const": 2
             }
           ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
         }
       ],
       "uses": {
@@ -475,8 +475,435 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "cone-of-cold",
+        "name": {
+          "en": "Cone of Cold",
+          "ru": "Конус холода"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "fireball",
+        "name": {
+          "en": "Fireball (level 5 version)",
+          "ru": "Огненный шар (версия 5-го уровня)"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "globe-of-invulnerability",
+        "name": {
+          "en": "Globe of Invulnerability",
+          "ru": "Сфера неуязвимости"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 6,
+        "costMax": null
+      },
+      {
+        "key": "hold-monster",
+        "name": {
+          "en": "Hold Monster",
+          "ru": "Удержание чудовища"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "levitate",
+        "name": {
+          "en": "Levitate",
+          "ru": "Левитация"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "lightning-bolt",
+        "name": {
+          "en": "Lightning Bolt (level 5 version)",
+          "ru": "Молния (версия 5-го уровня)"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "magic-missile",
+        "name": {
+          "en": "Magic Missile",
+          "ru": "Магическая стрела"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "ray-of-enfeeblement",
+        "name": {
+          "en": "Ray of Enfeeblement",
+          "ru": "Луч ослабления"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-force",
+        "name": {
+          "en": "Wall of Force",
+          "ru": "Стена силы"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "retributive-strike",
+        "name": {
+          "en": "Retributive Strike",
+          "ru": "Возмездный удар"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "half"
+        },
+        "range": {
+          "kind": "self",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "ac",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.str",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.dex",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.con",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.int",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.wis",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.cha",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack",
+            "spell"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": false
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 20,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "2d8+4"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "20",
+      "quote": "This staff has 20 charges"
+    },
+    {
+      "value": "2",
+      "quote": "+2 bonus"
+    },
+    {
+      "value": "5",
+      "quote": "| Cone of Cold                     | 5           |"
+    },
+    {
+      "value": "6",
+      "quote": "| Globe of Invulnerability         | 6           |"
+    },
+    {
+      "value": "1",
+      "quote": "| Magic Missile                    | 1           |"
+    },
+    {
+      "value": "2d8+4",
+      "quote": "The staff regains 2d8 + 4 expended charges daily at dawn"
+    },
+    {
+      "value": "17",
+      "quote": "DC 17 Dexterity saving throw"
+    },
+    {
+      "value": "30",
+      "quote": "30-foot Emanation"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you can cast one of the spells on the following table from it",
+      "reason": "The staff casts the listed spells.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the last charge, roll 1d20. On a 1, the staff retains its +2 bonus to attack rolls and damage rolls but loses all other properties. On a 20, the staff regains 1d8 + 2 charges.",
+      "reason": "The last charge triggers a roll with alternate outcomes and conditional recharge.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You have a 50 percent chance to instantly travel to a random plane of existence, avoiding the explosion.",
+      "reason": "The chance and planar travel are not represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "you take Force damage equal to 16 times the number of charges in the staff",
+      "reason": "Damage depends on the number of remaining charges.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "a creature takes Force damage equal to 4 times the number of charges in the staff",
+      "reason": "Damage depends on the number of remaining charges.",
+      "kind": "damage-roll"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

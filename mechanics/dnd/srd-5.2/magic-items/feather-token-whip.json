@@ -3,7 +3,7 @@
   "basedOn": "622cbb59b8a141d9",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "throw-token",
-          "name": "Throw the Token",
+          "key": "create-whip",
+          "name": "Create Whip",
           "actionType": "action",
           "roll": "none",
-          "summary": "Throw the token to a point within 10 feet of yourself; it disappears and a floating whip takes its place.",
+          "summary": "Throw the token to a point within 10 feet to create a floating whip.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -31,7 +31,7 @@
           "name": "Whip Attack",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Make a melee spell attack against a creature within 10 feet of the whip.",
+          "summary": "Make a melee spell attack against a creature within 10 feet of the whip, with a +9 attack bonus.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -45,11 +45,11 @@
           ]
         },
         {
-          "key": "direct-the-whip",
-          "name": "Direct the Whip",
+          "key": "move-and-attack",
+          "name": "Move Whip and Attack",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Direct the whip to fly up to 20 feet and repeat the attack against a creature within 10 feet of it.",
+          "summary": "Direct the whip to fly up to 20 feet and repeat the attack.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -63,27 +63,6 @@
           ]
         }
       ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack",
-              "melee",
-              "spell"
-            ],
-            "slot": "test",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 9
-            }
-          ]
-        }
-      ],
       "uses": {
         "max": 1,
         "used": 0
@@ -92,11 +71,11 @@
     "ru": {
       "actions": [
         {
-          "key": "throw-token",
-          "name": "Бросить талисман",
+          "key": "create-whip",
+          "name": "Создать кнут",
           "actionType": "action",
           "roll": "none",
-          "summary": "Бросить талисман в точку в пределах 10 футов от себя; он исчезает, и на его месте появляется парящий кнут.",
+          "summary": "Бросьте талисман в точку в пределах 10 футов, чтобы создать парящий кнут.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -110,7 +89,7 @@
           "name": "Атака кнутом",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Совершить рукопашную атаку заклинанием по существу в пределах 10 футов от кнута.",
+          "summary": "Совершите рукопашную атаку заклинанием по существу в пределах 10 футов от кнута с бонусом атаки +9.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -124,11 +103,11 @@
           ]
         },
         {
-          "key": "direct-the-whip",
-          "name": "Направить кнут",
+          "key": "move-and-attack",
+          "name": "Переместить кнут и атаковать",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Направить кнут пролететь до 20 футов и повторить атаку по существу в пределах 10 футов от него.",
+          "summary": "Направьте кнут пролететь до 20 футов и повторить атаку.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -142,35 +121,143 @@
           ]
         }
       ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack",
-              "melee",
-              "spell"
-            ],
-            "slot": "test",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 9
-            }
-          ]
-        }
-      ],
       "uses": {
         "max": 1,
         "used": 0
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "create-whip",
+        "name": {
+          "en": "Create Whip",
+          "ru": "Создать кнут"
+        },
+        "summary": {
+          "en": "Throw the token to a point within 10 feet to create a floating whip.",
+          "ru": "Бросьте талисман в точку в пределах 10 футов, чтобы создать парящий кнут."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 10,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "whip-attack",
+        "name": {
+          "en": "Whip Attack",
+          "ru": "Атака кнутом"
+        },
+        "summary": {
+          "en": "Make a melee spell attack against a creature within 10 feet of the whip, with a +9 attack bonus.",
+          "ru": "Совершите рукопашную атаку заклинанием по существу в пределах 10 футов от кнута с бонусом атаки +9."
+        },
+        "actionType": "bonus",
+        "roll": "attack",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 10,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "bonus": 5,
+            "type": "Force"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "move-and-attack",
+        "name": {
+          "en": "Move Whip and Attack",
+          "ru": "Переместить кнут и атаковать"
+        },
+        "summary": {
+          "en": "Direct the whip to fly up to 20 feet and repeat the attack.",
+          "ru": "Направьте кнут пролететь до 20 футов и повторить атаку."
+        },
+        "actionType": "bonus",
+        "roll": "attack",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 10,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "bonus": 5,
+            "type": "Force"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "single-use effect"
+    },
+    {
+      "value": "10",
+      "quote": "within 10 feet"
+    },
+    {
+      "value": "1d6",
+      "quote": "1d6 + 5"
+    },
+    {
+      "value": "5",
+      "quote": "1d6 + 5"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "with an attack bonus of +9",
+      "reason": "The action schema has no field for a fixed attack bonus.",
+      "kind": "other"
+    },
+    {
+      "quote": "direct the whip to fly up to 20 feet",
+      "reason": "The whip's movement is not the holder's movement.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

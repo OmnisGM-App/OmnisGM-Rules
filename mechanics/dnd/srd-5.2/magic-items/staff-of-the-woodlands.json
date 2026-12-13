@@ -3,7 +3,7 @@
   "basedOn": "010303860ade4473",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -89,6 +89,7 @@
           "name": "Tree Form",
           "actionType": "action",
           "roll": "none",
+          "summary": "Transform the staff into a tree.",
           "cost": {
             "amount": 1
           }
@@ -133,6 +134,7 @@
           "roll": {
             "kind": "action",
             "tags": [
+              "attack",
               "spell"
             ],
             "slot": "test"
@@ -235,6 +237,7 @@
           "name": "Форма дерева",
           "actionType": "action",
           "roll": "none",
+          "summary": "Превратить посох в дерево.",
           "cost": {
             "amount": 1
           }
@@ -279,6 +282,7 @@
           "roll": {
             "kind": "action",
             "tags": [
+              "attack",
               "spell"
             ],
             "slot": "test"
@@ -303,8 +307,285 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "animal-friendship",
+        "name": {
+          "en": "Animal Friendship",
+          "ru": "Дружба с животными"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "awaken",
+        "name": {
+          "en": "Awaken",
+          "ru": "Пробуждение"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "barkskin",
+        "name": {
+          "en": "Barkskin",
+          "ru": "Кора"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "locate-animals-or-plants",
+        "name": {
+          "en": "Locate Animals or Plants",
+          "ru": "Поиск животных или растений"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "pass-without-trace",
+        "name": {
+          "en": "Pass without Trace",
+          "ru": "Бесследное передвижение"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "speak-with-animals",
+        "name": {
+          "en": "Speak with Animals",
+          "ru": "Разговор с животными"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "speak-with-plants",
+        "name": {
+          "en": "Speak with Plants",
+          "ru": "Разговор с растениями"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-thorns",
+        "name": {
+          "en": "Wall of Thorns",
+          "ru": "Стена тернов"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 6,
+        "costMax": null
+      },
+      {
+        "key": "tree-form",
+        "name": {
+          "en": "Tree Form",
+          "ru": "Форма дерева"
+        },
+        "summary": {
+          "en": "Transform the staff into a tree.",
+          "ru": "Превратить посох в дерево."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack",
+            "spell"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": false
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 6,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "6",
+      "quote": "This staff has 6 charges"
+    },
+    {
+      "value": "2",
+      "quote": "+2 bonus to attack rolls"
+    },
+    {
+      "value": "1",
+      "quote": "| Animal Friendship        | 1           |"
+    },
+    {
+      "value": "5",
+      "quote": "| Awaken                   | 5           |"
+    },
+    {
+      "value": "3",
+      "quote": "| Speak with Plants        | 3           |"
+    },
+    {
+      "value": "1d6",
+      "quote": "The staff regains 1d6 expended charges daily at dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you can cast one of the spells on the following table from it",
+      "reason": "The staff casts spells.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the last charge, roll 1d20. On a 1, the staff loses its properties and becomes a nonmagical Quarterstaff.",
+      "reason": "The last charge can cause the staff to lose its magic.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "5cea7c0a82fb0677",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "use-etherealness",
-          "name": "Use Etherealness",
+          "key": "etherealness",
+          "name": "Etherealness",
           "actionType": "action",
           "roll": "none",
-          "summary": "You gain the effect of the Etherealness spell.",
+          "summary": "Speak the command word to gain the effect of the Etherealness spell.",
           "cost": {
             "amount": 1
           }
@@ -25,17 +25,20 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
       "actions": [
         {
-          "key": "use-etherealness",
-          "name": "Использовать «Эфирность»",
+          "key": "etherealness",
+          "name": "Эфирность",
           "actionType": "action",
           "roll": "none",
-          "summary": "Вы получаете эффект заклинания «Эфирность».",
+          "summary": "Произнесите командное слово, чтобы получить эффект заклинания «Эфирность».",
           "cost": {
             "amount": 1
           }
@@ -43,12 +46,65 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "etherealness",
+        "name": {
+          "en": "Etherealness",
+          "ru": "Эфирность"
+        },
+        "summary": {
+          "en": "Speak the command word to gain the effect of the Etherealness spell.",
+          "ru": "Произнесите командное слово, чтобы получить эффект заклинания «Эфирность»."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "This property of the armor can't be used again until the next dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "gain the effect of the *Etherealness* spell",
+      "reason": "The spell's effect is not represented in the item action.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "7416cbaa2e5dd4d7",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,22 @@
     "en": {
       "actions": [
         {
+          "key": "splash",
+          "name": "Splash",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "fountain",
+          "name": "Fountain",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
           "key": "geyser",
           "name": "Geyser",
           "actionType": "action",
           "roll": "save",
-          "ability": "str",
           "save": {
             "ability": "str",
             "dc": 13,
@@ -38,11 +49,22 @@
     "ru": {
       "actions": [
         {
+          "key": "splash",
+          "name": "Всплеск",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "fountain",
+          "name": "Фонтан",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
           "key": "geyser",
           "name": "Гейзер",
           "actionType": "action",
           "roll": "save",
-          "ability": "str",
           "save": {
             "ability": "str",
             "dc": 13,
@@ -61,8 +83,101 @@
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "splash",
+        "name": {
+          "en": "Splash",
+          "ru": "Всплеск"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "fountain",
+        "name": {
+          "en": "Fountain",
+          "ru": "Фонтан"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "geyser",
+        "name": {
+          "en": "Geyser",
+          "ru": "Гейзер"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "str",
+          "dcFrom": null,
+          "dc": 13,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "1d4",
+            "bonus": null,
+            "type": "Bludgeoning"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "13",
+      "quote": "DC 13 Strength saving throw"
+    },
+    {
+      "value": "1d4",
+      "quote": "1d4 Bludgeoning damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "have the Prone condition",
+      "reason": "The condition applies to the target on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "One creature of your choice in the Line",
+      "reason": "Only one creature is affected.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,21 +3,83 @@
   "basedOn": "39199236bfc5c97f",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "cast-stored-spell",
+          "name": "Cast a Stored Spell",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-stored-spell",
+          "name": "Сотворение хранимого заклинания",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ]
+    }
   },
-  "blocked": [
-    "critic [omitted]: actions — The answer omits the action for storing a spell in the ring; this is a holder-activatable operation with no named item action cost, so it should be represented as an action. («Any creature can cast a spell of level 1 through 5 into the ring by touching the ring as the spell is cast.»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "cast-stored-spell",
+        "name": {
+          "en": "Cast a Stored Spell",
+          "ru": "Сотворение хранимого заклинания"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The ring can store up to 5 levels worth of spells at a time.",
+      "reason": "The shared capacity for stored spell levels cannot be tracked.",
+      "kind": "charges"
+    },
+    {
+      "quote": "it contains 1d6 − 1 levels of stored spells chosen by the GM",
+      "reason": "The initial stored spells and their rolled total level cannot be represented.",
+      "kind": "spell"
+    },
+    {
+      "quote": "cast a spell of level 1 through 5 into the ring",
+      "reason": "The stored spell and its slot level must be tracked.",
+      "kind": "spell"
+    },
+    {
+      "quote": "you can cast any spell stored in it",
+      "reason": "The ring casts a stored spell using the original caster's spell statistics.",
+      "kind": "spell"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

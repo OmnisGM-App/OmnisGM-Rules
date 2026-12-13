@@ -3,7 +3,7 @@
   "basedOn": "d8323a05455326ee",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,13 +13,13 @@
     "en": {
       "actions": [
         {
-          "key": "summon-warrior-spirits",
-          "name": "Summon Warrior Spirits",
+          "key": "blow-horn",
+          "name": "Blow the Horn",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 60
+          "summary": "Summon warrior spirits.",
+          "cost": {
+            "amount": 1
           }
         }
       ],
@@ -32,13 +32,13 @@
     "ru": {
       "actions": [
         {
-          "key": "summon-warrior-spirits",
-          "name": "Призвать духов воинов",
+          "key": "blow-horn",
+          "name": "Подуть в рог",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 60
+          "summary": "Призвать духов воинов.",
+          "cost": {
+            "amount": 1
           }
         }
       ],
@@ -49,8 +49,65 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "blow-horn",
+        "name": {
+          "en": "Blow the Horn",
+          "ru": "Подуть в рог"
+        },
+        "summary": {
+          "en": "Summon warrior spirits.",
+          "ru": "Призвать духов воинов."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "7 days",
+        "ru": "7 дней"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once you use the horn"
+    },
+    {
+      "value": "7 days",
+      "quote": "7 days"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "**Spirits:** 2",
+      "reason": "The number of summoned spirits cannot be represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

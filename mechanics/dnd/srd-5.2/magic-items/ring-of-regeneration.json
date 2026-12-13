@@ -3,7 +3,7 @@
   "basedOn": "0a8a2ee472b22de7",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,28 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you regain 1d6 Hit Points every 10 minutes if you have at least 1 Hit Point",
+      "reason": "Recurring healing at a time interval cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "the missing part to regrow and return to full functionality after 1d6 + 1 days",
+      "reason": "Regrowth after a rolled duration cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

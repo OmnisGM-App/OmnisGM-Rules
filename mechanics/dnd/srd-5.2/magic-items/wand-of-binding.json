@@ -3,7 +3,7 @@
   "basedOn": "cc7518895c6bbb47",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,7 +14,7 @@
       "actions": [
         {
           "key": "hold-monster",
-          "name": "Cast Hold Monster",
+          "name": "Hold Monster",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -23,7 +23,7 @@
         },
         {
           "key": "hold-person",
-          "name": "Cast Hold Person",
+          "name": "Hold Person",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -46,7 +46,7 @@
       "actions": [
         {
           "key": "hold-monster",
-          "name": "Сотворить «Удержание чудовища»",
+          "name": "Удержание чудовища",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -55,7 +55,7 @@
         },
         {
           "key": "hold-person",
-          "name": "Сотворить «Удержание личности»",
+          "name": "Удержание личности",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -75,8 +75,88 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "hold-monster",
+        "name": {
+          "en": "Hold Monster",
+          "ru": "Удержание чудовища"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "hold-person",
+        "name": {
+          "en": "Hold Person",
+          "ru": "Удержание личности"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 7,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6+1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "7",
+      "quote": "This wand has 7 charges."
+    },
+    {
+      "value": "5",
+      "quote": "Hold Monster | 5"
+    },
+    {
+      "value": "2",
+      "quote": "Hold Person  | 2"
+    },
+    {
+      "value": "1d6+1",
+      "quote": "1d6 + 1"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast one of the spells (save DC 17)",
+      "reason": "The wand casts spells with a specified save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
+      "reason": "The destruction roll is not tracked.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
