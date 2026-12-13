@@ -57,6 +57,12 @@ eq("hash: a key outside the pattern does not count",
 eq("hash: a float and a non-ASCII key outside the rules text do not count",
    mechanics.hash_rules_text({"slug": "w", "name": "A", "weight": 0.5, "é": 1}), mechanics.hash_rules_text({"slug": "w2", "name": "A"}))
 eq("schema: basedOn with a trailing newline", schema_errors({**read("valid/srd52-spells-ember-burst.json"), "slug": "x", "basedOn": "0123456789abcdef\n"}) != [], True)
+FW = read("valid/srd52-spells-flare-ward.json")
+eq("schema: a gap with an extra key", schema_errors({**FW, "slug": "x", "gaps": [{**FW["gaps"][0], "note": "x"}]}) != [], True)
+eq("schema: a gap reason that is not a string", schema_errors({**FW, "slug": "x", "gaps": [{**FW["gaps"][0], "reason": 1}]}) != [], True)
+eq("schema: a gap quote that is not a string", schema_errors({**FW, "slug": "x", "gaps": [{**FW["gaps"][0], "quote": 1}]}) != [], True)
+eq("schema: an empty gap kind", schema_errors({**FW, "slug": "x", "gaps": [{**FW["gaps"][0], "kind": ""}]}) != [], True)
+eq("schema: gaps that are not a list", schema_errors({**FW, "slug": "x", "gaps": {}}) != [], True)
 eq("file_errors: a run that is not an object", mechanics.file_errors({**read("valid/srd52-spells-ember-burst.json"), "run": "x"}, "srd52", "spells"), ["run.at: YYYY-MM-DD"])
 eq("file_errors: a contract that is not an object", mechanics.file_errors({**read("valid/srd52-spells-ember-burst.json"), "contract": "x"}, "srd52", "spells"), ["contract.group «None» is not «spell»"])
 eq("file_errors: the basic ISO date form", mechanics.file_errors({**read("valid/srd52-spells-ember-burst.json"), "run": {"mode": "seed", "at": "20261212"}}, "srd52", "spells"), ["run.at: YYYY-MM-DD"])
