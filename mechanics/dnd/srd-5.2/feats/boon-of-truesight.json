@@ -3,7 +3,7 @@
   "basedOn": "9c8acb30e80db336",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -22,8 +22,7 @@
             }
           ]
         }
-      ],
-      "summary": "Truesight with a range of 60 feet."
+      ]
     },
     "ru": {
       "effects": [
@@ -37,12 +36,42 @@
             }
           ]
         }
-      ],
-      "summary": "Истинное зрение в радиусе 60 футов."
+      ]
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": "senses.truesight",
+        "roll": null,
+        "defence": null,
+        "op": "setBase",
+        "value": 60,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null,
+    "summary": null
+  },
+  "quotes": [
+    {
+      "value": "60",
+      "quote": "Truesight with a range of 60 feet"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

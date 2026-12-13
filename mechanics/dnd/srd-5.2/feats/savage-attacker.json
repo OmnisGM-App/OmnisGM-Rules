@@ -3,22 +3,34 @@
   "basedOn": "023e5d50bb756ef8",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "summary": "Roll weapon damage dice twice once per turn and use either roll."
-    },
-    "ru": {
-      "summary": "Раз в ход бросьте кости урона оружия дважды и используйте любой результат."
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null,
+    "summary": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Once per turn when you hit a target with a weapon, you can roll the weapon's damage dice twice and use either roll against the target.",
+      "reason": "Rolling the weapon's damage dice twice and choosing a result cannot be represented.",
+      "kind": "damage-roll"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

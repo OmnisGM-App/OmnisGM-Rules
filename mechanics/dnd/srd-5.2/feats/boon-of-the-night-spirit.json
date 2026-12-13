@@ -3,7 +3,7 @@
   "basedOn": "62544440456e3689",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -16,7 +16,8 @@
           "key": "merge-with-shadows",
           "name": "Merge with Shadows",
           "actionType": "bonus",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Become Invisible in Dim Light or Darkness."
         }
       ],
       "effects": [
@@ -26,8 +27,7 @@
             "against": "Bludgeoning"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -35,8 +35,7 @@
             "against": "Piercing"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -44,8 +43,7 @@
             "against": "Slashing"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -53,8 +51,7 @@
             "against": "Acid"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -62,8 +59,7 @@
             "against": "Cold"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -71,8 +67,7 @@
             "against": "Fire"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -80,8 +75,7 @@
             "against": "Force"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -89,8 +83,7 @@
             "against": "Lightning"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -98,8 +91,7 @@
             "against": "Necrotic"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -107,8 +99,7 @@
             "against": "Poison"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -116,8 +107,7 @@
             "against": "Thunder"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         }
       ],
       "status": {
@@ -137,7 +127,8 @@
           "key": "merge-with-shadows",
           "name": "Слияние с тенями",
           "actionType": "bonus",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Станьте невидимым в тусклом свете или тьме."
         }
       ],
       "effects": [
@@ -147,8 +138,7 @@
             "against": "Bludgeoning"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -156,8 +146,7 @@
             "against": "Piercing"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -165,8 +154,7 @@
             "against": "Slashing"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -174,8 +162,7 @@
             "against": "Acid"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -183,8 +170,7 @@
             "against": "Cold"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -192,8 +178,7 @@
             "against": "Fire"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -201,8 +186,7 @@
             "against": "Force"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -210,8 +194,7 @@
             "against": "Lightning"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -219,8 +202,7 @@
             "against": "Necrotic"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -228,8 +210,7 @@
             "against": "Poison"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         },
         {
           "defence": {
@@ -237,8 +218,7 @@
             "against": "Thunder"
           },
           "op": "add",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         }
       ],
       "status": {
@@ -253,8 +233,85 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "merge-with-shadows",
+        "name": {
+          "en": "Merge with Shadows",
+          "ru": "Слияние с тенями"
+        },
+        "summary": {
+          "en": "Become Invisible in Dim Light or Darkness.",
+          "ru": "Станьте невидимым в тусклом свете или тьме."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": null,
+        "defence": {
+          "kind": "resistance",
+          "against": "all",
+          "except": [
+            "Psychic",
+            "Radiant"
+          ]
+        },
+        "op": "add",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Merge with Shadows",
+        "ru": "Слияние с тенями"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Invisible"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    },
+    "summary": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The condition ends on you immediately after you take an action, a Bonus Action, or a Reaction.",
+      "reason": "These endings are not supported by the status.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "While within Dim Light or Darkness, you have Resistance to all damage except Psychic and Radiant.",
+      "reason": "The lighting condition must be tracked manually.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

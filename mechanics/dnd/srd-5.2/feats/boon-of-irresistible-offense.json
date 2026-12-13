@@ -3,7 +3,7 @@
   "basedOn": "50baeef29ad3fc79",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,29 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null,
+    "summary": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The Bludgeoning, Piercing, and Slashing damage you deal always ignores Resistance.",
+      "reason": "Ignoring damage resistance is not supported.",
+      "kind": "other"
+    },
+    {
+      "quote": "When you roll a 20 on the d20 for an attack roll, you can deal extra damage to the target equal to the ability score increased by this feat.",
+      "reason": "Extra damage depends on the ability score chosen for the feat.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

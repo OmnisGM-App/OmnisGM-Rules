@@ -3,7 +3,7 @@
   "basedOn": "0232731dbfb5cdcd",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -11,20 +11,33 @@
   "status": "done",
   "sheet": {
     "en": {
-      "uses": {
-        "max": 1,
-        "used": 0
-      }
+      "summary": "Turn a missed attack into a hit once per turn."
     },
     "ru": {
-      "uses": {
-        "max": 1,
-        "used": 0
-      }
+      "summary": "Превращайте промах в попадание один раз за ход."
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null,
+    "summary": {
+      "en": "Turn a missed attack into a hit once per turn.",
+      "ru": "Превращайте промах в попадание один раз за ход."
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "When you miss with an attack roll, you can hit instead. Once you use this benefit, you can't use it again until the start of your next turn.",
+      "reason": "Turning a miss into a hit and its per-turn limit cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
