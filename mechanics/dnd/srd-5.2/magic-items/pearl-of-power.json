@@ -3,7 +3,7 @@
   "basedOn": "d9569331e459e07a",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "restore-spell-slot",
-          "name": "Restore a Spell Slot",
+          "key": "regain-spell-slot",
+          "name": "Regain Spell Slot",
           "actionType": "action",
           "roll": "none",
           "summary": "Regain one expended spell slot of level 3 or lower.",
@@ -25,17 +25,20 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
       "actions": [
         {
-          "key": "restore-spell-slot",
+          "key": "regain-spell-slot",
           "name": "Восстановить ячейку заклинания",
           "actionType": "action",
           "roll": "none",
-          "summary": "Восстановить одну израсходованную ячейку заклинания 3-го уровня или ниже.",
+          "summary": "Восстановите одну израсходованную ячейку заклинания 3-го уровня или ниже.",
           "cost": {
             "amount": 1
           }
@@ -43,12 +46,65 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "regain-spell-slot",
+        "name": {
+          "en": "Regain Spell Slot",
+          "ru": "Восстановить ячейку заклинания"
+        },
+        "summary": {
+          "en": "Regain one expended spell slot of level 3 or lower.",
+          "ru": "Восстановите одну израсходованную ячейку заклинания 3-го уровня или ниже."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once you use the pearl"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "regain one expended spell slot of level 3 or lower",
+      "reason": "The action restores a spell slot subject to a level limit.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

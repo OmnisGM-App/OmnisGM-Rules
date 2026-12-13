@@ -3,7 +3,7 @@
   "basedOn": "5f017db05708c1d6",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,12 +13,16 @@
     "en": {
       "actions": [
         {
-          "key": "anchor-vessel",
-          "name": "Anchor Vessel",
+          "key": "anchor",
+          "name": "Anchor",
           "actionType": "action",
           "roll": "none",
+          "summary": "Touch the token to a boat or ship, preventing it from moving for 24 hours.",
           "range": {
             "kind": "touch"
+          },
+          "cost": {
+            "amount": 1
           }
         }
       ],
@@ -30,12 +34,16 @@
     "ru": {
       "actions": [
         {
-          "key": "anchor-vessel",
-          "name": "Заякорить судно",
+          "key": "anchor",
+          "name": "Якорь",
           "actionType": "action",
           "roll": "none",
+          "summary": "Коснитесь талисманом лодки или корабля, чтобы судно нельзя было сдвинуть в течение 24 часов.",
           "range": {
             "kind": "touch"
+          },
+          "cost": {
+            "amount": 1
           }
         }
       ],
@@ -45,8 +53,56 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "anchor",
+        "name": {
+          "en": "Anchor",
+          "ru": "Якорь"
+        },
+        "summary": {
+          "en": "Touch the token to a boat or ship, preventing it from moving for 24 hours.",
+          "ru": "Коснитесь талисманом лодки или корабля, чтобы судно нельзя было сдвинуть в течение 24 часов."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "touch",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "single-use effect"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,106 +3,23 @@
   "basedOn": "312ea1a62bfebbee",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "dry-water",
-          "name": "Dry Water",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
-          "key": "smash-pellet",
-          "name": "Smash the Pellet",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
-          "key": "attack-elemental",
-          "name": "Dry a Water Elemental",
-          "actionType": "action",
-          "roll": "save",
-          "save": {
-            "ability": "con",
-            "dc": 13,
-            "onSuccess": "half"
-          },
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          },
-          "damageParts": [
-            {
-              "dice": "10d6",
-              "type": "Necrotic"
-            }
-          ]
-        }
-      ],
-      "uses": {
-        "max": 7,
-        "used": 0,
-        "maxRoll": {
-          "dice": "1d6",
-          "bonus": 4
-        }
-      }
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "dry-water",
-          "name": "Высушить воду",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
-          "key": "smash-pellet",
-          "name": "Разбить гранулу",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
-          "key": "attack-elemental",
-          "name": "Высушить водяного элементаля",
-          "actionType": "action",
-          "roll": "save",
-          "save": {
-            "ability": "con",
-            "dc": 13,
-            "onSuccess": "half"
-          },
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          },
-          "damageParts": [
-            {
-              "dice": "10d6",
-              "type": "Necrotic"
-            }
-          ]
-        }
-      ],
-      "uses": {
-        "max": 7,
-        "used": 0,
-        "maxRoll": {
-          "dice": "1d6",
-          "bonus": 4
-        }
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "blocked": [
+    "quote check: quote «a pinch of the dust» does not contain «1»",
+    "quote check: «1» has no quote from the text"
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

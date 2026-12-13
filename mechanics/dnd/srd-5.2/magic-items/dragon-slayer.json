@@ -3,7 +3,7 @@
   "basedOn": "af9341d168232ce5",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -45,6 +45,27 @@
               "const": 1
             }
           ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "dice": {
+                "count": 3,
+                "die": 6
+              }
+            }
+          ],
+          "when": "optional"
         }
       ]
     },
@@ -83,12 +104,126 @@
               "const": 1
             }
           ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "dice": {
+                "count": 3,
+                "die": 6
+              }
+            }
+          ],
+          "when": "optional"
         }
       ]
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 0,
+        "dice": "3d6",
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "+1 bonus"
+    },
+    {
+      "value": "3d6",
+      "quote": "3d6 damage"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

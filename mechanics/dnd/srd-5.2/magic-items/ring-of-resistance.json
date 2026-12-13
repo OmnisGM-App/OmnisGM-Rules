@@ -3,40 +3,33 @@
   "basedOn": "72c57f3e6c85e6cc",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "effects": [
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "one"
-          },
-          "op": "add",
-          "value": 0
-        }
-      ]
-    },
-    "ru": {
-      "effects": [
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "one"
-          },
-          "op": "add",
-          "value": 0
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "You have Resistance to one damage type while wearing this ring.",
+      "reason": "The ring's damage type is chosen or determined randomly.",
+      "kind": "choice"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

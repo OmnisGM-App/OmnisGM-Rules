@@ -3,7 +3,7 @@
   "basedOn": "ae029f7e89dda789",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -66,61 +66,11 @@
           "roll": {
             "kind": "stat",
             "statId": [
-              "saves.str"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.dex"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.con"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.int"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.wis"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
               "saves.cha"
             ]
           },
@@ -186,61 +136,11 @@
           "roll": {
             "kind": "stat",
             "statId": [
-              "saves.str"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.dex"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.con"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.int"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.wis"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
               "saves.cha"
             ]
           },
@@ -251,8 +151,144 @@
       ]
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 3,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 3,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": true
+        },
+        "defence": null,
+        "op": "addPart",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": {
+          "dice": "2d10",
+          "bonus": null,
+          "type": "Radiant",
+          "save": null,
+          "on": null
+        }
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "saves.str",
+            "saves.dex",
+            "saves.con",
+            "saves.int",
+            "saves.wis",
+            "saves.cha"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "+3 bonus"
+    },
+    {
+      "value": "2d10",
+      "quote": "2d10 Radiant damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You and all creatures Friendly to you in the Emanation have Advantage on saving throws against spells and other magical effects.",
+      "reason": "The sheet cannot apply the saving throw benefit to other creatures.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

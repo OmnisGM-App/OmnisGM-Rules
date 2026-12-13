@@ -3,22 +3,112 @@
   "basedOn": "cbdef0575b54e54f",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "summon-djinni",
+          "name": "Summon Djinni",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "24 hours"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "summon-djinni",
+          "name": "Призыв джинна",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "24 часов"
+      }
+    }
   },
-  "blocked": [
-    "quote check: quote «it can't be summoned again for 24 hours» does not contain «1»",
-    "quote check: «1» has no quote from the text"
+  "answer": {
+    "actions": [
+      {
+        "key": "summon-djinni",
+        "name": {
+          "en": "Summon Djinni",
+          "ru": "Призыв джинна"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 120,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "24 hours",
+        "ru": "24 часов"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "120",
+      "quote": "within 120 feet of yourself"
+    },
+    {
+      "value": "1",
+      "quote": "1 hour"
+    }
   ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

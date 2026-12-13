@@ -3,7 +3,7 @@
   "basedOn": "4ca96ceb62dd4259",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink the Potion",
-          "actionType": "action",
-          "roll": "none"
+          "name": "Drink Potion",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Gain the effect of Detect Thoughts for 10 minutes without Concentration; save DC 13."
         }
       ]
     },
@@ -25,14 +26,50 @@
         {
           "key": "drink",
           "name": "Выпить зелье",
-          "actionType": "action",
-          "roll": "none"
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Вы получаете эффект заклинания «Обнаружение мыслей» на 10 минут без Концентрации; СЛ спасброска 13."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink Potion",
+          "ru": "Выпить зелье"
+        },
+        "summary": {
+          "en": "Gain the effect of Detect Thoughts for 10 minutes without Concentration; save DC 13.",
+          "ru": "Вы получаете эффект заклинания «Обнаружение мыслей» на 10 минут без Концентрации; СЛ спасброска 13."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you gain the effect of the *Detect Thoughts* spell (save DC 13) for 10 minutes (no Concentration required)",
+      "reason": "The sheet cannot represent the granted spell effect and its save DC on this action.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

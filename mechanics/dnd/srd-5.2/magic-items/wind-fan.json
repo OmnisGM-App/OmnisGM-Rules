@@ -3,7 +3,7 @@
   "basedOn": "d29a7b14ffacf108",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,28 +13,63 @@
     "en": {
       "actions": [
         {
-          "key": "cast-gust-of-wind",
-          "name": "Cast Gust of Wind",
+          "key": "gust-of-wind",
+          "name": "Gust of Wind",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Cast Gust of Wind from the fan."
+          "roll": "none"
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "cast-gust-of-wind",
-          "name": "Сотворить «Порыв ветра»",
+          "key": "gust-of-wind",
+          "name": "Порыв ветра",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Сотворить из веера «Порыв ветра»."
+          "roll": "none"
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "gust-of-wind",
+        "name": {
+          "en": "Gust of Wind",
+          "ru": "Порыв ветра"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "cast *Gust of Wind* (save DC 13)",
+      "reason": "The item casts a spell with a specified save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Each subsequent time the fan is used before the next dawn, it has a cumulative 20 percent chance of not working",
+      "reason": "The cumulative chance of failure cannot be tracked.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

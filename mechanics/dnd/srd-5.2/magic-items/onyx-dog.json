@@ -3,7 +3,7 @@
   "basedOn": "8107d61e5eeceef4",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "throw-figurine",
-          "name": "Throw the Figurine",
+          "name": "Throw Figurine",
           "actionType": "action",
           "roll": "none",
+          "summary": "Throw the figurine to a point on the ground, where it becomes a Mastiff for up to 6 hours.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -39,6 +40,7 @@
           "name": "Бросить фигурку",
           "actionType": "action",
           "roll": "none",
+          "summary": "Бросьте фигурку в точку на земле, где она превращается в мастифа на срок до 6 часов.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -55,8 +57,67 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "throw-figurine",
+        "name": {
+          "en": "Throw Figurine",
+          "ru": "Бросить фигурку"
+        },
+        "summary": {
+          "en": "Throw the figurine to a point on the ground, where it becomes a Mastiff for up to 6 hours.",
+          "ru": "Бросьте фигурку в точку на земле, где она превращается в мастифа на срок до 6 часов."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "7 days",
+        "ru": "7 дней"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "60",
+      "quote": "within 60 feet"
+    },
+    {
+      "value": "1",
+      "quote": "Once it has been used"
+    },
+    {
+      "value": "7 days",
+      "quote": "7 days"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

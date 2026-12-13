@@ -3,7 +3,7 @@
   "basedOn": "1fcd54c04fbdefe8",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,21 +13,19 @@
     "en": {
       "actions": [
         {
-          "key": "cast-gate",
-          "name": "Cast Gate",
+          "key": "gate",
+          "name": "Gate",
           "actionType": "action",
           "roll": "none",
-          "summary": "Pressing one side of the cube, you cast Gate, opening a portal to the plane keyed to that side.",
           "cost": {
             "amount": 1
           }
         },
         {
-          "key": "cast-plane-shift",
-          "name": "Cast Plane Shift",
+          "key": "plane-shift",
+          "name": "Plane Shift",
           "actionType": "action",
           "roll": "none",
-          "summary": "Pressing one side of the cube twice, you cast Plane Shift, transporting the targets to the plane keyed to that side.",
           "cost": {
             "amount": 1
           }
@@ -46,21 +44,19 @@
     "ru": {
       "actions": [
         {
-          "key": "cast-gate",
-          "name": "Сотворить Врата",
+          "key": "gate",
+          "name": "Врата",
           "actionType": "action",
           "roll": "none",
-          "summary": "Нажимая одну сторону куба, вы творите Врата, открывая портал на план существования, привязанный к этой стороне.",
           "cost": {
             "amount": 1
           }
         },
         {
-          "key": "cast-plane-shift",
-          "name": "Сотворить Переход между планами",
+          "key": "plane-shift",
+          "name": "Переход между планами",
           "actionType": "action",
           "roll": "none",
-          "summary": "Дважды нажимая одну сторону куба, вы творите Переход между планами, перенося цели на план существования, привязанный к этой стороне.",
           "cost": {
             "amount": 1
           }
@@ -77,8 +73,84 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "gate",
+        "name": {
+          "en": "Gate",
+          "ru": "Врата"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "plane-shift",
+        "name": {
+          "en": "Plane Shift",
+          "ru": "Переход между планами"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "The cube has 3 charges"
+    },
+    {
+      "value": "1d3",
+      "quote": "regains 1d3 expended charges daily at dawn"
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 of the cube's charges"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you cast *Gate*",
+      "reason": "The item casts Gate.",
+      "kind": "spell"
+    },
+    {
+      "quote": "you cast *Plane Shift*",
+      "reason": "The item casts Plane Shift.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

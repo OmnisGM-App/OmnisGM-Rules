@@ -3,7 +3,7 @@
   "basedOn": "2766af7039814c66",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,14 +13,10 @@
     "en": {
       "actions": [
         {
-          "key": "drink-potion",
-          "name": "Drink the potion",
+          "key": "drink",
+          "name": "Drink",
           "actionType": "other",
           "roll": "none",
-          "summary": "You regain Hit Points.",
-          "range": {
-            "kind": "self"
-          },
           "damageParts": [
             {
               "dice": "4d4",
@@ -34,14 +30,10 @@
     "ru": {
       "actions": [
         {
-          "key": "drink-potion",
-          "name": "Выпить зелье",
+          "key": "drink",
+          "name": "Выпить",
           "actionType": "other",
           "roll": "none",
-          "summary": "Вы восстанавливаете хиты.",
-          "range": {
-            "kind": "self"
-          },
           "damageParts": [
             {
               "dice": "4d4",
@@ -53,8 +45,49 @@
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink",
+          "ru": "Выпить"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [
+          {
+            "dice": "4d4",
+            "bonus": 4,
+            "type": "Healing"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "4d4",
+      "quote": "4d4 + 4"
+    },
+    {
+      "value": "4",
+      "quote": "4d4 + 4"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

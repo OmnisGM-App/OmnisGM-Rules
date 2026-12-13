@@ -3,7 +3,7 @@
   "basedOn": "9d7e78b2b77db123",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -25,8 +25,41 @@
       }
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "a century",
+        "ru": "столетие"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "The manual then loses its magic but regains it in a century."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "your Charisma increases by 2, to a maximum of 30",
+      "reason": "The score increase is permanent rather than an ongoing item effect.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

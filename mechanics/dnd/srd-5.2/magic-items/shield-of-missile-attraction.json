@@ -3,40 +3,38 @@
   "basedOn": "15012bb4fb7656cc",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "effects": [
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Ranged weapon attacks"
-          },
-          "op": "add",
-          "value": 0
-        }
-      ]
-    },
-    "ru": {
-      "effects": [
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Ranged weapon attacks"
-          },
-          "op": "add",
-          "value": 0
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you have Resistance to damage from attacks made with Ranged weapons",
+      "reason": "Resistance limited to damage from ranged weapon attacks cannot be expressed as a damage-type defence.",
+      "kind": "other"
+    },
+    {
+      "quote": "Whenever an attack with a Ranged weapon targets a creature within 10 feet of you, the curse causes you to become the target instead.",
+      "reason": "The sheet cannot track redirection of attacks targeting another creature.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

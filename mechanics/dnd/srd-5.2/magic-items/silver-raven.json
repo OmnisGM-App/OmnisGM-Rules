@@ -3,7 +3,7 @@
   "basedOn": "f8e189920bff2fba",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "transform",
-          "name": "Throw the Figurine",
+          "name": "Transform Figurine",
           "actionType": "action",
           "roll": "none",
+          "summary": "Throw the figurine to a point on the ground, where it becomes a raven for up to 12 hours.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -27,9 +28,10 @@
         },
         {
           "key": "animal-messenger",
-          "name": "Cast Animal Messenger",
+          "name": "Animal Messenger",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "While the figurine is in raven form, cast Animal Messenger on it."
         }
       ],
       "uses": {
@@ -42,9 +44,10 @@
       "actions": [
         {
           "key": "transform",
-          "name": "Бросить фигурку",
+          "name": "Превращение фигурки",
           "actionType": "action",
           "roll": "none",
+          "summary": "Бросьте фигурку в точку на земле, где она станет вороном на срок до 12 часов.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -55,9 +58,10 @@
         },
         {
           "key": "animal-messenger",
-          "name": "Сотворить «Животного посланника»",
+          "name": "Животный посланник",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Пока фигурка находится в форме ворона, сотворите на неё «Животного посланника»."
         }
       ],
       "uses": {
@@ -67,8 +71,92 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "transform",
+        "name": {
+          "en": "Transform Figurine",
+          "ru": "Превращение фигурки"
+        },
+        "summary": {
+          "en": "Throw the figurine to a point on the ground, where it becomes a raven for up to 12 hours.",
+          "ru": "Бросьте фигурку в точку на земле, где она станет вороном на срок до 12 часов."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "animal-messenger",
+        "name": {
+          "en": "Animal Messenger",
+          "ru": "Животный посланник"
+        },
+        "summary": {
+          "en": "While the figurine is in raven form, cast Animal Messenger on it.",
+          "ru": "Пока фигурка находится в форме ворона, сотворите на неё «Животного посланника»."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "2 days",
+        "ru": "2 дня"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "60",
+      "quote": "within 60 feet"
+    },
+    {
+      "value": "1",
+      "quote": "Once it has been used"
+    },
+    {
+      "value": "2 days",
+      "quote": "until 2 days have passed"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the figurine grants you the ability to cast *Animal Messenger* on it",
+      "reason": "The item grants a spell whose effects are not specified here.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

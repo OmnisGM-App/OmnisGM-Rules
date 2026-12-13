@@ -3,64 +3,22 @@
   "basedOn": "5ba14f97842a6bab",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "cast-bead-spell",
-          "name": "Cast Bead Spell",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "uses": {
-        "max": 4,
-        "used": 0,
-        "recharge": {
-          "dawn": 1
-        },
-        "maxRoll": {
-          "dice": "1d4",
-          "bonus": 2
-        }
-      }
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "cast-bead-spell",
-          "name": "Сотворить заклинание бусины",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "uses": {
-        "max": 4,
-        "used": 0,
-        "recharge": {
-          "dawn": 1
-        },
-        "maxRoll": {
-          "dice": "1d4",
-          "bonus": 2
-        }
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "blocked": [
+    "critic [value]: uses.recharge.dawn — A recharge of 1 implies only one bead becomes available at dawn; each used bead becomes available again. («Once a magic bead's spell is cast, that bead can't be used again until the next dawn.»)"
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

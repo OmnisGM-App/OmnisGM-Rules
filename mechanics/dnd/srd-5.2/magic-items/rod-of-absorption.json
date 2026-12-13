@@ -3,7 +3,7 @@
   "basedOn": "5f55fb0f0b621948",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,15 +17,14 @@
           "name": "Absorb a Spell",
           "actionType": "reaction",
           "roll": "none",
-          "range": {
-            "kind": "self"
-          }
+          "summary": "Absorb a qualifying spell targeting only you and store its energy."
         },
         {
-          "key": "convert-energy",
-          "name": "Convert Stored Energy",
+          "key": "use-stored-energy",
+          "name": "Use Stored Energy",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Use stored energy in place of spell slots to cast prepared or known spells."
         }
       ],
       "uses": {
@@ -40,15 +39,14 @@
           "name": "Поглотить заклинание",
           "actionType": "reaction",
           "roll": "none",
-          "range": {
-            "kind": "self"
-          }
+          "summary": "Поглотите подходящее заклинание, нацеленное только на вас, и сохраните его энергию."
         },
         {
-          "key": "convert-energy",
-          "name": "Преобразовать хранящуюся энергию",
+          "key": "use-stored-energy",
+          "name": "Использовать сохранённую энергию",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Используйте сохранённую энергию вместо ячеек заклинаний для сотворения подготовленных или известных заклинаний."
         }
       ],
       "uses": {
@@ -57,8 +55,87 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "absorb-spell",
+        "name": {
+          "en": "Absorb a Spell",
+          "ru": "Поглотить заклинание"
+        },
+        "summary": {
+          "en": "Absorb a qualifying spell targeting only you and store its energy.",
+          "ru": "Поглотите подходящее заклинание, нацеленное только на вас, и сохраните его энергию."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "use-stored-energy",
+        "name": {
+          "en": "Use Stored Energy",
+          "ru": "Использовать сохранённую энергию"
+        },
+        "summary": {
+          "en": "Use stored energy in place of spell slots to cast prepared or known spells.",
+          "ru": "Используйте сохранённую энергию вместо ячеек заклинаний для сотворения подготовленных или известных заклинаний."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 50,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "50",
+      "quote": "up to 50 levels of energy"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The rod can absorb and store up to 50 levels of energy over the course of its existence.",
+      "reason": "Lifetime absorbed energy and currently stored energy are separate quantities.",
+      "kind": "charges"
+    },
+    {
+      "quote": "You can create spell slots only of a level equal to or lower than your own spell slots, up to a maximum of level 5.",
+      "reason": "The level and amount of stored energy spent depend on the spell slot created.",
+      "kind": "charges"
+    },
+    {
+      "quote": "A newly found rod typically has 1d10 levels of spell energy stored in it.",
+      "reason": "The initial stored energy is a roll separate from the lifetime absorption budget.",
+      "kind": "charges"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

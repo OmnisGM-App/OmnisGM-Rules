@@ -3,7 +3,7 @@
   "basedOn": "2e1257fb5e559dd1",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "pour-solvent",
-          "name": "Pour solvent",
+          "name": "Pour Solvent",
           "actionType": "action",
           "roll": "none",
+          "summary": "Pour solvent onto a surface within reach; each ounce dissolves up to 1 square foot of adhesive.",
           "range": {
             "kind": "touch"
           }
@@ -38,6 +39,7 @@
           "name": "Вылить растворитель",
           "actionType": "action",
           "roll": "none",
+          "summary": "Вылейте растворитель на поверхность в пределах досягаемости; каждая унция растворяет до 1 квадратного фута клеящего вещества.",
           "range": {
             "kind": "touch"
           }
@@ -53,8 +55,67 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "pour-solvent",
+        "name": {
+          "en": "Pour Solvent",
+          "ru": "Вылить растворитель"
+        },
+        "summary": {
+          "en": "Pour solvent onto a surface within reach; each ounce dissolves up to 1 square foot of adhesive.",
+          "ru": "Вылейте растворитель на поверхность в пределах досягаемости; каждая унция растворяет до 1 квадратного фута клеящего вещества."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "touch",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": "1d6+1",
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d6+1",
+      "quote": "1d6 + 1 ounces"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "pour 1 or more ounces of solvent",
+      "reason": "Each use spends a variable number of ounces from the stock.",
+      "kind": "charges"
+    },
+    {
+      "quote": "Each ounce instantly dissolves up to 1 square foot of adhesive",
+      "reason": "The amount of adhesive dissolved per ounce is not tracked.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

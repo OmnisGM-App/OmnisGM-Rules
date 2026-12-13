@@ -3,7 +3,7 @@
   "basedOn": "9aa6ae7e10a042b4",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,73 +14,92 @@
       "actions": [
         {
           "key": "cast-scorching-ray",
-          "name": "Cast Scorching Ray",
+          "name": "Scorching Ray",
           "actionType": "other",
-          "roll": "none"
-        }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack",
-              "spell"
-            ],
-            "slot": "test",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 5
-            }
-          ]
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
       "actions": [
         {
           "key": "cast-scorching-ray",
-          "name": "Сотворить Палящий луч",
+          "name": "Палящий луч",
           "actionType": "other",
-          "roll": "none"
-        }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack",
-              "spell"
-            ],
-            "slot": "test",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 5
-            }
-          ]
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "cast-scorching-ray",
+        "name": {
+          "en": "Scorching Ray",
+          "ru": "Палящий луч"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "can't cast this spell again until the next dawn"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you can cast *Scorching Ray* with it (+5 to hit)",
+      "reason": "The item casts a spell with a specified attack bonus.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

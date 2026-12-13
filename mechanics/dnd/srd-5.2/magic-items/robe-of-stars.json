@@ -3,22 +3,369 @@
   "basedOn": "75222cae3310af67",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "magic-missile",
+          "name": "Magic Missile",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Remove and expend one star to cast the level 5 version of Magic Missile.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "astral-plane",
+          "name": "Enter the Astral Plane",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Enter the Astral Plane with everything you are wearing and carrying."
+        }
+      ],
+      "effects": [
+        {
+          "target": "saves.str",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.dex",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.con",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.int",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.wis",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.cha",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "manual": "dusk"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "magic-missile",
+          "name": "Магическая стрела",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Снимите и израсходуйте одну звезду, чтобы сотворить «Магическую стрелу» на уровне 5.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "astral-plane",
+          "name": "Перемещение на Астральный План",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Переместитесь на Астральный План вместе со всем, что носите и несёте."
+        }
+      ],
+      "effects": [
+        {
+          "target": "saves.str",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.dex",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.con",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.int",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.wis",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.cha",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "manual": "сумерках"
+      }
+    }
   },
-  "blocked": [
-    "critic [omitted]: gaps — The 1d6 quantity of stars restored at dusk is not represented. («Daily at dusk, 1d6 removed stars reappear on the robe.»)",
-    "critic [omitted]: gaps — The unsupported planar return is stated by the text but is not covered by the movement gap. («You remain there until you take a Magic action to return to the plane you were on.»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "magic-missile",
+        "name": {
+          "en": "Magic Missile",
+          "ru": "Магическая стрела"
+        },
+        "summary": {
+          "en": "Remove and expend one star to cast the level 5 version of Magic Missile.",
+          "ru": "Снимите и израсходуйте одну звезду, чтобы сотворить «Магическую стрелу» на уровне 5."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "astral-plane",
+        "name": {
+          "en": "Enter the Astral Plane",
+          "ru": "Перемещение на Астральный План"
+        },
+        "summary": {
+          "en": "Enter the Astral Plane with everything you are wearing and carrying.",
+          "ru": "Переместитесь на Астральный План вместе со всем, что носите и несёте."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": "saves.str",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.dex",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.con",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.int",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.wis",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.cha",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 6,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "dusk",
+        "ru": "сумерках"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "a +1 bonus to saving throws"
+    },
+    {
+      "value": "6",
+      "quote": "Six stars, located on the robe's upper-front portion, are particularly large"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast the level 5 version of *Magic Missile*",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Daily at dusk, 1d6 removed stars reappear on the robe.",
+      "reason": "The manual recharge cannot record the number of stars regained.",
+      "kind": "recharge"
+    },
+    {
+      "quote": "enter the Astral Plane along with everything you are wearing and carrying",
+      "reason": "Travel to another plane cannot be represented.",
+      "kind": "movement"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "1fd4b2e99c81dbd0",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "transform",
-          "name": "Throw the figurine",
+          "key": "summon-griffon",
+          "name": "Summon Griffon",
           "actionType": "action",
           "roll": "none",
           "range": {
@@ -35,8 +35,8 @@
     "ru": {
       "actions": [
         {
-          "key": "transform",
-          "name": "Бросить фигурку",
+          "key": "summon-griffon",
+          "name": "Призвать грифона",
           "actionType": "action",
           "roll": "none",
           "range": {
@@ -55,8 +55,64 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "summon-griffon",
+        "name": {
+          "en": "Summon Griffon",
+          "ru": "Призвать грифона"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "5 days",
+        "ru": "5 дней"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once it has been used, it can't be used again until 5 days have passed."
+    },
+    {
+      "value": "5",
+      "quote": "Once it has been used, it can't be used again until 5 days have passed."
+    },
+    {
+      "value": "60",
+      "quote": "a point on the ground within 60 feet of yourself"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

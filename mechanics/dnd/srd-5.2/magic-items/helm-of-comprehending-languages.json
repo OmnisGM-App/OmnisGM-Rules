@@ -3,7 +3,7 @@
   "basedOn": "de9b9e973d4ab0d1",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,28 +13,58 @@
     "en": {
       "actions": [
         {
-          "key": "cast-comprehend-languages",
-          "name": "Cast Comprehend Languages",
+          "key": "comprehend-languages",
+          "name": "Comprehend Languages",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Cast Comprehend Languages from the helm."
+          "roll": "none"
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "cast-comprehend-languages",
-          "name": "Сотворить «Понимание языков»",
+          "key": "comprehend-languages",
+          "name": "Понимание языков",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Сотворить «Понимание языков» из шлема."
+          "roll": "none"
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "comprehend-languages",
+        "name": {
+          "en": "Comprehend Languages",
+          "ru": "Понимание языков"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you can cast *Comprehend Languages* from it",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

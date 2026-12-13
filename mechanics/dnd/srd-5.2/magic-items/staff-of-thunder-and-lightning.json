@@ -3,7 +3,7 @@
   "basedOn": "b30e97b030b50406",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,22 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "lightning",
-          "name": "Lightning",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "When you hit with a melee attack using the staff, cause the target to take extra Lightning damage.",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
           "key": "thunder",
           "name": "Thunder",
           "actionType": "other",
           "roll": "save",
-          "summary": "When you hit with a melee attack using the staff, emit thunder; the target makes a Constitution save or is Stunned.",
-          "ability": "con",
+          "summary": "After hitting with a melee attack, subject the target to a Constitution saving throw.",
           "save": {
             "ability": "con",
             "dc": 17,
@@ -42,8 +31,19 @@
           "key": "thunder-and-lightning",
           "name": "Thunder and Lightning",
           "actionType": "bonus",
-          "roll": "none",
-          "summary": "Immediately after hitting with a melee attack using the staff, use the Lightning and Thunder properties simultaneously.",
+          "roll": "save",
+          "summary": "After hitting with a melee attack, use Lightning and Thunder together.",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "damageParts": [
+            {
+              "dice": "2d6",
+              "type": "Lightning"
+            }
+          ],
           "cost": {
             "amount": 1
           }
@@ -53,15 +53,13 @@
           "name": "Lightning Strike",
           "actionType": "action",
           "roll": "save",
-          "summary": "Cause a bolt of lightning to leap from the staff's tip in a 5-foot-wide, 120-foot-long line; creatures in it make Dexterity saves, taking Lightning damage.",
           "save": {
             "ability": "dex",
             "dc": 17,
             "onSuccess": "half"
           },
           "range": {
-            "kind": "distance",
-            "normal": 120
+            "kind": "self"
           },
           "damageParts": [
             {
@@ -78,7 +76,6 @@
           "name": "Thunderclap",
           "actionType": "action",
           "roll": "save",
-          "summary": "Produce a thunderclap; creatures in a 60-foot emanation originating from you make Constitution saves, taking Thunder damage and becoming Deafened on a failure.",
           "save": {
             "ability": "con",
             "dc": 17,
@@ -137,9 +134,7 @@
           "roll": {
             "kind": "action",
             "tags": [
-              "attack",
-              "melee",
-              "weapon"
+              "attack"
             ],
             "own": true
           },
@@ -151,31 +146,16 @@
           },
           "when": "optional"
         }
-      ],
-      "uses": {
-        "max": 1,
-        "used": 0
-      }
+      ]
     },
     "ru": {
       "actions": [
-        {
-          "key": "lightning",
-          "name": "Молния",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Когда вы попадаете рукопашной атакой посохом, заставьте цель получить дополнительный урон Электричеством.",
-          "cost": {
-            "amount": 1
-          }
-        },
         {
           "key": "thunder",
           "name": "Гром",
           "actionType": "other",
           "roll": "save",
-          "summary": "Когда вы попадаете рукопашной атакой посохом, издайте раскат грома; цель совершает спасбросок Телосложения или получает состояние «Ошеломлённый».",
-          "ability": "con",
+          "summary": "После попадания рукопашной атакой цель совершает спасбросок Телосложения.",
           "save": {
             "ability": "con",
             "dc": 17,
@@ -189,8 +169,19 @@
           "key": "thunder-and-lightning",
           "name": "Гром и молния",
           "actionType": "bonus",
-          "roll": "none",
-          "summary": "Сразу после попадания рукопашной атакой посохом используйте свойства «Молния» и «Гром» одновременно.",
+          "roll": "save",
+          "summary": "После попадания рукопашной атакой использовать вместе свойства «Молния» и «Гром».",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "damageParts": [
+            {
+              "dice": "2d6",
+              "type": "Lightning"
+            }
+          ],
           "cost": {
             "amount": 1
           }
@@ -200,15 +191,13 @@
           "name": "Удар молнии",
           "actionType": "action",
           "roll": "save",
-          "summary": "Заставьте молнию сорваться с кончика посоха линией шириной 5 футов и длиной 120 футов; существа на ней совершают спасброски Ловкости и получают урон Электричеством.",
           "save": {
             "ability": "dex",
             "dc": 17,
             "onSuccess": "half"
           },
           "range": {
-            "kind": "distance",
-            "normal": 120
+            "kind": "self"
           },
           "damageParts": [
             {
@@ -225,7 +214,6 @@
           "name": "Раскат грома",
           "actionType": "action",
           "roll": "save",
-          "summary": "Произведите раскат грома; существа в 60-футовой эманации, исходящей от вас, совершают спасброски Телосложения, получают урон Громом и при провале становятся Оглохшими.",
           "save": {
             "ability": "con",
             "dc": 17,
@@ -284,9 +272,7 @@
           "roll": {
             "kind": "action",
             "tags": [
-              "attack",
-              "melee",
-              "weapon"
+              "attack"
             ],
             "own": true
           },
@@ -298,15 +284,259 @@
           },
           "when": "optional"
         }
-      ],
-      "uses": {
-        "max": 1,
-        "used": 0
-      }
+      ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "thunder",
+        "name": {
+          "en": "Thunder",
+          "ru": "Гром"
+        },
+        "summary": {
+          "en": "After hitting with a melee attack, subject the target to a Constitution saving throw.",
+          "ru": "После попадания рукопашной атакой цель совершает спасбросок Телосложения."
+        },
+        "actionType": "other",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "none"
+        },
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "thunder-and-lightning",
+        "name": {
+          "en": "Thunder and Lightning",
+          "ru": "Гром и молния"
+        },
+        "summary": {
+          "en": "After hitting with a melee attack, use Lightning and Thunder together.",
+          "ru": "После попадания рукопашной атакой использовать вместе свойства «Молния» и «Гром»."
+        },
+        "actionType": "bonus",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "none"
+        },
+        "range": null,
+        "damageParts": [
+          {
+            "dice": "2d6",
+            "bonus": null,
+            "type": "Lightning"
+          }
+        ],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "lightning-strike",
+        "name": {
+          "en": "Lightning Strike",
+          "ru": "Удар молнии"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "half"
+        },
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "9d6",
+            "bonus": null,
+            "type": "Lightning"
+          }
+        ],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "thunderclap",
+        "name": {
+          "en": "Thunderclap",
+          "ru": "Раскат грома"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "half"
+        },
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "2d6",
+            "bonus": null,
+            "type": "Thunder"
+          }
+        ],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": true
+        },
+        "defence": null,
+        "op": "addPart",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": {
+          "dice": "2d6",
+          "bonus": null,
+          "type": "Lightning",
+          "save": null,
+          "on": null
+        }
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2",
+      "quote": "+2 bonus to attack rolls"
+    },
+    {
+      "value": "0",
+      "quote": "no action required"
+    },
+    {
+      "value": "2d6",
+      "quote": "an extra 2d6 Lightning damage"
+    },
+    {
+      "value": "17",
+      "quote": "DC 17 Constitution saving throw"
+    },
+    {
+      "value": "1",
+      "quote": "Once one of these properties is used, it can't be used again until the next dawn."
+    },
+    {
+      "value": "9d6",
+      "quote": "taking 9d6 Lightning damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Once one of these properties is used, it can't be used again until the next dawn.",
+      "reason": "Each property has a separate daily use; one uses field cannot represent them.",
+      "kind": "charges"
+    },
+    {
+      "quote": "The target you hit must succeed on a DC 17 Constitution saving throw or have the Stunned condition until the end of your next turn.",
+      "reason": "A failed save applies a condition to the target.",
+      "kind": "condition"
+    },
+    {
+      "quote": "On a failed save, a creature takes 2d6 Thunder damage and has the Deafened condition for 1 minute.",
+      "reason": "A failed save applies a condition to each affected creature.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

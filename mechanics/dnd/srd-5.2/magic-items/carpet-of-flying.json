@@ -3,7 +3,7 @@
   "basedOn": "7e819171aaad4493",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,34 +13,63 @@
     "en": {
       "actions": [
         {
-          "key": "make-carpet-hover-and-fly",
-          "name": "Make the Carpet Hover and Fly",
+          "key": "fly",
+          "name": "Make the Carpet Fly",
           "actionType": "action",
-          "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 30
-          }
+          "roll": "none"
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "make-carpet-hover-and-fly",
-          "name": "Заставить ковёр парить и летать",
+          "key": "fly",
+          "name": "Заставить ковёр летать",
           "actionType": "action",
-          "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 30
-          }
+          "roll": "none"
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "fly",
+        "name": {
+          "en": "Make the Carpet Fly",
+          "ru": "Заставить ковёр летать"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "It moves according to your directions if you are within 30 feet of it.",
+      "reason": "The distance limit for directing the carpet is not represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "A carpet can carry up to twice the weight shown on the table, but its Fly Speed is halved if it carries more than its normal capacity.",
+      "reason": "The carpet's carrying capacity and conditional speed are not holder statistics.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

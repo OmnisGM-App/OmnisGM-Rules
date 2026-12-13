@@ -3,7 +3,7 @@
   "basedOn": "ded1d974159043dd",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,7 +14,7 @@
       "actions": [
         {
           "key": "cast-knock",
-          "name": "Cast Knock",
+          "name": "Knock",
           "actionType": "action",
           "roll": "none",
           "cost": {
@@ -31,7 +31,7 @@
       "actions": [
         {
           "key": "cast-knock",
-          "name": "Сотворить Открывание",
+          "name": "Открывание",
           "actionType": "action",
           "roll": "none",
           "cost": {
@@ -45,8 +45,59 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "cast-knock",
+        "name": {
+          "en": "Knock",
+          "ru": "Открывание"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 10,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10",
+      "quote": "The chime can be used 10 times."
+    },
+    {
+      "value": "1",
+      "quote": "1 foot"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you can strike the chime to cast *Knock*",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

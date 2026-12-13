@@ -3,7 +3,7 @@
   "basedOn": "b08786d21a5ca06d",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -24,30 +24,10 @@
           "value": 0,
           "part": {
             "dice": "2d6",
-            "type": "Necrotic",
-            "save": {
-              "ability": "con",
-              "dc": 15,
-              "onSuccess": "none"
-            }
+            "type": "Necrotic"
           }
         }
-      ],
-      "status": {
-        "name": "Wounding Effect",
-        "effects": [
-          {
-            "op": "repeatSave",
-            "value": 0,
-            "repeatSave": {
-              "ability": "con",
-              "dc": 15,
-              "at": "turnEnd",
-              "notSpell": true
-            }
-          }
-        ]
-      }
+      ]
     },
     "ru": {
       "effects": [
@@ -63,34 +43,65 @@
           "value": 0,
           "part": {
             "dice": "2d6",
-            "type": "Necrotic",
-            "save": {
-              "ability": "con",
-              "dc": 15,
-              "onSuccess": "none"
-            }
+            "type": "Necrotic"
           }
         }
-      ],
-      "status": {
-        "name": "Эффект ранения",
-        "effects": [
-          {
-            "op": "repeatSave",
-            "value": 0,
-            "repeatSave": {
-              "ability": "con",
-              "dc": 15,
-              "at": "turnEnd",
-              "notSpell": true
-            }
-          }
-        ]
-      }
+      ]
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": true
+        },
+        "defence": null,
+        "op": "addPart",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": {
+          "dice": "2d6",
+          "bonus": null,
+          "type": "Necrotic",
+          "save": null,
+          "on": null
+        }
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2d6",
+      "quote": "2d6 Necrotic damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "must succeed on a DC 15 Constitution saving throw or be unable to regain Hit Points for 1 hour. The target repeats the save at the end of each of its turns, ending the effect on itself on a success.",
+      "reason": "The hit applies a healing restriction with a repeat save that cannot be represented as a weapon effect.",
+      "kind": "rider"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

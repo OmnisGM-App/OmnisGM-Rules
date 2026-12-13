@@ -3,7 +3,7 @@
   "basedOn": "4119305a334ec1cd",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,22 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "orbit",
-          "name": "Toss the Ioun Stone into the Air",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
-          "key": "stow",
-          "name": "Seize and Stow Orbiting Ioun Stones",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
           "key": "cast-stored-spell",
           "name": "Cast a Stored Spell",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cast a spell stored in the stone using the original caster's spell statistics."
         }
       ],
       "uses": {
@@ -39,22 +28,11 @@
     "ru": {
       "actions": [
         {
-          "key": "orbit",
-          "name": "Подбросить камень Иуна в воздух",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
-          "key": "stow",
-          "name": "Схватить и убрать кружащие камни Иуна",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
           "key": "cast-stored-spell",
           "name": "Сотворить хранимое заклинание",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Сотворите хранимое в камне заклинание, используя характеристики заклинания исходного заклинателя."
         }
       ],
       "uses": {
@@ -63,8 +41,68 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "cast-stored-spell",
+        "name": {
+          "en": "Cast a Stored Spell",
+          "ru": "Сотворить хранимое заклинание"
+        },
+        "summary": {
+          "en": "Cast a spell stored in the stone using the original caster's spell statistics.",
+          "ru": "Сотворите хранимое в камне заклинание, используя характеристики заклинания исходного заклинателя."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 4,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "4",
+      "quote": "The stone can store up to 4 levels of spells at a time."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The level of the slot used to cast the spell determines how much space it uses.",
+      "reason": "The number of stored spell levels used varies with the spell slot.",
+      "kind": "charges"
+    },
+    {
+      "quote": "When found, it contains 1d4 levels of stored spells chosen by the GM.",
+      "reason": "The initial stored spells and their levels are determined by the GM.",
+      "kind": "choice"
+    },
+    {
+      "quote": "While this stone orbits your head, you can cast any spell stored in it.",
+      "reason": "The stored spell is chosen dynamically and uses the original caster's statistics.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

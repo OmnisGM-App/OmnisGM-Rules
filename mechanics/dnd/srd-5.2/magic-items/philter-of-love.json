@@ -3,7 +3,7 @@
   "basedOn": "9745b3a2395c2cc7",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink the philter",
-          "actionType": "action",
-          "roll": "none"
+          "name": "Drink the Philter",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "The next creature you see within 10 minutes charms you for 1 hour."
         }
       ]
     },
@@ -25,14 +26,50 @@
         {
           "key": "drink",
           "name": "Выпить зелье",
-          "actionType": "action",
-          "roll": "none"
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Следующее существо, которое вы увидите в течение 10 минут, очаровывает вас на 1 час."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink the Philter",
+          "ru": "Выпить зелье"
+        },
+        "summary": {
+          "en": "The next creature you see within 10 minutes charms you for 1 hour.",
+          "ru": "Следующее существо, которое вы увидите в течение 10 минут, очаровывает вас на 1 час."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The next time you see a creature within 10 minutes after drinking this philter, you are charmed by that creature and have the Charmed condition for 1 hour.",
+      "reason": "The condition is applied later when you see a creature, rather than immediately when the philter is consumed.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

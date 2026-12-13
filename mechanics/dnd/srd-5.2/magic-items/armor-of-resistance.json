@@ -3,42 +3,33 @@
   "basedOn": "de9d6aebc3ab5158",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "effects": [
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "one"
-          },
-          "op": "add",
-          "value": 0,
-          "when": "inArmor"
-        }
-      ]
-    },
-    "ru": {
-      "effects": [
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "one"
-          },
-          "op": "add",
-          "value": 0,
-          "when": "inArmor"
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "You have Resistance to one type of damage while you wear this armor. The GM chooses the type or determines it randomly by rolling on the following table.",
+      "reason": "The damage type is chosen or determined randomly, and the schema cannot represent that choice.",
+      "kind": "choice"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

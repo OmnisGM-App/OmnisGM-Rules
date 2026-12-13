@@ -3,7 +3,7 @@
   "basedOn": "c0540faf546df0f4",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,13 +14,10 @@
       "actions": [
         {
           "key": "move-sphere",
-          "name": "Move Sphere",
+          "name": "Move the Sphere",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 10
-          }
+          "summary": "Move a Sphere of Annihilation you control at the start of your turn."
         }
       ],
       "effects": [
@@ -41,13 +38,10 @@
       "actions": [
         {
           "key": "move-sphere",
-          "name": "Переместить сферу",
+          "name": "Перемещение сферы",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 10
-          }
+          "summary": "Переместите Сферу уничтожения, которую вы контролируете в начале своего хода."
         }
       ],
       "effects": [
@@ -65,8 +59,70 @@
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "move-sphere",
+        "name": {
+          "en": "Move the Sphere",
+          "ru": "Перемещение сферы"
+        },
+        "summary": {
+          "en": "Move a Sphere of Annihilation you control at the start of your turn.",
+          "ru": "Переместите Сферу уничтожения, которую вы контролируете в начале своего хода."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "skills.Arcana"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "move it 10 feet plus a number of additional feet equal to 10 times your Intelligence modifier",
+      "reason": "The movement distance depends on the holder's Intelligence modifier and applies to the sphere.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

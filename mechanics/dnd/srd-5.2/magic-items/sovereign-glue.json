@@ -3,7 +3,7 @@
   "basedOn": "6fed0c432c61b28f",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,26 +13,98 @@
     "en": {
       "actions": [
         {
-          "key": "apply-glue",
+          "key": "apply",
           "name": "Apply Sovereign Glue",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Apply one ounce of glue to a surface; it sets in 1 minute.",
+          "cost": {
+            "amount": 1
+          }
         }
-      ]
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d6",
+          "bonus": 1
+        }
+      }
     },
     "ru": {
       "actions": [
         {
-          "key": "apply-glue",
-          "name": "Нанести Суверенный клей",
+          "key": "apply",
+          "name": "Нанести суверенный клей",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Нанесите одну унцию клея на поверхность; он застывает за 1 минуту.",
+          "cost": {
+            "amount": 1
+          }
         }
-      ]
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d6",
+          "bonus": 1
+        }
+      }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "apply",
+        "name": {
+          "en": "Apply Sovereign Glue",
+          "ru": "Нанести суверенный клей"
+        },
+        "summary": {
+          "en": "Apply one ounce of glue to a surface; it sets in 1 minute.",
+          "ru": "Нанесите одну унцию клея на поверхность; он застывает за 1 минуту."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": "1d6+1",
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d6+1",
+      "quote": "contains 1d6 + 1 ounces"
+    },
+    {
+      "value": "1",
+      "quote": "1-foot"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

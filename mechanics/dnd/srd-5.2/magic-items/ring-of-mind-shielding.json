@@ -3,7 +3,7 @@
   "basedOn": "c2d39bf9dcb9c775",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,28 +13,63 @@
     "en": {
       "actions": [
         {
-          "key": "become-imperceptible",
-          "name": "Become Imperceptible",
+          "key": "imperceptible",
+          "name": "Make Ring Imperceptible",
           "actionType": "action",
           "roll": "none",
-          "summary": "Cause the ring to become imperceptible."
+          "summary": "Make the ring imperceptible until you make it perceptible, remove it, or die."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "become-imperceptible",
-          "name": "Сделать неощутимым",
+          "key": "imperceptible",
+          "name": "Сделать кольцо неощутимым",
           "actionType": "action",
           "roll": "none",
-          "summary": "Сделать кольцо неощутимым."
+          "summary": "Сделайте кольцо неощутимым, пока не сделаете его ощутимым, не снимете или не умрёте."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "imperceptible",
+        "name": {
+          "en": "Make Ring Imperceptible",
+          "ru": "Сделать кольцо неощутимым"
+        },
+        "summary": {
+          "en": "Make the ring imperceptible until you make it perceptible, remove it, or die.",
+          "ru": "Сделайте кольцо неощутимым, пока не сделаете его ощутимым, не снимете или не умрёте."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you are immune to magic that allows other creatures to read your thoughts, determine whether you are lying, know your alignment, or know your creature type",
+      "reason": "The sheet cannot represent immunity to these specific magical effects.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

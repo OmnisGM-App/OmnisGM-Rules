@@ -3,7 +3,7 @@
   "basedOn": "db54cf7c2525ea8c",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,6 @@
           "name": "Detect Thoughts",
           "actionType": "other",
           "roll": "none",
-          "summary": "Cast Detect Thoughts from the helm.",
           "cost": {
             "amount": 1
           }
@@ -27,16 +26,11 @@
           "name": "Suggestion",
           "actionType": "other",
           "roll": "none",
-          "summary": "Cast Suggestion from the helm.",
           "cost": {
             "amount": 1
           }
         }
-      ],
-      "uses": {
-        "max": 1,
-        "used": 0
-      }
+      ]
     },
     "ru": {
       "actions": [
@@ -45,7 +39,6 @@
           "name": "Обнаружение мыслей",
           "actionType": "other",
           "roll": "none",
-          "summary": "Сотворить «Обнаружение мыслей» из шлема.",
           "cost": {
             "amount": 1
           }
@@ -55,20 +48,78 @@
           "name": "Внушение",
           "actionType": "other",
           "roll": "none",
-          "summary": "Сотворить «Внушение» из шлема.",
           "cost": {
             "amount": 1
           }
         }
-      ],
-      "uses": {
-        "max": 1,
-        "used": 0
-      }
+      ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "detect-thoughts",
+        "name": {
+          "en": "Detect Thoughts",
+          "ru": "Обнаружение мыслей"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "suggestion",
+        "name": {
+          "en": "Suggestion",
+          "ru": "Внушение"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once either spell is cast from the helm"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you have telepathy with a range of 30 feet",
+      "reason": "Telepathy has no sheet address.",
+      "kind": "sense"
+    },
+    {
+      "quote": "you can cast *Detect Thoughts* or *Suggestion* (save DC 13) from the helm",
+      "reason": "The item casts spells.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Once either spell is cast from the helm, that spell can't be cast from it again until the next dawn.",
+      "reason": "Each spell has its own daily use; the carrier cannot represent separate pools.",
+      "kind": "charges"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

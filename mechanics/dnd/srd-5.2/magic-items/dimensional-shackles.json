@@ -3,7 +3,7 @@
   "basedOn": "1eceb23327edb403",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,15 +17,14 @@
           "name": "Place Shackles",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "touch"
-          }
+          "summary": "Place the shackles on an Incapacitated creature."
         },
         {
           "key": "remove-shackles",
           "name": "Remove Shackles",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "You or a designated creature removes the shackles."
         }
       ]
     },
@@ -36,21 +35,74 @@
           "name": "Надеть кандалы",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "touch"
-          }
+          "summary": "Надеть кандалы на недееспособное существо."
         },
         {
           "key": "remove-shackles",
           "name": "Снять кандалы",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Вы или указанное вами существо снимаете кандалы."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "place-shackles",
+        "name": {
+          "en": "Place Shackles",
+          "ru": "Надеть кандалы"
+        },
+        "summary": {
+          "en": "Place the shackles on an Incapacitated creature.",
+          "ru": "Надеть кандалы на недееспособное существо."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "remove-shackles",
+        "name": {
+          "en": "Remove Shackles",
+          "ru": "Снять кандалы"
+        },
+        "summary": {
+          "en": "You or a designated creature removes the shackles.",
+          "ru": "Вы или указанное вами существо снимаете кандалы."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Once every 30 days, the bound creature can make a DC 30 Strength (Athletics) check.",
+      "reason": "The bound creature's periodic escape check cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

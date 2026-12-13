@@ -3,7 +3,7 @@
   "basedOn": "5a2c67585d06dfe4",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,29 @@
     "en": {
       "actions": [
         {
-          "key": "cast-spell",
-          "name": "Cast a Spell",
+          "key": "animal-friendship",
+          "name": "Animal Friendship",
           "actionType": "other",
           "roll": "none",
-          "summary": "Cast Animal Friendship, Fear, or Speak with Animals from the ring.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fear",
+          "name": "Fear",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Affects Beasts only.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "speak-with-animals",
+          "name": "Speak with Animals",
+          "actionType": "other",
+          "roll": "none",
           "cost": {
             "amount": 1
           }
@@ -36,11 +54,29 @@
     "ru": {
       "actions": [
         {
-          "key": "cast-spell",
-          "name": "Сотворить заклинание",
+          "key": "animal-friendship",
+          "name": "Дружба с животными",
           "actionType": "other",
           "roll": "none",
-          "summary": "Сотворить из кольца «Дружбу с животными», «Страх» или «Разговор с животными».",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fear",
+          "name": "Страх",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Действует только на Зверей.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "speak-with-animals",
+          "name": "Разговор с животными",
+          "actionType": "other",
+          "roll": "none",
           "cost": {
             "amount": 1
           }
@@ -57,8 +93,98 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "animal-friendship",
+        "name": {
+          "en": "Animal Friendship",
+          "ru": "Дружба с животными"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "fear",
+        "name": {
+          "en": "Fear",
+          "ru": "Страх"
+        },
+        "summary": {
+          "en": "Affects Beasts only.",
+          "ru": "Действует только на Зверей."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "speak-with-animals",
+        "name": {
+          "en": "Speak with Animals",
+          "ru": "Разговор с животными"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "This ring has 3 charges"
+    },
+    {
+      "value": "1d3",
+      "quote": "regains 1d3 expended charges daily at dawn"
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast one of the following spells (save DC 13) from it",
+      "reason": "The ring casts spells with a specified save DC.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

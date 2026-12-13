@@ -3,7 +3,7 @@
   "basedOn": "db8f250d6e5cbbd6",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,62 +13,88 @@
     "en": {
       "actions": [
         {
-          "key": "move-levers",
-          "name": "Move the Levers",
+          "key": "operate-levers",
+          "name": "Operate Levers",
           "actionType": "action",
           "roll": "none",
-          "summary": "Move as many as two of the apparatus's levers up or down."
-        },
-        {
-          "key": "claw-attack",
-          "name": "Claw Attack",
-          "actionType": "other",
-          "roll": "attack",
-          "summary": "Each extended claw makes a melee attack.",
-          "range": {
-            "kind": "touch"
-          },
-          "damageParts": [
-            {
-              "dice": "2d6",
-              "type": "Bludgeoning",
-              "bonus": 7
-            }
-          ]
+          "summary": "Move up to two levers to operate the apparatus."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "move-levers",
-          "name": "Переместить рычаги",
+          "key": "operate-levers",
+          "name": "Управление рычагами",
           "actionType": "action",
           "roll": "none",
-          "summary": "Переместить до двух рычагов аппарата вверх или вниз."
-        },
-        {
-          "key": "claw-attack",
-          "name": "Атака клешнёй",
-          "actionType": "other",
-          "roll": "attack",
-          "summary": "Каждая выдвинутая клешня совершает рукопашную атаку.",
-          "range": {
-            "kind": "touch"
-          },
-          "damageParts": [
-            {
-              "dice": "2d6",
-              "type": "Bludgeoning",
-              "bonus": 7
-            }
-          ]
+          "summary": "Переместите до двух рычагов для управления аппаратом."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "operate-levers",
+        "name": {
+          "en": "Operate Levers",
+          "ru": "Управление рычагами"
+        },
+        "summary": {
+          "en": "Move up to two levers to operate the apparatus.",
+          "ru": "Переместите до двух рычагов для управления аппаратом."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "a successful DC 20 Intelligence (Investigation) check",
+      "reason": "The check to find the hidden catch cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "move as many as two of the apparatus's levers up or down",
+      "reason": "The number of levers operated by the action cannot be represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "Each extended claw makes the following melee attack: +8 to hit, reach 5 ft. *Hit:* 7 (2d6) Bludgeoning damage.",
+      "reason": "The apparatus's claw attacks have a fixed attack bonus and damage that the action cannot represent.",
+      "kind": "other"
+    },
+    {
+      "quote": "Each extended claw makes the following melee attack: +8 to hit, reach 5 ft. *Hit:* The target has the Grappled condition (escape DC 15).",
+      "reason": "The claw attack applies Grappled with an escape DC.",
+      "kind": "rider"
+    },
+    {
+      "quote": "Speed 30 ft., Swim 30 ft. (or 0 ft. for both if the legs aren't extended)",
+      "reason": "The apparatus's own speeds cannot be represented as the holder's effects.",
+      "kind": "movement"
+    },
+    {
+      "quote": "Below that, the vehicle takes 2d6 Bludgeoning damage each minute from pressure.",
+      "reason": "Recurring damage to the apparatus cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

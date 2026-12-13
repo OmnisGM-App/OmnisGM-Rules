@@ -3,7 +3,7 @@
   "basedOn": "e4be5942a033bb5a",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,10 +13,58 @@
     "en": {
       "actions": [
         {
-          "key": "cast-associated-spell",
-          "name": "Cast Associated Spell",
+          "key": "mage-armor",
+          "name": "Mage Armor",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "shield",
+          "name": "Shield",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "tiny-hut",
+          "name": "Tiny Hut",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "private-sanctum",
+          "name": "Private Sanctum",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "resilient-sphere",
+          "name": "Resilient Sphere",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "wall-of-force",
+          "name": "Wall of Force",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
         }
       ],
       "uses": {
@@ -32,10 +80,58 @@
     "ru": {
       "actions": [
         {
-          "key": "cast-associated-spell",
-          "name": "Сотворить связанное заклинание",
+          "key": "mage-armor",
+          "name": "Доспехи мага",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "shield",
+          "name": "Щит",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "tiny-hut",
+          "name": "Крошечная хижина",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "private-sanctum",
+          "name": "Личное убежище",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "resilient-sphere",
+          "name": "Упругая сфера",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "wall-of-force",
+          "name": "Стена силы",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
         }
       ],
       "uses": {
@@ -49,8 +145,155 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "mage-armor",
+        "name": {
+          "en": "Mage Armor",
+          "ru": "Доспехи мага"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "shield",
+        "name": {
+          "en": "Shield",
+          "ru": "Щит"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "tiny-hut",
+        "name": {
+          "en": "Tiny Hut",
+          "ru": "Крошечная хижина"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "private-sanctum",
+        "name": {
+          "en": "Private Sanctum",
+          "ru": "Личное убежище"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 4,
+        "costMax": null
+      },
+      {
+        "key": "resilient-sphere",
+        "name": {
+          "en": "Resilient Sphere",
+          "ru": "Упругая сфера"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 4,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-force",
+        "name": {
+          "en": "Wall of Force",
+          "ru": "Стена силы"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 10,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10",
+      "quote": "The cube starts with 10 charges"
+    },
+    {
+      "value": "1d6",
+      "quote": "it regains 1d6 expended charges daily at dawn"
+    },
+    {
+      "value": "1",
+      "quote": "| Mage Armor       | 1           |"
+    },
+    {
+      "value": "3",
+      "quote": "| Tiny Hut         | 3           |"
+    },
+    {
+      "value": "4",
+      "quote": "| Private Sanctum  | 4           |"
+    },
+    {
+      "value": "5",
+      "quote": "| Wall of Force    | 5           |"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast the spell associated with it (save DC 17)",
+      "reason": "The cube casts the spells listed in its table with a specified save DC.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

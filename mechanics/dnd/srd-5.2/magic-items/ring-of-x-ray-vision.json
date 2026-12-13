@@ -3,7 +3,7 @@
   "basedOn": "bec8d6ece7ec1959",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,36 +13,73 @@
     "en": {
       "actions": [
         {
-          "key": "gain-x-ray-vision",
-          "name": "Gain X-ray Vision",
+          "key": "x-ray-vision",
+          "name": "X-ray Vision",
           "actionType": "action",
           "roll": "none",
           "summary": "Gain X-ray vision for 1 minute."
         }
-      ],
-      "status": {
-        "name": "X-ray Vision",
-        "effects": []
-      }
+      ]
     },
     "ru": {
       "actions": [
         {
-          "key": "gain-x-ray-vision",
-          "name": "Получить рентгеновское зрение",
+          "key": "x-ray-vision",
+          "name": "Рентгеновское зрение",
           "actionType": "action",
           "roll": "none",
-          "summary": "Получить рентгеновское зрение на 1 минуту."
+          "summary": "Получите рентгеновское зрение на 1 минуту."
         }
-      ],
-      "status": {
-        "name": "Рентгеновское зрение",
-        "effects": []
-      }
+      ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "x-ray-vision",
+        "name": {
+          "en": "X-ray Vision",
+          "ru": "Рентгеновское зрение"
+        },
+        "summary": {
+          "en": "Gain X-ray vision for 1 minute.",
+          "ru": "Получите рентгеновское зрение на 1 минуту."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "X-ray vision with a range of 30 feet for 1 minute",
+      "reason": "X-ray vision has no supported sense address.",
+      "kind": "sense"
+    },
+    {
+      "quote": "The vision can penetrate 1 foot of stone, 1 inch of common metal, or up to 3 feet of wood or dirt.",
+      "reason": "The penetration limits of X-ray vision cannot be represented.",
+      "kind": "sense"
+    },
+    {
+      "quote": "Whenever you use the ring again before taking a Long Rest, you must succeed on a DC 15 Constitution saving throw or gain 1 Exhaustion level.",
+      "reason": "The conditional saving throw and Exhaustion level cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

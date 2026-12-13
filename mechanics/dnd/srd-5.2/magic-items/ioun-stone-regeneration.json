@@ -3,36 +3,33 @@
   "basedOn": "0748388cbb681e4c",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "toss",
-          "name": "Toss an Ioun Stone",
-          "actionType": "action",
-          "roll": "none"
-        }
-      ]
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "toss",
-          "name": "Подбросить боевой камень Иуна",
-          "actionType": "action",
-          "roll": "none"
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "You regain 15 Hit Points at the end of each hour this pearly white spindle orbits your head if you have at least 1 Hit Point.",
+      "reason": "Hourly conditional healing is not tracked by the sheet.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

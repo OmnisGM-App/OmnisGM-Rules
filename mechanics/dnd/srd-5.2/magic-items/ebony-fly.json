@@ -3,7 +3,7 @@
   "basedOn": "053a7e7a5282d9c1",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,13 +13,17 @@
     "en": {
       "actions": [
         {
-          "key": "animate-figurine",
-          "name": "Animate Figurine",
+          "key": "throw-figurine",
+          "name": "Throw the Figurine",
           "actionType": "action",
           "roll": "none",
+          "summary": "Throw the figurine to a point on the ground, where it becomes a Giant Fly.",
           "range": {
             "kind": "distance",
             "normal": 60
+          },
+          "cost": {
+            "amount": 1
           }
         }
       ],
@@ -32,13 +36,17 @@
     "ru": {
       "actions": [
         {
-          "key": "animate-figurine",
-          "name": "Оживить фигурку",
+          "key": "throw-figurine",
+          "name": "Бросить фигурку",
           "actionType": "action",
           "roll": "none",
+          "summary": "Бросьте фигурку в точку на земле, где она станет гигантской мухой.",
           "range": {
             "kind": "distance",
             "normal": 60
+          },
+          "cost": {
+            "amount": 1
           }
         }
       ],
@@ -49,8 +57,67 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "throw-figurine",
+        "name": {
+          "en": "Throw the Figurine",
+          "ru": "Бросить фигурку"
+        },
+        "summary": {
+          "en": "Throw the figurine to a point on the ground, where it becomes a Giant Fly.",
+          "ru": "Бросьте фигурку в точку на земле, где она станет гигантской мухой."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "2 days",
+        "ru": "2 дня"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "60",
+      "quote": "within 60 feet of yourself"
+    },
+    {
+      "value": "1",
+      "quote": "Once it has been used"
+    },
+    {
+      "value": "2 days",
+      "quote": "until 2 days have passed"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

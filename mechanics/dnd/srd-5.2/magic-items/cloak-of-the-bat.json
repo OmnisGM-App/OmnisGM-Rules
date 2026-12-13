@@ -3,7 +3,7 @@
   "basedOn": "fa5c1a243368c6d4",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,18 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "gain-fly-speed",
-          "name": "Gain Fly Speed",
+          "key": "polymorph",
+          "name": "Polymorph",
           "actionType": "other",
           "roll": "none",
-          "summary": "In Dim Light or Darkness, grip the cloak's edges to gain a Fly Speed of 40 feet."
-        },
-        {
-          "key": "cast-polymorph",
-          "name": "Cast Polymorph",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Cast Polymorph on yourself, transforming into a Bat.",
+          "summary": "Cast Polymorph on yourself, shape-shifting into a Bat.",
           "range": {
             "kind": "self"
           },
@@ -47,10 +40,13 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       },
       "status": {
-        "name": "Cloak Flight",
+        "name": "Fly Speed",
         "effects": [
           {
             "target": "speed.fly",
@@ -68,18 +64,11 @@
     "ru": {
       "actions": [
         {
-          "key": "gain-fly-speed",
-          "name": "Получить скорость полёта",
+          "key": "polymorph",
+          "name": "Превращение",
           "actionType": "other",
           "roll": "none",
-          "summary": "В Тусклом свете или Тьме ухватитесь за края плаща, чтобы получить Скорость полёта 40 футов."
-        },
-        {
-          "key": "cast-polymorph",
-          "name": "Сотворить Превращение",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Сотворить Превращение на себя, обратившись в Летучую мышь.",
+          "summary": "Сотворите Превращение на себя, обратившись в Летучую мышь.",
           "range": {
             "kind": "self"
           },
@@ -102,10 +91,13 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       },
       "status": {
-        "name": "Полёт плаща",
+        "name": "Скорость полёта",
         "effects": [
           {
             "target": "speed.fly",
@@ -121,8 +113,118 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "polymorph",
+        "name": {
+          "en": "Polymorph",
+          "ru": "Превращение"
+        },
+        "summary": {
+          "en": "Cast Polymorph on yourself, shape-shifting into a Bat.",
+          "ru": "Сотворите Превращение на себя, обратившись в Летучую мышь."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "skills.Stealth"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": {
+      "name": {
+        "en": "Fly Speed",
+        "ru": "Скорость полёта"
+      },
+      "effects": [
+        {
+          "target": "speed.fly",
+          "roll": null,
+          "defence": null,
+          "op": "setBase",
+          "value": 40,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "40",
+      "quote": "a Fly Speed of 40 feet"
+    },
+    {
+      "value": "1",
+      "quote": "can't be used this way again until the next dawn"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you can cast *Polymorph* on yourself, shape-shifting into a **Bat**",
+      "reason": "The item casts a spell with a specified form.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

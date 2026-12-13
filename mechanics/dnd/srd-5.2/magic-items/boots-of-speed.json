@@ -3,7 +3,7 @@
   "basedOn": "adbc9eb53bfab1e0",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "activate",
-          "name": "Click the heels together",
+          "key": "click-heels",
+          "name": "Click Heels",
           "actionType": "bonus",
           "roll": "none"
         }
@@ -47,8 +47,8 @@
     "ru": {
       "actions": [
         {
-          "key": "activate",
-          "name": "Щёлкнуть каблуками сапог друг о друга",
+          "key": "click-heels",
+          "name": "Щёлкнуть каблуками",
           "actionType": "bonus",
           "roll": "none"
         }
@@ -79,8 +79,96 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "click-heels",
+        "name": {
+          "en": "Click Heels",
+          "ru": "Щёлкнуть каблуками"
+        },
+        "summary": null,
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Boots of Speed",
+        "ru": "Сапоги скорости"
+      },
+      "effects": [
+        {
+          "target": "speed",
+          "roll": null,
+          "defence": null,
+          "op": "multiply",
+          "value": 2,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": null,
+            "statId": null,
+            "incoming": true,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "disadvantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "2",
+      "quote": "the boots double your Speed"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "for a total of 10 minutes",
+      "reason": "The cumulative duration limit is not represented as a use count.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

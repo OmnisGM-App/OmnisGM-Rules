@@ -3,21 +3,111 @@
   "basedOn": "7b0e515c8c882fb5",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "fix-rod",
+          "name": "Fix the Rod",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Press the button to fix the rod in place."
+        },
+        {
+          "key": "move-rod",
+          "name": "Move the Rod",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Attempt to move the fixed rod with a Strength (Athletics) check."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "fix-rod",
+          "name": "Зафиксировать жезл",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Нажать кнопку, чтобы зафиксировать жезл на месте."
+        },
+        {
+          "key": "move-rod",
+          "name": "Сдвинуть жезл",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Попытаться сдвинуть зафиксированный жезл проверкой Силы (Атлетика)."
+        }
+      ]
+    }
   },
-  "blocked": [
-    "quote check: quote «8,000» does not contain «8,000»"
+  "answer": {
+    "actions": [
+      {
+        "key": "fix-rod",
+        "name": {
+          "en": "Fix the Rod",
+          "ru": "Зафиксировать жезл"
+        },
+        "summary": {
+          "en": "Press the button to fix the rod in place.",
+          "ru": "Нажать кнопку, чтобы зафиксировать жезл на месте."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "move-rod",
+        "name": {
+          "en": "Move the Rod",
+          "ru": "Сдвинуть жезл"
+        },
+        "summary": {
+          "en": "Attempt to move the fixed rod with a Strength (Athletics) check.",
+          "ru": "Попытаться сдвинуть зафиксированный жезл проверкой Силы (Атлетика)."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "up to 8,000 pounds of weight",
+      "reason": "The rod's weight capacity cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "A creature can take a Utilize action to make a DC 30 Strength (Athletics) check, moving the fixed rod up to 10 feet on a successful check.",
+      "reason": "The check to move the rod cannot be represented.",
+      "kind": "other"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

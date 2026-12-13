@@ -3,21 +3,461 @@
   "basedOn": "0414fbf7bd208f5d",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "button-1",
+          "name": "Button 1",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Make a fiery blade appear."
+        },
+        {
+          "key": "button-2",
+          "name": "Button 2",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Transform the rod into a battleaxe."
+        },
+        {
+          "key": "button-3",
+          "name": "Button 3",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Transform the rod into a spear."
+        },
+        {
+          "key": "button-4",
+          "name": "Button 4",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Transform the rod into a climbing pole."
+        },
+        {
+          "key": "button-5",
+          "name": "Button 5",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Transform the rod into a battering ram."
+        },
+        {
+          "key": "button-6",
+          "name": "Button 6",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Make the rod indicate magnetic north and your approximate depth or height."
+        },
+        {
+          "key": "terrify",
+          "name": "Terrify",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Force creatures you can see within 30 feet to make a Wisdom saving throw.",
+          "save": {
+            "ability": "wis",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "button-1",
+          "name": "Кнопка 1",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Создайте огненный клинок."
+        },
+        {
+          "key": "button-2",
+          "name": "Кнопка 2",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Превратите жезл в боевой топор."
+        },
+        {
+          "key": "button-3",
+          "name": "Кнопка 3",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Превратите жезл в копьё."
+        },
+        {
+          "key": "button-4",
+          "name": "Кнопка 4",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Превратите жезл в шест для лазания."
+        },
+        {
+          "key": "button-5",
+          "name": "Кнопка 5",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Превратите жезл в ручной таран."
+        },
+        {
+          "key": "button-6",
+          "name": "Кнопка 6",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Жезл указывает на магнитный север и сообщает приблизительную глубину или высоту."
+        },
+        {
+          "key": "terrify",
+          "name": "Устрашение",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Заставьте видимых существ в пределах 30 футов совершить спасбросок Мудрости.",
+          "save": {
+            "ability": "wis",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        }
+      ]
+    }
   },
-  "blocked": [
-    "quote check: quote «up to 4,000 pounds» does not contain «4,000»"
+  "answer": {
+    "actions": [
+      {
+        "key": "button-1",
+        "name": {
+          "en": "Button 1",
+          "ru": "Кнопка 1"
+        },
+        "summary": {
+          "en": "Make a fiery blade appear.",
+          "ru": "Создайте огненный клинок."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-2",
+        "name": {
+          "en": "Button 2",
+          "ru": "Кнопка 2"
+        },
+        "summary": {
+          "en": "Transform the rod into a battleaxe.",
+          "ru": "Превратите жезл в боевой топор."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-3",
+        "name": {
+          "en": "Button 3",
+          "ru": "Кнопка 3"
+        },
+        "summary": {
+          "en": "Transform the rod into a spear.",
+          "ru": "Превратите жезл в копьё."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-4",
+        "name": {
+          "en": "Button 4",
+          "ru": "Кнопка 4"
+        },
+        "summary": {
+          "en": "Transform the rod into a climbing pole.",
+          "ru": "Превратите жезл в шест для лазания."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-5",
+        "name": {
+          "en": "Button 5",
+          "ru": "Кнопка 5"
+        },
+        "summary": {
+          "en": "Transform the rod into a battering ram.",
+          "ru": "Превратите жезл в ручной таран."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-6",
+        "name": {
+          "en": "Button 6",
+          "ru": "Кнопка 6"
+        },
+        "summary": {
+          "en": "Make the rod indicate magnetic north and your approximate depth or height.",
+          "ru": "Жезл указывает на магнитный север и сообщает приблизительную глубину или высоту."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "terrify",
+        "name": {
+          "en": "Terrify",
+          "ru": "Устрашение"
+        },
+        "summary": {
+          "en": "Force creatures you can see within 30 feet to make a Wisdom saving throw.",
+          "ru": "Заставьте видимых существ в пределах 30 футов совершить спасбросок Мудрости."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "wis",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 3,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 3,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "a +3 bonus to attack rolls and damage rolls made with it"
+    },
+    {
+      "value": "17",
+      "quote": "a DC 17 Wisdom saving throw"
+    },
+    {
+      "value": "1",
+      "quote": "Once used, this property can't be used again until the next dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the blade functions as a magic Longsword or Shortsword (your choice) that deals an extra 2d6 Fire damage on a hit",
+      "reason": "The blade's damage applies only in this button mode; the separate modes cannot all be represented by one status.",
+      "kind": "choice"
+    },
+    {
+      "quote": "The rod transforms into a handheld battering ram and grants its user a +10 bonus to Strength (Athletics) checks made to break through doors, barricades, and other barriers.",
+      "reason": "The bonus applies only in this button mode and to checks for breaking barriers.",
+      "kind": "other"
+    },
+    {
+      "quote": "On a failed save, the target takes an extra 4d6 Necrotic damage, and you regain a number of Hit Points equal to half that Necrotic damage.",
+      "reason": "This limited-use rider also heals the wielder based on damage dealt.",
+      "kind": "rider"
+    },
+    {
+      "quote": "On a failed save, the target has the Paralyzed condition for 1 minute.",
+      "reason": "This limited-use hit rider applies a condition on a failed save.",
+      "kind": "rider"
+    },
+    {
+      "quote": "On a failed save, a target has the Frightened condition for 1 minute.",
+      "reason": "The condition is applied to targets on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Once used, this property can't be used again until the next dawn.",
+      "reason": "Drain Life, Paralyze, and Terrify each have a separate once-per-dawn use; the item has only one use pool.",
+      "kind": "charges"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

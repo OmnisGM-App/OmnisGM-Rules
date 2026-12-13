@@ -3,7 +3,7 @@
   "basedOn": "39e0bfa0a6a126c5",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -11,88 +11,73 @@
   "status": "done",
   "sheet": {
     "en": {
-      "actions": [
-        {
-          "key": "orbit",
-          "name": "Toss the Ioun Stone into the Air",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
-          "key": "stow",
-          "name": "Seize and Stow Orbiting Ioun Stones",
-          "actionType": "action",
-          "roll": "none"
-        }
-      ],
       "effects": [
         {
           "roll": {
             "kind": "stat",
             "statId": [
-              "initiative"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
+              "initiative",
               "skills.Perception"
             ]
           },
           "op": "advantage",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         }
       ]
     },
     "ru": {
-      "actions": [
-        {
-          "key": "orbit",
-          "name": "Подбросить камень Иуна в воздух",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
-          "key": "stow",
-          "name": "Схватить и убрать кружащие камни Иуна",
-          "actionType": "action",
-          "roll": "none"
-        }
-      ],
       "effects": [
         {
           "roll": {
             "kind": "stat",
             "statId": [
-              "initiative"
-            ]
-          },
-          "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
+              "initiative",
               "skills.Perception"
             ]
           },
           "op": "advantage",
-          "value": 0,
-          "when": "optional"
+          "value": 0
         }
       ]
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "initiative",
+            "skills.Perception"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

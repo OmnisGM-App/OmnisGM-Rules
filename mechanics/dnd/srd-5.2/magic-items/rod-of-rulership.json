@@ -3,21 +3,138 @@
   "basedOn": "5018585222d7195c",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "command-obedience",
+          "name": "Command Obedience",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "wis",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "command-obedience",
+          "name": "Потребовать повиновения",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "wis",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    }
   },
-  "blocked": [
-    "critic [saveAbility]: actions[0].save.ability — The save ability is Wisdom, so this field should be wis rather than null. («a DC 15 Wisdom saving throw»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "command-obedience",
+        "name": {
+          "en": "Command Obedience",
+          "ru": "Потребовать повиновения"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "wis",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 120,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "120",
+      "quote": "within 120 feet of yourself"
+    },
+    {
+      "value": "15",
+      "quote": "DC 15 Wisdom saving throw"
+    },
+    {
+      "value": "1",
+      "quote": "Once used, this property can't be used again until the next dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Each target must succeed on a DC 15 Wisdom saving throw or have the Charmed condition for 8 hours.",
+      "reason": "The condition applies to targets on a failed save.",
+      "kind": "condition"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

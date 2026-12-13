@@ -3,54 +3,33 @@
   "basedOn": "df9530bca1ef21bf",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "attach-horseshoe",
-          "name": "Attach a horseshoe",
-          "actionType": "action",
-          "roll": "none",
-          "range": {
-            "kind": "touch"
-          }
-        },
-        {
-          "key": "remove-horseshoe",
-          "name": "Remove a horseshoe",
-          "actionType": "action",
-          "roll": "none"
-        }
-      ]
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "attach-horseshoe",
-          "name": "Прикрепить подкову",
-          "actionType": "action",
-          "roll": "none",
-          "range": {
-            "kind": "touch"
-          }
-        },
-        {
-          "key": "remove-horseshoe",
-          "name": "Снять подкову",
-          "actionType": "action",
-          "roll": "none"
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "its Speed is increased by 30 feet",
+      "reason": "The speed increase applies to another creature.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

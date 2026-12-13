@@ -3,7 +3,7 @@
   "basedOn": "c930e2bdb2850bb2",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,7 +14,7 @@
       "actions": [
         {
           "key": "heal",
-          "name": "Cast Heal",
+          "name": "Heal",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -23,7 +23,7 @@
         },
         {
           "key": "resurrection",
-          "name": "Cast Resurrection",
+          "name": "Resurrection",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -43,7 +43,7 @@
       "actions": [
         {
           "key": "heal",
-          "name": "Сотворить Исцеление",
+          "name": "Исцеление",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -52,7 +52,7 @@
         },
         {
           "key": "resurrection",
-          "name": "Сотворить Воскрешение",
+          "name": "Воскрешение",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -69,8 +69,80 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "heal",
+        "name": {
+          "en": "Heal",
+          "ru": "Исцеление"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "resurrection",
+        "name": {
+          "en": "Resurrection",
+          "ru": "Воскрешение"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 5,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "5",
+      "quote": "The rod has 5 charges."
+    },
+    {
+      "value": "1",
+      "quote": "Heal (expends 1 charge)"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you can cast one of the following spells from it: Heal (expends 1 charge) or Resurrection (expends 5 charges)",
+      "reason": "The rod casts spells.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the last charge, roll 1d20. On a 1, the rod disappears in a harmless burst of radiance.",
+      "reason": "The last charge can cause the rod to disappear.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

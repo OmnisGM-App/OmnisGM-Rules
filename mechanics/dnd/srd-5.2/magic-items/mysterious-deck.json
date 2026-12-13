@@ -3,22 +3,426 @@
   "basedOn": "15aa0c0950683dd5",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "fates",
+          "name": "Fates",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Use the card's magic to avoid or erase one event."
+        },
+        {
+          "key": "wish",
+          "name": "Wish",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cast Wish using the Moon card's magic.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 2,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d3"
+        }
+      },
+      "status": {
+        "name": "Euryale's Curse",
+        "effects": [
+          {
+            "target": "saves.str",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -2
+              }
+            ]
+          },
+          {
+            "target": "saves.dex",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -2
+              }
+            ]
+          },
+          {
+            "target": "saves.con",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -2
+              }
+            ]
+          },
+          {
+            "target": "saves.int",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -2
+              }
+            ]
+          },
+          {
+            "target": "saves.wis",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -2
+              }
+            ]
+          },
+          {
+            "target": "saves.cha",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "fates",
+          "name": "Судьбы",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Используйте магию карты, чтобы избежать или стереть одно событие."
+        },
+        {
+          "key": "wish",
+          "name": "Исполнение желаний",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Сотворите «Исполнение желаний» с помощью магии карты «Луна».",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 2,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d3"
+        }
+      },
+      "status": {
+        "name": "Проклятие Эвриалы",
+        "effects": [
+          {
+            "target": "saves.str",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -2
+              }
+            ]
+          },
+          {
+            "target": "saves.dex",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -2
+              }
+            ]
+          },
+          {
+            "target": "saves.con",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -2
+              }
+            ]
+          },
+          {
+            "target": "saves.int",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -2
+              }
+            ]
+          },
+          {
+            "target": "saves.wis",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -2
+              }
+            ]
+          },
+          {
+            "target": "saves.cha",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -2
+              }
+            ]
+          }
+        ]
+      }
+    }
   },
-  "blocked": [
-    "critic [omitted]: effects — The answer leaves out this representable D20 Tests Disadvantage effect. («**_Fool._** You have Disadvantage on D20 Tests for the next 72 hours.»)",
-    "critic [omitted]: effects — The answer leaves out this representable D20 Tests Advantage effect. («**_Jester._** You have Advantage on D20 Tests for the next 72 hours»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "fates",
+        "name": {
+          "en": "Fates",
+          "ru": "Судьбы"
+        },
+        "summary": {
+          "en": "Use the card's magic to avoid or erase one event.",
+          "ru": "Используйте магию карты, чтобы избежать или стереть одно событие."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "wish",
+        "name": {
+          "en": "Wish",
+          "ru": "Исполнение желаний"
+        },
+        "summary": {
+          "en": "Cast Wish using the Moon card's magic.",
+          "ru": "Сотворите «Исполнение желаний» с помощью магии карты «Луна»."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": "1d3",
+      "manual": null
+    },
+    "status": {
+      "name": {
+        "en": "Euryale's Curse",
+        "ru": "Проклятие Эвриалы"
+      },
+      "effects": [
+        {
+          "target": "saves.str",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": -2,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.dex",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": -2,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.con",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": -2,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.int",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": -2,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.wis",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": -2,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.cha",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": -2,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "-2",
+      "quote": "You take a −2 penalty to saving throws while cursed in this way."
+    },
+    {
+      "value": "1d3",
+      "quote": "You gain the ability to cast *Wish* 1d3 times."
+    },
+    {
+      "value": "1",
+      "quote": "You must draw each card no more than 1 hour after the previous draw."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Most (75 percent) of these decks have thirteen cards, but some have twenty-two.",
+      "reason": "The deck's composition varies and cards are drawn randomly.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You can increase one of your ability scores by 2, to a maximum of 22, provided you also decrease another one of your ability scores by 2.",
+      "reason": "The chosen ability scores change permanently.",
+      "kind": "choice"
+    },
+    {
+      "quote": "If you reduce your foe to 0 Hit Points during that combat, you have Advantage on Death Saving Throws for 1 year.",
+      "reason": "This independently acquired card benefit requires its own status, but the entry has only one status field.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You have Disadvantage on D20 Tests for the next 72 hours.",
+      "reason": "This independently acquired card benefit requires its own status, but the entry has only one status field.",
+      "kind": "other"
+    },
+    {
+      "quote": "You have Advantage on D20 Tests for the next 72 hours, or you can draw two additional cards beyond your declared draws.",
+      "reason": "The card offers a choice, and its independently acquired benefit requires a separate status.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You gain the ability to cast *Wish* 1d3 times.",
+      "reason": "The Moon card grants a spell.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Permanently reduce your Intelligence or Wisdom by 1d4 + 1 (to a minimum score of 1).",
+      "reason": "A chosen ability score is permanently reduced by a rolled amount.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Increase one of your ability scores by 2, to a maximum of 24.",
+      "reason": "A chosen ability score is increased permanently.",
+      "kind": "choice"
+    },
+    {
+      "quote": "you gain 10 Temporary Hit Points daily at dawn until you die.",
+      "reason": "The recurring temporary hit points are a result of drawing a particular card.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You gain proficiency and Expertise in your choice of History, Insight, Intimidation, or Persuasion.",
+      "reason": "The sheet cannot represent this choice of skill proficiency and Expertise.",
+      "kind": "choice"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

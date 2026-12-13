@@ -3,7 +3,7 @@
   "basedOn": "bbf0617df1a84799",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,26 +17,16 @@
           "name": "Toss the Sword",
           "actionType": "bonus",
           "roll": "attack",
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          }
+          "summary": "The sword hovers, flies, and attacks a creature."
         },
         {
-          "key": "move-and-attack",
-          "name": "Move and Attack with the Sword",
+          "key": "direct",
+          "name": "Direct the Sword",
           "actionType": "bonus",
           "roll": "attack",
-          "range": {
-            "kind": "distance",
-            "normal": 30
-          }
+          "summary": "Move the hovering sword and optionally make it attack."
         }
-      ],
-      "status": {
-        "name": "Hovering",
-        "effects": []
-      }
+      ]
     },
     "ru": {
       "actions": [
@@ -45,30 +35,84 @@
           "name": "Подбросить меч",
           "actionType": "bonus",
           "roll": "attack",
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          }
+          "summary": "Меч парит, летит и атакует существо."
         },
         {
-          "key": "move-and-attack",
-          "name": "Переместить меч и атаковать",
+          "key": "direct",
+          "name": "Направить меч",
           "actionType": "bonus",
           "roll": "attack",
-          "range": {
-            "kind": "distance",
-            "normal": 30
-          }
+          "summary": "Переместите парящий меч и при желании заставьте его атаковать."
         }
-      ],
-      "status": {
-        "name": "Парит",
-        "effects": []
-      }
+      ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "toss",
+        "name": {
+          "en": "Toss the Sword",
+          "ru": "Подбросить меч"
+        },
+        "summary": {
+          "en": "The sword hovers, flies, and attacks a creature.",
+          "ru": "Меч парит, летит и атакует существо."
+        },
+        "actionType": "bonus",
+        "roll": "attack",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "direct",
+        "name": {
+          "en": "Direct the Sword",
+          "ru": "Направить меч"
+        },
+        "summary": {
+          "en": "Move the hovering sword and optionally make it attack.",
+          "ru": "Переместите парящий меч и при желании заставьте его атаковать."
+        },
+        "actionType": "bonus",
+        "roll": "attack",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "flies up to 30 feet, and attacks one creature of your choice within 5 feet of itself",
+      "reason": "The weapon moves and attacks from its own position.",
+      "kind": "movement"
+    },
+    {
+      "quote": "fly up to 30 feet to another spot within 30 feet of you",
+      "reason": "The weapon's movement and position are not tracked.",
+      "kind": "movement"
+    },
+    {
+      "quote": "After the hovering weapon attacks for the fourth time",
+      "reason": "The sheet cannot track the number of attacks before the weapon returns.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

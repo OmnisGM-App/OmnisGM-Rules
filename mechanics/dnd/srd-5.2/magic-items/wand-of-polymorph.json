@@ -3,7 +3,7 @@
   "basedOn": "c116046ab9a1382b",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "cast-polymorph",
-          "name": "Cast Polymorph",
+          "key": "polymorph",
+          "name": "Polymorph",
           "actionType": "other",
           "roll": "none",
+          "summary": "Cast Polymorph (save DC 15).",
           "cost": {
             "amount": 1
           }
@@ -36,10 +37,11 @@
     "ru": {
       "actions": [
         {
-          "key": "cast-polymorph",
-          "name": "Сотворить Превращение",
+          "key": "polymorph",
+          "name": "Превращение",
           "actionType": "other",
           "roll": "none",
+          "summary": "Сотворите «Превращение» (СЛ спасброска 15).",
           "cost": {
             "amount": 1
           }
@@ -57,8 +59,75 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "polymorph",
+        "name": {
+          "en": "Polymorph",
+          "ru": "Превращение"
+        },
+        "summary": {
+          "en": "Cast Polymorph (save DC 15).",
+          "ru": "Сотворите «Превращение» (СЛ спасброска 15)."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 7,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6+1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "7",
+      "quote": "This wand has 7 charges."
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    },
+    {
+      "value": "15",
+      "quote": "save DC 15"
+    },
+    {
+      "value": "1d6+1",
+      "quote": "regains 1d6 + 1 expended charges daily at dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast *Polymorph* (save DC 15) from it",
+      "reason": "The item casts a spell with a stated save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
+      "reason": "The last charge triggers a destruction roll.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

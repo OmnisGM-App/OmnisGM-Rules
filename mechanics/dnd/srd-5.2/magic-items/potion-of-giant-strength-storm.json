@@ -3,7 +3,7 @@
   "basedOn": "84075367dd0cc789",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,9 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink the Potion",
+          "name": "Drink",
           "actionType": "other",
-          "roll": "none",
-          "summary": "When you drink this potion, your Strength score changes for 1 hour."
+          "roll": "none"
         }
       ],
       "status": {
@@ -25,7 +24,7 @@
         "effects": [
           {
             "target": "abilities.str.score",
-            "op": "set",
+            "op": "setMin",
             "value": 0,
             "terms": [
               {
@@ -40,10 +39,9 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
+          "name": "Выпить",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Когда вы выпиваете это зелье, значение вашей Силы меняется на 1 час."
+          "roll": "none"
         }
       ],
       "status": {
@@ -51,7 +49,7 @@
         "effects": [
           {
             "target": "abilities.str.score",
-            "op": "set",
+            "op": "setMin",
             "value": 0,
             "terms": [
               {
@@ -63,8 +61,66 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink",
+          "ru": "Выпить"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Giant Strength",
+        "ru": "Сила великана"
+      },
+      "effects": [
+        {
+          "target": "abilities.str.score",
+          "roll": null,
+          "defence": null,
+          "op": "setMin",
+          "value": 29,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "29",
+      "quote": "**Str.:** 29"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

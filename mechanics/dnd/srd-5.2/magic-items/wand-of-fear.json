@@ -3,7 +3,7 @@
   "basedOn": "ebb0bdb5037daeba",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Command",
           "actionType": "other",
           "roll": "none",
+          "summary": "Only “flee” or “grovel”.",
           "cost": {
             "amount": 1
           }
@@ -26,6 +27,7 @@
           "name": "Fear",
           "actionType": "other",
           "roll": "none",
+          "summary": "60-foot Cone.",
           "range": {
             "kind": "self"
           },
@@ -52,6 +54,7 @@
           "name": "Приказ",
           "actionType": "other",
           "roll": "none",
+          "summary": "Только «беги» или «падай ниц».",
           "cost": {
             "amount": 1
           }
@@ -61,6 +64,7 @@
           "name": "Страх",
           "actionType": "other",
           "roll": "none",
+          "summary": "60-футовый конус.",
           "range": {
             "kind": "self"
           },
@@ -81,8 +85,98 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "command",
+        "name": {
+          "en": "Command",
+          "ru": "Приказ"
+        },
+        "summary": {
+          "en": "Only “flee” or “grovel”.",
+          "ru": "Только «беги» или «падай ниц»."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "fear",
+        "name": {
+          "en": "Fear",
+          "ru": "Страх"
+        },
+        "summary": {
+          "en": "60-foot Cone.",
+          "ru": "60-футовый конус."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 7,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6+1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "7",
+      "quote": "This wand has 7 charges."
+    },
+    {
+      "value": "1",
+      "quote": "Command (\"flee\" or \"grovel\" only) | 1"
+    },
+    {
+      "value": "3",
+      "quote": "Fear (60-foot Cone)               | 3"
+    },
+    {
+      "value": "1d6+1",
+      "quote": "1d6 + 1"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast one of the spells (save DC 15)",
+      "reason": "The wand casts spells with a specified save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
+      "reason": "The destruction roll is not tracked.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

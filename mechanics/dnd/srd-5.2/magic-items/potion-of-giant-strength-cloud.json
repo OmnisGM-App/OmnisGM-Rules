@@ -3,7 +3,7 @@
   "basedOn": "df34a171b9fec364",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,19 +13,18 @@
     "en": {
       "actions": [
         {
-          "key": "drink-potion",
-          "name": "Drink the potion",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Your Strength score changes to 27 for 1 hour, unless your Strength is already equal to or greater than 27."
+          "key": "drink",
+          "name": "Drink Potion",
+          "actionType": "other",
+          "roll": "none"
         }
       ],
       "status": {
-        "name": "Giant Strength",
+        "name": "Potion of Giant Strength (cloud)",
         "effects": [
           {
             "target": "abilities.str.score",
-            "op": "set",
+            "op": "setMin",
             "value": 0,
             "terms": [
               {
@@ -39,19 +38,18 @@
     "ru": {
       "actions": [
         {
-          "key": "drink-potion",
+          "key": "drink",
           "name": "Выпить зелье",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Значение вашей Силы изменяется до 27 на 1 час, если только ваша Сила уже не равна 27 или не превышает это значение."
+          "actionType": "other",
+          "roll": "none"
         }
       ],
       "status": {
-        "name": "Сила великана",
+        "name": "Зелье силы великана (облачного)",
         "effects": [
           {
             "target": "abilities.str.score",
-            "op": "set",
+            "op": "setMin",
             "value": 0,
             "terms": [
               {
@@ -63,8 +61,66 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink Potion",
+          "ru": "Выпить зелье"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Potion of Giant Strength (cloud)",
+        "ru": "Зелье силы великана (облачного)"
+      },
+      "effects": [
+        {
+          "target": "abilities.str.score",
+          "roll": null,
+          "defence": null,
+          "op": "setMin",
+          "value": 27,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "27",
+      "quote": "**Str.:** 27"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

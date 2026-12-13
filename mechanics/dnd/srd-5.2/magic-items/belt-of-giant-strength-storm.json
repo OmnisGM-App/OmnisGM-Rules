@@ -3,7 +3,7 @@
   "basedOn": "8f7c03245cb6c847",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,7 +14,7 @@
       "effects": [
         {
           "target": "abilities.str.score",
-          "op": "set",
+          "op": "setMin",
           "value": 0,
           "terms": [
             {
@@ -28,7 +28,7 @@
       "effects": [
         {
           "target": "abilities.str.score",
-          "op": "set",
+          "op": "setMin",
           "value": 0,
           "terms": [
             {
@@ -39,8 +39,38 @@
       ]
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": "abilities.str.score",
+        "roll": null,
+        "defence": null,
+        "op": "setMin",
+        "value": 29,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "29",
+      "quote": "**Str.:** 29"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

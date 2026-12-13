@@ -3,7 +3,7 @@
   "basedOn": "987888af442785f3",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "become-invisible",
-          "name": "Become Invisible",
+          "key": "invisibility",
+          "name": "Invisibility",
           "actionType": "action",
           "roll": "none",
+          "summary": "Give yourself the Invisible condition until the ring is removed or you become visible again.",
           "range": {
             "kind": "self"
           }
@@ -36,10 +37,11 @@
     "ru": {
       "actions": [
         {
-          "key": "become-invisible",
-          "name": "Стать невидимым",
+          "key": "invisibility",
+          "name": "Невидимость",
           "actionType": "action",
           "roll": "none",
+          "summary": "Вы получаете состояние «Невидимый», пока кольцо не снято или пока вы не станете снова видимым.",
           "range": {
             "kind": "self"
           }
@@ -57,8 +59,54 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "invisibility",
+        "name": {
+          "en": "Invisibility",
+          "ru": "Невидимость"
+        },
+        "summary": {
+          "en": "Give yourself the Invisible condition until the ring is removed or you become visible again.",
+          "ru": "Вы получаете состояние «Невидимый», пока кольцо не снято или пока вы не станете снова видимым."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Invisible",
+        "ru": "Невидимый"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Invisible"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

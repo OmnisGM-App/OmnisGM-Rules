@@ -3,21 +3,1080 @@
   "basedOn": "b2946498a9f5ec9b",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "spell-absorption",
+          "name": "Spell Absorption",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Absorb a spell that targets only you, canceling it and gaining charges equal to its level."
+        },
+        {
+          "key": "arcane-lock",
+          "name": "Arcane Lock",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "conjure-elemental",
+          "name": "Conjure Elemental",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 7
+          }
+        },
+        {
+          "key": "detect-magic",
+          "name": "Detect Magic",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "dispel-magic",
+          "name": "Dispel Magic",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "enlarge-reduce",
+          "name": "Enlarge/Reduce",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "fireball",
+          "name": "Fireball (level 7 version)",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 7
+          }
+        },
+        {
+          "key": "flaming-sphere",
+          "name": "Flaming Sphere",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "ice-storm",
+          "name": "Ice Storm",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "invisibility",
+          "name": "Invisibility",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "knock",
+          "name": "Knock",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "light",
+          "name": "Light",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "lightning-bolt",
+          "name": "Lightning Bolt (level 7 version)",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 7
+          }
+        },
+        {
+          "key": "mage-hand",
+          "name": "Mage Hand",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "passwall",
+          "name": "Passwall",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "plane-shift",
+          "name": "Plane Shift",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 7
+          }
+        },
+        {
+          "key": "protection-from-evil-and-good",
+          "name": "Protection from Evil and Good",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "telekinesis",
+          "name": "Telekinesis",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "wall-of-fire",
+          "name": "Wall of Fire",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "web",
+          "name": "Web",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "retributive-strike",
+          "name": "Retributive Strike",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 50,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "4d6",
+            "bonus": 2
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "spell-absorption",
+          "name": "Поглощение заклинаний",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Поглотите заклинание, нацеленное только на вас, отменив его и получив заряды в количестве, равном его уровню."
+        },
+        {
+          "key": "arcane-lock",
+          "name": "Арканный замок",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "conjure-elemental",
+          "name": "Сотворение элементаля",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 7
+          }
+        },
+        {
+          "key": "detect-magic",
+          "name": "Обнаружение магии",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "dispel-magic",
+          "name": "Рассеивание магии",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "enlarge-reduce",
+          "name": "Увеличение/уменьшение",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "fireball",
+          "name": "Огненный шар (версия 7-го уровня)",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 7
+          }
+        },
+        {
+          "key": "flaming-sphere",
+          "name": "Пылающая сфера",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "ice-storm",
+          "name": "Град",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "invisibility",
+          "name": "Невидимость",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "knock",
+          "name": "Открывание",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "light",
+          "name": "Свет",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "lightning-bolt",
+          "name": "Молния (версия 7-го уровня)",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 7
+          }
+        },
+        {
+          "key": "mage-hand",
+          "name": "Волшебная рука",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "passwall",
+          "name": "Проход",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "plane-shift",
+          "name": "Переход между планами",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 7
+          }
+        },
+        {
+          "key": "protection-from-evil-and-good",
+          "name": "Защита от добра и зла",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "telekinesis",
+          "name": "Телекинез",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "wall-of-fire",
+          "name": "Стена огня",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "web",
+          "name": "Паутина",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "retributive-strike",
+          "name": "Возмездный удар",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 50,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "4d6",
+            "bonus": 2
+          }
+        }
+      }
+    }
   },
-  "blocked": [
-    "critic [omitted]: gaps — The conditional explosion triggered by exceeding 50 charges is not represented in the gaps. («if doing so brings the staff's total number of charges above 50, the staff explodes as if you activated its Retributive Strike»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "spell-absorption",
+        "name": {
+          "en": "Spell Absorption",
+          "ru": "Поглощение заклинаний"
+        },
+        "summary": {
+          "en": "Absorb a spell that targets only you, canceling it and gaining charges equal to its level.",
+          "ru": "Поглотите заклинание, нацеленное только на вас, отменив его и получив заряды в количестве, равном его уровню."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "arcane-lock",
+        "name": {
+          "en": "Arcane Lock",
+          "ru": "Арканный замок"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 0,
+        "costMax": null
+      },
+      {
+        "key": "conjure-elemental",
+        "name": {
+          "en": "Conjure Elemental",
+          "ru": "Сотворение элементаля"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 7,
+        "costMax": null
+      },
+      {
+        "key": "detect-magic",
+        "name": {
+          "en": "Detect Magic",
+          "ru": "Обнаружение магии"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 0,
+        "costMax": null
+      },
+      {
+        "key": "dispel-magic",
+        "name": {
+          "en": "Dispel Magic",
+          "ru": "Рассеивание магии"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "enlarge-reduce",
+        "name": {
+          "en": "Enlarge/Reduce",
+          "ru": "Увеличение/уменьшение"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 0,
+        "costMax": null
+      },
+      {
+        "key": "fireball",
+        "name": {
+          "en": "Fireball (level 7 version)",
+          "ru": "Огненный шар (версия 7-го уровня)"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 7,
+        "costMax": null
+      },
+      {
+        "key": "flaming-sphere",
+        "name": {
+          "en": "Flaming Sphere",
+          "ru": "Пылающая сфера"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "ice-storm",
+        "name": {
+          "en": "Ice Storm",
+          "ru": "Град"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 4,
+        "costMax": null
+      },
+      {
+        "key": "invisibility",
+        "name": {
+          "en": "Invisibility",
+          "ru": "Невидимость"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "knock",
+        "name": {
+          "en": "Knock",
+          "ru": "Открывание"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "light",
+        "name": {
+          "en": "Light",
+          "ru": "Свет"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 0,
+        "costMax": null
+      },
+      {
+        "key": "lightning-bolt",
+        "name": {
+          "en": "Lightning Bolt (level 7 version)",
+          "ru": "Молния (версия 7-го уровня)"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 7,
+        "costMax": null
+      },
+      {
+        "key": "mage-hand",
+        "name": {
+          "en": "Mage Hand",
+          "ru": "Волшебная рука"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 0,
+        "costMax": null
+      },
+      {
+        "key": "passwall",
+        "name": {
+          "en": "Passwall",
+          "ru": "Проход"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "plane-shift",
+        "name": {
+          "en": "Plane Shift",
+          "ru": "Переход между планами"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 7,
+        "costMax": null
+      },
+      {
+        "key": "protection-from-evil-and-good",
+        "name": {
+          "en": "Protection from Evil and Good",
+          "ru": "Защита от добра и зла"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 0,
+        "costMax": null
+      },
+      {
+        "key": "telekinesis",
+        "name": {
+          "en": "Telekinesis",
+          "ru": "Телекинез"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-fire",
+        "name": {
+          "en": "Wall of Fire",
+          "ru": "Стена огня"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 4,
+        "costMax": null
+      },
+      {
+        "key": "web",
+        "name": {
+          "en": "Web",
+          "ru": "Паутина"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "retributive-strike",
+        "name": {
+          "en": "Retributive Strike",
+          "ru": "Возмездный удар"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "half"
+        },
+        "range": {
+          "kind": "self",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack",
+            "spell"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": false
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "saves.str",
+            "saves.dex",
+            "saves.con",
+            "saves.int",
+            "saves.wis",
+            "saves.cha"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 50,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "4d6+2"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "50",
+      "quote": "This staff has 50 charges"
+    },
+    {
+      "value": "2",
+      "quote": "+2 bonus"
+    },
+    {
+      "value": "0",
+      "quote": "| Arcane Lock                      | 0           |"
+    },
+    {
+      "value": "7",
+      "quote": "| Conjure Elemental                | 7           |"
+    },
+    {
+      "value": "3",
+      "quote": "| Dispel Magic                     | 3           |"
+    },
+    {
+      "value": "4",
+      "quote": "| Ice Storm                        | 4           |"
+    },
+    {
+      "value": "5",
+      "quote": "| Passwall                         | 5           |"
+    },
+    {
+      "value": "4d6+2",
+      "quote": "The staff regains 4d6 + 2 expended charges daily at dawn"
+    },
+    {
+      "value": "17",
+      "quote": "DC 17 Dexterity saving throw"
+    },
+    {
+      "value": "30",
+      "quote": "30-foot Emanation"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the staff absorbs the magic of the spell, canceling its effect and gaining a number of charges equal to the absorbed spell's level",
+      "reason": "The absorbed spell determines the charges regained.",
+      "kind": "charges"
+    },
+    {
+      "quote": "if doing so brings the staff's total number of charges above 50, the staff explodes as if you activated its Retributive Strike",
+      "reason": "The sheet cannot trigger the explosion when absorption exceeds capacity.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "you can cast one of the spells on the following table from it",
+      "reason": "The staff casts the listed spells.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the last charge, roll 1d20. On a 20, the staff regains 1d12 + 1 charges.",
+      "reason": "The last charge triggers a roll for an additional recharge.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You have a 50 percent chance to instantly travel to a random plane of existence, avoiding the explosion.",
+      "reason": "The chance and planar travel are not represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "you take Force damage equal to 16 times the number of charges in the staff",
+      "reason": "Damage depends on the number of remaining charges.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "a creature takes Force damage equal to 6 times the number of charges in the staff",
+      "reason": "Damage depends on the number of remaining charges.",
+      "kind": "damage-roll"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

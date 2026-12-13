@@ -3,25 +3,350 @@
   "basedOn": "3aeeb043b930600f",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "blade-of-radiance",
+          "name": "Blade of Radiance",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Cause the blade to spring into existence while grasping the hilt."
+        },
+        {
+          "key": "sunlight",
+          "name": "Sunlight",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Expand or reduce the blade's light while the blade persists."
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "typeChoice",
+          "value": 0,
+          "types": [
+            "Radiant"
+          ],
+          "defaultType": "Radiant"
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d8",
+            "type": "Radiant"
+          },
+          "when": "optional"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "blade-of-radiance",
+          "name": "Клинок сияния",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Сжимая эфес, вызвать появление клинка."
+        },
+        {
+          "key": "sunlight",
+          "name": "Солнечный свет",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Расширить или уменьшить свет клинка, пока он существует."
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "typeChoice",
+          "value": 0,
+          "types": [
+            "Radiant"
+          ],
+          "defaultType": "Radiant"
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d8",
+            "type": "Radiant"
+          },
+          "when": "optional"
+        }
+      ]
+    }
   },
-  "blocked": [
-    "critic [omitted]: status.effects — The blade's active weapon effects are omitted from status.effects; the +2 attack/damage bonuses, Radiant damage replacement, and Undead-only extra damage should be represented there. («While the blade exists, this magic weapon functions as a Longsword with the Finesse property.»)",
-    "critic [when]: effects[0].when — The text states the bonus while the blade exists; it does not state a when value named \"toggled\". This should be an effect inside the blade status with when null. («You gain a +2 bonus to attack rolls and damage rolls made with this weapon»)",
-    "critic [when]: effects[1].when — The text states the bonus while the blade exists; it does not state a when value named \"toggled\". This should be an effect inside the blade status with when null. («You gain a +2 bonus to attack rolls and damage rolls made with this weapon»)",
-    "critic [when]: effects[2].when — The damage-type replacement applies while the blade exists, but the text does not state a when value named \"toggled\". It should be inside the blade status with when null. («which deals Radiant damage instead of Slashing damage»)",
-    "critic [when]: effects[3].when — The Undead condition is represented by optional, but the additional \"toggled\" situation is not stated; this should be inside the blade status with when [\"optional\"]. («When you hit an Undead with it, that target takes an extra 1d8 Radiant damage.»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "blade-of-radiance",
+        "name": {
+          "en": "Blade of Radiance",
+          "ru": "Клинок сияния"
+        },
+        "summary": {
+          "en": "Cause the blade to spring into existence while grasping the hilt.",
+          "ru": "Сжимая эфес, вызвать появление клинка."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "sunlight",
+        "name": {
+          "en": "Sunlight",
+          "ru": "Солнечный свет"
+        },
+        "summary": {
+          "en": "Expand or reduce the blade's light while the blade persists.",
+          "ru": "Расширить или уменьшить свет клинка, пока он существует."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": true
+        },
+        "defence": null,
+        "op": "typeChoice",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": [
+          "Radiant"
+        ],
+        "defaultType": "Radiant",
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": true
+        },
+        "defence": null,
+        "op": "addPart",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": {
+          "dice": "1d8",
+          "bonus": null,
+          "type": "Radiant",
+          "save": null,
+          "on": null
+        }
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2",
+      "quote": "+2 bonus"
+    },
+    {
+      "value": "1d8",
+      "quote": "1d8 Radiant damage"
+    }
   ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

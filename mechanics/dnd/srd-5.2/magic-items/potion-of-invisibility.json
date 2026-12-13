@@ -3,7 +3,7 @@
   "basedOn": "d67442ba57b7bce9",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "drink-potion",
+          "key": "drink",
           "name": "Drink Potion",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Become Invisible for 1 hour. The effect ends early if you make an attack roll, deal damage, or cast a spell."
         }
       ],
       "status": {
@@ -28,19 +29,17 @@
             "condition": "Invisible"
           }
         ],
-        "clearsOn": [
-          "damage",
-          "attackRoll"
-        ]
+        "clearsOn": "attackRoll"
       }
     },
     "ru": {
       "actions": [
         {
-          "key": "drink-potion",
+          "key": "drink",
           "name": "Выпить зелье",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Вы получаете состояние «Невидимый» на 1 час. Эффект заканчивается раньше, если вы совершаете бросок атаки, наносите урон или сотворяете заклинание."
         }
       ],
       "status": {
@@ -52,15 +51,62 @@
             "condition": "Invisible"
           }
         ],
-        "clearsOn": [
-          "damage",
-          "attackRoll"
-        ]
+        "clearsOn": "attackRoll"
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink Potion",
+          "ru": "Выпить зелье"
+        },
+        "summary": {
+          "en": "Become Invisible for 1 hour. The effect ends early if you make an attack roll, deal damage, or cast a spell.",
+          "ru": "Вы получаете состояние «Невидимый» на 1 час. Эффект заканчивается раньше, если вы совершаете бросок атаки, наносите урон или сотворяете заклинание."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Invisible",
+        "ru": "Невидимый"
+      },
+      "effects": [],
+      "clearsOn": [
+        "attackRoll"
+      ],
+      "conditions": [
+        "Invisible"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The effect ends early if you make an attack roll, deal damage, or cast a spell.",
+      "reason": "The status cannot track ending when the bearer deals damage or casts a spell.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

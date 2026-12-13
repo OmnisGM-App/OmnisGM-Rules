@@ -3,7 +3,7 @@
   "basedOn": "e660a34799b4588b",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,25 +13,14 @@
     "en": {
       "actions": [
         {
-          "key": "toss-token",
-          "name": "Toss the Token",
+          "key": "fan",
+          "name": "Fan",
           "actionType": "action",
           "roll": "none",
-          "summary": "You toss the token up to 10 feet in the air to summon the fan.",
-          "range": {
-            "kind": "distance",
-            "normal": 10
-          },
+          "summary": "While on a boat or ship, toss the token into the air to create a giant fan.",
           "cost": {
             "amount": 1
           }
-        },
-        {
-          "key": "dismiss-fan",
-          "name": "Dismiss the Fan",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "You dismiss the fan."
         }
       ],
       "uses": {
@@ -42,25 +31,14 @@
     "ru": {
       "actions": [
         {
-          "key": "toss-token",
-          "name": "Подбросить талисман",
+          "key": "fan",
+          "name": "Веер",
           "actionType": "action",
           "roll": "none",
-          "summary": "Вы подбрасываете талисман на высоту до 10 футов, чтобы призвать веер.",
-          "range": {
-            "kind": "distance",
-            "normal": 10
-          },
+          "summary": "Находясь на лодке или корабле, подбросьте талисман в воздух, чтобы создать гигантский веер.",
           "cost": {
             "amount": 1
           }
-        },
-        {
-          "key": "dismiss-fan",
-          "name": "Отпустить веер",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Вы отпускаете веер."
         }
       ],
       "uses": {
@@ -69,8 +47,58 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "fan",
+        "name": {
+          "en": "Fan",
+          "ru": "Веер"
+        },
+        "summary": {
+          "en": "While on a boat or ship, toss the token into the air to create a giant fan.",
+          "ru": "Находясь на лодке или корабле, подбросьте талисман в воздух, чтобы создать гигантский веер."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "single-use effect"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "This wind can fill the sails of one ship, increasing its speed by 5 miles per hour for 8 hours.",
+      "reason": "The sheet cannot track a speed increase to a ship.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "fc4bd4421a681252",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -18,7 +18,8 @@
             "incoming": true
           },
           "op": "disadvantage",
-          "value": 0
+          "value": 0,
+          "when": "optional"
         }
       ]
     },
@@ -30,13 +31,54 @@
             "incoming": true
           },
           "op": "disadvantage",
-          "value": 0
+          "value": 0,
+          "when": "optional"
         }
       ]
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": null,
+          "statId": null,
+          "incoming": true,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "disadvantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "If you take damage, the property ceases to function until the start of your next turn. This property is suppressed while your Speed is 0.",
+      "reason": "The conditions that suppress the disadvantage require tracking.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

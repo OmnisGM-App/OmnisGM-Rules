@@ -3,24 +3,242 @@
   "basedOn": "811926c98c2b08f1",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "dump-beans",
+          "name": "Dump Beans",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "Dump one or more beans, destroying them in an explosion.",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 10
+          },
+          "damageParts": [
+            {
+              "dice": "5d4",
+              "type": "Force"
+            }
+          ]
+        },
+        {
+          "key": "plant-bean",
+          "name": "Plant a Bean",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Plant and water a bean to produce a randomly determined or GM-chosen effect 1 minute later.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "maxRoll": {
+          "dice": "3d4"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "dump-beans",
+          "name": "Высыпать фасолины",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "Высыпьте одну или несколько фасолин, уничтожив их взрывом.",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 10
+          },
+          "damageParts": [
+            {
+              "dice": "5d4",
+              "type": "Force"
+            }
+          ]
+        },
+        {
+          "key": "plant-bean",
+          "name": "Посадить фасолину",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Посадите и полейте фасолину, чтобы через 1 минуту получить случайный или выбранный Мастером эффект.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "maxRoll": {
+          "dice": "3d4"
+        }
+      }
+    }
   },
-  "blocked": [
-    "critic [omitted]: actions[0].range.normal — The action's damaging area has a 10-foot range, but range is set to self with no distance. («in a 10-foot-radius Sphere centered on them»)",
-    "critic [omitted]: actions[0].cost — The action spends beans, but no cost is recorded. («If you dump one or more beans out of the bag»)",
-    "critic [omitted]: actions[1].cost — The action spends one bean, but no cost is recorded. («If you remove a bean from the bag, plant it in dirt or sand, and then water it»)",
-    "critic [omitted]: gaps — The variable bean supply is already represented by maxDice; charges by a roll are not a gap. («All the dumped beans are destroyed in the explosion»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "dump-beans",
+        "name": {
+          "en": "Dump Beans",
+          "ru": "Высыпать фасолины"
+        },
+        "summary": {
+          "en": "Dump one or more beans, destroying them in an explosion.",
+          "ru": "Высыпьте одну или несколько фасолин, уничтожив их взрывом."
+        },
+        "actionType": "other",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "half"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 10,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "5d4",
+            "bonus": null,
+            "type": "Force"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "plant-bean",
+        "name": {
+          "en": "Plant a Bean",
+          "ru": "Посадить фасолину"
+        },
+        "summary": {
+          "en": "Plant and water a bean to produce a randomly determined or GM-chosen effect 1 minute later.",
+          "ru": "Посадите и полейте фасолину, чтобы через 1 минуту получить случайный или выбранный Мастером эффект."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": "3d4",
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3d4",
+      "quote": "contains 3d4 dry beans"
+    },
+    {
+      "value": "10",
+      "quote": "10-foot-radius Sphere"
+    },
+    {
+      "value": "15",
+      "quote": "DC 15 Dexterity saving throw"
+    },
+    {
+      "value": "5d4",
+      "quote": "taking 5d4 Force damage"
+    },
+    {
+      "value": "1",
+      "quote": "1 minute later"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "If you dump one or more beans out of the bag",
+      "reason": "The number of beans spent varies without a stated maximum.",
+      "kind": "charges"
+    },
+    {
+      "quote": "The GM can choose an effect from the following table or determine it randomly.",
+      "reason": "The planted bean produces one of several table effects, including separately consumed toadstools and eggs with saves, damage, temporary hit points, a condition, or a permanent ability score increase.",
+      "kind": "choice"
+    },
+    {
+      "quote": "5d4 toadstools sprout.",
+      "reason": "The number of toadstools produced is rolled.",
+      "kind": "count"
+    },
+    {
+      "quote": "On an odd roll, the eater must succeed on a DC 15 Constitution saving throw or take 5d6 Poison damage and have the Poisoned condition for 1 hour. On an even roll, the eater gains 5d6 Temporary Hit Points for 1 hour.",
+      "reason": "The toadstool's randomly selected effects apply when another creature eats it.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Three **Shrieker Fungi** sprout.",
+      "reason": "The number of creatures produced is not tracked.",
+      "kind": "count"
+    },
+    {
+      "quote": "1d4 + 4 bright-pink toads crawl forth.",
+      "reason": "The number of creatures produced is rolled.",
+      "kind": "count"
+    },
+    {
+      "quote": "It has 1d10 + 20 fruit, 1d8 of which act as randomly determined potions.",
+      "reason": "The quantities of fruit and randomly determined potions are rolled.",
+      "kind": "count"
+    },
+    {
+      "quote": "A nest of 1d4 + 3 rainbow-colored eggs springs up.",
+      "reason": "The number of eggs produced is rolled.",
+      "kind": "count"
+    },
+    {
+      "quote": "Any creature that eats an egg makes a DC 20 Constitution saving throw. On a successful save, a creature permanently increases its lowest ability score by 1, randomly choosing among equally low scores. On a failed save, the creature takes 10d6 Force damage from an internal explosion.",
+      "reason": "The egg's save, permanent score increase, and damage occur when it is eaten.",
+      "kind": "trigger"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

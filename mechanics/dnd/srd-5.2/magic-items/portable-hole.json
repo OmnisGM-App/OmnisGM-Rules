@@ -3,7 +3,7 @@
   "basedOn": "32e0e44262e89ed7",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,58 +13,101 @@
     "en": {
       "actions": [
         {
-          "key": "unfold",
-          "name": "Unfold the Portable Hole",
+          "key": "open",
+          "name": "Open the Portable Hole",
           "actionType": "action",
-          "roll": "none"
-        },
-        {
-          "key": "close",
-          "name": "Close the Portable Hole",
-          "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Unfold the cloth and place it on or against a solid surface to create the hole."
         },
         {
           "key": "escape",
-          "name": "Force a way out",
+          "name": "Escape the Closed Hole",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          }
+          "summary": "A creature inside the closed hole can attempt to force its way out."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "unfold",
-          "name": "Развернуть Переносную дыру",
+          "key": "open",
+          "name": "Открыть переносную дыру",
           "actionType": "action",
-          "roll": "none"
-        },
-        {
-          "key": "close",
-          "name": "Закрыть Переносную дыру",
-          "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Разверните ткань и разместите её на твёрдой поверхности или прислоните к ней, чтобы создать дыру."
         },
         {
           "key": "escape",
-          "name": "Силой пробиться наружу",
+          "name": "Выбраться из закрытой дыры",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          }
+          "summary": "Существо внутри закрытой дыры может попытаться силой выбраться наружу."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "open",
+        "name": {
+          "en": "Open the Portable Hole",
+          "ru": "Открыть переносную дыру"
+        },
+        "summary": {
+          "en": "Unfold the cloth and place it on or against a solid surface to create the hole.",
+          "ru": "Разверните ткань и разместите её на твёрдой поверхности или прислоните к ней, чтобы создать дыру."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "escape",
+        "name": {
+          "en": "Escape the Closed Hole",
+          "ru": "Выбраться из закрытой дыры"
+        },
+        "summary": {
+          "en": "A creature inside the closed hole can attempt to force its way out.",
+          "ru": "Существо внутри закрытой дыры может попытаться силой выбраться наружу."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "a creature within the hole's extradimensional space can take an action to make a DC 10 Strength (Athletics) check",
+      "reason": "The action's ability check and its DC cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "A closed *Portable Hole* holds enough air for 1 hour of breathing, divided by the number of breathing creatures inside.",
+      "reason": "The available breathing time depends on the number of creatures inside.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

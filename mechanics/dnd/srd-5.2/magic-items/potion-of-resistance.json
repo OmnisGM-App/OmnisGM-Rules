@@ -3,7 +3,7 @@
   "basedOn": "2c333b091f64e35d",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -14,53 +14,81 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink the Potion",
+          "name": "Drink",
           "actionType": "other",
           "roll": "none",
-          "summary": "Drink the potion."
+          "summary": "Gain resistance to one damage type for 1 hour."
         }
       ],
       "status": {
-        "name": "Resistance to One Damage Type",
-        "effects": [
-          {
-            "defence": {
-              "kind": "resistance",
-              "against": "one type of damage"
-            },
-            "op": "add",
-            "value": 0
-          }
-        ]
+        "name": "Potion of Resistance",
+        "effects": []
       }
     },
     "ru": {
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
+          "name": "Выпить",
           "actionType": "other",
           "roll": "none",
-          "summary": "Выпить зелье."
+          "summary": "Получите сопротивление одному типу урона на 1 час."
         }
       ],
       "status": {
-        "name": "Сопротивление одному типу урона",
-        "effects": [
-          {
-            "defence": {
-              "kind": "resistance",
-              "against": "one type of damage"
-            },
-            "op": "add",
-            "value": 0
-          }
-        ]
+        "name": "Зелье сопротивления",
+        "effects": []
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink",
+          "ru": "Выпить"
+        },
+        "summary": {
+          "en": "Gain resistance to one damage type for 1 hour.",
+          "ru": "Получите сопротивление одному типу урона на 1 час."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Potion of Resistance",
+        "ru": "Зелье сопротивления"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The GM chooses the type or determines it randomly by rolling on the following table.",
+      "reason": "The resistance type is chosen or determined randomly; the schema cannot represent that choice.",
+      "kind": "choice"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

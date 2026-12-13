@@ -3,7 +3,7 @@
   "basedOn": "b3aa962f642b6c16",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 22,
     "pack": 1
   },
   "by": "codex",
@@ -13,28 +13,58 @@
     "en": {
       "actions": [
         {
-          "key": "cast-scrying",
-          "name": "Cast Scrying",
+          "key": "scrying",
+          "name": "Scrying",
           "actionType": "other",
-          "roll": "none",
-          "summary": "While touching this crystal orb, you can cast Scrying (save DC 17) with it."
+          "roll": "none"
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "cast-scrying",
-          "name": "Сотворить «Наблюдение»",
+          "key": "scrying",
+          "name": "Наблюдение",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Касаясь этого кристального шара, вы можете сотворить им «Наблюдение» (СЛ спасброска 17)."
+          "roll": "none"
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "scrying",
+        "name": {
+          "en": "Scrying",
+          "ru": "Наблюдение"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you can cast *Scrying* (save DC 17) with it",
+      "reason": "The item casts a spell with a specified save DC.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
