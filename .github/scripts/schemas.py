@@ -821,6 +821,13 @@ CLASS_SCHEMA = {
         "slug": {"type": "string"},
         "name": {"type": "string"},
         "name_en": {"type": ["string", "null"]},
+        # Строка таблицы «Standard Array by Class» (#603): куда класс советует положить значения набора.
+        "standard_array": {
+            "type": "object",
+            "properties": {code: {"type": "integer", "minimum": 1} for code in _ABILITY_CODE["enum"]},
+            "required": _ABILITY_CODE["enum"],
+            "additionalProperties": False,
+        },
         "hit_die": {"type": "integer", "enum": [6, 8, 10, 12]},
         "primary_ability": {
             "type": "object",
@@ -897,7 +904,7 @@ CLASS_SCHEMA = {
     "required": [
         "slug", "name", "name_en", "hit_die", "primary_ability", "saving_throws",
         "proficiencies", "multiclass", "starting_equipment", "progression", "features", "always_prepared",
-        "choices", "spellcasting",
+        "choices", "spellcasting", "standard_array",
     ],
     "additionalProperties": False,
 }

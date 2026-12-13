@@ -15,10 +15,11 @@ ROOT = SCRIPTS.parents[1]
 sys.path.insert(0, str(SCRIPTS))
 import config  # noqa: E402
 import jsonschema  # noqa: E402
-from generate_api import (align_class_options, align_classes, attach_caster_shares,  # noqa: E402
+from generate_api import (align_class_options, align_classes, attach_caster_shares, attach_standard_arrays,  # noqa: E402
                           disambiguate_option_slugs, inject_spell_subclasses, resolve_always_prepared,
                           slug_collisions)
-from parsers import parse_caster_shares, parse_class, parse_class_options, parse_spells, parse_subclasses  # noqa: E402
+from parsers import (parse_caster_shares, parse_class, parse_class_options, parse_spells,  # noqa: E402
+                     parse_standard_arrays, parse_subclasses)
 from parsers.classes import _weapons, ARMOR_CLASS_GROUPS, ATTACK_KEYS, CANTRIP_PREREQS, COST_UNITS  # noqa: E402
 from schemas import _PROF_ARMOR, _PROF_WEAPONS, CLASS_OPTION_SCHEMA, CLASS_SCHEMA, SUBCLASS_SCHEMA  # noqa: E402
 
@@ -784,8 +785,11 @@ eq("правило без строки половинных заклинател
 NO_MECHANICS = {"languages": [], "damage_bonuses": []}
 
 
+ARRAYS = parse_standard_arrays(CREATION)
+
+
 def with_casters(data):
-    errors = attach_caster_shares(data, {"srd52": SHARES})
+    errors = attach_caster_shares(data, {"srd52": SHARES}) + attach_standard_arrays(data, {"srd52": ARRAYS})
     return errors + align_classes(data)
 
 
@@ -1031,6 +1035,86 @@ eq("вариант с базовым КД роняет сборку",
                "While you aren't wearing armor, your base Armor Class equals 13 plus your Dexterity modifier. "
                "You can see normally in Dim Light"),
    "Warlock: option «Devil's Sight» sets a base Armor Class; class options carry no armor_class")
+
+# --- Стандартный набор по классам (#603) ----------------------------------------------
+eq("таблица: двенадцать классов", sorted(ARRAYS),
+   ["Barbarian", "Bard", "Cleric", "Druid", "Fighter", "Monk", "Paladin", "Ranger", "Rogue", "Sorcerer", "Warlock", "Wizard"])
+eq("таблица: строка варвара по кодам характеристик", ARRAYS["Barbarian"],
+   {"str": 15, "dex": 13, "con": 14, "int": 10, "wis": 12, "cha": 8})
+eq("таблица: строка волшебника", ARRAYS["Wizard"], {"str": 8, "dex": 12, "con": 13, "int": 15, "wis": 14, "cha": 10})
+for lang in ("en", "ru"):
+    eq(f"{lang}: standard_array у каждого класса — строка таблицы по EN-имени",
+       {c["slug"]: c["standard_array"] for c in cast[("srd52", lang, "classes")]},
+       {c["slug"]: ARRAYS[c["name"]] for c in cast[("srd52", "en", "classes")]})
+eq("ru: чародей получил строку таблицы",
+   next(c for c in cast[("srd52", "ru", "classes")] if c["slug"] == "sorcerer")["standard_array"],
+   {"str": 10, "dex": 13, "con": 14, "int": 8, "wis": 12, "cha": 15})
+eq("класс без standard_array не проходит схему",
+   [e.message for e in jsonschema.Draft7Validator(CLASS_SCHEMA).iter_errors(
+       {k: v for k, v in cast[("srd52", "en", "classes")][0].items() if k != "standard_array"})
+    if "standard_array" in e.message], ["'standard_array' is a required property"])
+eq("standard_array без одной характеристики не проходит схему",
+   jsonschema.Draft7Validator(CLASS_SCHEMA["properties"]["standard_array"]).is_valid(
+       {k: v for k, v in ARRAYS["Bard"].items() if k != "cha"}), False)
+for bad in (0, "15", 15.5):
+    eq(f"standard_array со значением {bad!r} не проходит схему",
+       jsonschema.Draft7Validator(CLASS_SCHEMA["properties"]["standard_array"]).is_valid({**ARRAYS["Bard"], "cha": bad}), False)
+eq("standard_array с лишним ключом не проходит схему",
+   jsonschema.Draft7Validator(CLASS_SCHEMA["properties"]["standard_array"]).is_valid({**ARRAYS["Bard"], "luck": 10}), False)
+
+
+def array_error(old, new):
+    if old not in CREATION:
+        return f"нет фрагмента {old!r}"
+    try:
+        parse_standard_arrays(CREATION.replace(old, new))
+    except Exception as err:
+        return str(err)
+    return None
+
+
+eq("глава без таблицы роняет сборку",
+   array_error("Table: Standard Array by Class", "Table: Standard Array"), "Standard Array by Class: 0 tables")
+eq("две таблицы роняют сборку",
+   array_error("Table: Standard Array by Class", "Table: Standard Array by Class\n\nTable: Standard Array by Class"),
+   "Standard Array by Class: 2 tables")
+eq("другой порядок колонок роняет сборку",
+   array_error("| Class     | Str. | Dex. |", "| Class     | Dex. | Str. |"),
+   "Standard Array by Class: header [['Class', 'Dex.', 'Str.', 'Con.', 'Int.', 'Wis.', 'Cha.']]")
+eq("строка с пропущенным значением роняет сборку",
+   array_error("| Bard      | 8    | 14   | 12   | 13   | 10   | 15   |", "| Bard      | 8    | 14   | 12   | 13   | 10   |"),
+   "Standard Array by Class: «Bard» is not six scores")
+eq("строка с нечислом роняет сборку",
+   array_error("| Bard      | 8    | 14   | 12   | 13   | 10   | 15   |", "| Bard      | 8    | 14   | 12   | 13   | 10   | —    |"),
+   "Standard Array by Class: «Bard» is not six scores")
+eq("строка с седьмым значением роняет сборку",
+   array_error("| Bard      | 8    | 14   | 12   | 13   | 10   | 15   |", "| Bard      | 8    | 14   | 12   | 13   | 10   | 15   | 9    |"),
+   "Standard Array by Class: «Bard» is not six scores")
+eq("вторая строка того же класса роняет сборку",
+   array_error("| Bard      | 8    | 14   | 12   | 13   | 10   | 15   |",
+               "| Bard      | 8    | 14   | 12   | 13   | 10   | 15   |\n| Bard      | 15   | 14   | 12   | 13   | 10   | 8    |"),
+   "Standard Array by Class: «Bard» has two rows")
+eq("другие значения в первой строке: ошибка называет её, а не остальные",
+   array_error("| Barbarian | 15   | 13   | 14   | 10   | 12   | 8    |", "| Barbarian | 16   | 13   | 14   | 10   | 12   | 8    |"),
+   "Standard Array by Class: rows with other scores ['Barbarian']")
+eq("таблица без строк роняет сборку",
+   array_error(CREATION[CREATION.index("| Barbarian | 15"):CREATION.index("#### Adjust Ability Scores")], "\n"),
+   "Standard Array by Class: no rows")
+eq("строка с другими значениями роняет сборку",
+   array_error("| Bard      | 8    | 14   | 12   | 13   | 10   | 15   |", "| Bard      | 8    | 14   | 12   | 13   | 10   | 16   |"),
+   "Standard Array by Class: rows with other scores ['Bard']")
+eq("таблица кончается на первой строке не из неё: следующая таблица главы в неё не попадает",
+   sorted(parse_standard_arrays(CREATION.replace("#### Adjust Ability Scores", "| Extra | 1 | 2 | 3 | 4 | 5 | 6 |"))), sorted(ARRAYS))
+
+
+def array_errors(arrays):
+    return attach_standard_arrays(copy.deepcopy(pristine), {"srd52": arrays})
+
+
+eq("класс без строки таблицы — ошибка",
+   array_errors({k: v for k, v in ARRAYS.items() if k != "Monk"}), ["srd52: «Monk» has no row in Standard Array by Class"])
+eq("строка неизвестного класса — ошибка",
+   array_errors({**ARRAYS, "Artificer": ARRAYS["Wizard"]}), ["srd52: Standard Array by Class names unknown class «Artificer»"])
 
 if failures:
     print(f"❌ classes/subclasses/class-options ({len(failures)}):")

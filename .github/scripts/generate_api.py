@@ -29,7 +29,8 @@ from parsers import (parse_spells, parse_monsters, parse_proficiency_by_cr, pars
                      parse_weapons, parse_armor, parse_equipment,
                      parse_conditions, parse_feats, parse_races, parse_origins, parse_backgrounds_51, structure_backgrounds,
                      structure_species,
-                     parse_caster_shares, parse_class, parse_class_options, parse_subclasses, parse_multiclass_rules,
+                     parse_caster_shares, parse_class, parse_class_options, parse_standard_arrays, parse_subclasses,
+                     parse_multiclass_rules,
                      parse_defs, parse_tagged_defs, parse_untagged_defs, parse_section_tables,
                      parse_ancestries, parse_communities, parse_domain_cards,
                      parse_adversaries, parse_environments, parse_dh_glossary,
@@ -781,6 +782,8 @@ def align_classes(all_data: dict) -> list[str]:
                     if er["choice"]:
                         rr["choice"]["key"] = er["choice"]["key"]
                 continue
+            if "standard_array" in e:
+                r["standard_array"] = e["standard_array"]
             r["primary_ability"]["abilities"] = e["primary_ability"]["abilities"]
             r["primary_ability"]["require"] = e["primary_ability"]["require"]
             r["saving_throws"] = e["saving_throws"]
@@ -819,6 +822,22 @@ def attach_caster_shares(all_data: dict, shares_by_ver: dict[str, dict[str, str]
                 casting["caster"] = share
             else:
                 errors.append(f"{ver}: «{c['name']}» casts but the multiclass Spell Slots rule omits it")
+    return errors
+
+
+def attach_standard_arrays(all_data: dict, arrays_by_ver: dict[str, dict[str, dict[str, int]]]) -> list[str]:
+    """`standard_array` EN-классам (#603): строка таблицы «Standard Array by Class» (`parse_standard_arrays`).
+    RU получает поле копией в align_classes."""
+    errors = []
+    for ver, arrays in arrays_by_ver.items():
+        classes = all_data.get((ver, "en", "classes"), [])
+        unknown = set(arrays) - {c["name"] for c in classes}
+        errors += [f"{ver}: Standard Array by Class names unknown class «{n}»" for n in sorted(unknown)]
+        for c in classes:
+            if c["name"] in arrays:
+                c["standard_array"] = arrays[c["name"]]
+            else:
+                errors.append(f"{ver}: «{c['name']}» has no row in Standard Array by Class")
     return errors
 
 
@@ -1355,9 +1374,17 @@ def main():
             for lang in ("en", "ru"):
                 if (ver, lang, "classes") in sources_map:
                     sources_map[(ver, lang, "classes")].append(str(Path(src_root.name) / path))
+        arrays = {}
+        for ver, path in getattr(cfg, "STANDARD_ARRAY_RULES", {}).items():
+            arrays[ver] = parse_standard_arrays((src_root / path).read_text(encoding="utf-8"))
+            for lang in ("en", "ru"):
+                key = (ver, lang, "classes")
+                if key in sources_map and str(Path(src_root.name) / path) not in sources_map[key]:
+                    sources_map[key].append(str(Path(src_root.name) / path))
         class_errors = (pair_gear_rows(all_data) + build_equipment_groups(all_data) + build_magic_item_groups(all_data)
                         + pair_bonus_items(all_data) + pair_item_spells(all_data)
-                        + attach_caster_shares(all_data, shares) + align_classes(all_data)
+                        + attach_caster_shares(all_data, shares) + attach_standard_arrays(all_data, arrays)
+                        + align_classes(all_data)
                         + resolve_always_prepared(all_data)
                         + align_class_options(all_data) + align_feat_prerequisites(all_data)
                         + build_species_lineages(all_data) + resolve_lineage_grants(all_data)
