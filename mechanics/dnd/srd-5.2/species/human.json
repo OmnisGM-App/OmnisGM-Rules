@@ -3,44 +3,34 @@
   "basedOn": "3d2753937e5f9670",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "effects": [
-        {
-          "target": "speed",
-          "op": "setBase",
-          "value": 0,
-          "terms": [
-            {
-              "const": 30
-            }
-          ]
-        }
-      ]
-    },
-    "ru": {
-      "effects": [
-        {
-          "target": "speed",
-          "op": "setBase",
-          "value": 0,
-          "terms": [
-            {
-              "const": 30
-            }
-          ]
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null,
+    "summary": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "You gain Heroic Inspiration whenever you finish a Long Rest.",
+      "reason": "The sheet cannot represent gaining Heroic Inspiration on a rest.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
