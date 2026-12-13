@@ -3,22 +3,28 @@
   "basedOn": "5a7897c79f105e96",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "summary": "Gain proficiency in any combination of three skills or tools."
-    },
-    "ru": {
-      "summary": "Получите владение любой комбинацией из трёх навыков или инструментов."
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null,
+    "summary": null
+  },
+  "quotes": [],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "03eb246dc02f1783",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "level-1-spell",
+          "key": "cast-level-1-spell",
           "name": "Level 1 Spell",
           "actionType": "other",
           "roll": "none",
+          "summary": "Cast the chosen spell without a spell slot.",
           "cost": {
             "amount": 1
           }
@@ -24,16 +25,20 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
       }
     },
     "ru": {
       "actions": [
         {
-          "key": "level-1-spell",
+          "key": "cast-level-1-spell",
           "name": "Заклинание 1-го уровня",
           "actionType": "other",
           "roll": "none",
+          "summary": "Сотворите выбранное заклинание без ячейки заклинания.",
           "cost": {
             "amount": 1
           }
@@ -41,12 +46,74 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "cast-level-1-spell",
+        "name": {
+          "en": "Level 1 Spell",
+          "ru": "Заклинание 1-го уровня"
+        },
+        "summary": {
+          "en": "Cast the chosen spell without a spell slot.",
+          "ru": "Сотворите выбранное заклинание без ячейки заклинания."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": "1",
+        "dawn": null
+      }
+    },
+    "status": null,
+    "summary": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list.",
+      "reason": "The selected spell list and cantrips cannot be represented.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat's spells (choose when you select this feat).",
+      "reason": "The chosen spellcasting ability cannot be represented.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Choose a level 1 spell from the same list you selected for this feat's cantrips.",
+      "reason": "The chosen spell and its casting details cannot be represented.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

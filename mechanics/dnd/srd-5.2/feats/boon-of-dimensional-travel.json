@@ -3,18 +3,41 @@
   "basedOn": "ed1f780f2c1c54fc",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "summary": "Teleport after taking the Attack or Magic action."
+    },
+    "ru": {
+      "summary": "Телепортируйтесь после совершения действия Атака или «Магия»."
+    }
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null,
+    "summary": {
+      "en": "Teleport after taking the Attack or Magic action.",
+      "ru": "Телепортируйтесь после совершения действия Атака или «Магия»."
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Immediately after you take the Attack action or the Magic action, you can teleport up to 30 feet to an unoccupied space you can see.",
+      "reason": "Teleportation cannot be represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
