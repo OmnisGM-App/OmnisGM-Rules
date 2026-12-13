@@ -1517,6 +1517,10 @@ MECHANICS_SCHEMA = {
             "type": "object", "additionalProperties": False, "required": ["value", "quote"],
             "properties": {"value": {"type": "string"}, "quote": {"type": "string"}},
         }},
+        "gaps": {"type": "array", "items": {
+            "type": "object", "additionalProperties": False, "required": ["quote", "reason", "kind"],
+            "properties": {"quote": {"type": "string"}, "reason": {"type": "string"}, "kind": {"type": "string", "minLength": 1}},
+        }},
         "blocked": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "\\S"}},
         "run": {
             "type": "object", "additionalProperties": False, "required": ["mode", "at"],

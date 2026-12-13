@@ -19,6 +19,11 @@
       "file": "valid/srd51-magic-items-plain-ring.json",
       "source": "srd51",
       "resource": "magic-items"
+    },
+    {
+      "file": "valid/srd52-spells-flare-ward.json",
+      "source": "srd52",
+      "resource": "spells"
     }
   ],
   "invalid": [
@@ -275,6 +280,19 @@
       "source": "srd52",
       "resource": "spells",
       "expect": "run.at: YYYY-MM-DD"
+    },
+    {
+      "file": "invalid/gap-without-reason.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "gaps: a list of {quote, reason, kind} with a kind of GAP_KINDS"
+    },
+    {
+      "file": "invalid/gap-unknown-kind.json",
+      "source": "srd52",
+      "resource": "spells",
+      "expect": "gaps: a list of {quote, reason, kind} with a kind of GAP_KINDS",
+      "tableOnly": true
     }
   ]
 }

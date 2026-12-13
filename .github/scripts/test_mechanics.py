@@ -105,7 +105,7 @@ for case in CASES["valid"]:
 VALID["srd-5.2/spells/acid-mist.json"] = VALID["srd-5.2/spells/ember-burst.json"]
 VALID["srd-5.2/spells/shield.json"] = VALID["srd-5.2/spells/ember-burst.json"]
 VALID["srd-5.2/spells/shield-of-faith.json"] = VALID["srd-5.2/spells/ember-burst.json"]
-SERVED = ["acid-mist", "ember-burst", "shield", "shield-of-faith"]
+SERVED = ["acid-mist", "ember-burst", "flare-ward", "shield", "shield-of-faith"]
 
 with tempfile.TemporaryDirectory() as tmp:
     tmp = Path(tmp)
