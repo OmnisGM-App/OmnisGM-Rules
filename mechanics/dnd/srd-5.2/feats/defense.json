@@ -3,7 +3,7 @@
   "basedOn": "ba28c418a7d871fd",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -23,8 +23,7 @@
           ],
           "when": "inArmor"
         }
-      ],
-      "summary": "+1 Armor Class while wearing armor."
+      ]
     },
     "ru": {
       "effects": [
@@ -39,12 +38,44 @@
           ],
           "when": "inArmor"
         }
-      ],
-      "summary": "+1 к классу доспеха, пока вы носите доспехи."
+      ]
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": "ac",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "inArmor"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null,
+    "summary": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "+1 bonus to Armor Class"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

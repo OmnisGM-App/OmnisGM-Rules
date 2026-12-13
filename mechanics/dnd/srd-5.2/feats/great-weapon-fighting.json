@@ -3,7 +3,7 @@
   "basedOn": "c3484d3a459d84dd",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -57,8 +57,52 @@
       ]
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack",
+            "melee",
+            "weapon"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": false
+        },
+        "defence": null,
+        "op": "dieMin",
+        "value": 3,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null,
+    "summary": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "treat any 1 or 2 on a damage die as a 3"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

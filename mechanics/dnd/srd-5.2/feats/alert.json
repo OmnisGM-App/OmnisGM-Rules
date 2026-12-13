@@ -3,7 +3,7 @@
   "basedOn": "581a7e348c4768ac",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -23,7 +23,7 @@
           ]
         }
       ],
-      "summary": "Add your Proficiency Bonus to Initiative; optionally swap Initiative with a willing ally."
+      "summary": "Add your Proficiency Bonus to Initiative; swap Initiative with a willing ally."
     },
     "ru": {
       "effects": [
@@ -38,11 +38,40 @@
           ]
         }
       ],
-      "summary": "Добавляйте бонус мастерства к инициативе; при желании меняйтесь инициативой с согласным союзником."
+      "summary": "Добавляйте бонус мастерства к инициативе; меняйтесь инициативой с согласным союзником."
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": "initiative",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 0,
+        "dice": null,
+        "stat": "pb",
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null,
+    "summary": {
+      "en": "Add your Proficiency Bonus to Initiative; swap Initiative with a willing ally.",
+      "ru": "Добавляйте бонус мастерства к инициативе; меняйтесь инициативой с согласным союзником."
+    }
+  },
+  "quotes": [],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
