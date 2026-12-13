@@ -8,36 +8,10 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "effects": [
-        {
-          "target": "ac",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ]
-        }
-      ]
-    },
-    "ru": {
-      "effects": [
-        {
-          "target": "ac",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ]
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [],
@@ -64,8 +38,11 @@
   "quotes": [
     {
       "value": "2",
-      "quote": "+2"
+      "quote": "**Bonus:** +2"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the AC bonus has no withShield condition, while the text grants it only while the shield is held."
   ],
   "run": {
     "mode": "codex",

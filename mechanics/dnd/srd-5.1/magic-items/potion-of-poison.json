@@ -8,70 +8,10 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "drink",
-          "name": "Drink",
-          "actionType": "other",
-          "roll": "save",
-          "save": {
-            "ability": "con",
-            "dc": 13,
-            "onSuccess": "none"
-          },
-          "damageParts": [
-            {
-              "dice": "3d6",
-              "type": "Poison"
-            }
-          ]
-        }
-      ],
-      "status": {
-        "name": "Poisoned",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Poisoned"
-          }
-        ]
-      }
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "drink",
-          "name": "Выпить",
-          "actionType": "other",
-          "roll": "save",
-          "save": {
-            "ability": "con",
-            "dc": 13,
-            "onSuccess": "none"
-          },
-          "damageParts": [
-            {
-              "dice": "3d6",
-              "type": "Poison"
-            }
-          ]
-        }
-      ],
-      "status": {
-        "name": "Отравлен",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Poisoned"
-          }
-        ]
-      }
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [
@@ -81,9 +21,12 @@
           "en": "Drink",
           "ru": "Выпить"
         },
-        "summary": null,
+        "summary": {
+          "en": "Drink the potion, take poison damage, and make a Constitution saving throw against being poisoned.",
+          "ru": "Выпейте зелье, получите урон ядом и совершите спасбросок Телосложения против отравления."
+        },
         "actionType": "other",
-        "roll": "none",
+        "roll": "save",
         "ability": null,
         "save": {
           "ability": "con",
@@ -108,7 +51,7 @@
     "status": {
       "name": {
         "en": "Poisoned",
-        "ru": "Отравлен"
+        "ru": "Отравление"
       },
       "effects": [],
       "clearsOn": null,
@@ -129,6 +72,9 @@
       "value": "13",
       "quote": "DC 13 Constitution saving throw"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the 3d6 damage is unconditional in the text, the save decides only Poisoned; the answer ties the damage to the save."
   ],
   "run": {
     "mode": "codex",

@@ -8,234 +8,10 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "absorption",
-          "name": "Absorption",
-          "actionType": "reaction",
-          "roll": "none",
-          "summary": "Cancel a qualifying spell targeting only you."
-        },
-        {
-          "key": "greater-absorption",
-          "name": "Greater Absorption",
-          "actionType": "reaction",
-          "roll": "none",
-          "summary": "Cancel a qualifying spell targeting only you."
-        },
-        {
-          "key": "reserve",
-          "name": "Reserve",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Cast a spell stored in the stone."
-        }
-      ],
-      "effects": [
-        {
-          "target": "abilities.dex.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "cap": 20
-        },
-        {
-          "target": "abilities.con.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "cap": 20
-        },
-        {
-          "target": "abilities.wis.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "cap": 20
-        },
-        {
-          "target": "abilities.int.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "cap": 20
-        },
-        {
-          "target": "abilities.cha.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "cap": 20
-        },
-        {
-          "target": "pb",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "ac",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "abilities.str.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "cap": 20
-        }
-      ]
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "absorption",
-          "name": "Поглощение",
-          "actionType": "reaction",
-          "roll": "none",
-          "summary": "Отменить подходящее заклинание, нацеленное только на вас."
-        },
-        {
-          "key": "greater-absorption",
-          "name": "Великое поглощение",
-          "actionType": "reaction",
-          "roll": "none",
-          "summary": "Отменить подходящее заклинание, нацеленное только на вас."
-        },
-        {
-          "key": "reserve",
-          "name": "Накопление",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Сотворить заклинание, хранящееся в камне."
-        }
-      ],
-      "effects": [
-        {
-          "target": "abilities.dex.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "cap": 20
-        },
-        {
-          "target": "abilities.con.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "cap": 20
-        },
-        {
-          "target": "abilities.wis.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "cap": 20
-        },
-        {
-          "target": "abilities.int.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "cap": 20
-        },
-        {
-          "target": "abilities.cha.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "cap": 20
-        },
-        {
-          "target": "pb",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "ac",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "abilities.str.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ],
-          "cap": 20
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [
@@ -246,8 +22,8 @@
           "ru": "Поглощение"
         },
         "summary": {
-          "en": "Cancel a qualifying spell targeting only you.",
-          "ru": "Отменить подходящее заклинание, нацеленное только на вас."
+          "en": "Cancel a spell of 4th level or lower targeting only you.",
+          "ru": "Отмените заклинание 4-го уровня или ниже, нацеленное только на вас."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -265,8 +41,8 @@
           "ru": "Великое поглощение"
         },
         "summary": {
-          "en": "Cancel a qualifying spell targeting only you.",
-          "ru": "Отменить подходящее заклинание, нацеленное только на вас."
+          "en": "Cancel a spell of 8th level or lower targeting only you.",
+          "ru": "Отмените заклинание 8-го уровня или ниже, нацеленное только на вас."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -285,7 +61,7 @@
         },
         "summary": {
           "en": "Cast a spell stored in the stone.",
-          "ru": "Сотворить заклинание, хранящееся в камне."
+          "ru": "Сотворите заклинание, хранящееся в камне."
         },
         "actionType": "other",
         "roll": "none",
@@ -433,8 +209,11 @@
     },
     {
       "value": "1",
-      "quote": "proficiency bonus increases by 1"
+      "quote": "increases by 1"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: one record covers every stone type, and the answer applies all their bonuses at once."
   ],
   "run": {
     "mode": "codex",

@@ -8,166 +8,23 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "bless",
-          "name": "Bless",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "cure-wounds",
-          "name": "Cure Wounds",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "lesser-restoration",
-          "name": "Lesser Restoration",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "greater-restoration",
-          "name": "Greater Restoration",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "branding-smite",
-          "name": "Branding Smite",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "planar-ally",
-          "name": "Planar Ally",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "wind-walk",
-          "name": "Wind Walk",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "uses": {
-        "max": 1,
-        "used": 0,
-        "recharge": {
-          "dawn": "all"
-        }
-      }
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "bless",
-          "name": "Благословение",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "cure-wounds",
-          "name": "Лечение ран",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "lesser-restoration",
-          "name": "Малое восстановление",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "greater-restoration",
-          "name": "Высшее восстановление",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "branding-smite",
-          "name": "Клеймящая кара",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "planar-ally",
-          "name": "Планарный союзник",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "wind-walk",
-          "name": "Хождение по ветру",
-          "actionType": "bonus",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "uses": {
-        "max": 1,
-        "used": 0,
-        "recharge": {
-          "dawn": "all"
-        }
-      }
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [
       {
-        "key": "bless",
+        "key": "blessing",
         "name": {
-          "en": "Bless",
-          "ru": "Благословение"
+          "en": "Bead of Blessing",
+          "ru": "Бусина Благословения"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Bless.",
+          "ru": "Сотворите «Благословение»."
+        },
         "actionType": "bonus",
         "roll": "none",
         "ability": null,
@@ -178,12 +35,15 @@
         "costMax": null
       },
       {
-        "key": "cure-wounds",
+        "key": "curing-cure-wounds",
         "name": {
-          "en": "Cure Wounds",
-          "ru": "Лечение ран"
+          "en": "Bead of Curing: Cure Wounds",
+          "ru": "Бусина Исцеления: Лечение ран"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Cure Wounds at 2nd level.",
+          "ru": "Сотворите «Лечение ран» на 2-м уровне."
+        },
         "actionType": "bonus",
         "roll": "none",
         "ability": null,
@@ -194,12 +54,15 @@
         "costMax": null
       },
       {
-        "key": "lesser-restoration",
+        "key": "curing-lesser-restoration",
         "name": {
-          "en": "Lesser Restoration",
-          "ru": "Малое восстановление"
+          "en": "Bead of Curing: Lesser Restoration",
+          "ru": "Бусина Исцеления: Малое восстановление"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Lesser Restoration.",
+          "ru": "Сотворите «Малое восстановление»."
+        },
         "actionType": "bonus",
         "roll": "none",
         "ability": null,
@@ -210,12 +73,15 @@
         "costMax": null
       },
       {
-        "key": "greater-restoration",
+        "key": "favor",
         "name": {
-          "en": "Greater Restoration",
-          "ru": "Высшее восстановление"
+          "en": "Bead of Favor",
+          "ru": "Бусина Благодати"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Greater Restoration.",
+          "ru": "Сотворите «Высшее восстановление»."
+        },
         "actionType": "bonus",
         "roll": "none",
         "ability": null,
@@ -226,12 +92,15 @@
         "costMax": null
       },
       {
-        "key": "branding-smite",
+        "key": "smiting",
         "name": {
-          "en": "Branding Smite",
-          "ru": "Клеймящая кара"
+          "en": "Bead of Smiting",
+          "ru": "Бусина Кары"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Branding Smite.",
+          "ru": "Сотворите «Клеймящую кару»."
+        },
         "actionType": "bonus",
         "roll": "none",
         "ability": null,
@@ -242,12 +111,15 @@
         "costMax": null
       },
       {
-        "key": "planar-ally",
+        "key": "summons",
         "name": {
-          "en": "Planar Ally",
-          "ru": "Планарный союзник"
+          "en": "Bead of Summons",
+          "ru": "Бусина Призыва"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Planar Ally.",
+          "ru": "Сотворите «Планарного союзника»."
+        },
         "actionType": "bonus",
         "roll": "none",
         "ability": null,
@@ -258,12 +130,15 @@
         "costMax": null
       },
       {
-        "key": "wind-walk",
+        "key": "wind-walking",
         "name": {
-          "en": "Wind Walk",
-          "ru": "Хождение по ветру"
+          "en": "Bead of Wind Walking",
+          "ru": "Бусина Хождения по ветру"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Wind Walk.",
+          "ru": "Сотворите «Хождение по ветру»."
+        },
         "actionType": "bonus",
         "roll": "none",
         "ability": null,
@@ -291,8 +166,11 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "Once a magic bead's spell is cast, that bead can't be used again until the next dawn."
+      "quote": "Once a magic bead's spell is cast, that bead can't be used again until the next dawn"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the necklace has 1d4 + 2 beads, each usable once per dawn, and the answer gives a single use per dawn."
   ],
   "run": {
     "mode": "codex",

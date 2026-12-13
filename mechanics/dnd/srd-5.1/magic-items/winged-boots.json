@@ -8,44 +8,10 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "effects": [
-        {
-          "target": "speed.fly",
-          "op": "set",
-          "value": 0,
-          "terms": [
-            {
-              "stat": "speed"
-            }
-          ]
-        }
-      ],
-      "uses": {
-        "max": 4,
-        "used": 0
-      }
-    },
-    "ru": {
-      "effects": [
-        {
-          "target": "speed.fly",
-          "op": "set",
-          "value": 0,
-          "terms": [
-            {
-              "stat": "speed"
-            }
-          ]
-        }
-      ],
-      "uses": {
-        "max": 4,
-        "used": 0
-      }
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [],
@@ -84,6 +50,9 @@
       "value": "4",
       "quote": "up to 4 hours"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the 4-hour flying pool has no recovery, while the text regains 2 hours for every 12 hours unused."
   ],
   "run": {
     "mode": "codex",
