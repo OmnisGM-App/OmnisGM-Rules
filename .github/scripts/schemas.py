@@ -1486,8 +1486,8 @@ RESOURCE_SCHEMAS = {
     "spot-rules": BRP_SECTION_SCHEMA,
 }
 
-# Mechanics file served as /api/dnd/<ver>/mechanics/<resource>/all.json (Table#2042). The inner shape of `sheet` is
-# the importer's contract and stays open here; the group of a resource and the calendar date are checked in code (`mechanics.file_errors`).
+# Mechanics file served as /api/dnd/<ver>/mechanics/<resource>/all.json (Table#2042). The inner shape of `sheet` and the
+# kinds of `gaps` are the importer's contract and stay open here; the group of a resource and the calendar date are checked in code (`mechanics.file_errors`).
 _EMPTY = {"type": "object", "maxProperties": 0}
 MECHANICS_SCHEMA = {
     "type": "object",
@@ -1516,6 +1516,10 @@ MECHANICS_SCHEMA = {
         "quotes": {"type": "array", "items": {
             "type": "object", "additionalProperties": False, "required": ["value", "quote"],
             "properties": {"value": {"type": "string"}, "quote": {"type": "string"}},
+        }},
+        "gaps": {"type": "array", "items": {
+            "type": "object", "additionalProperties": False, "required": ["quote", "reason", "kind"],
+            "properties": {"quote": {"type": "string"}, "reason": {"type": "string"}, "kind": {"type": "string", "minLength": 1}},
         }},
         "blocked": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "\\S"}},
         "run": {
