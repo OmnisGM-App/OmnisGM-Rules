@@ -6,15 +6,15 @@
     "version": 19,
     "pack": 1
   },
-  "by": "codex",
-  "reviewed": false,
+  "by": "human",
+  "reviewed": true,
   "status": "done",
   "sheet": {
     "en": {
       "effects": [
         {
           "target": "abilities.con.score",
-          "op": "set",
+          "op": "setMin",
           "value": 0,
           "terms": [
             {
@@ -28,7 +28,7 @@
       "effects": [
         {
           "target": "abilities.con.score",
-          "op": "set",
+          "op": "setMin",
           "value": 0,
           "terms": [
             {
@@ -40,7 +40,7 @@
     }
   },
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "human",
+    "at": "2026-12-14"
   }
 }
