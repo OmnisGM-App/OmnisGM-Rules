@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "basedOn": "040f80c1fae7fa52",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Wounded",
+        "effects": [
+          {
+            "op": "repeatSave",
+            "value": 0,
+            "repeatSave": {
+              "ability": "con",
+              "dc": 15,
+              "at": "turnStart",
+              "notSpell": true
+            }
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Ранен",
+        "effects": [
+          {
+            "op": "repeatSave",
+            "value": 0,
+            "repeatSave": {
+              "ability": "con",
+              "dc": 15,
+              "at": "turnStart",
+              "notSpell": true
+            }
+          }
+        ]
+      }
+    }
+  },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Wounded",
+        "ru": "Ранен"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": {
+        "ability": "con",
+        "dc": 15,
+        "at": "turnStart"
+      },
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "15",
+      "quote": "DC 15 Constitution saving throw"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

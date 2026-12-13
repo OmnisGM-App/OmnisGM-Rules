@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "basedOn": "d7add111a4589196",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": "ac",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2",
+      "quote": "**Bonus:** +2"
+    }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the AC bonus has no withShield condition, while the text grants it only while the shield is held."
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

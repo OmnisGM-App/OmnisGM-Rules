@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "basedOn": "52b718ec20bc0ed3",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Drink",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "animal-friendship",
+          "name": "Animal Friendship",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cast animal friendship at will for 1 hour; save DC 13."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Выпить",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "animal-friendship",
+          "name": "Дружба с животными",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Сотворять дружбу с животными по желанию в течение 1 часа; СЛ спасброска 13."
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink",
+          "ru": "Выпить"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "animal-friendship",
+        "name": {
+          "en": "Animal Friendship",
+          "ru": "Дружба с животными"
+        },
+        "summary": {
+          "en": "Cast animal friendship at will for 1 hour; save DC 13.",
+          "ru": "Сотворять дружбу с животными по желанию в течение 1 часа; СЛ спасброска 13."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

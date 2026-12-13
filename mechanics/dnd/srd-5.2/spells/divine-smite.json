@@ -1,0 +1,114 @@
+{
+  "format": 1,
+  "basedOn": "6fe6d2175b230efe",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Radiant"
+          }
+        ]
+      },
+      "status": {
+        "name": "Divine Smite",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "melee",
+                "weapon"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "2d8",
+              "type": "Radiant"
+            }
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "melee",
+                "weapon"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "1d8",
+              "type": "Radiant"
+            },
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Radiant"
+          }
+        ]
+      },
+      "status": {
+        "name": "Божественная кара",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "melee",
+                "weapon"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "2d8",
+              "type": "Radiant"
+            }
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "melee",
+                "weapon"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "1d8",
+              "type": "Radiant"
+            },
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

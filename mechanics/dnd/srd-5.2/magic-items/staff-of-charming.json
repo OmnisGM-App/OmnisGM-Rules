@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "basedOn": "a6186a264f81ac8c",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-spell",
+          "name": "Cast Spell",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Expend 1 charge to cast Charm Person, Command, or Comprehend Languages from the staff using your spell save DC.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "reflect-enchantment",
+          "name": "Reflect Enchantment",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "After succeeding on a saving throw against an Enchantment spell that targets only you, take a Reaction and expend 1 charge from the staff to turn the spell back on its caster as if you had cast it.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-spell",
+          "name": "Сотворение заклинания",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Израсходовать 1 заряд посоха, чтобы сотворить из него «Очарование личности», «Приказ» или «Понимание языков», используя СЛ спасброска ваших заклинаний.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "reflect-enchantment",
+          "name": "Отражение очарования",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "После успеха в спасброске против заклинания школы Очарования, нацеленного только на вас, реакцией израсходовать 1 заряд посоха и обратить заклинание назад на его заклинателя, как если бы вы сотворили это заклинание.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

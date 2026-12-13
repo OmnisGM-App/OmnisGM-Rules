@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "basedOn": "9489cfc0a06c9a1d",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "open-portal",
+          "name": "Open the Portal",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "You unfold the Well of Many Worlds and place it on a solid surface, forming a portal.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "1d8 hours"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "open-portal",
+          "name": "Открыть портал",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Вы разворачиваете Колодец многих миров и размещаете его на твёрдой поверхности, создавая портал.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "1d8 часов"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

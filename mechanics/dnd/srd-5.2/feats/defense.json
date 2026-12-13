@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "basedOn": "ba28c418a7d871fd",
+  "contract": {
+    "group": "feature",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ],
+          "when": "inArmor"
+        }
+      ],
+      "summary": "+1 Armor Class while wearing armor."
+    },
+    "ru": {
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ],
+          "when": "inArmor"
+        }
+      ],
+      "summary": "+1 к классу доспеха, пока вы носите доспехи."
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

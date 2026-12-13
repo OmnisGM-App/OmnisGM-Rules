@@ -1,0 +1,104 @@
+{
+  "format": 1,
+  "basedOn": "66f2c4bbf5cbbc02",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "apply",
+          "name": "Apply glue",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d6",
+          "bonus": 1
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "apply",
+          "name": "Нанести клей",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d6",
+          "bonus": 1
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "apply",
+        "name": {
+          "en": "Apply glue",
+          "ru": "Нанести клей"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": "1d6+1",
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d6+1",
+      "quote": "1d6 + 1 ounces"
+    },
+    {
+      "value": "1",
+      "quote": "One ounce"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

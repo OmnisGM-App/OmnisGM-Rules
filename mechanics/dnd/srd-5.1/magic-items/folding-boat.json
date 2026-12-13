@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "basedOn": "d0b53b1df907dfc0",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "unfold-boat",
+          "name": "Unfold into a Boat",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Speak the command word to unfold the box into a boat."
+        },
+        {
+          "key": "unfold-ship",
+          "name": "Unfold into a Ship",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Speak the command word to unfold the box into a ship."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "unfold-boat",
+          "name": "Развернуть в лодку",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Произнесите командное слово, чтобы развернуть коробку в лодку."
+        },
+        {
+          "key": "unfold-ship",
+          "name": "Развернуть в корабль",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Произнесите командное слово, чтобы развернуть коробку в корабль."
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "unfold-boat",
+        "name": {
+          "en": "Unfold into a Boat",
+          "ru": "Развернуть в лодку"
+        },
+        "summary": {
+          "en": "Speak the command word to unfold the box into a boat.",
+          "ru": "Произнесите командное слово, чтобы развернуть коробку в лодку."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "unfold-ship",
+        "name": {
+          "en": "Unfold into a Ship",
+          "ru": "Развернуть в корабль"
+        },
+        "summary": {
+          "en": "Speak the command word to unfold the box into a ship.",
+          "ru": "Произнесите командное слово, чтобы развернуть коробку в корабль."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

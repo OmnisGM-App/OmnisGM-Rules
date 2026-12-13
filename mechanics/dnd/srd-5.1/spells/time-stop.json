@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "basedOn": "e799b8be48feb292",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "quote check: quote «1,000» does not contain «1,000»"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

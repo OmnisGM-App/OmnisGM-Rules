@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "basedOn": "ebaa8eeec7d34887",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "5d8",
+          "type": "Force"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Force"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "5d8",
+          "type": "Force"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Force"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

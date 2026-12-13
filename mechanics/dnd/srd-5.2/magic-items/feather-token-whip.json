@@ -1,0 +1,176 @@
+{
+  "format": 1,
+  "basedOn": "622cbb59b8a141d9",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "throw-token",
+          "name": "Throw the Token",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Throw the token to a point within 10 feet of yourself; it disappears and a floating whip takes its place.",
+          "range": {
+            "kind": "distance",
+            "normal": 10
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "whip-attack",
+          "name": "Whip Attack",
+          "actionType": "bonus",
+          "roll": "attack",
+          "summary": "Make a melee spell attack against a creature within 10 feet of the whip.",
+          "range": {
+            "kind": "distance",
+            "normal": 10
+          },
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "type": "Force",
+              "bonus": 5
+            }
+          ]
+        },
+        {
+          "key": "direct-the-whip",
+          "name": "Direct the Whip",
+          "actionType": "bonus",
+          "roll": "attack",
+          "summary": "Direct the whip to fly up to 20 feet and repeat the attack against a creature within 10 feet of it.",
+          "range": {
+            "kind": "distance",
+            "normal": 10
+          },
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "type": "Force",
+              "bonus": 5
+            }
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "melee",
+              "spell"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 9
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "throw-token",
+          "name": "Бросить талисман",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Бросить талисман в точку в пределах 10 футов от себя; он исчезает, и на его месте появляется парящий кнут.",
+          "range": {
+            "kind": "distance",
+            "normal": 10
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "whip-attack",
+          "name": "Атака кнутом",
+          "actionType": "bonus",
+          "roll": "attack",
+          "summary": "Совершить рукопашную атаку заклинанием по существу в пределах 10 футов от кнута.",
+          "range": {
+            "kind": "distance",
+            "normal": 10
+          },
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "type": "Force",
+              "bonus": 5
+            }
+          ]
+        },
+        {
+          "key": "direct-the-whip",
+          "name": "Направить кнут",
+          "actionType": "bonus",
+          "roll": "attack",
+          "summary": "Направить кнут пролететь до 20 футов и повторить атаку по существу в пределах 10 футов от него.",
+          "range": {
+            "kind": "distance",
+            "normal": 10
+          },
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "type": "Force",
+              "bonus": 5
+            }
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "melee",
+              "spell"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 9
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

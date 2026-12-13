@@ -1,0 +1,172 @@
+{
+  "format": 1,
+  "basedOn": "2b9f623e5f1a0955",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Enlarge/Reduce",
+        "effects": [
+          {
+            "target": "checks.str",
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "target": "saves.str",
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "target": "checks.str",
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "target": "saves.str",
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ],
+              "slot": "effect"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 4
+                }
+              }
+            ],
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ],
+              "slot": "effect"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 4
+                },
+                "times": -1
+              }
+            ],
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Увеличение/уменьшение",
+        "effects": [
+          {
+            "target": "checks.str",
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "target": "saves.str",
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "target": "checks.str",
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "target": "saves.str",
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ],
+              "slot": "effect"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 4
+                }
+              }
+            ],
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ],
+              "slot": "effect"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 4
+                },
+                "times": -1
+              }
+            ],
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "basedOn": "a61f3d8183668587",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Suspended Animation",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Unconscious"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Анабиоз",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Unconscious"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

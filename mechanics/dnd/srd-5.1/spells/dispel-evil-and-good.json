@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "basedOn": "b4ecd7583a4a5cb4",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "attack",
+      "status": {
+        "name": "Dispel Evil and Good",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "attack",
+      "status": {
+        "name": "Рассеивание добра и зла",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

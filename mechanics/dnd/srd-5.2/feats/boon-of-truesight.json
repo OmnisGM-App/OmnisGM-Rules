@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "basedOn": "9c8acb30e80db336",
+  "contract": {
+    "group": "feature",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "effects": [
+        {
+          "target": "senses.truesight",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "const": 60
+            }
+          ]
+        }
+      ],
+      "summary": "Truesight with a range of 60 feet."
+    },
+    "ru": {
+      "effects": [
+        {
+          "target": "senses.truesight",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "const": 60
+            }
+          ]
+        }
+      ],
+      "summary": "Истинное зрение в радиусе 60 футов."
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

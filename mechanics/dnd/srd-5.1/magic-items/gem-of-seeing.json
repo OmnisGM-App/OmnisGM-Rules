@@ -1,0 +1,134 @@
+{
+  "format": 1,
+  "basedOn": "decb889a6a782c58",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "activate",
+          "name": "Activate Gem",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Speak the command word and expend 1 charge to gain truesight while peering through the gem for 10 minutes.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      },
+      "status": {
+        "name": "Truesight",
+        "effects": []
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "activate",
+          "name": "Активировать самоцвет",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Произнесите командное слово и потратьте 1 заряд, чтобы получить истинное зрение при взгляде сквозь самоцвет на 10 минут.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      },
+      "status": {
+        "name": "Истинное зрение",
+        "effects": []
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "activate",
+        "name": {
+          "en": "Activate Gem",
+          "ru": "Активировать самоцвет"
+        },
+        "summary": {
+          "en": "Speak the command word and expend 1 charge to gain truesight while peering through the gem for 10 minutes.",
+          "ru": "Произнесите командное слово и потратьте 1 заряд, чтобы получить истинное зрение при взгляде сквозь самоцвет на 10 минут."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": {
+      "name": {
+        "en": "Truesight",
+        "ru": "Истинное зрение"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    },
+    {
+      "value": "3",
+      "quote": "3 charges"
+    },
+    {
+      "value": "1d3",
+      "quote": "1d3 expended charges"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

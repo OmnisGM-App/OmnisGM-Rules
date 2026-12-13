@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "basedOn": "2cae0b721b39edb8",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none"
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none"
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

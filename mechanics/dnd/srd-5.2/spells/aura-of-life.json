@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "basedOn": "7b27fec7867bf0ad",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Aura of Life",
+        "effects": [
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Necrotic"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Аура жизни",
+        "effects": [
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Necrotic"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

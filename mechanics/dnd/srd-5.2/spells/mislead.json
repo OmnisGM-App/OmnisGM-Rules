@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "basedOn": "093262afa539581b",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Invisible",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Invisible"
+          }
+        ],
+        "clearsOn": [
+          "damage",
+          "attackRoll"
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Невидимый",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Invisible"
+          }
+        ],
+        "clearsOn": [
+          "damage",
+          "attackRoll"
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

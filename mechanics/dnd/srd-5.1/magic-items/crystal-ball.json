@@ -1,0 +1,122 @@
+{
+  "format": 1,
+  "basedOn": "c1975fe4048a3590",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-scrying",
+          "name": "Cast Scrying",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "cast-detect-thoughts",
+          "name": "Cast Detect Thoughts",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          }
+        },
+        {
+          "key": "cast-suggestion",
+          "name": "Cast Suggestion",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "senses.truesight",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "const": 120
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-scrying",
+          "name": "Сотворить наблюдение",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "cast-detect-thoughts",
+          "name": "Сотворить обнаружение мыслей",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          }
+        },
+        {
+          "key": "cast-suggestion",
+          "name": "Сотворить внушение",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "senses.truesight",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "const": 120
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

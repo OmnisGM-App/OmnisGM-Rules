@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "basedOn": "1f35aef05851353d",
+  "contract": {
+    "group": "condition",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Exhaustion",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -5
+              }
+            ]
+          }
+        ],
+        "clearsOn": "long"
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Истощение",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -5
+              }
+            ]
+          }
+        ],
+        "clearsOn": "long"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

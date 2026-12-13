@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "basedOn": "ef285b7dad547637",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": {
+      "max": 1000,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1000",
+      "quote": "1,000 square feet"
+    }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the pool counts 1,000 square feet instead of 1d4 pots, and no action spends it."
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

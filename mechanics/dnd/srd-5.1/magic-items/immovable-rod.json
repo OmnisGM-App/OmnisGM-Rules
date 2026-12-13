@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "basedOn": "2ee19f8a0c5be46a",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "fix-in-place",
+          "name": "Press the button",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Fix the rod in place."
+        },
+        {
+          "key": "move-fixed-rod",
+          "name": "Move the fixed rod",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Make a DC 30 Strength check to move the fixed rod up to 10 feet."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "fix-in-place",
+          "name": "Нажать кнопку",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Зафиксировать жезл на месте."
+        },
+        {
+          "key": "move-fixed-rod",
+          "name": "Сдвинуть зафиксированный жезл",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Совершить проверку Силы СЛ 30, чтобы сдвинуть зафиксированный жезл на расстояние до 10 футов."
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "fix-in-place",
+        "name": {
+          "en": "Press the button",
+          "ru": "Нажать кнопку"
+        },
+        "summary": {
+          "en": "Fix the rod in place.",
+          "ru": "Зафиксировать жезл на месте."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "move-fixed-rod",
+        "name": {
+          "en": "Move the fixed rod",
+          "ru": "Сдвинуть зафиксированный жезл"
+        },
+        "summary": {
+          "en": "Make a DC 30 Strength check to move the fixed rod up to 10 feet.",
+          "ru": "Совершить проверку Силы СЛ 30, чтобы сдвинуть зафиксированный жезл на расстояние до 10 футов."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

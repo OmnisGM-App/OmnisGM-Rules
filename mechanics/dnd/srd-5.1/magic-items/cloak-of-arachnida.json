@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "basedOn": "cdd46712c3bb602c",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-web",
+          "name": "Cast Web",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Poison"
+          },
+          "op": "add",
+          "value": 0
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-web",
+          "name": "Сотворить Паутину",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Poison"
+          },
+          "op": "add",
+          "value": 0
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

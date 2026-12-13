@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "basedOn": "9719449d2c6f1b85",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Drink the Elixir",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cures magical contagions and ends the Blinded, Deafened, Paralyzed, and Poisoned conditions on you."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Выпить эликсир",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Излечивает от магических заражений и прекращает состояния Ослеплённый, Оглохший, Парализованный и Отравленный."
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

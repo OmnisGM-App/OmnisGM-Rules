@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "basedOn": "7cf534dc24df0633",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "damageParts": [
+        {
+          "dice": "",
+          "type": "Healing",
+          "terms": [
+            {
+              "const": 70
+            }
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "",
+            "type": "Healing",
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "damageParts": [
+        {
+          "dice": "",
+          "type": "Healing",
+          "terms": [
+            {
+              "const": 70
+            }
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "",
+            "type": "Healing",
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

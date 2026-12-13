@@ -1,0 +1,348 @@
+{
+  "format": 1,
+  "basedOn": "f4f824e4b0c659bf",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "magic-missile",
+          "name": "Magic Missile",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "enter-astral-plane",
+          "name": "Enter the Astral Plane",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "target": "saves.str",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.dex",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.con",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.int",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.wis",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.cha",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "manual": "daily at dusk"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "magic-missile",
+          "name": "Магическая стрела",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "enter-astral-plane",
+          "name": "Войти в Астральный План",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "target": "saves.str",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.dex",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.con",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.int",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.wis",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "saves.cha",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "manual": "ежедневно на закате"
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "magic-missile",
+        "name": {
+          "en": "Magic Missile",
+          "ru": "Магическая стрела"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "enter-astral-plane",
+        "name": {
+          "en": "Enter the Astral Plane",
+          "ru": "Войти в Астральный План"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": "saves.str",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.dex",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.con",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.int",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.wis",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.cha",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 6,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "daily at dusk",
+        "ru": "ежедневно на закате"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "+1 bonus to saving throws"
+    },
+    {
+      "value": "6",
+      "quote": "Six stars"
+    },
+    {
+      "value": "1d6",
+      "quote": "1d6 removed stars reappear"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

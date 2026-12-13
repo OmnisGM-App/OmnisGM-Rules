@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "basedOn": "066a25fe4340529e",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Shield",
+        "effects": [
+          {
+            "target": "ac",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 5
+              }
+            ]
+          }
+        ],
+        "clearsOn": "turnStart"
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Щит",
+        "effects": [
+          {
+            "target": "ac",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 5
+              }
+            ]
+          }
+        ],
+        "clearsOn": "turnStart"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "basedOn": "a4165b6afc61a65f",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "etherealness",
+          "name": "Etherealness",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Speak the command word to gain the effect of the etherealness spell.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "etherealness",
+          "name": "Эфирность",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Произнести командное слово, чтобы получить эффект заклинания эфирность.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "etherealness",
+        "name": {
+          "en": "Etherealness",
+          "ru": "Эфирность"
+        },
+        "summary": {
+          "en": "Speak the command word to gain the effect of the etherealness spell.",
+          "ru": "Произнести командное слово, чтобы получить эффект заклинания эфирность."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "can't be used again until the next dawn"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

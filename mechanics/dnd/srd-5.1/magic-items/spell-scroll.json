@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "basedOn": "7d0b71955dfccb85",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-spell",
+          "name": "Cast Spell",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Read the scroll and cast its spell."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-spell",
+          "name": "Наложить заклинание",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Прочитать свиток и наложить его заклинание."
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "cast-spell",
+        "name": {
+          "en": "Cast Spell",
+          "ru": "Наложить заклинание"
+        },
+        "summary": {
+          "en": "Read the scroll and cast its spell.",
+          "ru": "Прочитать свиток и наложить его заклинание."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

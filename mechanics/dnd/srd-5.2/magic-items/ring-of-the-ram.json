@@ -1,0 +1,186 @@
+{
+  "format": 1,
+  "basedOn": "a651e6e55d5051b1",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "ram-attack",
+          "name": "Ram Attack",
+          "actionType": "action",
+          "roll": "attack",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "2d10",
+              "type": "Force"
+            }
+          ],
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        {
+          "key": "break-object",
+          "name": "Break Object",
+          "actionType": "action",
+          "roll": "check",
+          "ability": "str",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 7
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "check"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 5
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "ram-attack",
+          "name": "Атака барана",
+          "actionType": "action",
+          "roll": "attack",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "2d10",
+              "type": "Force"
+            }
+          ],
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        {
+          "key": "break-object",
+          "name": "Сломать объект",
+          "actionType": "action",
+          "roll": "check",
+          "ability": "str",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 7
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "check"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 5
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

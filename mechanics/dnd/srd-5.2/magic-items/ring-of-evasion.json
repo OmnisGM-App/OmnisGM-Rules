@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "basedOn": "51119bc28fbd6dad",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "expend-charge-to-succeed",
+          "name": "Expend a Charge to Succeed",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "When you fail a Dexterity saving throw while wearing the ring, you can expend 1 charge to succeed instead.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "expend-charge-to-succeed",
+          "name": "Израсходовать заряд, чтобы преуспеть",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Когда вы проваливаете спасбросок Ловкости, нося кольцо, вы можете израсходовать 1 заряд, чтобы вместо этого преуспеть.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

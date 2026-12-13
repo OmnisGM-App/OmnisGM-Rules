@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "basedOn": "db4dacaf2cca176f",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Freedom of Movement",
+        "effects": [
+          {
+            "target": "speed.swim",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "stat": "speed"
+              }
+            ]
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Paralyzed"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Restrained"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Свобода перемещения",
+        "effects": [
+          {
+            "target": "speed.swim",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "stat": "speed"
+              }
+            ]
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Paralyzed"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Restrained"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "basedOn": "0d4fc4370b4ab57b",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "3d6",
+          "type": "Necrotic"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "type": "Necrotic"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "3d6",
+          "type": "Necrotic"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "type": "Necrotic"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

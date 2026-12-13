@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": "63b3d67d5fe5b565",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the answer is empty, but the rules text states an effect that its srd-5.2 twin represents; blocked until a run represents it."
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

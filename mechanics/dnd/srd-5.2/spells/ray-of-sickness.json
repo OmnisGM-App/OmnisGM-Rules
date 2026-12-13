@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "basedOn": "228aa3b0861da5f2",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "2d8",
+          "type": "Poison"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Poison"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "2d8",
+          "type": "Poison"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Poison"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

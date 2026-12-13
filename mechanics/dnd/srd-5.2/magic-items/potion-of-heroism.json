@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "basedOn": "e9f03b24e459f203",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Drink Potion of Heroism",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Выпить зелье героизма",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

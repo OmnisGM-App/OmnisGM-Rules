@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "basedOn": "d2098acfb75dd913",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "make-ring-invisible",
+          "name": "Make the Ring Invisible",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Make the ring invisible until it is made visible, removed, or you die."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "make-ring-invisible",
+          "name": "Сделать кольцо невидимым",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Сделать кольцо невидимым, пока оно не станет видимым, не будет снято или вы не умрёте."
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "make-ring-invisible",
+        "name": {
+          "en": "Make the Ring Invisible",
+          "ru": "Сделать кольцо невидимым"
+        },
+        "summary": {
+          "en": "Make the ring invisible until it is made visible, removed, or you die.",
+          "ru": "Сделать кольцо невидимым, пока оно не станет видимым, не будет снято или вы не умрёте."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

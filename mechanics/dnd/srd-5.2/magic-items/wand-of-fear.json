@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "basedOn": "ebb0bdb5037daeba",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "command",
+          "name": "Command",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fear",
+          "name": "Fear",
+          "actionType": "other",
+          "roll": "none",
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 3
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "command",
+          "name": "Приказ",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fear",
+          "name": "Страх",
+          "actionType": "other",
+          "roll": "none",
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 3
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

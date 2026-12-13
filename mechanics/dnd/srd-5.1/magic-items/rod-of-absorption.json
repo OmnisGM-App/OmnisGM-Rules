@@ -1,0 +1,124 @@
+{
+  "format": 1,
+  "basedOn": "be7e659122ea2175",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "absorb-spell",
+          "name": "Absorb Spell",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Absorb a spell targeting only you that has no area of effect, canceling it and storing its energy."
+        },
+        {
+          "key": "convert-energy",
+          "name": "Convert Energy",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Convert stored energy into spell slots to cast spells you have prepared or know."
+        }
+      ],
+      "uses": {
+        "max": 50,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "absorb-spell",
+          "name": "Поглощение заклинания",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Поглотите заклинание, нацеленное только на вас и не являющееся областным эффектом, отменив его и сохранив его энергию."
+        },
+        {
+          "key": "convert-energy",
+          "name": "Преобразование энергии",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Преобразуйте хранимую энергию в ячейки заклинаний для наложения подготовленных или известных вам заклинаний."
+        }
+      ],
+      "uses": {
+        "max": 50,
+        "used": 0
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "absorb-spell",
+        "name": {
+          "en": "Absorb Spell",
+          "ru": "Поглощение заклинания"
+        },
+        "summary": {
+          "en": "Absorb a spell targeting only you that has no area of effect, canceling it and storing its energy.",
+          "ru": "Поглотите заклинание, нацеленное только на вас и не являющееся областным эффектом, отменив его и сохранив его энергию."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "convert-energy",
+        "name": {
+          "en": "Convert Energy",
+          "ru": "Преобразование энергии"
+        },
+        "summary": {
+          "en": "Convert stored energy into spell slots to cast spells you have prepared or know.",
+          "ru": "Преобразуйте хранимую энергию в ячейки заклинаний для наложения подготовленных или известных вам заклинаний."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 50,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "50",
+      "quote": "up to 50 levels of energy"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

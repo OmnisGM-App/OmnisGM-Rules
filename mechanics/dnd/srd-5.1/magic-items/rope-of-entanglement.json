@@ -1,0 +1,104 @@
+{
+  "format": 1,
+  "basedOn": "7a5e6abcc437db81",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "entangle",
+          "name": "Entangle",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Speak the command word to entangle a creature you can see.",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 20
+          }
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "entangle",
+          "name": "Опутать",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Произнесите командное слово, чтобы опутать видимое существо.",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 20
+          }
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "entangle",
+        "name": {
+          "en": "Entangle",
+          "ru": "Опутать"
+        },
+        "summary": {
+          "en": "Speak the command word to entangle a creature you can see.",
+          "ru": "Произнесите командное слово, чтобы опутать видимое существо."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 20,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "15",
+      "quote": "DC 15 Dexterity saving throw"
+    },
+    {
+      "value": "20",
+      "quote": "within 20 feet of you"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "basedOn": "52b3b7c7d0750f8e",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "4d10",
+          "type": "Psychic"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d10",
+            "type": "Psychic"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "4d10",
+          "type": "Psychic"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d10",
+            "type": "Psychic"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

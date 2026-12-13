@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "basedOn": "83a2f5172ed1961a",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [selector]: status.effects[0].roll.statId — The effect is applied to all Perception checks, but the text limits it to checks made to perceive creatures other than you. («Wisdom (Perception) checks made to perceive any creature other than you»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

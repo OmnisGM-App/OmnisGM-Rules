@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "basedOn": "1ce5d0e5488bcfe9",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "escape",
+          "name": "Escape the Bag",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "A creature inside the bag can take an action to try to escape with a successful DC 15 Strength (Athletics) check."
+        },
+        {
+          "key": "pull-out",
+          "name": "Pull a Creature Out",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Another creature can take an action to reach into the bag to pull a creature out with a successful DC 20 Strength (Athletics) check."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "escape",
+          "name": "Выбраться из сумки",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Существо внутри сумки может действием попытаться выбраться успешной проверкой Силы (Атлетика) со СЛ 15."
+        },
+        {
+          "key": "pull-out",
+          "name": "Вытащить существо",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Другое существо может действием засунуть руку в сумку, чтобы вытащить существо успешной проверкой Силы (Атлетика) со СЛ 20."
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

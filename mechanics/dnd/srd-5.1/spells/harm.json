@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "basedOn": "31bbdd2cf1d78a0f",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "14d6",
+          "type": "Necrotic"
+        }
+      ]
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "14d6",
+          "type": "Necrotic"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

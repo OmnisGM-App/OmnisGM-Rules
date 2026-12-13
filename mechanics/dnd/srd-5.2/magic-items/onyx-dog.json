@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "basedOn": "8107d61e5eeceef4",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "throw-figurine",
+          "name": "Throw the Figurine",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "7 days"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "throw-figurine",
+          "name": "Бросить фигурку",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "7 дней"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

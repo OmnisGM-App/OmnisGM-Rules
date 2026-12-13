@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "basedOn": "1472e20c07e250ac",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "expand",
+          "name": "Expand the Fortress",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "open-door",
+          "name": "Open the Door",
+          "actionType": "bonus",
+          "roll": "none"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "expand",
+          "name": "Развернуть крепость",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "open-door",
+          "name": "Открыть дверь",
+          "actionType": "bonus",
+          "roll": "none"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

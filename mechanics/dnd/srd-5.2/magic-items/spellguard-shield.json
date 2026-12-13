@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "basedOn": "62e6593a29d01cad",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "incoming": true
+          },
+          "op": "disadvantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    },
+    "ru": {
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "incoming": true
+          },
+          "op": "disadvantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "basedOn": "e07917d976ccda31",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Protection from Poison",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Poison"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Защита от яда",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Poison"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

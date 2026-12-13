@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "basedOn": "f414f882b26e3eac",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "preservation",
+          "name": "Preservation",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Turn a failed saving throw against a Necromancy spell or harmful effect from an Undead into a success.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 12,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "preservation",
+          "name": "Сохранение",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Превратить проваленный спасбросок против заклинания школы Некромантии или вредоносного эффекта от Нежити в успех.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 12,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

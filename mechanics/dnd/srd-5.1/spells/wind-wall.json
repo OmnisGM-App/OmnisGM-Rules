@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "basedOn": "e4a59be1a44813d6",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "str",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "3d8",
+          "type": "Bludgeoning"
+        }
+      ]
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "str",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "3d8",
+          "type": "Bludgeoning"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

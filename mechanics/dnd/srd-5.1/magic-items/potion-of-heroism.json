@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "basedOn": "06866e6b0bb30fde",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Drink",
+          "actionType": "other",
+          "roll": "none",
+          "damageParts": [
+            {
+              "dice": "",
+              "type": "TempHP",
+              "terms": [
+                {
+                  "const": 10
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Выпить",
+          "actionType": "other",
+          "roll": "none",
+          "damageParts": [
+            {
+              "dice": "",
+              "type": "TempHP",
+              "terms": [
+                {
+                  "const": 10
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink",
+          "ru": "Выпить"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [
+          {
+            "dice": "10",
+            "bonus": null,
+            "type": "TempHP"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10",
+      "quote": "10 temporary hit points"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

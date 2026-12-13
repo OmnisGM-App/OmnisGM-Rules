@@ -1,0 +1,114 @@
+{
+  "format": 1,
+  "basedOn": "043657246ea8d845",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "extinguish-flames",
+          "name": "Extinguish Flames",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Extinguish all nonmagical flames within 30 feet of yourself.",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d6",
+            "type": "Cold"
+          }
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Fire"
+          },
+          "op": "add",
+          "value": 0
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "1 hour"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "extinguish-flames",
+          "name": "Погасить пламя",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Погасить всё немагическое пламя в пределах 30 футов от себя.",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d6",
+            "type": "Cold"
+          }
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Fire"
+          },
+          "op": "add",
+          "value": 0
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "1 час"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

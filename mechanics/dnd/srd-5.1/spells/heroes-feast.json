@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "basedOn": "b08078bafea28424",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "damageParts": [
+        {
+          "dice": "2d10",
+          "type": "Healing"
+        }
+      ],
+      "status": {
+        "name": "Heroes' Feast benefits",
+        "effects": [
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Poison"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Frightened"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.wis"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "damageParts": [
+        {
+          "dice": "2d10",
+          "type": "Healing"
+        }
+      ],
+      "status": {
+        "name": "Преимущества Пира героев",
+        "effects": [
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Poison"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Frightened"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.wis"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

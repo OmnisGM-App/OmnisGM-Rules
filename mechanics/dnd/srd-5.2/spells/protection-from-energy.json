@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "basedOn": "18ebc31587fb8865",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Resistance to one damage type",
+        "effects": [
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "one"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Сопротивление к одному типу урона",
+        "effects": [
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "one"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

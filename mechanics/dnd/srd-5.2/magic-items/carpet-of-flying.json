@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "basedOn": "7e819171aaad4493",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "make-carpet-hover-and-fly",
+          "name": "Make the Carpet Hover and Fly",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          }
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "make-carpet-hover-and-fly",
+          "name": "Заставить ковёр парить и летать",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          }
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

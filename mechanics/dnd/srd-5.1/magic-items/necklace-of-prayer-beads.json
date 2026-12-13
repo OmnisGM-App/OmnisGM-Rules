@@ -1,0 +1,180 @@
+{
+  "format": 1,
+  "basedOn": "f6dfd02934f91e63",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "blessing",
+        "name": {
+          "en": "Bead of Blessing",
+          "ru": "Бусина Благословения"
+        },
+        "summary": {
+          "en": "Cast Bless.",
+          "ru": "Сотворите «Благословение»."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "curing-cure-wounds",
+        "name": {
+          "en": "Bead of Curing: Cure Wounds",
+          "ru": "Бусина Исцеления: Лечение ран"
+        },
+        "summary": {
+          "en": "Cast Cure Wounds at 2nd level.",
+          "ru": "Сотворите «Лечение ран» на 2-м уровне."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "curing-lesser-restoration",
+        "name": {
+          "en": "Bead of Curing: Lesser Restoration",
+          "ru": "Бусина Исцеления: Малое восстановление"
+        },
+        "summary": {
+          "en": "Cast Lesser Restoration.",
+          "ru": "Сотворите «Малое восстановление»."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "favor",
+        "name": {
+          "en": "Bead of Favor",
+          "ru": "Бусина Благодати"
+        },
+        "summary": {
+          "en": "Cast Greater Restoration.",
+          "ru": "Сотворите «Высшее восстановление»."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "smiting",
+        "name": {
+          "en": "Bead of Smiting",
+          "ru": "Бусина Кары"
+        },
+        "summary": {
+          "en": "Cast Branding Smite.",
+          "ru": "Сотворите «Клеймящую кару»."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "summons",
+        "name": {
+          "en": "Bead of Summons",
+          "ru": "Бусина Призыва"
+        },
+        "summary": {
+          "en": "Cast Planar Ally.",
+          "ru": "Сотворите «Планарного союзника»."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "wind-walking",
+        "name": {
+          "en": "Bead of Wind Walking",
+          "ru": "Бусина Хождения по ветру"
+        },
+        "summary": {
+          "en": "Cast Wind Walk.",
+          "ru": "Сотворите «Хождение по ветру»."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "all"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once a magic bead's spell is cast, that bead can't be used again until the next dawn"
+    }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the necklace has 1d4 + 2 beads, each usable once per dawn, and the answer gives a single use per dawn."
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

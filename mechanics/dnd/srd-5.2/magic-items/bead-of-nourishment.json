@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "basedOn": "4d707dafee9aa338",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "consume",
+          "name": "Consume",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "consume",
+          "name": "Съесть",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

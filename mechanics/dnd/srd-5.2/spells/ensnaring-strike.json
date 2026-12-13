@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "basedOn": "1199807bb3498a58",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "str",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "1d6",
+          "type": "Piercing"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "type": "Piercing"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "str",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "1d6",
+          "type": "Piercing"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "type": "Piercing"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

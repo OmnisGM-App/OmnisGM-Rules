@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "basedOn": "ef3beeac4c7553ab",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [selector]: status.effects[0].roll.statId — The selector includes checks.str but omits skills.Athletics, which is also a Strength check. («Strength checks made to break through doors, barricades, and other barriers»)"
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

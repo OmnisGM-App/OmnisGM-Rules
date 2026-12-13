@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "basedOn": "6544a14ae2cf3e9b",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Aid",
+        "effects": [
+          {
+            "target": "hp.max",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Помощь",
+        "effects": [
+          {
+            "target": "hp.max",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 5
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

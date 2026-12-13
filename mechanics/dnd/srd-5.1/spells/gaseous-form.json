@@ -1,0 +1,112 @@
+{
+  "format": 1,
+  "basedOn": "0275b23d428596fb",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Misty Cloud",
+        "effects": [
+          {
+            "target": "speed.fly",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.dex"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.con"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Туманное облако",
+        "effects": [
+          {
+            "target": "speed.fly",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.dex"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.con"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

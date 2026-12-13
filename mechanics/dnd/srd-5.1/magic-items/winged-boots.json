@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "basedOn": "3439101c90d17313",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": "speed.fly",
+        "roll": null,
+        "defence": null,
+        "op": "set",
+        "value": 0,
+        "dice": null,
+        "stat": "speed",
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 4,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "4",
+      "quote": "up to 4 hours"
+    }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the 4-hour flying pool has no recovery, while the text regains 2 hours for every 12 hours unused."
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

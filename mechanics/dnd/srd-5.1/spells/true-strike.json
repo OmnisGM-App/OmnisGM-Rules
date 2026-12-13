@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "basedOn": "a04c9c089a255020",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "True Strike",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Верный удар",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

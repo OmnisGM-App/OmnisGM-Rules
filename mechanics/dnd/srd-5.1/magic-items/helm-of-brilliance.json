@@ -1,0 +1,305 @@
+{
+  "format": 1,
+  "basedOn": "258b3815a6c92b1e",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "daylight",
+          "name": "Daylight",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "fireball",
+          "name": "Fireball",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "prismatic-spray",
+          "name": "Prismatic Spray",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "wall-of-fire",
+          "name": "Wall of Fire",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "ignite-weapon",
+          "name": "Ignite Weapon",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Cause one weapon you are holding to burst into flames."
+        }
+      ],
+      "effects": [
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Fire"
+          },
+          "op": "add",
+          "value": 0
+        }
+      ],
+      "status": {
+        "name": "Blazing Weapon",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "1d6",
+              "type": "Fire"
+            }
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "daylight",
+          "name": "Дневной свет",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "fireball",
+          "name": "Огненный шар",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "prismatic-spray",
+          "name": "Радужные брызги",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "wall-of-fire",
+          "name": "Стена огня",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "ignite-weapon",
+          "name": "Зажечь оружие",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Одно оружие, которое вы держите, вспыхивает пламенем."
+        }
+      ],
+      "effects": [
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Fire"
+          },
+          "op": "add",
+          "value": 0
+        }
+      ],
+      "status": {
+        "name": "Пылающее оружие",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "1d6",
+              "type": "Fire"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "daylight",
+        "name": {
+          "en": "Daylight",
+          "ru": "Дневной свет"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "fireball",
+        "name": {
+          "en": "Fireball",
+          "ru": "Огненный шар"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "prismatic-spray",
+        "name": {
+          "en": "Prismatic Spray",
+          "ru": "Радужные брызги"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-fire",
+        "name": {
+          "en": "Wall of Fire",
+          "ru": "Стена огня"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "ignite-weapon",
+        "name": {
+          "en": "Ignite Weapon",
+          "ru": "Зажечь оружие"
+        },
+        "summary": {
+          "en": "Cause one weapon you are holding to burst into flames.",
+          "ru": "Одно оружие, которое вы держите, вспыхивает пламенем."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": null,
+        "defence": {
+          "kind": "resistance",
+          "against": "Fire",
+          "except": null
+        },
+        "op": "add",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Blazing Weapon",
+        "ru": "Пылающее оружие"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "addPart",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": {
+            "dice": "1d6",
+            "bonus": null,
+            "type": "Fire",
+            "save": null,
+            "on": null
+          }
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1d6",
+      "quote": "an extra 1d6 fire damage"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "basedOn": "efdd4fcb4037301b",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "throw-dust",
+          "name": "Throw the Dust",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Throw the dust into the air.",
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      },
+      "status": {
+        "name": "Invisible",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Invisible"
+          }
+        ],
+        "clearsOn": "attackRoll"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "throw-dust",
+          "name": "Подбросить пыль",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Подбросить пыль в воздух.",
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      },
+      "status": {
+        "name": "Невидимый",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Invisible"
+          }
+        ],
+        "clearsOn": "attackRoll"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

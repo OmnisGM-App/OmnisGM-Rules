@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "basedOn": "cbdef0575b54e54f",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "quote check: quote «it can't be summoned again for 24 hours» does not contain «1»",
+    "quote check: «1» has no quote from the text"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

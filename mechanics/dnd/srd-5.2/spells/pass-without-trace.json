@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "basedOn": "63c84e7de1da2dca",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Pass without Trace",
+        "effects": [
+          {
+            "target": "skills.Stealth",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ],
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Бесследное передвижение",
+        "effects": [
+          {
+            "target": "skills.Stealth",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ],
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

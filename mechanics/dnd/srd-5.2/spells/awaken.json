@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "basedOn": "ad462c76286923d8",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Awaken",
+        "effects": [
+          {
+            "target": "abilities.int.score",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          },
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Charmed"
+          }
+        ],
+        "clearsOn": "damage"
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Пробуждение",
+        "effects": [
+          {
+            "target": "abilities.int.score",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          },
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Charmed"
+          }
+        ],
+        "clearsOn": "damage"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

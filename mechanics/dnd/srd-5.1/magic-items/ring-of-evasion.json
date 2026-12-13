@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "basedOn": "39409aba22f7f9d0",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "evasion",
+          "name": "Evasion",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "When you fail a Dexterity saving throw, expend a charge to succeed instead.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "evasion",
+          "name": "Уклонение",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Когда вы проваливаете спасбросок Ловкости, потратьте заряд, чтобы вместо этого преуспеть.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "evasion",
+        "name": {
+          "en": "Evasion",
+          "ru": "Уклонение"
+        },
+        "summary": {
+          "en": "When you fail a Dexterity saving throw, expend a charge to succeed instead.",
+          "ru": "Когда вы проваливаете спасбросок Ловкости, потратьте заряд, чтобы вместо этого преуспеть."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "3 charges"
+    },
+    {
+      "value": "1d3",
+      "quote": "1d3 expended charges"
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 of its charges"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

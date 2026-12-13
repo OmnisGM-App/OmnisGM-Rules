@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "basedOn": "c3b5a486434487e9",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "a century"
+      }
+    },
+    "ru": {
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "столетие"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

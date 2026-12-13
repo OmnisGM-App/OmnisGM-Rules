@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "basedOn": "067039164677bedf",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Power Word Stun",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Stunned"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Слово силы: оглушение",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Stunned"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

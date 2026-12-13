@@ -1,0 +1,143 @@
+{
+  "format": 1,
+  "basedOn": "354fd39043baeb2a",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "deploy",
+          "name": "Deploy Fortress",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "10d10",
+              "type": "Bludgeoning"
+            }
+          ]
+        },
+        {
+          "key": "open-door",
+          "name": "Open Door",
+          "actionType": "bonus",
+          "roll": "none"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "deploy",
+          "name": "Развернуть крепость",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "10d10",
+              "type": "Bludgeoning"
+            }
+          ]
+        },
+        {
+          "key": "open-door",
+          "name": "Открыть дверь",
+          "actionType": "bonus",
+          "roll": "none"
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "deploy",
+        "name": {
+          "en": "Deploy Fortress",
+          "ru": "Развернуть крепость"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "half"
+        },
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "10d10",
+            "bonus": null,
+            "type": "Bludgeoning"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "open-door",
+        "name": {
+          "en": "Open Door",
+          "ru": "Открыть дверь"
+        },
+        "summary": null,
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "15",
+      "quote": "DC 15 Dexterity saving throw"
+    },
+    {
+      "value": "10d10",
+      "quote": "10d10 bludgeoning damage"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

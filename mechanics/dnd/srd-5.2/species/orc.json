@@ -1,0 +1,106 @@
+{
+  "format": 1,
+  "basedOn": "79fbec28b05f93ce",
+  "contract": {
+    "group": "feature",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "adrenaline-rush",
+          "name": "Adrenaline Rush",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Take the Dash action as a Bonus Action and gain Temporary Hit Points equal to your Proficiency Bonus.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "relentless-endurance",
+          "name": "Relentless Endurance",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "When reduced to 0 Hit Points but not killed outright, drop to 1 Hit Point instead.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "speed",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "const": 30
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": "PB",
+        "used": 0,
+        "recharge": {
+          "short": "all",
+          "long": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "adrenaline-rush",
+          "name": "Выброс адреналина",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Совершите действие Рывок бонусным действием и получите временные хиты, равные вашему бонусу мастерства.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "relentless-endurance",
+          "name": "Неукротимая выносливость",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Когда ваши хиты уменьшаются до 0, но вы не погибаете мгновенно, уменьшите их вместо этого до 1.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "speed",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "const": 30
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": "PB",
+        "used": 0,
+        "recharge": {
+          "short": "all",
+          "long": "all"
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

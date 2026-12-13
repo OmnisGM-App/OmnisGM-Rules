@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "basedOn": "2afd4d521d0f598d",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-jump",
+          "name": "Cast Jump",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Cast jump on yourself.",
+          "range": {
+            "kind": "self"
+          }
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-jump",
+          "name": "Наложить «Прыжок»",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Наложить заклинание «прыжок» на себя.",
+          "range": {
+            "kind": "self"
+          }
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "cast-jump",
+        "name": {
+          "en": "Cast Jump",
+          "ru": "Наложить «Прыжок»"
+        },
+        "summary": {
+          "en": "Cast jump on yourself.",
+          "ru": "Наложить заклинание «прыжок» на себя."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

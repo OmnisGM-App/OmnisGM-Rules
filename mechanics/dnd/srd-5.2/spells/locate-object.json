@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "basedOn": "60d344a1a7cc98dc",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "quote check: quote «within 1,000 feet of you» does not contain «1,000»"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

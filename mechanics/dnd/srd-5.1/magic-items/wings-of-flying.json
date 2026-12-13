@@ -1,0 +1,162 @@
+{
+  "format": 1,
+  "basedOn": "30d348ee37004bb8",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "activate-wings",
+          "name": "Activate Wings",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "1d12 hours"
+      },
+      "status": {
+        "name": "Wings of Flying",
+        "effects": [
+          {
+            "target": "speed.fly",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 60
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "activate-wings",
+          "name": "Активировать крылья",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "1к12 часов"
+      },
+      "status": {
+        "name": "Крылья полёта",
+        "effects": [
+          {
+            "target": "speed.fly",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 60
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "activate-wings",
+        "name": {
+          "en": "Activate Wings",
+          "ru": "Активировать крылья"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "1d12 hours",
+        "ru": "1к12 часов"
+      }
+    },
+    "status": {
+      "name": {
+        "en": "Wings of Flying",
+        "ru": "Крылья полёта"
+      },
+      "effects": [
+        {
+          "target": "speed.fly",
+          "roll": null,
+          "defence": null,
+          "op": "setBase",
+          "value": 60,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "for 1 hour"
+    },
+    {
+      "value": "60",
+      "quote": "a flying speed of 60 feet"
+    },
+    {
+      "value": "1d12",
+      "quote": "1d12 hours"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

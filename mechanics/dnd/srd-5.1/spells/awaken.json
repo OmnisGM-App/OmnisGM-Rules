@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "basedOn": "8c6a27df594a4b54",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Awakened",
+        "effects": [
+          {
+            "target": "abilities.int.score",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          },
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Charmed"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Пробуждённый",
+        "effects": [
+          {
+            "target": "abilities.int.score",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          },
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Charmed"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

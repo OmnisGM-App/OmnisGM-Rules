@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "basedOn": "662778001bf6c83e",
+  "contract": {
+    "group": "feature",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "breath-weapon",
+          "name": "Breath Weapon",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dcFrom": "con",
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "draconic-flight",
+          "name": "Draconic Flight",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": "PB",
+        "used": 0
+      },
+      "status": {
+        "name": "Draconic Flight",
+        "effects": [
+          {
+            "target": "speed.fly",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "stat": "speed"
+              }
+            ]
+          }
+        ],
+        "clearsOn": "incapacitated"
+      },
+      "summary": "Draconic ancestry determines Breath Weapon damage and Damage Resistance."
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "breath-weapon",
+          "name": "Драконье дыхание",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dcFrom": "con",
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "draconic-flight",
+          "name": "Драконий полёт",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": "PB",
+        "used": 0
+      },
+      "status": {
+        "name": "Драконий полёт",
+        "effects": [
+          {
+            "target": "speed.fly",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "stat": "speed"
+              }
+            ]
+          }
+        ],
+        "clearsOn": "incapacitated"
+      },
+      "summary": "Драконье происхождение определяет урон Драконьего дыхания и сопротивление урону."
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

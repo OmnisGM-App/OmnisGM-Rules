@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "basedOn": "6a00e13c6faa2abd",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "x-ray-vision",
+          "name": "X-ray Vision",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "X-ray Vision",
+        "effects": []
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "x-ray-vision",
+          "name": "Рентгеновское зрение",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "Рентгеновское зрение",
+        "effects": []
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "x-ray-vision",
+        "name": {
+          "en": "X-ray Vision",
+          "ru": "Рентгеновское зрение"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "X-ray Vision",
+        "ru": "Рентгеновское зрение"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

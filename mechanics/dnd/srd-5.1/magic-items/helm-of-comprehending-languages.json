@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "basedOn": "5c56afb37470f10c",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "comprehend-languages",
+          "name": "Comprehend Languages",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "comprehend-languages",
+          "name": "Понимание языков",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "comprehend-languages",
+        "name": {
+          "en": "Comprehend Languages",
+          "ru": "Понимание языков"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

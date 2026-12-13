@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "basedOn": "9baf75a6a8eeba96",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Hunter's Mark",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ],
+              "slot": "effect"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 6
+                }
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Perception",
+                "skills.Survival"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Метка охотника",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ],
+              "slot": "effect"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 6
+                }
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Perception",
+                "skills.Survival"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

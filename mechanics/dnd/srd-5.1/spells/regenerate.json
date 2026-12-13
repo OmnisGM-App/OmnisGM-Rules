@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "basedOn": "60ed760f9578b7e7",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "damageParts": [
+        {
+          "dice": "4d8",
+          "type": "Healing",
+          "bonus": 15
+        }
+      ]
+    },
+    "ru": {
+      "damageParts": [
+        {
+          "dice": "4d8",
+          "type": "Healing",
+          "bonus": 15
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

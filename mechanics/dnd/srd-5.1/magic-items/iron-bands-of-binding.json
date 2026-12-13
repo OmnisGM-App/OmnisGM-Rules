@@ -1,0 +1,116 @@
+{
+  "format": 1,
+  "basedOn": "5a03217e1ea1ade6",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "throw-bands",
+          "name": "Throw the Bands",
+          "actionType": "action",
+          "roll": "attack",
+          "ability": "dex",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "throw-bands",
+          "name": "Метнуть оковы",
+          "actionType": "action",
+          "roll": "attack",
+          "ability": "dex",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "throw-bands",
+        "name": {
+          "en": "Throw the Bands",
+          "ru": "Метнуть оковы"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "attack",
+        "ability": "dex",
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "60",
+      "quote": "within 60 feet of you"
+    },
+    {
+      "value": "1",
+      "quote": "Once the bands are used, they can't be used again until the next dawn."
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

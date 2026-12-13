@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "basedOn": "8814924a2b43669b",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "activate",
+          "name": "Activate",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "view-creature",
+          "name": "View Trapped Creature",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "free-creature",
+          "name": "Free Trapped Creature",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "activate",
+          "name": "Активировать",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "view-creature",
+          "name": "Показать заточённое существо",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "free-creature",
+          "name": "Освободить заточённое существо",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "activate",
+        "name": {
+          "en": "Activate",
+          "ru": "Активировать"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "view-creature",
+        "name": {
+          "en": "View Trapped Creature",
+          "ru": "Показать заточённое существо"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "free-creature",
+        "name": {
+          "en": "Free Trapped Creature",
+          "ru": "Освободить заточённое существо"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

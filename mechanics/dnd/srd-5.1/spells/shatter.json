@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "basedOn": "24b791aeb7c1ed64",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [omitted]: effects — The answer omits the disadvantage on the Constitution saving throw; this can be represented as a conditional roll effect with when [\"optional\"]. («A creature made of inorganic material such as stone, crystal, or metal has disadvantage on this saving throw.»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

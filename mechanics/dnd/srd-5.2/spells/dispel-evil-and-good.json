@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "basedOn": "4a9f4b383faccfc8",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [omitted]: status — The ongoing Disadvantage on incoming attack rolls should be represented in the spell's status; only the unrepresentable creature-type restriction belongs in gaps. («Celestials, Elementals, Fey, Fiends, and Undead have Disadvantage on attack rolls against you.»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

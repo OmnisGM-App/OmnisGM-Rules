@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "basedOn": "84005d86471fcbd9",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "4d6",
+          "type": "Fire"
+        },
+        {
+          "dice": "4d6",
+          "type": "Radiant"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "type": "Fire",
+            "typeChoices": [
+              "Fire",
+              "Radiant"
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "4d6",
+          "type": "Fire"
+        },
+        {
+          "dice": "4d6",
+          "type": "Radiant"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "type": "Fire",
+            "typeChoices": [
+              "Fire",
+              "Radiant"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

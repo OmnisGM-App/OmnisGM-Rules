@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "basedOn": "3243124998764d69",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [omitted]: higherLevels — The stated 6th-level duration increase is omitted. («When you cast this spell using a 6th-level spell slot, the duration is concentration, up to 10 minutes.»)",
+    "critic [omitted]: higherLevels — The stated 7th-level duration increase is omitted. («When you use a 7th-level spell slot, the duration is concentration, up to 1 hour.»)",
+    "critic [omitted]: higherLevels — The stated 8th-level-and-higher duration increase is omitted. («When you use a spell slot of 8th level or higher, the duration is concentration, up to 8 hours.»)",
+    "critic [omitted]: effects — The situational advantage on the Wisdom saving throw is representable as a roll effect but omitted. («If you or creatures that are friendly to you are fighting it, it has advantage on the saving throw.»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

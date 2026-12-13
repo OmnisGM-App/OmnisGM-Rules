@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "basedOn": "be463f7ec928b674",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "effects": [
+        {
+          "target": "speed.climb",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "stat": "speed"
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "effects": [
+        {
+          "target": "speed.climb",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "stat": "speed"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": "speed.climb",
+        "roll": null,
+        "defence": null,
+        "op": "setBase",
+        "value": 0,
+        "dice": null,
+        "stat": "speed",
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

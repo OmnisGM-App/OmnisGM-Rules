@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "basedOn": "dc5eb508f1f58c52",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "apply-oil",
+          "name": "Apply Oil",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Apply the oil to a creature over 10 minutes."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "apply-oil",
+          "name": "Нанести масло",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Наносить масло на существо в течение 10 минут."
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "apply-oil",
+        "name": {
+          "en": "Apply Oil",
+          "ru": "Нанести масло"
+        },
+        "summary": {
+          "en": "Apply the oil to a creature over 10 minutes.",
+          "ru": "Наносить масло на существо в течение 10 минут."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

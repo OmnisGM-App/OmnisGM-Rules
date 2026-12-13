@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "basedOn": "1288063cfda268e2",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "animate",
+          "name": "Animate the Shield",
+          "actionType": "bonus",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "Animated",
+        "effects": [],
+        "clearsOn": "incapacitated"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "animate",
+          "name": "Оживить щит",
+          "actionType": "bonus",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "Оживлённый",
+        "effects": [],
+        "clearsOn": "incapacitated"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

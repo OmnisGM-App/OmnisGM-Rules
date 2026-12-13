@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "basedOn": "6e1497791c87944f",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [omitted]: actions[0].range — The action targets the token at a stated distance, so its range should record 5 feet. («toss the token 5 feet into the air»)",
+    "critic [omitted]: gaps — The bird's disappearance when it drops to 0 Hit Points is not represented and should be listed as an unsupported trigger. («if it drops to 0 Hit Points»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

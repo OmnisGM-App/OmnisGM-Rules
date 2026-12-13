@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "basedOn": "1cb1a991a57bc27c",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "damageParts": [
+        {
+          "dice": "1d4",
+          "type": "Healing",
+          "terms": [
+            {
+              "dice": {
+                "count": 1,
+                "die": 4
+              }
+            },
+            {
+              "const": 1,
+              "times": {
+                "var": "spellMod"
+              }
+            }
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d4",
+            "type": "Healing"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "damageParts": [
+        {
+          "dice": "1d4",
+          "type": "Healing",
+          "terms": [
+            {
+              "dice": {
+                "count": 1,
+                "die": 4
+              }
+            },
+            {
+              "const": 1,
+              "times": {
+                "var": "spellMod"
+              }
+            }
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d4",
+            "type": "Healing"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

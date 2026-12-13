@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "basedOn": "6ca90d59a1807a14",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Speed Increase",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Увеличение скорости",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

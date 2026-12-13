@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "basedOn": "811926c98c2b08f1",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [omitted]: actions[0].range.normal — The action's damaging area has a 10-foot range, but range is set to self with no distance. («in a 10-foot-radius Sphere centered on them»)",
+    "critic [omitted]: actions[0].cost — The action spends beans, but no cost is recorded. («If you dump one or more beans out of the bag»)",
+    "critic [omitted]: actions[1].cost — The action spends one bean, but no cost is recorded. («If you remove a bean from the bag, plant it in dirt or sand, and then water it»)",
+    "critic [omitted]: gaps — The variable bean supply is already represented by maxDice; charges by a roll are not a gap. («All the dumped beans are destroyed in the explosion»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

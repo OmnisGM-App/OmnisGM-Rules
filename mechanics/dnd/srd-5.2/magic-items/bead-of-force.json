@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "basedOn": "afef41c490373cc2",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "throw-bead",
+          "name": "Throw the Bead",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Throw the bead up to 60 feet.",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "5d4",
+              "type": "Force"
+            }
+          ]
+        },
+        {
+          "key": "push-sphere",
+          "name": "Push Against the Sphere",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "An enclosed creature can push against the sphere's wall, moving the sphere up to half the creature's Speed."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "throw-bead",
+          "name": "Бросить бусину",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Бросьте бусину на расстояние до 60 футов.",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "5d4",
+              "type": "Force"
+            }
+          ]
+        },
+        {
+          "key": "push-sphere",
+          "name": "Толкнуть стену сферы",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Заключённое существо может толкнуть стену сферы, перемещая сферу на расстояние до половины скорости существа."
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

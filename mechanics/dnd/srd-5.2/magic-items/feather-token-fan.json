@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "basedOn": "e660a34799b4588b",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "toss-token",
+          "name": "Toss the Token",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "You toss the token up to 10 feet in the air to summon the fan.",
+          "range": {
+            "kind": "distance",
+            "normal": 10
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "dismiss-fan",
+          "name": "Dismiss the Fan",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "You dismiss the fan."
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "toss-token",
+          "name": "Подбросить талисман",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Вы подбрасываете талисман на высоту до 10 футов, чтобы призвать веер.",
+          "range": {
+            "kind": "distance",
+            "normal": 10
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "dismiss-fan",
+          "name": "Отпустить веер",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Вы отпускаете веер."
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

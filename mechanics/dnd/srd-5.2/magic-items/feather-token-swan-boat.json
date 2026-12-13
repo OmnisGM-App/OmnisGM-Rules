@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "basedOn": "a680dc2bcffca611",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "create-boat",
+          "name": "Create Swan Boat",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Touch a body of water at least 60 feet in diameter to create the boat.",
+          "range": {
+            "kind": "touch"
+          }
+        },
+        {
+          "key": "command-boat",
+          "name": "Command Boat",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Command the boat to move or turn up to 90 degrees."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "create-boat",
+          "name": "Создать лебединую лодку",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Коснуться водоёма диаметром не менее 60 футов, чтобы создать лодку.",
+          "range": {
+            "kind": "touch"
+          }
+        },
+        {
+          "key": "command-boat",
+          "name": "Управить лодкой",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Приказать лодке двигаться или повернуть на угол до 90 градусов."
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

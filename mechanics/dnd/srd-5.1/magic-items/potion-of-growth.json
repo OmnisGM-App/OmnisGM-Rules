@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "basedOn": "66ef99f5edd6e285",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Drink Potion",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Gain the enlarge effect of enlarge/reduce for 1d4 hours without concentration."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Выпить зелье",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Получаете эффект «увеличение» заклинания «увеличение/уменьшение» на 1к4 часов без концентрации."
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink Potion",
+          "ru": "Выпить зелье"
+        },
+        "summary": {
+          "en": "Gain the enlarge effect of enlarge/reduce for 1d4 hours without concentration.",
+          "ru": "Получаете эффект «увеличение» заклинания «увеличение/уменьшение» на 1к4 часов без концентрации."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

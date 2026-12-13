@@ -1,0 +1,104 @@
+{
+  "format": 1,
+  "basedOn": "6c40fe98aa43ca9d",
+  "contract": {
+    "group": "feature",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "fiendish-legacy-level-3",
+          "name": "Fiendish Legacy Spell (Level 3)",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cast the chosen Level 3 Fiendish Legacy spell once without a spell slot.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fiendish-legacy-level-5",
+          "name": "Fiendish Legacy Spell (Level 5)",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cast the chosen Level 5 Fiendish Legacy spell once without a spell slot.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "speed",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "const": 30
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "fiendish-legacy-level-3",
+          "name": "Заклинание наследия исчадий (3-й уровень)",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Сотворите выбранное заклинание наследия исчадий 3-го уровня один раз без ячейки заклинания.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fiendish-legacy-level-5",
+          "name": "Заклинание наследия исчадий (5-й уровень)",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Сотворите выбранное заклинание наследия исчадий 5-го уровня один раз без ячейки заклинания.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "speed",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "const": 30
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

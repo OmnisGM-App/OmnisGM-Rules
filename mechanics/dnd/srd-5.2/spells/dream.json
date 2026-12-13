@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "basedOn": "b864eb2635a4a1a6",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "3d6",
+          "type": "Psychic"
+        }
+      ],
+      "status": {
+        "name": "Trance",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0
+              }
+            ]
+          },
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Incapacitated"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "3d6",
+          "type": "Psychic"
+        }
+      ],
+      "status": {
+        "name": "Транс",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0
+              }
+            ]
+          },
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Incapacitated"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

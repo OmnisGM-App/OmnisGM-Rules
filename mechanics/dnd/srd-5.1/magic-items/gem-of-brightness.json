@@ -1,0 +1,241 @@
+{
+  "format": 1,
+  "basedOn": "029e5899d72c02f8",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "light",
+          "name": "Light",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Speak the first command word to make the gem shed light."
+        },
+        {
+          "key": "beam",
+          "name": "Brilliant Beam",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Fire a beam at one creature you can see; on a failed save it is blinded for 1 minute and can repeat the save at the end of each turn.",
+          "save": {
+            "ability": "con",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "flare",
+          "name": "Blinding Flare",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Creatures in the cone save as if struck by the beam.",
+          "save": {
+            "ability": "con",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 5
+          }
+        }
+      ],
+      "uses": {
+        "max": 50,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "light",
+          "name": "Свет",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Произнесите первое командное слово, чтобы самоцвет излучал свет."
+        },
+        {
+          "key": "beam",
+          "name": "Яркий луч",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Направьте луч на одно видимое существо; при провале спасброска оно ослеплено на 1 минуту и может повторять спасбросок в конце каждого своего хода.",
+          "save": {
+            "ability": "con",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "flare",
+          "name": "Ослепляющая вспышка",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Существа в конусе совершают спасбросок, как если бы были поражены лучом.",
+          "save": {
+            "ability": "con",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 5
+          }
+        }
+      ],
+      "uses": {
+        "max": 50,
+        "used": 0
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "light",
+        "name": {
+          "en": "Light",
+          "ru": "Свет"
+        },
+        "summary": {
+          "en": "Speak the first command word to make the gem shed light.",
+          "ru": "Произнесите первое командное слово, чтобы самоцвет излучал свет."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "beam",
+        "name": {
+          "en": "Brilliant Beam",
+          "ru": "Яркий луч"
+        },
+        "summary": {
+          "en": "Fire a beam at one creature you can see; on a failed save it is blinded for 1 minute and can repeat the save at the end of each turn.",
+          "ru": "Направьте луч на одно видимое существо; при провале спасброска оно ослеплено на 1 минуту и может повторять спасбросок в конце каждого своего хода."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "flare",
+        "name": {
+          "en": "Blinding Flare",
+          "ru": "Ослепляющая вспышка"
+        },
+        "summary": {
+          "en": "Creatures in the cone save as if struck by the beam.",
+          "ru": "Существа в конусе совершают спасбросок, как если бы были поражены лучом."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "self",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 50,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "50",
+      "quote": "50 charges"
+    },
+    {
+      "value": "1",
+      "quote": "expends 1 charge"
+    },
+    {
+      "value": "5",
+      "quote": "expends 5 charges"
+    },
+    {
+      "value": "60",
+      "quote": "within 60 feet of you"
+    },
+    {
+      "value": "15",
+      "quote": "DC 15 Constitution saving throw"
+    },
+    {
+      "value": "30",
+      "quote": "a 30-foot cone"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

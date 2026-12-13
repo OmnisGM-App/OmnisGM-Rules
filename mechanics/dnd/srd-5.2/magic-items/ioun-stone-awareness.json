@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "basedOn": "39e0bfa0a6a126c5",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "orbit",
+          "name": "Toss the Ioun Stone into the Air",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "stow",
+          "name": "Seize and Stow Orbiting Ioun Stones",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "initiative"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "skills.Perception"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "orbit",
+          "name": "Подбросить камень Иуна в воздух",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "stow",
+          "name": "Схватить и убрать кружащие камни Иуна",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "initiative"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "skills.Perception"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

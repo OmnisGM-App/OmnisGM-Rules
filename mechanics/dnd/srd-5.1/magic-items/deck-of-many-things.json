@@ -1,0 +1,278 @@
+{
+  "format": 1,
+  "basedOn": "9a0fcc166cfbca4c",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "the-fates",
+          "name": "The Fates",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Avoid or erase one event as if it never happened."
+        },
+        {
+          "key": "moon",
+          "name": "Moon",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cast wish 1d3 times."
+        },
+        {
+          "key": "vizier",
+          "name": "Vizier",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Ask a question in meditation and receive a truthful answer."
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str"
+            ]
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": -2
+            }
+          ],
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.dex"
+            ]
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": -2
+            }
+          ],
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.con"
+            ]
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": -2
+            }
+          ],
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.int"
+            ]
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": -2
+            }
+          ],
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.wis"
+            ]
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": -2
+            }
+          ],
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.cha"
+            ]
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": -2
+            }
+          ],
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 2,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d3"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "the-fates",
+          "name": "Судьбы",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Избежать или стереть одно событие, как будто оно никогда не происходило."
+        },
+        {
+          "key": "moon",
+          "name": "Луна",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Сотворить исполнение желаний 1к3 раза."
+        },
+        {
+          "key": "vizier",
+          "name": "Визирь",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Задать вопрос в медитации и получить правдивый ответ."
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str"
+            ]
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": -2
+            }
+          ],
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.dex"
+            ]
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": -2
+            }
+          ],
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.con"
+            ]
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": -2
+            }
+          ],
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.int"
+            ]
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": -2
+            }
+          ],
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.wis"
+            ]
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": -2
+            }
+          ],
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.cha"
+            ]
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": -2
+            }
+          ],
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 2,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d3"
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

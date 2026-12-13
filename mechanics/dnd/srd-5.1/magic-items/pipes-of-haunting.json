@@ -1,0 +1,205 @@
+{
+  "format": 1,
+  "basedOn": "dc4aed01ddfe199d",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "play",
+          "name": "Play",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Expend a charge to play an eerie tune.",
+          "save": {
+            "ability": "wis",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      },
+      "status": {
+        "name": "Frightened",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Frightened"
+          },
+          {
+            "op": "repeatSave",
+            "value": 0,
+            "repeatSave": {
+              "ability": "wis",
+              "dc": 15,
+              "at": "turnEnd",
+              "notSpell": true
+            }
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "play",
+          "name": "Играть",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Потратить заряд, чтобы сыграть жуткую мелодию.",
+          "save": {
+            "ability": "wis",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      },
+      "status": {
+        "name": "Испуган",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Frightened"
+          },
+          {
+            "op": "repeatSave",
+            "value": 0,
+            "repeatSave": {
+              "ability": "wis",
+              "dc": 15,
+              "at": "turnEnd",
+              "notSpell": true
+            }
+          }
+        ]
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "play",
+        "name": {
+          "en": "Play",
+          "ru": "Играть"
+        },
+        "summary": {
+          "en": "Expend a charge to play an eerie tune.",
+          "ru": "Потратить заряд, чтобы сыграть жуткую мелодию."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "wis",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "self",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": {
+      "name": {
+        "en": "Frightened",
+        "ru": "Испуган"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Frightened"
+      ],
+      "turnRoll": null,
+      "repeatSave": {
+        "ability": "wis",
+        "dc": 15,
+        "at": "turnEnd"
+      },
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "They have 3 charges."
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    },
+    {
+      "value": "30",
+      "quote": "within 30 feet"
+    },
+    {
+      "value": "15",
+      "quote": "DC 15 Wisdom saving throw"
+    },
+    {
+      "value": "1d3",
+      "quote": "regain 1d3 expended charges"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

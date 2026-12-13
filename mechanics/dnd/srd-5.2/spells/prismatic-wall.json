@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "basedOn": "2682a762c0f179d5",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "12d6",
+          "type": "Fire"
+        },
+        {
+          "dice": "12d6",
+          "type": "Acid"
+        },
+        {
+          "dice": "12d6",
+          "type": "Lightning"
+        },
+        {
+          "dice": "12d6",
+          "type": "Poison"
+        },
+        {
+          "dice": "12d6",
+          "type": "Cold"
+        }
+      ]
+    },
+    "ru": {
+      "attackType": "save",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "12d6",
+          "type": "Fire"
+        },
+        {
+          "dice": "12d6",
+          "type": "Acid"
+        },
+        {
+          "dice": "12d6",
+          "type": "Lightning"
+        },
+        {
+          "dice": "12d6",
+          "type": "Poison"
+        },
+        {
+          "dice": "12d6",
+          "type": "Cold"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

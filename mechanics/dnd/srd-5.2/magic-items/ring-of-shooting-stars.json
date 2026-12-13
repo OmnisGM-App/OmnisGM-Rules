@@ -1,0 +1,182 @@
+{
+  "format": 1,
+  "basedOn": "f3dfa16267e06f08",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-dancing-lights-or-light",
+          "name": "Cast Dancing Lights or Light",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "You can cast Dancing Lights or Light from the ring."
+        },
+        {
+          "key": "faerie-fire",
+          "name": "Faerie Fire",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cast Faerie Fire from the ring.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "lightning-spheres-create",
+          "name": "Create Lightning Spheres",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Create up to four spheres of lightning.",
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "lightning-spheres-move",
+          "name": "Move the Lightning Spheres",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Move each sphere up to 30 feet, without moving it farther than 120 feet from you.",
+          "range": {
+            "kind": "distance",
+            "normal": 30,
+            "max": 120
+          }
+        },
+        {
+          "key": "shooting-stars",
+          "name": "Shooting Stars",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Launch glowing motes at a point within 60 feet; creatures in the cube make a Dexterity save and take Radiant damage.",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "5d4",
+              "type": "Radiant"
+            }
+          ],
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6"
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-dancing-lights-or-light",
+          "name": "Сотворить Танцующие огоньки или Свет",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Вы можете сотворить из кольца Танцующие огоньки или Свет."
+        },
+        {
+          "key": "faerie-fire",
+          "name": "Огонь фей",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Сотворить Огонь фей из кольца.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "lightning-spheres-create",
+          "name": "Создать молниевые сферы",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Создать до четырёх сфер молний.",
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "lightning-spheres-move",
+          "name": "Переместить молниевые сферы",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Переместить каждую сферу на расстояние до 30 футов, но не далее 120 футов от вас.",
+          "range": {
+            "kind": "distance",
+            "normal": 30,
+            "max": 120
+          }
+        },
+        {
+          "key": "shooting-stars",
+          "name": "Падающие звёзды",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Запустить светящиеся искры в точку в пределах 60 футов; существа в кубе совершают спасбросок Ловкости и получают урон излучением.",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "5d4",
+              "type": "Radiant"
+            }
+          ],
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6"
+          }
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

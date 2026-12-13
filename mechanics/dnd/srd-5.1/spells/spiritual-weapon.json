@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "basedOn": "a357f8ef4002e6b3",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "1d8",
+          "type": "Force",
+          "terms": [
+            {
+              "dice": {
+                "count": 1,
+                "die": 8
+              }
+            },
+            {
+              "const": 1,
+              "times": {
+                "var": "spellMod"
+              }
+            }
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Force"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "1d8",
+          "type": "Force",
+          "terms": [
+            {
+              "dice": {
+                "count": 1,
+                "die": 8
+              }
+            },
+            {
+              "const": 1,
+              "times": {
+                "var": "spellMod"
+              }
+            }
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Force"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "basedOn": "7aaff332a1d8515a",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "human",
+  "reviewed": true,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "10d8",
+          "type": "Lightning"
+        }
+      ]
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "10d8",
+          "type": "Lightning"
+        }
+      ]
+    }
+  },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "10d8",
+        "bonus": null,
+        "type": "Lightning",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

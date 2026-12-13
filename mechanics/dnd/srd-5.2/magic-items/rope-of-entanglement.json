@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "basedOn": "b7371353ee325a8c",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "entangle-creature",
+          "name": "Entangle a creature",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 20
+          }
+        },
+        {
+          "key": "repeat-entanglement-command",
+          "name": "Repeat the entanglement command",
+          "actionType": "bonus",
+          "roll": "none"
+        },
+        {
+          "key": "coil-rope-in-hand",
+          "name": "Coil the rope in your hand",
+          "actionType": "reaction",
+          "roll": "none"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "entangle-creature",
+          "name": "Опутать существо",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 20
+          }
+        },
+        {
+          "key": "repeat-entanglement-command",
+          "name": "Повторить приказ об опутывании",
+          "actionType": "bonus",
+          "roll": "none"
+        },
+        {
+          "key": "coil-rope-in-hand",
+          "name": "Свернуть верёвку в руке",
+          "actionType": "reaction",
+          "roll": "none"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

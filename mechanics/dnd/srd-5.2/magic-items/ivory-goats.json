@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "basedOn": "05a3e4fb2b826d07",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "throw-figurine",
+          "name": "Throw the figurine",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "The figurine becomes the creature specified in its description.",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          }
+        },
+        {
+          "key": "remove-horn",
+          "name": "Remove a horn",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Remove a horn and use it as a weapon."
+        }
+      ],
+      "uses": {
+        "max": 24,
+        "used": 0,
+        "manual": "7 days"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "throw-figurine",
+          "name": "Бросить фигурку",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Фигурка становится существом, указанным в её описании.",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          }
+        },
+        {
+          "key": "remove-horn",
+          "name": "Снять рог",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Снять рог и использовать его как оружие."
+        }
+      ],
+      "uses": {
+        "max": 24,
+        "used": 0,
+        "manual": "7 дней"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

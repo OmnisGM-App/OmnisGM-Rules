@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "basedOn": "3da42be667d6ee23",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "effects": [
+        {
+          "target": "senses.darkvision",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "checks.int",
+              "skills.Investigation"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    },
+    "ru": {
+      "effects": [
+        {
+          "target": "senses.darkvision",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "checks.int",
+              "skills.Investigation"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

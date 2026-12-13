@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "basedOn": "41365f489b5412e3",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "magic-missile",
+        "name": {
+          "en": "Magic Missile",
+          "ru": "Магическая стрела"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 7,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6+1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "7",
+      "quote": "7 charges"
+    },
+    {
+      "value": "1",
+      "quote": "1 or more of its charges"
+    },
+    {
+      "value": "1d6+1",
+      "quote": "1d6 + 1 expended charges"
+    }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the text lets you expend 1 or more charges (or beads) at once, and the action pins a cost of 1."
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

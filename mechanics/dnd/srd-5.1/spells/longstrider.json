@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "basedOn": "5b582e124cedef2f",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Longstrider",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Скороход",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

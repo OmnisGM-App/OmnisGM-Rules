@@ -1,0 +1,332 @@
+{
+  "format": 1,
+  "basedOn": "21d6825d1680fdcd",
+  "contract": {
+    "group": "condition",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Petrified",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0
+              }
+            ]
+          },
+          {
+            "target": "speed",
+            "op": "setMax",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "target": "saves.str",
+            "op": "autoFail",
+            "value": 0
+          },
+          {
+            "target": "saves.dex",
+            "op": "autoFail",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Bludgeoning"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Piercing"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Slashing"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Acid"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Cold"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Fire"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Force"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Lightning"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Necrotic"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Poison"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Psychic"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Radiant"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Thunder"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Poisoned"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Окаменевший",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0
+              }
+            ]
+          },
+          {
+            "target": "speed",
+            "op": "setMax",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "target": "saves.str",
+            "op": "autoFail",
+            "value": 0
+          },
+          {
+            "target": "saves.dex",
+            "op": "autoFail",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Bludgeoning"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Piercing"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Slashing"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Acid"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Cold"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Fire"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Force"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Lightning"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Necrotic"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Poison"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Psychic"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Radiant"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Thunder"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Poisoned"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

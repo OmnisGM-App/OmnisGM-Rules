@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "basedOn": "0a95d387c4a372ce",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "pour",
+          "name": "Pour the solvent",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Pour the contents onto a surface within reach, dissolving up to 1 square foot of adhesive.",
+          "range": {
+            "kind": "touch"
+          }
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "pour",
+          "name": "Вылить растворитель",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Вылейте содержимое на поверхность в пределах досягаемости, растворив до 1 квадратного фута клея.",
+          "range": {
+            "kind": "touch"
+          }
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "pour",
+        "name": {
+          "en": "Pour the solvent",
+          "ru": "Вылить растворитель"
+        },
+        "summary": {
+          "en": "Pour the contents onto a surface within reach, dissolving up to 1 square foot of adhesive.",
+          "ru": "Вылейте содержимое на поверхность в пределах досягаемости, растворив до 1 квадратного фута клея."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "touch",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

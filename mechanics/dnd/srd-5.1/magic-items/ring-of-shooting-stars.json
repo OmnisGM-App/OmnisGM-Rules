@@ -1,0 +1,345 @@
+{
+  "format": 1,
+  "basedOn": "f7c87282de572054",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "dancing-lights",
+          "name": "Dancing Lights",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "light",
+          "name": "Light",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "faerie-fire",
+          "name": "Faerie Fire",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "ball-lightning",
+          "name": "Ball Lightning",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "move-spheres",
+          "name": "Move Spheres",
+          "actionType": "bonus",
+          "roll": "none"
+        },
+        {
+          "key": "shooting-stars",
+          "name": "Shooting Stars",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "5d4",
+              "type": "Fire"
+            }
+          ],
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6"
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "dancing-lights",
+          "name": "Танцующие огоньки",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "light",
+          "name": "Свет",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "faerie-fire",
+          "name": "Огонь фей",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "ball-lightning",
+          "name": "Шаровая молния",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "move-spheres",
+          "name": "Перемещение сфер",
+          "actionType": "bonus",
+          "roll": "none"
+        },
+        {
+          "key": "shooting-stars",
+          "name": "Стрельба звёздами",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "5d4",
+              "type": "Fire"
+            }
+          ],
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6"
+          }
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "dancing-lights",
+        "name": {
+          "en": "Dancing Lights",
+          "ru": "Танцующие огоньки"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "light",
+        "name": {
+          "en": "Light",
+          "ru": "Свет"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "faerie-fire",
+        "name": {
+          "en": "Faerie Fire",
+          "ru": "Огонь фей"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "ball-lightning",
+        "name": {
+          "en": "Ball Lightning",
+          "ru": "Шаровая молния"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 120,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "move-spheres",
+        "name": {
+          "en": "Move Spheres",
+          "ru": "Перемещение сфер"
+        },
+        "summary": null,
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "shooting-stars",
+        "name": {
+          "en": "Shooting Stars",
+          "ru": "Стрельба звёздами"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "half"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "5d4",
+            "bonus": null,
+            "type": "Fire"
+          }
+        ],
+        "cost": 1,
+        "costMax": 3
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 6,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "6",
+      "quote": "The ring has 6 charges"
+    },
+    {
+      "value": "1d6",
+      "quote": "regains 1d6 expended charges"
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    },
+    {
+      "value": "2",
+      "quote": "expend 2 charges"
+    },
+    {
+      "value": "120",
+      "quote": "within 120 feet of you"
+    },
+    {
+      "value": "3",
+      "quote": "1 to 3 charges"
+    },
+    {
+      "value": "60",
+      "quote": "within 60 feet of you"
+    },
+    {
+      "value": "15",
+      "quote": "DC 15 Dexterity saving throw"
+    },
+    {
+      "value": "5d4",
+      "quote": "5d4 fire damage"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

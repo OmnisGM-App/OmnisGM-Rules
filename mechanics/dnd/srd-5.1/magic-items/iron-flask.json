@@ -1,0 +1,127 @@
+{
+  "format": 1,
+  "basedOn": "4c4fd4eee9a5bbf9",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "trap-creature",
+          "name": "Trap Creature",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "wis",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          }
+        },
+        {
+          "key": "release-creature",
+          "name": "Release Creature",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "trap-creature",
+          "name": "Заточить существо",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "wis",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          }
+        },
+        {
+          "key": "release-creature",
+          "name": "Выпустить существо",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "trap-creature",
+        "name": {
+          "en": "Trap Creature",
+          "ru": "Заточить существо"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "wis",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "release-creature",
+        "name": {
+          "en": "Release Creature",
+          "ru": "Выпустить существо"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "60",
+      "quote": "within 60 feet of you"
+    },
+    {
+      "value": "17",
+      "quote": "DC 17 Wisdom saving throw"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

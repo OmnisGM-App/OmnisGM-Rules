@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "basedOn": "740740239fd4acd4",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "effects": [
+        {
+          "target": "abilities.str.score",
+          "op": "set",
+          "value": 0,
+          "terms": [
+            {
+              "const": 21
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "effects": [
+        {
+          "target": "abilities.str.score",
+          "op": "set",
+          "value": 0,
+          "terms": [
+            {
+              "const": 21
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "basedOn": "75222cae3310af67",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [omitted]: gaps — The 1d6 quantity of stars restored at dusk is not represented. («Daily at dusk, 1d6 removed stars reappear on the robe.»)",
+    "critic [omitted]: gaps — The unsupported planar return is stated by the text but is not covered by the movement gap. («You remain there until you take a Magic action to return to the plane you were on.»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

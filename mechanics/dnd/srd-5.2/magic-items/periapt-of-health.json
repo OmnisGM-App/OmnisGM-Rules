@@ -1,0 +1,104 @@
+{
+  "format": 1,
+  "basedOn": "6dc81e816a36a147",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "regain-hit-points",
+          "name": "Regain Hit Points",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Regain Hit Points while wearing the pendant.",
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "2d4",
+              "type": "Healing",
+              "bonus": 2
+            }
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "regain-hit-points",
+          "name": "Восстановить хиты",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Восстановить хиты, пока вы носите кулон.",
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "2d4",
+              "type": "Healing",
+              "bonus": 2
+            }
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "basedOn": "de9d6aebc3ab5158",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "effects": [
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "one"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "inArmor"
+        }
+      ]
+    },
+    "ru": {
+      "effects": [
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "one"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "inArmor"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

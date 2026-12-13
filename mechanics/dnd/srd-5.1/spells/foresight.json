@@ -1,0 +1,164 @@
+{
+  "format": 1,
+  "basedOn": "1f27e9c9b4ceed64",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Foresight",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str",
+                "checks.dex",
+                "checks.con",
+                "checks.int",
+                "checks.wis",
+                "checks.cha",
+                "skills.Acrobatics",
+                "skills.Animal Handling",
+                "skills.Arcana",
+                "skills.Athletics",
+                "skills.Deception",
+                "skills.History",
+                "skills.Insight",
+                "skills.Intimidation",
+                "skills.Investigation",
+                "skills.Medicine",
+                "skills.Nature",
+                "skills.Perception",
+                "skills.Performance",
+                "skills.Persuasion",
+                "skills.Religion",
+                "skills.Sleight of Hand",
+                "skills.Stealth",
+                "skills.Survival"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Предвидение",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str",
+                "checks.dex",
+                "checks.con",
+                "checks.int",
+                "checks.wis",
+                "checks.cha",
+                "skills.Acrobatics",
+                "skills.Animal Handling",
+                "skills.Arcana",
+                "skills.Athletics",
+                "skills.Deception",
+                "skills.History",
+                "skills.Insight",
+                "skills.Intimidation",
+                "skills.Investigation",
+                "skills.Medicine",
+                "skills.Nature",
+                "skills.Perception",
+                "skills.Performance",
+                "skills.Persuasion",
+                "skills.Religion",
+                "skills.Sleight of Hand",
+                "skills.Stealth",
+                "skills.Survival"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

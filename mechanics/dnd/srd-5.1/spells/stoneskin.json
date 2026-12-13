@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "basedOn": "84641c7a61997a69",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Stoneskin",
+        "effects": [
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Bludgeoning"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Piercing"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Slashing"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Каменная кожа",
+        "effects": [
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Bludgeoning"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Piercing"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Slashing"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "basedOn": "5111653ecad8305c",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "pour-water",
+          "name": "Pour Water",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Remove the stopper and speak a command word to pour fresh or salt water; choose Stream, Fountain, or Geyser."
+        },
+        {
+          "key": "aim-geyser",
+          "name": "Aim the Geyser",
+          "actionType": "bonus",
+          "roll": "save",
+          "summary": "Aim the geyser at a creature or an unattended object within 30 feet.",
+          "save": {
+            "ability": "str",
+            "dc": 13,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          },
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "type": "Bludgeoning"
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "pour-water",
+          "name": "Лить воду",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Извлечь пробку и произнести командное слово, чтобы полилась пресная или солёная вода; выбрать «Ручей», «Фонтан» или «Гейзер»."
+        },
+        {
+          "key": "aim-geyser",
+          "name": "Направить гейзер",
+          "actionType": "bonus",
+          "roll": "save",
+          "summary": "Направить гейзер на существо или объект, который никто не несёт и не носит, в пределах 30 футов.",
+          "save": {
+            "ability": "str",
+            "dc": 13,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          },
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "type": "Bludgeoning"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

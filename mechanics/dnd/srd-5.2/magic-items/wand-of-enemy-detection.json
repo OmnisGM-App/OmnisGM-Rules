@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "basedOn": "6ee6fc23b32c0bac",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "enemy-detection",
+          "name": "Enemy Detection",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0
+      },
+      "status": {
+        "name": "Enemy Detection",
+        "effects": []
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "enemy-detection",
+          "name": "Обнаружение врагов",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0
+      },
+      "status": {
+        "name": "Обнаружение врагов",
+        "effects": []
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

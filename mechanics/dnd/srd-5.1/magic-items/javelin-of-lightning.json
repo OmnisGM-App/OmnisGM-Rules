@@ -1,0 +1,160 @@
+{
+  "format": 1,
+  "basedOn": "a6928688dd05aa25",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "lightning-bolt",
+          "name": "Lightning Bolt",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Hurl the javelin toward a target; creatures in the line make a saving throw, and the target is attacked.",
+          "save": {
+            "ability": "dex",
+            "dc": 13,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "damageParts": [
+            {
+              "dice": "4d6",
+              "type": "Lightning"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "lightning-bolt",
+          "name": "Разряд молнии",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Метните копьё в цель; существа на линии совершают спасбросок, а цель подвергается атаке.",
+          "save": {
+            "ability": "dex",
+            "dc": 13,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "damageParts": [
+            {
+              "dice": "4d6",
+              "type": "Lightning"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "lightning-bolt",
+        "name": {
+          "en": "Lightning Bolt",
+          "ru": "Разряд молнии"
+        },
+        "summary": {
+          "en": "Hurl the javelin toward a target; creatures in the line make a saving throw, and the target is attacked.",
+          "ru": "Метните копьё в цель; существа на линии совершают спасбросок, а цель подвергается атаке."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": null,
+          "dc": 13,
+          "onSuccess": "half"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 120,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "4d6",
+            "bonus": null,
+            "type": "Lightning"
+          }
+        ],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "120",
+      "quote": "within 120 feet"
+    },
+    {
+      "value": "13",
+      "quote": "DC 13 Dexterity saving throw"
+    },
+    {
+      "value": "4d6",
+      "quote": "4d6 lightning damage"
+    },
+    {
+      "value": "1",
+      "quote": "The javelin's property can't be used again until the next dawn."
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

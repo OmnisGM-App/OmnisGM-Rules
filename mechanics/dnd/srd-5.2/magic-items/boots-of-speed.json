@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "basedOn": "adbc9eb53bfab1e0",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "activate",
+          "name": "Click the heels together",
+          "actionType": "bonus",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "Boots of Speed",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "multiply",
+            "value": 0,
+            "terms": [
+              {
+                "const": 2
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "activate",
+          "name": "Щёлкнуть каблуками сапог друг о друга",
+          "actionType": "bonus",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "Сапоги скорости",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "multiply",
+            "value": 0,
+            "terms": [
+              {
+                "const": 2
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

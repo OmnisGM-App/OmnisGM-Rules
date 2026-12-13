@@ -1,0 +1,186 @@
+{
+  "format": 1,
+  "basedOn": "3eb0098c85bf8cc4",
+  "contract": {
+    "group": "condition",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Frightened",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.dex"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.con"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.int"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.wis"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.cha"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Испуганный",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.dex"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.con"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.int"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.wis"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.cha"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

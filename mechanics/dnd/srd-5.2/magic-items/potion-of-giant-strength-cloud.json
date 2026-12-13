@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "basedOn": "df34a171b9fec364",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "drink-potion",
+          "name": "Drink the potion",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Your Strength score changes to 27 for 1 hour, unless your Strength is already equal to or greater than 27."
+        }
+      ],
+      "status": {
+        "name": "Giant Strength",
+        "effects": [
+          {
+            "target": "abilities.str.score",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "const": 27
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink-potion",
+          "name": "Выпить зелье",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Значение вашей Силы изменяется до 27 на 1 час, если только ваша Сила уже не равна 27 или не превышает это значение."
+        }
+      ],
+      "status": {
+        "name": "Сила великана",
+        "effects": [
+          {
+            "target": "abilities.str.score",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "const": 27
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

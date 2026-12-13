@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "basedOn": "32e0e44262e89ed7",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "unfold",
+          "name": "Unfold the Portable Hole",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "close",
+          "name": "Close the Portable Hole",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "escape",
+          "name": "Force a way out",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          }
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "unfold",
+          "name": "Развернуть Переносную дыру",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "close",
+          "name": "Закрыть Переносную дыру",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "escape",
+          "name": "Силой пробиться наружу",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          }
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

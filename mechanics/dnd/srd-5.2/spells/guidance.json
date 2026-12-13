@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "basedOn": "9feae13cc0e6dcfc",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Guidance",
+        "effects": []
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Указание",
+        "effects": []
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

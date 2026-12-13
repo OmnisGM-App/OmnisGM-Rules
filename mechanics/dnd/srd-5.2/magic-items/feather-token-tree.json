@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "basedOn": "af48408838aac275",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "use",
+          "name": "Use the token",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "touch"
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "use",
+          "name": "Использовать талисман",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "touch"
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

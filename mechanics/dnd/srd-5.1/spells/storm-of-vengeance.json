@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "basedOn": "0e9ca3171cb9a7bd",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "2d6",
+          "type": "Thunder"
+        }
+      ]
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "2d6",
+          "type": "Thunder"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

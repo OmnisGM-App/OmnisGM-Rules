@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "basedOn": "a0b6a0d5ab4def39",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "ignite",
+          "name": "Ignite the Flames",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Cause flames to engulf the damage-dealing part of the weapon."
+        }
+      ],
+      "status": {
+        "name": "Weapon Ablaze",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "2d6",
+              "type": "Fire"
+            }
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "ignite",
+          "name": "Зажечь пламя",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Пламя охватывает наносящую урон часть оружия."
+        }
+      ],
+      "status": {
+        "name": "Оружие пылает",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "2d6",
+              "type": "Fire"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

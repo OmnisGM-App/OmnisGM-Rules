@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "basedOn": "6fed0c432c61b28f",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "apply-glue",
+          "name": "Apply Sovereign Glue",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "apply-glue",
+          "name": "Нанести Суверенный клей",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,579 @@
+{
+  "format": 1,
+  "basedOn": "922913c684a6134f",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "animal-friendship",
+          "name": "Animal Friendship",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "awaken",
+          "name": "Awaken",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "barkskin",
+          "name": "Barkskin",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "locate-animals-or-plants",
+          "name": "Locate Animals or Plants",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "speak-with-animals",
+          "name": "Speak with Animals",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "speak-with-plants",
+          "name": "Speak with Plants",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "wall-of-thorns",
+          "name": "Wall of Thorns",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 6
+          }
+        },
+        {
+          "key": "pass-without-trace",
+          "name": "Pass without Trace",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "tree-form",
+          "name": "Tree Form",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Plant the staff in fertile earth and transform it into a tree.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 4
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "animal-friendship",
+          "name": "Дружба с животными",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "awaken",
+          "name": "Пробуждение",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "barkskin",
+          "name": "Кора",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "locate-animals-or-plants",
+          "name": "Поиск животных или растений",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "speak-with-animals",
+          "name": "Разговор с животными",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "speak-with-plants",
+          "name": "Разговор с растениями",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "wall-of-thorns",
+          "name": "Стена тернов",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 6
+          }
+        },
+        {
+          "key": "pass-without-trace",
+          "name": "Бесследное передвижение",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "tree-form",
+          "name": "Форма дерева",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Воткнуть посох в плодородную землю и превратить его в дерево.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 4
+          }
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "animal-friendship",
+        "name": {
+          "en": "Animal Friendship",
+          "ru": "Дружба с животными"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "awaken",
+        "name": {
+          "en": "Awaken",
+          "ru": "Пробуждение"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "barkskin",
+        "name": {
+          "en": "Barkskin",
+          "ru": "Кора"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "locate-animals-or-plants",
+        "name": {
+          "en": "Locate Animals or Plants",
+          "ru": "Поиск животных или растений"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "speak-with-animals",
+        "name": {
+          "en": "Speak with Animals",
+          "ru": "Разговор с животными"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "speak-with-plants",
+        "name": {
+          "en": "Speak with Plants",
+          "ru": "Разговор с растениями"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-thorns",
+        "name": {
+          "en": "Wall of Thorns",
+          "ru": "Стена тернов"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 6,
+        "costMax": null
+      },
+      {
+        "key": "pass-without-trace",
+        "name": {
+          "en": "Pass without Trace",
+          "ru": "Бесследное передвижение"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "tree-form",
+        "name": {
+          "en": "Tree Form",
+          "ru": "Форма дерева"
+        },
+        "summary": {
+          "en": "Plant the staff in fertile earth and transform it into a tree.",
+          "ru": "Воткнуть посох в плодородную землю и превратить его в дерево."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack",
+            "spell"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": false
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 10,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6+4"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2",
+      "quote": "+2 bonus"
+    },
+    {
+      "value": "10",
+      "quote": "10 charges"
+    },
+    {
+      "value": "1d6+4",
+      "quote": "1d6 + 4 expended charges daily at dawn"
+    },
+    {
+      "value": "1",
+      "quote": "animal friendship (1 charge)"
+    },
+    {
+      "value": "5",
+      "quote": "awaken (5 charges)"
+    },
+    {
+      "value": "3",
+      "quote": "speak with plants (3 charges)"
+    },
+    {
+      "value": "6",
+      "quote": "wall of thorns (6 charges)"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

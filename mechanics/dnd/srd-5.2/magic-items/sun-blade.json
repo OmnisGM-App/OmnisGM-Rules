@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "basedOn": "3aeeb043b930600f",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [omitted]: status.effects — The blade's active weapon effects are omitted from status.effects; the +2 attack/damage bonuses, Radiant damage replacement, and Undead-only extra damage should be represented there. («While the blade exists, this magic weapon functions as a Longsword with the Finesse property.»)",
+    "critic [when]: effects[0].when — The text states the bonus while the blade exists; it does not state a when value named \"toggled\". This should be an effect inside the blade status with when null. («You gain a +2 bonus to attack rolls and damage rolls made with this weapon»)",
+    "critic [when]: effects[1].when — The text states the bonus while the blade exists; it does not state a when value named \"toggled\". This should be an effect inside the blade status with when null. («You gain a +2 bonus to attack rolls and damage rolls made with this weapon»)",
+    "critic [when]: effects[2].when — The damage-type replacement applies while the blade exists, but the text does not state a when value named \"toggled\". It should be inside the blade status with when null. («which deals Radiant damage instead of Slashing damage»)",
+    "critic [when]: effects[3].when — The Undead condition is represented by optional, but the additional \"toggled\" situation is not stated; this should be inside the blade status with when [\"optional\"]. («When you hit an Undead with it, that target takes an extra 1d8 Radiant damage.»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

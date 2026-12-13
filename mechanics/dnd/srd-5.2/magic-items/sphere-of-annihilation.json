@@ -1,0 +1,94 @@
+{
+  "format": 1,
+  "basedOn": "794c7c16cfa5efb9",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "control-sphere",
+          "name": "Control the Sphere",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "If you are within 60 feet of the sphere, you can make a DC 25 Intelligence (Arcana) check to control it until the start of your next turn.",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          }
+        },
+        {
+          "key": "move-sphere",
+          "name": "Move the Sphere",
+          "actionType": "bonus",
+          "roll": "save",
+          "summary": "While in control of the sphere, you can cause it to move in one direction of your choice. Any creature whose space the sphere enters must succeed on a DC 19 Dexterity saving throw or take 8d10 Force damage.",
+          "save": {
+            "ability": "dex",
+            "dc": 19,
+            "onSuccess": "none"
+          },
+          "damageParts": [
+            {
+              "dice": "8d10",
+              "type": "Force"
+            }
+          ]
+        }
+      ],
+      "status": {
+        "name": "Control of the Sphere",
+        "effects": [],
+        "clearsOn": "turnStart"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "control-sphere",
+          "name": "Управление сферой",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Если вы в пределах 60 футов от сферы, вы можете совершить проверку Интеллекта (Магия) со СЛ 25, чтобы контролировать её до начала вашего следующего хода.",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          }
+        },
+        {
+          "key": "move-sphere",
+          "name": "Переместить сферу",
+          "actionType": "bonus",
+          "roll": "save",
+          "summary": "Контролируя сферу, вы можете заставить её переместиться в одном направлении по вашему выбору. Любое существо, в пространство которого входит сфера, должно преуспеть в спасброске Ловкости со СЛ 19 или получить 8d10 урона Силовым полем.",
+          "save": {
+            "ability": "dex",
+            "dc": 19,
+            "onSuccess": "none"
+          },
+          "damageParts": [
+            {
+              "dice": "8d10",
+              "type": "Force"
+            }
+          ]
+        }
+      ],
+      "status": {
+        "name": "Контроль над сферой",
+        "effects": [],
+        "clearsOn": "turnStart"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

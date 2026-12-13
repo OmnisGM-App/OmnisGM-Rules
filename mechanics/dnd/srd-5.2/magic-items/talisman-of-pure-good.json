@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "basedOn": "334e33aef26e78be",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "pure-rebuke",
+          "name": "Pure Rebuke",
+          "actionType": "action",
+          "roll": "save",
+          "ability": "dex",
+          "save": {
+            "ability": "dex",
+            "dc": 20,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "pure-rebuke",
+          "name": "Чистое возмездие",
+          "actionType": "action",
+          "roll": "save",
+          "ability": "dex",
+          "save": {
+            "ability": "dex",
+            "dc": 20,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

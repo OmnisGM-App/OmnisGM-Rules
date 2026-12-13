@@ -1,0 +1,158 @@
+{
+  "format": 1,
+  "basedOn": "76ee8d30ed88be19",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "2d8",
+          "type": "Fire"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Fire"
+          }
+        ]
+      },
+      "status": {
+        "name": "Heat Metal",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str",
+                "checks.dex",
+                "checks.con",
+                "checks.int",
+                "checks.wis",
+                "checks.cha",
+                "skills.Acrobatics",
+                "skills.Animal Handling",
+                "skills.Arcana",
+                "skills.Athletics",
+                "skills.Deception",
+                "skills.History",
+                "skills.Insight",
+                "skills.Intimidation",
+                "skills.Investigation",
+                "skills.Medicine",
+                "skills.Nature",
+                "skills.Perception",
+                "skills.Performance",
+                "skills.Persuasion",
+                "skills.Religion",
+                "skills.Sleight of Hand",
+                "skills.Stealth",
+                "skills.Survival"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ],
+        "clearsOn": "turnStart"
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "2d8",
+          "type": "Fire"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Fire"
+          }
+        ]
+      },
+      "status": {
+        "name": "Раскалённый металл",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str",
+                "checks.dex",
+                "checks.con",
+                "checks.int",
+                "checks.wis",
+                "checks.cha",
+                "skills.Acrobatics",
+                "skills.Animal Handling",
+                "skills.Arcana",
+                "skills.Athletics",
+                "skills.Deception",
+                "skills.History",
+                "skills.Insight",
+                "skills.Intimidation",
+                "skills.Investigation",
+                "skills.Medicine",
+                "skills.Nature",
+                "skills.Perception",
+                "skills.Performance",
+                "skills.Persuasion",
+                "skills.Religion",
+                "skills.Sleight of Hand",
+                "skills.Stealth",
+                "skills.Survival"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ],
+        "clearsOn": "turnStart"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}
