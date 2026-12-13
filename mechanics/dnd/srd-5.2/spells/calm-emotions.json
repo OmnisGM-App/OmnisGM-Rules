@@ -3,7 +3,7 @@
   "basedOn": "3c6c515925c840d1",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,32 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "cha",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The creature has Immunity to the Charmed and Frightened conditions until the spell ends.",
+      "reason": "This effect is chosen for a target after its failed saving throw.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "If the creature was already Charmed or Frightened, those conditions are suppressed for the duration.",
+      "reason": "Suppression of existing conditions cannot be represented.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

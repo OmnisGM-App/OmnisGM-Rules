@@ -3,7 +3,7 @@
   "basedOn": "3a1645938c6d0fa8",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -16,24 +16,6 @@
         {
           "dice": "5d8",
           "type": "Force"
-        },
-        {
-          "dice": "4d6",
-          "type": "Bludgeoning",
-          "terms": [
-            {
-              "dice": {
-                "count": 4,
-                "die": 6
-              }
-            },
-            {
-              "const": 1,
-              "times": {
-                "var": "spellMod"
-              }
-            }
-          ]
         }
       ],
       "higherLevels": {
@@ -41,10 +23,6 @@
           {
             "dice": "2d8",
             "type": "Force"
-          },
-          {
-            "dice": "2d6",
-            "type": "Bludgeoning"
           }
         ]
       }
@@ -55,24 +33,6 @@
         {
           "dice": "5d8",
           "type": "Force"
-        },
-        {
-          "dice": "4d6",
-          "type": "Bludgeoning",
-          "terms": [
-            {
-              "dice": {
-                "count": 4,
-                "die": 6
-              }
-            },
-            {
-              "const": 1,
-              "times": {
-                "var": "spellMod"
-              }
-            }
-          ]
         }
       ],
       "higherLevels": {
@@ -80,17 +40,87 @@
           {
             "dice": "2d8",
             "type": "Force"
-          },
-          {
-            "dice": "2d6",
-            "type": "Bludgeoning"
           }
         ]
       }
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "5d8",
+        "bonus": null,
+        "type": "Force",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "2d8",
+        "bonus": null,
+        "type": "Force",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "5d8",
+      "quote": "5d8 Force damage"
+    },
+    {
+      "value": "2d8",
+      "quote": "The damage of the Clenched Fist increases by 2d8"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The hand is an object that has AC 20 and Hit Points equal to your Hit Point maximum.",
+      "reason": "The hand's AC and hit points are not the caster's sheet numbers.",
+      "kind": "other"
+    },
+    {
+      "quote": "you can move the hand up to 60 feet",
+      "reason": "Movement of the hand cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "The target must succeed on a Strength saving throw, or the hand pushes the target up to 5 feet plus a number of feet equal to five times your spellcasting ability modifier.",
+      "reason": "The alternative effect has a separate save and pushes the target by a modifier-dependent distance.",
+      "kind": "movement"
+    },
+    {
+      "quote": "The target must succeed on a Dexterity saving throw, or the target has the Grappled condition, with an escape DC equal to your spell save DC.",
+      "reason": "The alternative effect applies a condition on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "you can take a Bonus Action to cause the hand to crush it, dealing Bludgeoning damage to the target equal to 4d6 plus your spellcasting ability modifier.",
+      "reason": "The conditional alternative damage cannot be represented alongside the fist attack.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "the damage of the Grasping Hand increases by 2d6 for each spell slot level above 5.",
+      "reason": "The alternative damage scaling cannot be represented alongside the fist attack.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "The hand grants you Half Cover against attacks and other effects that originate from its space or that pass through it.",
+      "reason": "Cover applies only against effects from a particular direction.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

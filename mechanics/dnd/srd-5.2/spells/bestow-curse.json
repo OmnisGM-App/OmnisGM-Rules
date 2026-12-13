@@ -3,7 +3,7 @@
   "basedOn": "89a6e3db7e331408",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,104 +13,50 @@
     "en": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Bestow Curse",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "addPart",
-            "value": 0,
-            "part": {
-              "dice": "1d8",
-              "type": "Necrotic"
-            }
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "spell"
-              ]
-            },
-            "op": "addPart",
-            "value": 0,
-            "part": {
-              "dice": "1d8",
-              "type": "Necrotic"
-            }
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     },
     "ru": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Наложение проклятия",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "addPart",
-            "value": 0,
-            "part": {
-              "dice": "1d8",
-              "type": "Necrotic"
-            }
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "spell"
-              ]
-            },
-            "op": "addPart",
-            "value": 0,
-            "part": {
-              "dice": "1d8",
-              "type": "Necrotic"
-            }
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Choose one ability. The target has Disadvantage on ability checks and saving throws made with that ability.",
+      "reason": "The curse applies a chosen ability's penalties after a failed save.",
+      "kind": "choice"
+    },
+    {
+      "quote": "The target has Disadvantage on attack rolls against you.",
+      "reason": "The penalty applies only to attacks against the caster after a failed save.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "In combat, the target must succeed on a Wisdom saving throw at the start of each of its turns or be forced to take the Dodge action on that turn.",
+      "reason": "The recurring save and its effect cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If you deal damage to the target with an attack roll or a spell, the target takes an extra 1d8 Necrotic damage.",
+      "reason": "The extra damage depends on the caster damaging the cursed target.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

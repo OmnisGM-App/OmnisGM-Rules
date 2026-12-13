@@ -3,7 +3,7 @@
   "basedOn": "a02a47ac7c3d986a",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,32 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Each target shape-shifts into a Large or smaller Beast of your choice that has a Challenge Rating of 4 or lower.",
+      "reason": "The chosen Beast form and its statistics cannot be represented.",
+      "kind": "choice"
+    },
+    {
+      "quote": "The target gains a number of Temporary Hit Points equal to the Hit Points of the first form into which it shape-shifts.",
+      "reason": "Temporary Hit Points depend on the chosen Beast form.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,21 +3,92 @@
   "basedOn": "d14501b191a119eb",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "status": {
+        "name": "Sequester",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Invisible"
+          },
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Unconscious"
+          }
+        ],
+        "clearsOn": "damage"
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Изоляция",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Invisible"
+          },
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Unconscious"
+          }
+        ],
+        "clearsOn": "damage"
+      }
+    }
   },
-  "blocked": [
-    "quote check: quote «1,000» does not contain «1,000»"
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Sequester",
+        "ru": "Изоляция"
+      },
+      "effects": [],
+      "clearsOn": [
+        "damage"
+      ],
+      "conditions": [
+        "Invisible",
+        "Unconscious"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "can't be targeted by Divination spells",
+      "reason": "The sheet cannot track immunity to a school of spells.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "You can set a condition for the spell to end early.",
+      "reason": "A custom ending condition cannot be tracked.",
+      "kind": "trigger"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

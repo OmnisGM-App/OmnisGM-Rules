@@ -3,7 +3,7 @@
   "basedOn": "e46e7e3372689b52",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -11,12 +11,6 @@
   "status": "done",
   "sheet": {
     "en": {
-      "damageParts": [
-        {
-          "dice": "2d10",
-          "type": "Healing"
-        }
-      ],
       "status": {
         "name": "Heroes' Feast",
         "effects": [
@@ -48,12 +42,6 @@
       }
     },
     "ru": {
-      "damageParts": [
-        {
-          "dice": "2d10",
-          "type": "Healing"
-        }
-      ],
       "status": {
         "name": "Пир героев",
         "effects": [
@@ -85,8 +73,101 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Heroes' Feast",
+        "ru": "Пир героев"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "resistance",
+            "against": "Poison",
+            "except": null
+          },
+          "op": "add",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "immunity",
+            "against": "Frightened",
+            "except": null
+          },
+          "op": "add",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "immunity",
+            "against": "Poisoned",
+            "except": null
+          },
+          "op": "add",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Up to twelve creatures can partake of the feast.",
+      "reason": "The number of participants is not represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "Its Hit Point maximum also increases by 2d10, and it gains the same number of Hit Points.",
+      "reason": "The rolled increase to maximum Hit Points and matching Hit Points gained cannot be linked in the schema.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "b864eb2635a4a1a6",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,7 +21,7 @@
         }
       ],
       "status": {
-        "name": "Trance",
+        "name": "Dream",
         "effects": [
           {
             "target": "speed",
@@ -52,7 +52,7 @@
         }
       ],
       "status": {
-        "name": "Транс",
+        "name": "Сон",
         "effects": [
           {
             "target": "speed",
@@ -73,8 +73,73 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "3d6",
+        "bonus": null,
+        "type": "Psychic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Dream",
+        "ru": "Сон"
+      },
+      "effects": [
+        {
+          "target": "speed",
+          "roll": null,
+          "defence": null,
+          "op": "set",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": [
+        "Incapacitated"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "3d6",
+      "quote": "3d6 Psychic damage"
+    },
+    {
+      "value": "0",
+      "quote": "a Speed of 0"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "On a failed save, the target gains no benefit from its rest",
+      "reason": "The loss of rest benefits cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

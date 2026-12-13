@@ -3,7 +3,7 @@
   "basedOn": "4541e1f22d0857f9",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -77,8 +77,58 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "3d6",
+        "bonus": null,
+        "type": "Acid",
+        "typeChoices": [
+          "Acid",
+          "Cold",
+          "Fire",
+          "Lightning",
+          "Poison"
+        ],
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d6",
+        "bonus": null,
+        "type": "Acid",
+        "typeChoices": [
+          "Acid",
+          "Cold",
+          "Fire",
+          "Lightning",
+          "Poison"
+        ],
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3d6",
+      "quote": "taking 3d6 damage"
+    },
+    {
+      "value": "1d6",
+      "quote": "increases by 1d6"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

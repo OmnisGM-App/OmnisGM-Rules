@@ -3,7 +3,7 @@
   "basedOn": "56ab536092effbf9",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -41,8 +41,63 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Heroism",
+        "ru": "Героизм"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "immunity",
+            "against": "Frightened",
+            "except": null
+          },
+          "op": "add",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "gains Temporary Hit Points equal to your spellcasting ability modifier at the start of each of its turns",
+      "reason": "Recurring Temporary Hit Points based on the caster's spellcasting ability modifier cannot be represented.",
+      "kind": "ability-mod"
+    },
+    {
+      "quote": "You can target one additional creature for each spell slot level above 1.",
+      "reason": "Additional targets per slot level are not represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

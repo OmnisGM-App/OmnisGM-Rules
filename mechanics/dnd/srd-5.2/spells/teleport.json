@@ -3,18 +3,79 @@
   "basedOn": "5f1dba2446484c0f",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "damageParts": [
+        {
+          "dice": "3d10",
+          "type": "Force"
+        }
+      ]
+    },
+    "ru": {
+      "damageParts": [
+        {
+          "dice": "3d10",
+          "type": "Force"
+        }
+      ]
+    }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "3d10",
+        "bonus": null,
+        "type": "Force",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3d10",
+      "quote": "3d10 Force damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "instantly transports you and up to eight willing creatures that you can see within range, or a single object that you can see within range, to a destination you select",
+      "reason": "The teleportation and its target limit cannot be tracked.",
+      "kind": "movement"
+    },
+    {
+      "quote": "The GM rolls 1d100 and consults the Teleportation Outcome table and the explanations after it.",
+      "reason": "The destination outcome roll and table cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "Each teleporting creature (or the target object) takes 3d10 Force damage, and the GM rerolls on the table to see where you wind up (multiple mishaps can occur, dealing damage each time).",
+      "reason": "Damage occurs only on a mishap and can recur on further mishaps.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You and your group (or the target object) appear 2d12 miles away from the destination in a random direction. Roll 1d8 for the direction",
+      "reason": "The random off-target distance and direction cannot be tracked.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

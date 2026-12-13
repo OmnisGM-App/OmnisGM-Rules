@@ -3,7 +3,7 @@
   "basedOn": "c5e102b9dedb2760",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -47,8 +47,81 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "12d6",
+        "bonus": null,
+        "type": "Fire",
+        "typeChoices": [
+          "Fire",
+          "Acid",
+          "Lightning",
+          "Poison",
+          "Cold"
+        ],
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "12d6",
+      "quote": "12d6 Fire damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "For each target, roll 1d8 to determine which color ray affects it",
+      "reason": "The ray's effect is determined randomly, not chosen.",
+      "kind": "choice"
+    },
+    {
+      "quote": "The target has the Restrained condition",
+      "reason": "The condition is imposed on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "makes a Constitution saving throw at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the Petrified condition until it is freed by an effect like the *Greater Restoration* spell.",
+      "reason": "The repeated saves and their success and failure counts cannot be tracked.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "it has the Petrified condition until it is freed by an effect like the *Greater Restoration* spell",
+      "reason": "The condition follows repeated failed saves.",
+      "kind": "condition"
+    },
+    {
+      "quote": "The target has the Blinded condition",
+      "reason": "The condition is imposed on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "makes a Wisdom saving throw at the start of your next turn",
+      "reason": "The subsequent saving throw occurs on the caster's turn.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "the creature teleports to another plane of existence (GM's choice)",
+      "reason": "The sheet cannot track this teleportation.",
+      "kind": "movement"
+    },
+    {
+      "quote": "The target is struck by two rays. Roll twice, rerolling any 8.",
+      "reason": "The random additional rays and rerolls cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "73d61e2a325a5e31",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -15,19 +15,13 @@
         "name": "Alter Self",
         "effects": [
           {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "melee"
-              ]
-            },
-            "op": "typeChoice",
+            "target": "speed.swim",
+            "op": "setBase",
             "value": 0,
-            "types": [
-              "Slashing",
-              "Piercing",
-              "Bludgeoning"
+            "terms": [
+              {
+                "stat": "speed"
+              }
             ]
           }
         ]
@@ -38,27 +32,82 @@
         "name": "Смена обличья",
         "effects": [
           {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "melee"
-              ]
-            },
-            "op": "typeChoice",
+            "target": "speed.swim",
+            "op": "setBase",
             "value": 0,
-            "types": [
-              "Slashing",
-              "Piercing",
-              "Bludgeoning"
+            "terms": [
+              {
+                "stat": "speed"
+              }
             ]
           }
         ]
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Alter Self",
+        "ru": "Смена обличья"
+      },
+      "effects": [
+        {
+          "target": "speed.swim",
+          "roll": null,
+          "defence": null,
+          "op": "setBase",
+          "value": 0,
+          "dice": null,
+          "stat": "speed",
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Choose one of the following options. Its effects last for the duration, during which you can take a Magic action to replace the option you chose with a different one.",
+      "reason": "The mutually exclusive, replaceable forms cannot be represented.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You can breathe underwater",
+      "reason": "Underwater breathing is not represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "it deals 1d6 damage of the type in parentheses instead of dealing the normal damage for your Unarmed Strike",
+      "reason": "Replacing the unarmed strike's damage die and choosing its type with the form cannot be represented.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "you use your spellcasting ability modifier for the attack and damage rolls rather than using Strength",
+      "reason": "Replacing the ability modifier for these attacks is not represented.",
+      "kind": "ability-mod"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

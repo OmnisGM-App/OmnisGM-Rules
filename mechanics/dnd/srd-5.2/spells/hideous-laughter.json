@@ -3,7 +3,7 @@
   "basedOn": "15c6bad2f7eab71a",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On a failed save, it has the Prone and Incapacitated conditions for the duration.",
+      "reason": "Conditions imposed by a failed save cannot be represented as a status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "At the end of each of its turns and each time it takes damage, it makes another Wisdom saving throw. The target has Advantage on the save if the save is triggered by damage.",
+      "reason": "The repeated save and its conditional Advantage cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You can target one additional creature for each spell slot level above 1.",
+      "reason": "Additional targets at higher slot levels cannot be represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

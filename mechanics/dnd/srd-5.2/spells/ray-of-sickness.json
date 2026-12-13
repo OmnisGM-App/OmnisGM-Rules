@@ -3,7 +3,7 @@
   "basedOn": "228aa3b0861da5f2",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -45,8 +45,52 @@
       }
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "2d8",
+        "bonus": null,
+        "type": "Poison",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Poison",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2d8",
+      "quote": "2d8 Poison damage"
+    },
+    {
+      "value": "1d8",
+      "quote": "The damage increases by 1d8"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "has the Poisoned condition until the end of your next turn",
+      "reason": "The condition is imposed on a hit.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

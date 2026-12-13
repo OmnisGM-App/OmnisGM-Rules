@@ -3,7 +3,7 @@
   "basedOn": "4e978642849667b9",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "str",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "be pushed 15 feet away from you in a direction following the Line",
+      "reason": "Forced movement of other creatures cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "A creature that ends its turn in the Line must make the same save.",
+      "reason": "The recurring save against the spell save DC cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Any creature in the Line must spend 2 feet of movement for every 1 foot it moves when moving closer to you.",
+      "reason": "The conditional movement cost for other creatures cannot be represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

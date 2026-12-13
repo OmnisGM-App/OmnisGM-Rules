@@ -3,7 +3,7 @@
   "basedOn": "09b55528174409e0",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,42 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "makes the speaker immune to its effects",
+      "reason": "Immunity to this spell's effects cannot be represented.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "at each intersection or branching passage offering a choice of direction, there is a 50 percent chance that a creature other than you believes it is going in the opposite direction from the one it chooses",
+      "reason": "The chance of misdirection cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "as in the *Web* spell",
+      "reason": "The referenced spell's effects cannot be represented here.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Place one of the following magical effects within the warded area:",
+      "reason": "The choice among referenced spell effects cannot be represented.",
+      "kind": "choice"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

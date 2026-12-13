@@ -3,7 +3,7 @@
   "basedOn": "8ae17c7d80b34a1e",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,32 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On a failed save, the target has the Charmed condition for the duration. While Charmed in this way, the target also has the Incapacitated condition",
+      "reason": "Conditions imposed on a failed save cannot be represented as a status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "If you are fighting the creature, it has Advantage on the save.",
+      "reason": "The target's situational advantage on the saving throw cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

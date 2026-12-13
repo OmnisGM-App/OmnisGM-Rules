@@ -3,7 +3,7 @@
   "basedOn": "f4f032b09a55c7ca",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -18,13 +18,17 @@
         "name": "Enthrall",
         "effects": [
           {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "skills.Perception",
-                "passives.Perception"
-              ]
-            },
+            "target": "skills.Perception",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -10
+              }
+            ]
+          },
+          {
+            "target": "passives.Perception",
             "op": "add",
             "value": 0,
             "terms": [
@@ -44,13 +48,17 @@
         "name": "Завораживание",
         "effects": [
           {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "skills.Perception",
-                "passives.Perception"
-              ]
-            },
+            "target": "skills.Perception",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": -10
+              }
+            ]
+          },
+          {
+            "target": "passives.Perception",
             "op": "add",
             "value": 0,
             "terms": [
@@ -63,8 +71,74 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Enthrall",
+        "ru": "Завораживание"
+      },
+      "effects": [
+        {
+          "target": "skills.Perception",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": -10,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "passives.Perception",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": -10,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "-10",
+      "quote": "−10 penalty"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Any creature you or your companions are fighting automatically succeeds on this save.",
+      "reason": "Automatic success for certain targets cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

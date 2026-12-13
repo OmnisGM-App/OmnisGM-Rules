@@ -3,50 +3,42 @@
   "basedOn": "80b49cf643927a09",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "damageParts": [
-        {
-          "dice": "",
-          "type": "Healing",
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        }
-      ],
-      "status": {
-        "name": "Penalty to D20 Tests",
-        "effects": []
-      }
-    },
-    "ru": {
-      "damageParts": [
-        {
-          "dice": "",
-          "type": "Healing",
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        }
-      ],
-      "status": {
-        "name": "Штраф к проверкам d20",
-        "effects": []
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The creature returns to life with 1 Hit Point.",
+      "reason": "Returning a dead creature to life with a fixed number of Hit Points is not a healing roll.",
+      "kind": "other"
+    },
+    {
+      "quote": "The target takes a −4 penalty to D20 Tests. Every time the target finishes a Long Rest, the penalty is reduced by 1 until it becomes 0.",
+      "reason": "A changing numeric penalty to D20 Tests cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

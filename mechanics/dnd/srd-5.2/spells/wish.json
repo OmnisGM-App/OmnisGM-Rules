@@ -3,50 +3,82 @@
   "basedOn": "22c610aa015c796a",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "status": {
-        "name": "Wish",
-        "effects": [
-          {
-            "target": "abilities.str.score",
-            "op": "set",
-            "value": 0,
-            "terms": [
-              {
-                "const": 3
-              }
-            ]
-          }
-        ]
-      }
-    },
-    "ru": {
-      "status": {
-        "name": "Исполнение желаний",
-        "effects": [
-          {
-            "target": "abilities.str.score",
-            "op": "set",
-            "value": 0,
-            "terms": [
-              {
-                "const": 3
-              }
-            ]
-          }
-        ]
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The basic use of this spell is to duplicate any other spell of level 8 or lower.",
+      "reason": "The duplicated spell is chosen when Wish is cast.",
+      "kind": "spell"
+    },
+    {
+      "quote": "You allow yourself and up to twenty creatures that you can see to regain all Hit Points",
+      "reason": "The amount healed depends on each creature's missing Hit Points.",
+      "kind": "other"
+    },
+    {
+      "quote": "You grant up to ten creatures that you can see Resistance to one damage type that you choose.",
+      "reason": "The resistance type is chosen when the spell is cast.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You grant up to ten creatures you can see immunity to a single spell or other magical effect for 8 hours.",
+      "reason": "Immunity to a chosen spell or magical effect cannot be represented.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "You replace one of your feats with another feat for which you are eligible.",
+      "reason": "Replacing a chosen feat cannot be represented.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You undo a single recent event by forcing a reroll of any die roll made within the last round (including your last turn).",
+      "reason": "A reroll of a chosen die cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "After enduring that stress, each time you cast a spell until you finish a Long Rest, you take 1d10 Necrotic damage per level of that spell.",
+      "reason": "Damage triggered by casting a spell and scaled by its level cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "your Strength score becomes 3 for 2d4 days",
+      "reason": "The stress effect has a variable duration and a recovery rule the status cannot represent.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "For each of those days that you spend resting and doing nothing more than light activity, your remaining recovery time decreases by 2 days.",
+      "reason": "The conditional reduction of recovery time cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "there is a 33 percent chance that you are unable to cast *Wish* ever again if you suffer this stress",
+      "reason": "The chance of permanently losing the ability to cast Wish cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

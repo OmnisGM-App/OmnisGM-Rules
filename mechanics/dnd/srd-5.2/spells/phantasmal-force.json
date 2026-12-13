@@ -3,7 +3,7 @@
   "basedOn": "b790785480da9604",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -33,8 +33,45 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "int",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "2d8",
+        "bonus": null,
+        "type": "Psychic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2d8",
+      "quote": "2d8 Psychic damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The target can take a Study action to examine the phantasm with an Intelligence (Investigation) check against your spell save DC. If the check succeeds, the target realizes that the phantasm is an illusion, and the spell ends.",
+      "reason": "The check to end the illusion cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "On each of your turns, such a phantasm can deal 2d8 Psychic damage to the target if it is in the phantasm's area or within 5 feet of the phantasm.",
+      "reason": "Conditional recurring damage on the caster's turn cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

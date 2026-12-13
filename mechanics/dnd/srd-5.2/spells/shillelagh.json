@@ -3,7 +3,7 @@
   "basedOn": "d18f05dce36ce57e",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -55,8 +55,82 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Shillelagh",
+        "ru": "Дубинка"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "melee",
+              "weapon"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "typeChoice",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": [
+            "Force"
+          ],
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you can use your spellcasting ability instead of Strength for the attack and damage rolls of melee attacks using that weapon",
+      "reason": "The sheet cannot replace the ability used for these rolls with the spellcasting ability.",
+      "kind": "ability-mod"
+    },
+    {
+      "quote": "the weapon's damage die becomes a d8",
+      "reason": "The sheet cannot replace the weapon's damage die.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "The damage die changes when you reach levels 5 (d10), 11 (d12), and 17 (2d6).",
+      "reason": "The sheet cannot track changes to the weapon's damage die at these levels.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "The spell ends early if you cast it again or if you let go of the weapon.",
+      "reason": "These early endings are not tracked.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

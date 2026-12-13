@@ -3,7 +3,7 @@
   "basedOn": "b5f91d2c4b48897c",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -45,8 +45,59 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Fly",
+        "ru": "Полёт"
+      },
+      "effects": [
+        {
+          "target": "speed.fly",
+          "roll": null,
+          "defence": null,
+          "op": "setBase",
+          "value": 60,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "60",
+      "quote": "a Fly Speed of 60 feet"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You can target one additional creature for each spell slot level above 3.",
+      "reason": "The additional target count is not represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

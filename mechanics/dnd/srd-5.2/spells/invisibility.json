@@ -3,7 +3,7 @@
   "basedOn": "a92fad66bc31a530",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -20,10 +20,7 @@
             "condition": "Invisible"
           }
         ],
-        "clearsOn": [
-          "damage",
-          "attackRoll"
-        ]
+        "clearsOn": "attackRoll"
       }
     },
     "ru": {
@@ -36,15 +33,51 @@
             "condition": "Invisible"
           }
         ],
-        "clearsOn": [
-          "damage",
-          "attackRoll"
-        ]
+        "clearsOn": "attackRoll"
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Invisibility",
+        "ru": "Невидимость"
+      },
+      "effects": [],
+      "clearsOn": [
+        "attackRoll"
+      ],
+      "conditions": [
+        "Invisible"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The spell ends early immediately after the target makes an attack roll, deals damage, or casts a spell.",
+      "reason": "The sheet cannot track the spell ending when the target deals damage or casts a spell.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You can target one additional creature for each spell slot level above 2.",
+      "reason": "Additional targets at higher spell levels are not tracked.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "0a9a3dd698fbc7ee",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -37,8 +37,45 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "700",
+        "bonus": null,
+        "type": "Healing",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "700",
+      "quote": "700"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You restore up to 700 Hit Points, divided as you choose among any number of creatures that you can see within range.",
+      "reason": "The shared healing pool and its allocation among creatures cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "Creatures healed by this spell also have the Blinded, Deafened, and Poisoned conditions removed from them.",
+      "reason": "Removing conditions cannot be represented.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

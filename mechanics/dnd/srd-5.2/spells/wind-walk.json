@@ -3,7 +3,7 @@
   "basedOn": "0366ca3f43f326d8",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -12,7 +12,7 @@
   "sheet": {
     "en": {
       "status": {
-        "name": "Cloud Form",
+        "name": "Wind Walk",
         "effects": [
           {
             "target": "speed.fly",
@@ -55,27 +55,13 @@
             },
             "op": "add",
             "value": 0
-          },
-          {
-            "op": "giveStatus",
-            "value": 0,
-            "status": {
-              "name": "Reverting",
-              "effects": [
-                {
-                  "op": "giveCondition",
-                  "value": 0,
-                  "condition": "Stunned"
-                }
-              ]
-            }
           }
         ]
       }
     },
     "ru": {
       "status": {
-        "name": "Облачная форма",
+        "name": "Хождение по ветру",
         "effects": [
           {
             "target": "speed.fly",
@@ -118,27 +104,155 @@
             },
             "op": "add",
             "value": 0
-          },
-          {
-            "op": "giveStatus",
-            "value": 0,
-            "status": {
-              "name": "Возвращение",
-              "effects": [
-                {
-                  "op": "giveCondition",
-                  "value": 0,
-                  "condition": "Stunned"
-                }
-              ]
-            }
           }
         ]
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Wind Walk",
+        "ru": "Хождение по ветру"
+      },
+      "effects": [
+        {
+          "target": "speed.fly",
+          "roll": null,
+          "defence": null,
+          "op": "setBase",
+          "value": 300,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "immunity",
+            "against": "Prone",
+            "except": null
+          },
+          "op": "set",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "resistance",
+            "against": "Bludgeoning",
+            "except": null
+          },
+          "op": "set",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "resistance",
+            "against": "Piercing",
+            "except": null
+          },
+          "op": "set",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "resistance",
+            "against": "Slashing",
+            "except": null
+          },
+          "op": "set",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "300",
+      "quote": "a Fly Speed of 300 feet"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You and up to ten willing creatures of your choice within range",
+      "reason": "The number of affected creatures cannot be represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "Reverting takes 1 minute, during which the target has the Stunned condition.",
+      "reason": "The condition applies during a separate transformation.",
+      "kind": "condition"
+    },
+    {
+      "quote": "the target descends 60 feet per round for 1 minute until it lands",
+      "reason": "The descent after the effect ends cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "can hover",
+      "reason": "Hovering cannot be represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

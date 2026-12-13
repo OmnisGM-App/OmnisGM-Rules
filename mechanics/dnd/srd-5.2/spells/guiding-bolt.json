@@ -3,7 +3,7 @@
   "basedOn": "d2ff899a4eeec375",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -25,21 +25,6 @@
             "type": "Radiant"
           }
         ]
-      },
-      "status": {
-        "name": "Guiding Bolt",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "incoming": true
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          }
-        ],
-        "clearsOn": "attackRoll"
       }
     },
     "ru": {
@@ -57,26 +42,55 @@
             "type": "Radiant"
           }
         ]
-      },
-      "status": {
-        "name": "Направляющий снаряд",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "incoming": true
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          }
-        ],
-        "clearsOn": "attackRoll"
       }
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "4d6",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d6",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "4d6",
+      "quote": "4d6 Radiant damage"
+    },
+    {
+      "value": "1d6",
+      "quote": "increases by 1d6"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the next attack roll made against it before the end of your next turn has Advantage",
+      "reason": "The advantage is imposed on a target through a hit and lasts until the caster's next turn.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "8b8fd11a226159f7",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -63,8 +63,52 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "70",
+        "bonus": null,
+        "type": "Healing",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "10",
+        "bonus": null,
+        "type": "Healing",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "70",
+      "quote": "restoring 70 Hit Points"
+    },
+    {
+      "value": "10",
+      "quote": "The healing increases by 10"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "This spell also ends the Blinded, Deafened, and Poisoned conditions on the target.",
+      "reason": "Ending existing conditions cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

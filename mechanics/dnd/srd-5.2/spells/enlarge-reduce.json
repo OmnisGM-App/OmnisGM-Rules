@@ -3,7 +3,7 @@
   "basedOn": "2b9f623e5f1a0955",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,160 +13,65 @@
     "en": {
       "attackType": "save",
       "saveAbility": "con",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Enlarge/Reduce",
-        "effects": [
-          {
-            "target": "checks.str",
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "target": "saves.str",
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "target": "checks.str",
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "target": "saves.str",
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ],
-              "slot": "effect"
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ],
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ],
-              "slot": "effect"
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                },
-                "times": -1
-              }
-            ],
-            "when": "optional"
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     },
     "ru": {
       "attackType": "save",
       "saveAbility": "con",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Увеличение/уменьшение",
-        "effects": [
-          {
-            "target": "checks.str",
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "target": "saves.str",
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "target": "checks.str",
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "target": "saves.str",
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ],
-              "slot": "effect"
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ],
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ],
-              "slot": "effect"
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                },
-                "times": -1
-              }
-            ],
-            "when": "optional"
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "For the duration, the spell enlarges or reduces a creature or an object you can see within range (see the chosen effect below).",
+      "reason": "The sheet cannot select between the two effects.",
+      "kind": "choice"
+    },
+    {
+      "quote": "The target's size increases by one category",
+      "reason": "The sheet cannot track a change in size category.",
+      "kind": "other"
+    },
+    {
+      "quote": "The target's size decreases by one category",
+      "reason": "The sheet cannot track a change in size category.",
+      "kind": "other"
+    },
+    {
+      "quote": "The target also has Advantage on Strength checks and Strength saving throws.",
+      "reason": "This effect applies only when Enlarge is chosen.",
+      "kind": "choice"
+    },
+    {
+      "quote": "The target also has Disadvantage on Strength checks and Strength saving throws.",
+      "reason": "This effect applies only when Reduce is chosen.",
+      "kind": "choice"
+    },
+    {
+      "quote": "The target's attacks with its enlarged weapons or Unarmed Strikes deal an extra 1d4 damage on a hit.",
+      "reason": "This damage effect applies only when Enlarge is chosen.",
+      "kind": "choice"
+    },
+    {
+      "quote": "The target's attacks with its reduced weapons or Unarmed Strikes deal 1d4 less damage on a hit (this can't reduce the damage below 1).",
+      "reason": "This damage effect applies only when Reduce is chosen, and the damage minimum cannot be represented.",
+      "kind": "damage-roll"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

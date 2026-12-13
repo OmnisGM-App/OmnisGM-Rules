@@ -3,7 +3,7 @@
   "basedOn": "067039164677bedf",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -11,32 +11,47 @@
   "status": "done",
   "sheet": {
     "en": {
-      "status": {
-        "name": "Power Word Stun",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Stunned"
-          }
-        ]
-      }
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none"
     },
     "ru": {
-      "status": {
-        "name": "Слово силы: оглушение",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Stunned"
-          }
-        ]
-      }
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "If the target has 150 Hit Points or fewer, it has the Stunned condition.",
+      "reason": "The condition depends on the target's current Hit Points.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Otherwise, its Speed is 0 until the start of your next turn.",
+      "reason": "The target's speed change ends on the caster's turn.",
+      "kind": "movement"
+    },
+    {
+      "quote": "The Stunned target makes a Constitution saving throw at the end of each of its turns, ending the condition on itself on a success.",
+      "reason": "The repeated saving throw uses the caster's spell save DC.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

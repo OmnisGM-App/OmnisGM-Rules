@@ -3,7 +3,7 @@
   "basedOn": "ad1f1620f6ee885f",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -35,14 +35,6 @@
             },
             "op": "advantage",
             "value": 0
-          },
-          {
-            "defence": {
-              "kind": "immunity",
-              "against": "Invisible"
-            },
-            "op": "add",
-            "value": 0
           }
         ]
       }
@@ -72,21 +64,91 @@
             },
             "op": "advantage",
             "value": 0
-          },
-          {
-            "defence": {
-              "kind": "immunity",
-              "against": "Invisible"
-            },
-            "op": "add",
-            "value": 0
           }
         ]
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "2d6",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d6",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Shining Smite",
+        "ru": "Сияющая кара"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": null,
+            "statId": null,
+            "incoming": true,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "advantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "2d6",
+      "quote": "2d6 Radiant damage"
+    },
+    {
+      "value": "1d6",
+      "quote": "increases by 1d6"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "it can't benefit from the Invisible condition",
+      "reason": "The sheet cannot suppress the benefits of a condition.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

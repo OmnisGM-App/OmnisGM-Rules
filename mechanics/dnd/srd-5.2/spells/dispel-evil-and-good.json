@@ -3,21 +3,109 @@
   "basedOn": "4a9f4b383faccfc8",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "attackType": "save",
+      "saveAbility": "cha",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Dispel Evil and Good",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "cha",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Рассеивание добра и зла",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    }
   },
-  "blocked": [
-    "critic [omitted]: status — The ongoing Disadvantage on incoming attack rolls should be represented in the spell's status; only the unrepresentable creature-type restriction belongs in gaps. («Celestials, Elementals, Fey, Fiends, and Undead have Disadvantage on attack rolls against you.»)"
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "cha",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Dispel Evil and Good",
+        "ru": "Рассеивание добра и зла"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": null,
+            "statId": null,
+            "incoming": true,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "disadvantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The target must succeed on a Charisma saving throw or be sent back to its home plane if it isn't there already.",
+      "reason": "The target's planar movement cannot be represented.",
+      "kind": "movement"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

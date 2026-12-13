@@ -3,7 +3,7 @@
   "basedOn": "002ed61a3361d86b",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,32 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The creature becomes Stable.",
+      "reason": "The sheet cannot represent becoming Stable.",
+      "kind": "condition"
+    },
+    {
+      "quote": "The range doubles when you reach levels 5 (30 feet), 11 (60 feet), and 17 (120 feet).",
+      "reason": "The sheet cannot represent range increases at character levels.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

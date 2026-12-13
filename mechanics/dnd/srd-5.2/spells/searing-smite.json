@@ -3,7 +3,7 @@
   "basedOn": "6591ca89d34328e0",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -49,8 +49,53 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "1d6",
+        "bonus": null,
+        "type": "Fire",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d6",
+        "bonus": null,
+        "type": "Fire",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d6",
+      "quote": "an extra 1d6 Fire damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "At the start of each of its turns until the spell ends, the target takes 1d6 Fire damage and then makes a Constitution saving throw. On a failed save, the spell continues. On a successful save, the spell ends.",
+      "reason": "Recurring damage and a save against the spell's DC on the hit target cannot be represented as a status.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "All the damage increases by 1d6 for each spell slot level above 1.",
+      "reason": "The recurring damage also increases with the slot level.",
+      "kind": "damage-roll"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

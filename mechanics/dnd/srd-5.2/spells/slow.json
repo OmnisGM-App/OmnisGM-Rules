@@ -3,7 +3,7 @@
   "basedOn": "afb2a51e5359cb06",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,16 @@
       "status": {
         "name": "Slow",
         "effects": [
+          {
+            "target": "speed",
+            "op": "multiply",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0.5
+              }
+            ]
+          },
           {
             "target": "ac",
             "op": "add",
@@ -48,6 +58,16 @@
         "name": "Замедление",
         "effects": [
           {
+            "target": "speed",
+            "op": "multiply",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0.5
+              }
+            ]
+          },
+          {
             "target": "ac",
             "op": "add",
             "value": 0,
@@ -71,8 +91,113 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Slow",
+        "ru": "Замедление"
+      },
+      "effects": [
+        {
+          "target": "speed",
+          "roll": null,
+          "defence": null,
+          "op": "multiply",
+          "value": 0.5,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "ac",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": -2,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.dex",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": -2,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "0.5",
+      "quote": "Speed is halved"
+    },
+    {
+      "value": "-2",
+      "quote": "−2 penalty to AC and Dexterity saving throws"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You alter time around up to six creatures of your choice in a 40-foot Cube within range.",
+      "reason": "The target limit cannot be tracked.",
+      "kind": "count"
+    },
+    {
+      "quote": "it can't take Reactions",
+      "reason": "The restriction on Reactions cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "On its turns, it can take either an action or a Bonus Action, not both, and it can make only one attack if it takes the Attack action.",
+      "reason": "The target's action and attack restrictions cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "If it casts a spell with a Somatic component, there is a 25 percent chance the spell fails as a result of the target making the spell's gestures too slowly.",
+      "reason": "The chance of spell failure cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "An affected target repeats the save at the end of each of its turns, ending the spell on itself on a success.",
+      "reason": "A repeat save against the spell save DC cannot be tracked.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

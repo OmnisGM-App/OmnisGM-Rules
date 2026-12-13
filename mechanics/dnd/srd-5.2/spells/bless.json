@@ -3,7 +3,7 @@
   "basedOn": "06f0a5820c5c0462",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -37,96 +37,11 @@
             "roll": {
               "kind": "stat",
               "statId": [
-                "saves.str"
-              ]
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ]
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.dex"
-              ]
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ]
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.con"
-              ]
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ]
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.int"
-              ]
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ]
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.wis"
-              ]
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ]
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
                 "saves.cha"
               ]
             },
@@ -171,96 +86,11 @@
             "roll": {
               "kind": "stat",
               "statId": [
-                "saves.str"
-              ]
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ]
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.dex"
-              ]
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ]
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.con"
-              ]
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ]
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.int"
-              ]
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ]
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.wis"
-              ]
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ]
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
                 "saves.cha"
               ]
             },
@@ -279,8 +109,106 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Bless",
+        "ru": "Благословение"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": "test",
+            "own": false
+          },
+          "defence": null,
+          "op": "add",
+          "value": 0,
+          "dice": "1d4",
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": {
+            "kind": "stat",
+            "tags": null,
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "add",
+          "value": 0,
+          "dice": "1d4",
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1d4",
+      "quote": "adds 1d4"
+    },
+    {
+      "value": "0",
+      "quote": "adds 1d4"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You bless up to three creatures within range.",
+      "reason": "The number of targets is not represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "You can target one additional creature for each spell slot level above 1.",
+      "reason": "Additional targets at higher slot levels are not represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

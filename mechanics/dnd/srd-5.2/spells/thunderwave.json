@@ -3,7 +3,7 @@
   "basedOn": "7b8ecc921332170a",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -49,8 +49,52 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "2d8",
+        "bonus": null,
+        "type": "Thunder",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Thunder",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2d8",
+      "quote": "2d8 Thunder damage"
+    },
+    {
+      "value": "1d8",
+      "quote": "increases by 1d8"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "is pushed 10 feet away from you",
+      "reason": "The push on a failed save cannot be tracked.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,18 +3,75 @@
   "basedOn": "13b41f7712b12c0a",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "damageParts": [
+        {
+          "dice": "5d10",
+          "type": "Radiant",
+          "typeChoices": [
+            "Radiant",
+            "Necrotic"
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "damageParts": [
+        {
+          "dice": "5d10",
+          "type": "Radiant",
+          "typeChoices": [
+            "Radiant",
+            "Necrotic"
+          ]
+        }
+      ]
+    }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "5d10",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": [
+          "Radiant",
+          "Necrotic"
+        ],
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "5d10",
+      "quote": "5d10 Radiant or Necrotic damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "When a creature of a chosen type enters the spell's area for the first time on a turn or ends its turn there, the creature takes 5d10 Radiant or Necrotic damage (your choice when you cast this spell).",
+      "reason": "The area damage triggers and creature-type restriction are not represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

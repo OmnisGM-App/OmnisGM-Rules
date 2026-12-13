@@ -3,7 +3,7 @@
   "basedOn": "965accbd93835457",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,42 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Each creature of your choice in a 5-foot-radius Sphere centered on a point within range must succeed on a Wisdom saving throw or have the Incapacitated condition until the end of its next turn, at which point it must repeat the save.",
+      "reason": "The failed save applies Incapacitated and requires a repeat save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "If the target fails the second save, the target has the Unconscious condition for the duration.",
+      "reason": "The failed repeat save applies Unconscious.",
+      "kind": "condition"
+    },
+    {
+      "quote": "The spell ends on a target if it takes damage or someone within 5 feet of it takes an action to shake it out of the spell's effect.",
+      "reason": "The ending of the effects on a target cannot be tracked.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Creatures that don't sleep, such as elves, or that have Immunity to the Exhaustion condition automatically succeed on saves against this spell.",
+      "reason": "Automatic success for specified targets cannot be tracked.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "2951c68e503be0cb",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -49,8 +49,57 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "12d6",
+        "bonus": null,
+        "type": "Fire",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d6",
+        "bonus": null,
+        "type": "Fire",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "12d6",
+      "quote": "The spell's base damage is 12d6"
+    },
+    {
+      "value": "1d6",
+      "quote": "The base damage increases by 1d6 for each spell slot level above 7."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the damage increases by 1d6 whenever your turn ends and the spell hasn't ended",
+      "reason": "The accumulated damage increase each turn cannot be represented.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "If a creature touches the glowing bead before the spell ends, that creature makes a Dexterity saving throw. On a failed save, the spell ends, causing the bead to explode.",
+      "reason": "The additional save triggered by touching the bead cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "ab5ab3ad209be328",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,37 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The target regains all its Hit Points.",
+      "reason": "The healing amount depends on the target's missing Hit Points.",
+      "kind": "other"
+    },
+    {
+      "quote": "If the creature has the Charmed, Frightened, Paralyzed, Poisoned, or Stunned condition, the condition ends.",
+      "reason": "The sheet cannot represent ending these conditions.",
+      "kind": "condition"
+    },
+    {
+      "quote": "If the creature has the Prone condition, it can use its Reaction to stand up.",
+      "reason": "The sheet cannot represent using a Reaction to end the Prone condition.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

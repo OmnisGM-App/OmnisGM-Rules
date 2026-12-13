@@ -3,7 +3,7 @@
   "basedOn": "63630e5eb8135e85",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -43,8 +43,62 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "2d8",
+        "bonus": null,
+        "type": "Healing",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Healing",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2d8",
+      "quote": "2d8 Hit Points"
+    },
+    {
+      "value": "1d8",
+      "quote": "increases by 1d8"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Up to five creatures of your choice",
+      "reason": "The sheet cannot track the number of targets.",
+      "kind": "count"
+    },
+    {
+      "quote": "gain the benefits of a Short Rest",
+      "reason": "The spell grants the benefits of a Short Rest.",
+      "kind": "other"
+    },
+    {
+      "quote": "A creature can't be affected by this spell again until that creature finishes a Long Rest.",
+      "reason": "The per-creature restriction cannot be tracked.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

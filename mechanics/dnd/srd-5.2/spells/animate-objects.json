@@ -3,7 +3,7 @@
   "basedOn": "6b5e9023ff045729",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,37 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The maximum number of objects is equal to your spellcasting ability modifier; for this number, a Medium or smaller target counts as one object, a Large target counts as two, and a Huge target counts as three.",
+      "reason": "The modifier-based target count and size-dependent costs cannot be represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "Each target animates, sprouts legs, and becomes a Construct that uses the **Animated Object** stat block",
+      "reason": "The summoned creature's statistics and actions cannot be represented as the spell's own effects.",
+      "kind": "other"
+    },
+    {
+      "quote": "The creature's Slam damage increases by 1d4 (Medium or smaller), 1d6 (Large), or 1d12 (Huge) for each spell slot level above 5.",
+      "reason": "The summoned creature's size-dependent damage scaling cannot be represented.",
+      "kind": "damage-roll"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "f6a87647d1d5e2d6",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,32 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration.",
+      "reason": "The Charmed condition is applied on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "You can target one additional Beast for each spell slot level above 1.",
+      "reason": "The additional target count per slot level cannot be represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

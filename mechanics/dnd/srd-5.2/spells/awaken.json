@@ -3,7 +3,7 @@
   "basedOn": "ad462c76286923d8",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -15,22 +15,11 @@
         "name": "Awaken",
         "effects": [
           {
-            "target": "abilities.int.score",
-            "op": "set",
-            "value": 0,
-            "terms": [
-              {
-                "const": 10
-              }
-            ]
-          },
-          {
             "op": "giveCondition",
             "value": 0,
             "condition": "Charmed"
           }
-        ],
-        "clearsOn": "damage"
+        ]
       }
     },
     "ru": {
@@ -38,27 +27,53 @@
         "name": "Пробуждение",
         "effects": [
           {
-            "target": "abilities.int.score",
-            "op": "set",
-            "value": 0,
-            "terms": [
-              {
-                "const": 10
-              }
-            ]
-          },
-          {
             "op": "giveCondition",
             "value": 0,
             "condition": "Charmed"
           }
-        ],
-        "clearsOn": "damage"
+        ]
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Awaken",
+        "ru": "Пробуждение"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Charmed"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The target gains an Intelligence of 10",
+      "reason": "A permanent change to another creature's ability score cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "until you or your allies deal damage to it",
+      "reason": "The condition ends only when damage comes from specified creatures.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

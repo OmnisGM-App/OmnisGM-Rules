@@ -3,7 +3,7 @@
   "basedOn": "f6d9742750252a1b",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -33,17 +33,7 @@
             "roll": {
               "kind": "stat",
               "statId": [
-                "skills.Perception"
-              ]
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
+                "skills.Perception",
                 "skills.Survival"
               ]
             },
@@ -77,17 +67,7 @@
             "roll": {
               "kind": "stat",
               "statId": [
-                "skills.Perception"
-              ]
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
+                "skills.Perception",
                 "skills.Survival"
               ]
             },
@@ -99,8 +79,97 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Hunter's Mark",
+        "ru": "Метка охотника"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "addPart",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": {
+            "dice": "1d6",
+            "bonus": null,
+            "type": "Force",
+            "save": null,
+            "on": null
+          }
+        },
+        {
+          "target": null,
+          "roll": {
+            "kind": "stat",
+            "tags": null,
+            "statId": [
+              "skills.Perception",
+              "skills.Survival"
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "advantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1d6",
+      "quote": "1d6 Force damage"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

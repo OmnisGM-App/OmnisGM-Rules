@@ -3,7 +3,7 @@
   "basedOn": "30c16c4ac940cab4",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -33,8 +33,50 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "str",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "2d8",
+        "bonus": null,
+        "type": "Bludgeoning",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2d8",
+      "quote": "2d8 Bludgeoning damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Any creature in the water and within 25 feet of the whirlpool is pulled 10 feet toward it.",
+      "reason": "The forced movement of other creatures cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "When a creature enters the whirlpool for the first time on a turn or ends its turn there, it makes a Strength saving throw.",
+      "reason": "The recurring area trigger cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "A creature can swim away from the whirlpool only if it first takes an action to pull away and succeeds on a Strength (Athletics) check against your spell save DC.",
+      "reason": "The conditional check to escape cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }
