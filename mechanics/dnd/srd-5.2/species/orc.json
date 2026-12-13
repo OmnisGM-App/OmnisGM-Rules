@@ -3,104 +3,22 @@
   "basedOn": "79fbec28b05f93ce",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "adrenaline-rush",
-          "name": "Adrenaline Rush",
-          "actionType": "bonus",
-          "roll": "none",
-          "summary": "Take the Dash action as a Bonus Action and gain Temporary Hit Points equal to your Proficiency Bonus.",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "relentless-endurance",
-          "name": "Relentless Endurance",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "When reduced to 0 Hit Points but not killed outright, drop to 1 Hit Point instead.",
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "effects": [
-        {
-          "target": "speed",
-          "op": "setBase",
-          "value": 0,
-          "terms": [
-            {
-              "const": 30
-            }
-          ]
-        }
-      ],
-      "uses": {
-        "max": "PB",
-        "used": 0,
-        "recharge": {
-          "short": "all",
-          "long": "all"
-        }
-      }
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "adrenaline-rush",
-          "name": "Выброс адреналина",
-          "actionType": "bonus",
-          "roll": "none",
-          "summary": "Совершите действие Рывок бонусным действием и получите временные хиты, равные вашему бонусу мастерства.",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "relentless-endurance",
-          "name": "Неукротимая выносливость",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Когда ваши хиты уменьшаются до 0, но вы не погибаете мгновенно, уменьшите их вместо этого до 1.",
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "effects": [
-        {
-          "target": "speed",
-          "op": "setBase",
-          "value": 0,
-          "terms": [
-            {
-              "const": 30
-            }
-          ]
-        }
-      ],
-      "uses": {
-        "max": "PB",
-        "used": 0,
-        "recharge": {
-          "short": "all",
-          "long": "all"
-        }
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "blocked": [
+    "critic [when]: actions[1].cost — The cost draws from the shared Adrenaline Rush pool, which recharges on a Short or Long Rest, rather than Relentless Endurance's separate once-per-Long-Rest use. («Once you use this trait, you can't do so again until you finish a Long Rest.»)"
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

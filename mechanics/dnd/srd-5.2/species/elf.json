@@ -3,7 +3,7 @@
   "basedOn": "75f0ec5773fb46ae",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -29,7 +29,13 @@
           "when": "optional"
         }
       ],
-      "summary": "Fey ancestry grants advantage on saves against the Charmed condition."
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
+      }
     },
     "ru": {
       "effects": [
@@ -50,11 +56,97 @@
           "when": "optional"
         }
       ],
-      "summary": "Фейское наследие даёт преимущество на спасброски против состояния «Очарованный»."
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
+      }
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "saves.str",
+            "saves.dex",
+            "saves.con",
+            "saves.int",
+            "saves.wis",
+            "saves.cha"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": "all",
+        "dawn": null
+      }
+    },
+    "status": null,
+    "summary": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "You can cast it once without a spell slot"
+    },
+    {
+      "value": "all",
+      "quote": "regain the ability to cast it in that way when you finish a Long Rest"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Choose a lineage from the Elven Lineages table",
+      "reason": "The lineage determines the granted sense, speed and spells.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You can cast it once without a spell slot",
+      "reason": "Each higher-level lineage spell has its own free casting; the shared uses field cannot represent separate pools.",
+      "kind": "charges"
+    },
+    {
+      "quote": "magic can't put you to sleep",
+      "reason": "Immunity to magical sleep has no matching defence address.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "You can finish a Long Rest in 4 hours",
+      "reason": "The shortened Long Rest duration has no field.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

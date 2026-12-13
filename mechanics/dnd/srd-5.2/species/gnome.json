@@ -3,7 +3,7 @@
   "basedOn": "a3a2429201c32d28",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -13,25 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "create-clockwork-device",
-          "name": "Create Clockwork Device",
-          "actionType": "other",
-          "roll": "none"
-        },
-        {
-          "key": "activate-clockwork-device",
+          "key": "activate-device",
           "name": "Activate Clockwork Device",
           "actionType": "bonus",
           "roll": "none",
-          "range": {
-            "kind": "touch"
-          }
-        },
-        {
-          "key": "dismantle-clockwork-device",
-          "name": "Dismantle Clockwork Device",
-          "actionType": "action",
-          "roll": "none",
+          "summary": "Activate a clockwork device by touch.",
           "range": {
             "kind": "touch"
           }
@@ -51,30 +37,22 @@
           "value": 0
         }
       ],
-      "summary": "Gnomish lineage grants spellcasting and Rock Gnomes can create clockwork devices."
+      "uses": {
+        "max": "PB",
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
+      }
     },
     "ru": {
       "actions": [
         {
-          "key": "create-clockwork-device",
-          "name": "Создать заводное устройство",
-          "actionType": "other",
-          "roll": "none"
-        },
-        {
-          "key": "activate-clockwork-device",
+          "key": "activate-device",
           "name": "Активировать заводное устройство",
           "actionType": "bonus",
           "roll": "none",
-          "range": {
-            "kind": "touch"
-          }
-        },
-        {
-          "key": "dismantle-clockwork-device",
-          "name": "Разобрать заводное устройство",
-          "actionType": "action",
-          "roll": "none",
+          "summary": "Активируйте заводное устройство касанием.",
           "range": {
             "kind": "touch"
           }
@@ -94,11 +72,111 @@
           "value": 0
         }
       ],
-      "summary": "Гномья родословная дарует заклинания, а скальные гномы могут создавать заводные устройства."
+      "uses": {
+        "max": "PB",
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
+      }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "activate-device",
+        "name": {
+          "en": "Activate Clockwork Device",
+          "ru": "Активировать заводное устройство"
+        },
+        "summary": {
+          "en": "Activate a clockwork device by touch.",
+          "ru": "Активируйте заводное устройство касанием."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "touch",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "saves.int",
+            "saves.wis",
+            "saves.cha"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": null,
+      "maxFrom": "PB",
+      "recharge": {
+        "short": null,
+        "long": "all",
+        "dawn": null
+      }
+    },
+    "status": null,
+    "summary": null
+  },
+  "quotes": [
+    {
+      "value": "PB",
+      "quote": "a number of times equal to your Proficiency Bonus"
+    },
+    {
+      "value": "all",
+      "quote": "regain all expended uses when you finish a Long Rest"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Choose one of the following options",
+      "reason": "The lineage determines the granted spells and clockwork ability.",
+      "kind": "choice"
+    },
+    {
+      "quote": "a Tiny clockwork device (AC 5, 1 HP)",
+      "reason": "The device's AC and hit points are not the character's sheet numbers.",
+      "kind": "other"
+    },
+    {
+      "quote": "You can have three such devices in existence at a time",
+      "reason": "The number of clockwork devices is not tracked.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
