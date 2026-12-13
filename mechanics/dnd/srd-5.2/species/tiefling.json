@@ -3,7 +3,7 @@
   "basedOn": "6c40fe98aa43ca9d",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -13,36 +13,14 @@
     "en": {
       "actions": [
         {
-          "key": "fiendish-legacy-level-3",
-          "name": "Fiendish Legacy Spell (Level 3)",
+          "key": "fiendish-legacy-spell",
+          "name": "Fiendish Legacy",
           "actionType": "other",
           "roll": "none",
-          "summary": "Cast the chosen Level 3 Fiendish Legacy spell once without a spell slot.",
+          "summary": "Cast a learned legacy spell once without a spell slot.",
           "cost": {
             "amount": 1
           }
-        },
-        {
-          "key": "fiendish-legacy-level-5",
-          "name": "Fiendish Legacy Spell (Level 5)",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Cast the chosen Level 5 Fiendish Legacy spell once without a spell slot.",
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "effects": [
-        {
-          "target": "speed",
-          "op": "setBase",
-          "value": 0,
-          "terms": [
-            {
-              "const": 30
-            }
-          ]
         }
       ],
       "uses": {
@@ -56,36 +34,14 @@
     "ru": {
       "actions": [
         {
-          "key": "fiendish-legacy-level-3",
-          "name": "Заклинание наследия исчадий (3-й уровень)",
+          "key": "fiendish-legacy-spell",
+          "name": "Наследие исчадий",
           "actionType": "other",
           "roll": "none",
-          "summary": "Сотворите выбранное заклинание наследия исчадий 3-го уровня один раз без ячейки заклинания.",
+          "summary": "Сотворите изученное заклинание наследия один раз без ячейки заклинания.",
           "cost": {
             "amount": 1
           }
-        },
-        {
-          "key": "fiendish-legacy-level-5",
-          "name": "Заклинание наследия исчадий (5-й уровень)",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Сотворите выбранное заклинание наследия исчадий 5-го уровня один раз без ячейки заклинания.",
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "effects": [
-        {
-          "target": "speed",
-          "op": "setBase",
-          "value": 0,
-          "terms": [
-            {
-              "const": 30
-            }
-          ]
         }
       ],
       "uses": {
@@ -97,8 +53,71 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "fiendish-legacy-spell",
+        "name": {
+          "en": "Fiendish Legacy",
+          "ru": "Наследие исчадий"
+        },
+        "summary": {
+          "en": "Cast a learned legacy spell once without a spell slot.",
+          "ru": "Сотворите изученное заклинание наследия один раз без ячейки заклинания."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": "all",
+        "dawn": null
+      }
+    },
+    "status": null,
+    "summary": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "You can cast it once without a spell slot"
+    },
+    {
+      "value": "all",
+      "quote": "you regain the ability to cast it in that way when you finish a Long Rest"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Choose a legacy from the Fiendish Legacies table.",
+      "reason": "The chosen legacy determines resistance and spells.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest.",
+      "reason": "Each eligible legacy spell has its own free casting; the sheet has one shared uses pool.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait",
+      "reason": "The sheet cannot record this choice of spellcasting ability for the trait.",
+      "kind": "choice"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

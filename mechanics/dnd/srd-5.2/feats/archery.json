@@ -3,7 +3,7 @@
   "basedOn": "79015cbf2bd65689",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -30,7 +30,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "+2 to attack rolls with Ranged weapons."
     },
     "ru": {
       "effects": [
@@ -52,11 +53,57 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "+2 к броскам атаки дальнобойным оружием."
     }
   },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack",
+            "ranged",
+            "weapon"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": false
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null,
+    "summary": {
+      "en": "+2 to attack rolls with Ranged weapons.",
+      "ru": "+2 к броскам атаки дальнобойным оружием."
+    }
+  },
+  "quotes": [
+    {
+      "value": "2",
+      "quote": "+2 bonus"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

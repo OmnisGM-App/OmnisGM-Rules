@@ -3,18 +3,41 @@
   "basedOn": "512f75ed238369b1",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "summary": "Add your ability modifier to the damage of an extra attack made using a Light weapon, if it isn't already added."
+    },
+    "ru": {
+      "summary": "Добавьте модификатор характеристики к урону дополнительной атаки лёгким оружием, если он ещё не добавлен."
+    }
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null,
+    "summary": {
+      "en": "Add your ability modifier to the damage of an extra attack made using a Light weapon, if it isn't already added.",
+      "ru": "Добавьте модификатор характеристики к урону дополнительной атаки лёгким оружием, если он ещё не добавлен."
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you can add your ability modifier to the damage of that attack if you aren't already adding it to the damage",
+      "reason": "The conditional ability modifier to damage cannot be represented.",
+      "kind": "ability-mod"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

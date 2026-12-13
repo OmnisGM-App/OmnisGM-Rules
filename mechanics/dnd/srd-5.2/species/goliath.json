@@ -3,7 +3,7 @@
   "basedOn": "eb516ad9516949dc",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Cloud's Jaunt",
           "actionType": "bonus",
           "roll": "none",
+          "summary": "Teleport up to 30 feet.",
           "range": {
             "kind": "distance",
             "normal": 30
@@ -26,49 +27,11 @@
           }
         },
         {
-          "key": "fires-burn",
-          "name": "Fire's Burn",
-          "actionType": "other",
-          "roll": "none",
-          "damageParts": [
-            {
-              "dice": "1d10",
-              "type": "Fire"
-            }
-          ],
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "frosts-chill",
-          "name": "Frost's Chill",
-          "actionType": "other",
-          "roll": "none",
-          "damageParts": [
-            {
-              "dice": "1d6",
-              "type": "Cold"
-            }
-          ],
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "hills-tumble",
-          "name": "Hill's Tumble",
-          "actionType": "other",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
           "key": "stones-endurance",
           "name": "Stone's Endurance",
           "actionType": "reaction",
           "roll": "none",
+          "summary": "Reduce incoming damage by 1d12 plus your Constitution modifier.",
           "cost": {
             "amount": 1
           }
@@ -78,6 +41,7 @@
           "name": "Storm's Thunder",
           "actionType": "reaction",
           "roll": "none",
+          "summary": "Deal Thunder damage to a creature that damages you.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -97,12 +61,40 @@
           "name": "Large Form",
           "actionType": "bonus",
           "roll": "none",
-          "cost": {
-            "amount": 1
-          }
+          "summary": "Become Large for 10 minutes."
         }
       ],
       "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ]
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d10",
+            "type": "Fire"
+          },
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ]
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d6",
+            "type": "Cold"
+          },
+          "when": "optional"
+        },
         {
           "roll": {
             "kind": "stat",
@@ -112,7 +104,25 @@
               "checks.con",
               "checks.int",
               "checks.wis",
-              "checks.cha"
+              "checks.cha",
+              "skills.Acrobatics",
+              "skills.Animal Handling",
+              "skills.Arcana",
+              "skills.Athletics",
+              "skills.Deception",
+              "skills.History",
+              "skills.Insight",
+              "skills.Intimidation",
+              "skills.Investigation",
+              "skills.Medicine",
+              "skills.Nature",
+              "skills.Perception",
+              "skills.Performance",
+              "skills.Persuasion",
+              "skills.Religion",
+              "skills.Sleight of Hand",
+              "skills.Stealth",
+              "skills.Survival"
             ]
           },
           "op": "advantage",
@@ -122,11 +132,25 @@
       ],
       "uses": {
         "max": "PB",
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
       },
       "status": {
         "name": "Large Form",
         "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str",
+                "skills.Athletics"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
           {
             "target": "speed",
             "op": "add",
@@ -136,20 +160,9 @@
                 "const": 10
               }
             ]
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.str"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
           }
         ]
-      },
-      "summary": "Choose a giant ancestry boon; Large Form increases Strength-check advantage and Speed."
+      }
     },
     "ru": {
       "actions": [
@@ -158,6 +171,7 @@
           "name": "Прыжок облака",
           "actionType": "bonus",
           "roll": "none",
+          "summary": "Телепортируйтесь на расстояние до 30 футов.",
           "range": {
             "kind": "distance",
             "normal": 30
@@ -167,49 +181,11 @@
           }
         },
         {
-          "key": "fires-burn",
-          "name": "Ожог огня",
-          "actionType": "other",
-          "roll": "none",
-          "damageParts": [
-            {
-              "dice": "1d10",
-              "type": "Fire"
-            }
-          ],
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "frosts-chill",
-          "name": "Холод мороза",
-          "actionType": "other",
-          "roll": "none",
-          "damageParts": [
-            {
-              "dice": "1d6",
-              "type": "Cold"
-            }
-          ],
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "hills-tumble",
-          "name": "Опрокидывание холма",
-          "actionType": "other",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
           "key": "stones-endurance",
           "name": "Стойкость камня",
           "actionType": "reaction",
           "roll": "none",
+          "summary": "Уменьшите получаемый урон на 1d12 плюс модификатор Телосложения.",
           "cost": {
             "amount": 1
           }
@@ -219,6 +195,7 @@
           "name": "Гром бури",
           "actionType": "reaction",
           "roll": "none",
+          "summary": "Нанесите урон громом существу, причинившему вам урон.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -238,12 +215,40 @@
           "name": "Большая форма",
           "actionType": "bonus",
           "roll": "none",
-          "cost": {
-            "amount": 1
-          }
+          "summary": "Станьте Большим на 10 минут."
         }
       ],
       "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ]
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d10",
+            "type": "Fire"
+          },
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ]
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d6",
+            "type": "Cold"
+          },
+          "when": "optional"
+        },
         {
           "roll": {
             "kind": "stat",
@@ -253,7 +258,25 @@
               "checks.con",
               "checks.int",
               "checks.wis",
-              "checks.cha"
+              "checks.cha",
+              "skills.Acrobatics",
+              "skills.Animal Handling",
+              "skills.Arcana",
+              "skills.Athletics",
+              "skills.Deception",
+              "skills.History",
+              "skills.Insight",
+              "skills.Intimidation",
+              "skills.Investigation",
+              "skills.Medicine",
+              "skills.Nature",
+              "skills.Perception",
+              "skills.Performance",
+              "skills.Persuasion",
+              "skills.Religion",
+              "skills.Sleight of Hand",
+              "skills.Stealth",
+              "skills.Survival"
             ]
           },
           "op": "advantage",
@@ -263,11 +286,25 @@
       ],
       "uses": {
         "max": "PB",
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
       },
       "status": {
         "name": "Большая форма",
         "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str",
+                "skills.Athletics"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
           {
             "target": "speed",
             "op": "add",
@@ -277,24 +314,361 @@
                 "const": 10
               }
             ]
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.str"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
           }
         ]
-      },
-      "summary": "Выберите дар происхождения великана; Большая форма даёт преимущество на проверки Силы и увеличивает скорость."
+      }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "clouds-jaunt",
+        "name": {
+          "en": "Cloud's Jaunt",
+          "ru": "Прыжок облака"
+        },
+        "summary": {
+          "en": "Teleport up to 30 feet.",
+          "ru": "Телепортируйтесь на расстояние до 30 футов."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "stones-endurance",
+        "name": {
+          "en": "Stone's Endurance",
+          "ru": "Стойкость камня"
+        },
+        "summary": {
+          "en": "Reduce incoming damage by 1d12 plus your Constitution modifier.",
+          "ru": "Уменьшите получаемый урон на 1d12 плюс модификатор Телосложения."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "storms-thunder",
+        "name": {
+          "en": "Storm's Thunder",
+          "ru": "Гром бури"
+        },
+        "summary": {
+          "en": "Deal Thunder damage to a creature that damages you.",
+          "ru": "Нанесите урон громом существу, причинившему вам урон."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "bonus": null,
+            "type": "Thunder"
+          }
+        ],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "large-form",
+        "name": {
+          "en": "Large Form",
+          "ru": "Большая форма"
+        },
+        "summary": {
+          "en": "Become Large for 10 minutes.",
+          "ru": "Станьте Большим на 10 минут."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "addPart",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": {
+          "dice": "1d10",
+          "bonus": null,
+          "type": "Fire",
+          "save": null,
+          "on": null
+        }
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "addPart",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": {
+          "dice": "1d6",
+          "bonus": null,
+          "type": "Cold",
+          "save": null,
+          "on": null
+        }
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "checks.str",
+            "checks.dex",
+            "checks.con",
+            "checks.int",
+            "checks.wis",
+            "checks.cha",
+            "skills.Acrobatics",
+            "skills.Animal Handling",
+            "skills.Arcana",
+            "skills.Athletics",
+            "skills.Deception",
+            "skills.History",
+            "skills.Insight",
+            "skills.Intimidation",
+            "skills.Investigation",
+            "skills.Medicine",
+            "skills.Nature",
+            "skills.Perception",
+            "skills.Performance",
+            "skills.Persuasion",
+            "skills.Religion",
+            "skills.Sleight of Hand",
+            "skills.Stealth",
+            "skills.Survival"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": null,
+      "maxFrom": "PB",
+      "recharge": {
+        "short": null,
+        "long": "all",
+        "dawn": null
+      }
+    },
+    "status": {
+      "name": {
+        "en": "Large Form",
+        "ru": "Большая форма"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "stat",
+            "tags": null,
+            "statId": [
+              "checks.str",
+              "skills.Athletics"
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "advantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "speed",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 10,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    },
+    "summary": null
+  },
+  "quotes": [
+    {
+      "value": "30",
+      "quote": "teleport up to 30 feet"
+    },
+    {
+      "value": "1",
+      "quote": "Choose one of the following benefits"
+    },
+    {
+      "value": "1d10",
+      "quote": "deal 1d10 Fire damage"
+    },
+    {
+      "value": "1d6",
+      "quote": "deal 1d6 Cold damage"
+    },
+    {
+      "value": "1d8",
+      "quote": "deal 1d8 Thunder damage"
+    },
+    {
+      "value": "60",
+      "quote": "a creature within 60 feet of you"
+    },
+    {
+      "value": "10",
+      "quote": "your Speed increases by 10 feet"
+    },
+    {
+      "value": "PB",
+      "quote": "a number of times equal to your Proficiency Bonus"
+    },
+    {
+      "value": "all",
+      "quote": "regain all expended uses when you finish a Long Rest"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Choose one of the following benefits",
+      "reason": "Only one Giant Ancestry benefit is selected.",
+      "kind": "choice"
+    },
+    {
+      "quote": "teleport up to 30 feet to an unoccupied space you can see",
+      "reason": "Teleportation is not tracked.",
+      "kind": "movement"
+    },
+    {
+      "quote": "reduce its Speed by 10 feet until the start of your next turn",
+      "reason": "The target's temporary Speed reduction is not tracked.",
+      "kind": "movement"
+    },
+    {
+      "quote": "When you hit a Large or smaller creature with an attack roll and deal damage to it, you can give that target the Prone condition.",
+      "reason": "The condition is a rider on a hit.",
+      "kind": "rider"
+    },
+    {
+      "quote": "roll 1d12. Add your Constitution modifier to the number rolled and reduce the damage by that total",
+      "reason": "The damage reduction roll and modifier are not tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "Once you use this trait, you can't use it again until you finish a Long Rest",
+      "reason": "Large Form has a separate once-per-Long-Rest use.",
+      "kind": "charges"
+    },
+    {
+      "quote": "you count as one size larger when determining your carrying capacity",
+      "reason": "The carrying capacity adjustment has no field.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

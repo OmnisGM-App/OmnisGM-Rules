@@ -3,7 +3,7 @@
   "basedOn": "662778001bf6c83e",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Breath Weapon",
           "actionType": "action",
           "roll": "save",
+          "summary": "Replace an attack with a damaging breath.",
           "save": {
             "ability": "dex",
             "dcFrom": "con",
@@ -34,21 +35,22 @@
           "name": "Draconic Flight",
           "actionType": "bonus",
           "roll": "none",
-          "cost": {
-            "amount": 1
-          }
+          "summary": "Sprout spectral wings for 10 minutes."
         }
       ],
       "uses": {
         "max": "PB",
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
       },
       "status": {
         "name": "Draconic Flight",
         "effects": [
           {
             "target": "speed.fly",
-            "op": "setBase",
+            "op": "set",
             "value": 0,
             "terms": [
               {
@@ -58,8 +60,7 @@
           }
         ],
         "clearsOn": "incapacitated"
-      },
-      "summary": "Draconic ancestry determines Breath Weapon damage and Damage Resistance."
+      }
     },
     "ru": {
       "actions": [
@@ -68,6 +69,7 @@
           "name": "Драконье дыхание",
           "actionType": "action",
           "roll": "save",
+          "summary": "Замените атаку драконьим дыханием, наносящим урон.",
           "save": {
             "ability": "dex",
             "dcFrom": "con",
@@ -85,21 +87,22 @@
           "name": "Драконий полёт",
           "actionType": "bonus",
           "roll": "none",
-          "cost": {
-            "amount": 1
-          }
+          "summary": "Отрастите призрачные крылья на 10 минут."
         }
       ],
       "uses": {
         "max": "PB",
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
       },
       "status": {
         "name": "Драконий полёт",
         "effects": [
           {
             "target": "speed.fly",
-            "op": "setBase",
+            "op": "set",
             "value": 0,
             "terms": [
               {
@@ -109,12 +112,144 @@
           }
         ],
         "clearsOn": "incapacitated"
-      },
-      "summary": "Драконье происхождение определяет урон Драконьего дыхания и сопротивление урону."
+      }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "breath-weapon",
+        "name": {
+          "en": "Breath Weapon",
+          "ru": "Драконье дыхание"
+        },
+        "summary": {
+          "en": "Replace an attack with a damaging breath.",
+          "ru": "Замените атаку драконьим дыханием, наносящим урон."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": "con",
+          "dc": null,
+          "onSuccess": "half"
+        },
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "draconic-flight",
+        "name": {
+          "en": "Draconic Flight",
+          "ru": "Драконий полёт"
+        },
+        "summary": {
+          "en": "Sprout spectral wings for 10 minutes.",
+          "ru": "Отрастите призрачные крылья на 10 минут."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": "PB",
+      "recharge": {
+        "short": null,
+        "long": "all",
+        "dawn": null
+      }
+    },
+    "status": {
+      "name": {
+        "en": "Draconic Flight",
+        "ru": "Драконий полёт"
+      },
+      "effects": [
+        {
+          "target": "speed.fly",
+          "roll": null,
+          "defence": null,
+          "op": "set",
+          "value": 0,
+          "dice": null,
+          "stat": "speed",
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": [
+        "incapacitated"
+      ],
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    },
+    "summary": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "replace one of your attacks"
+    },
+    {
+      "value": "PB",
+      "quote": "a number of times equal to your Proficiency Bonus"
+    },
+    {
+      "value": "all",
+      "quote": "regain all expended uses when you finish a Long Rest"
+    },
+    {
+      "value": "0",
+      "quote": "During that time, you have a Fly Speed equal to your Speed"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Choose the kind of dragon from the Draconic Ancestors table",
+      "reason": "The ancestry determines the breath damage type and resistance.",
+      "kind": "choice"
+    },
+    {
+      "quote": "a creature takes 1d10 damage of the type determined by your Draconic Ancestry trait",
+      "reason": "The damage type depends on the ancestry choice.",
+      "kind": "choice"
+    },
+    {
+      "quote": "This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10)",
+      "reason": "Breath damage scales with character level.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "Once you use this trait, you can't use it again until you finish a Long Rest",
+      "reason": "Draconic Flight has a separate once-per-Long-Rest use.",
+      "kind": "charges"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

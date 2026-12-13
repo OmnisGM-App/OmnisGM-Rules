@@ -3,7 +3,7 @@
   "basedOn": "44093b0769ddf9c6",
   "contract": {
     "group": "feature",
-    "version": 16,
+    "version": 17,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Improve Fate",
           "actionType": "other",
           "roll": "none",
+          "summary": "Apply 2d4 as a bonus or penalty to a D20 Test.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -28,7 +29,11 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "short": "all",
+          "long": "all"
+        }
       }
     },
     "ru": {
@@ -38,6 +43,7 @@
           "name": "Изменение судьбы",
           "actionType": "other",
           "roll": "none",
+          "summary": "Примените 2d4 как бонус или штраф к проверке d20.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -49,12 +55,78 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "short": "all",
+          "long": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "improve-fate",
+        "name": {
+          "en": "Improve Fate",
+          "ru": "Изменение судьбы"
+        },
+        "summary": {
+          "en": "Apply 2d4 as a bonus or penalty to a D20 Test.",
+          "ru": "Примените 2d4 как бонус или штраф к проверке d20."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": "1",
+        "long": "1",
+        "dawn": null
+      }
+    },
+    "status": null,
+    "summary": null
+  },
+  "quotes": [
+    {
+      "value": "60",
+      "quote": "within 60 feet of you"
+    },
+    {
+      "value": "1",
+      "quote": "Once you use this benefit"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "roll 2d4 and apply the total rolled as a bonus or penalty to the d20 roll",
+      "reason": "The bonus or penalty can be applied to another creature's D20 Test.",
+      "kind": "other"
+    },
+    {
+      "quote": "until you roll Initiative",
+      "reason": "Recharge on rolling Initiative is not supported.",
+      "kind": "recharge"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
