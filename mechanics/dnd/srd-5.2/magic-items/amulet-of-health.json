@@ -6,15 +6,15 @@
     "version": 22,
     "pack": 1
   },
-  "by": "codex",
-  "reviewed": false,
+  "by": "human",
+  "reviewed": true,
   "status": "done",
   "sheet": {
     "en": {
       "effects": [
         {
           "target": "abilities.con.score",
-          "op": "setBase",
+          "op": "setMin",
           "value": 0,
           "terms": [
             {
@@ -28,7 +28,7 @@
       "effects": [
         {
           "target": "abilities.con.score",
-          "op": "setBase",
+          "op": "setMin",
           "value": 0,
           "terms": [
             {
@@ -46,7 +46,7 @@
         "target": "abilities.con.score",
         "roll": null,
         "defence": null,
-        "op": "setBase",
+        "op": "setMin",
         "value": 19,
         "dice": null,
         "stat": null,
@@ -69,8 +69,7 @@
   ],
   "gaps": [],
   "run": {
-    "mode": "codex",
-    "at": "2026-12-13",
-    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
+    "mode": "human",
+    "at": "2026-12-14"
   }
 }
