@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "basedOn": "48435d82a5319cf9",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Drink Potion",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Your Strength score changes for 1 hour according to the potion's giant type, unless your score is already equal to or higher."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Выпить зелье",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Значение Силы меняется на 1 час в зависимости от типа великана, если оно ещё не равно указанному значению или не превышает его."
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink Potion",
+          "ru": "Выпить зелье"
+        },
+        "summary": {
+          "en": "Your Strength score changes for 1 hour according to the potion's giant type, unless your score is already equal to or higher.",
+          "ru": "Значение Силы меняется на 1 час в зависимости от типа великана, если оно ещё не равно указанному значению или не превышает его."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

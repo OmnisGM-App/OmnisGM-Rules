@@ -1,0 +1,106 @@
+{
+  "format": 1,
+  "basedOn": "7d1d1f3331fa5019",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "summon",
+          "name": "Blow the horn",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Summon warrior spirits from Valhalla.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "7 days"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "summon",
+          "name": "Протрубить в рог",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Призвать духов воинов из Валгаллы.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "7 дней"
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "summon",
+        "name": {
+          "en": "Blow the horn",
+          "ru": "Протрубить в рог"
+        },
+        "summary": {
+          "en": "Summon warrior spirits from Valhalla.",
+          "ru": "Призвать духов воинов из Валгаллы."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "7 days",
+        "ru": "7 дней"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once you use the horn"
+    },
+    {
+      "value": "7",
+      "quote": "7 days"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

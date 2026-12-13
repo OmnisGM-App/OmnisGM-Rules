@@ -1,0 +1,302 @@
+{
+  "format": 1,
+  "basedOn": "f6dfd02934f91e63",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "bless",
+          "name": "Bless",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "cure-wounds",
+          "name": "Cure Wounds",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "lesser-restoration",
+          "name": "Lesser Restoration",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "greater-restoration",
+          "name": "Greater Restoration",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "branding-smite",
+          "name": "Branding Smite",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "planar-ally",
+          "name": "Planar Ally",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "wind-walk",
+          "name": "Wind Walk",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "bless",
+          "name": "Благословение",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "cure-wounds",
+          "name": "Лечение ран",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "lesser-restoration",
+          "name": "Малое восстановление",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "greater-restoration",
+          "name": "Высшее восстановление",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "branding-smite",
+          "name": "Клеймящая кара",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "planar-ally",
+          "name": "Планарный союзник",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "wind-walk",
+          "name": "Хождение по ветру",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "bless",
+        "name": {
+          "en": "Bless",
+          "ru": "Благословение"
+        },
+        "summary": null,
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "cure-wounds",
+        "name": {
+          "en": "Cure Wounds",
+          "ru": "Лечение ран"
+        },
+        "summary": null,
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "lesser-restoration",
+        "name": {
+          "en": "Lesser Restoration",
+          "ru": "Малое восстановление"
+        },
+        "summary": null,
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "greater-restoration",
+        "name": {
+          "en": "Greater Restoration",
+          "ru": "Высшее восстановление"
+        },
+        "summary": null,
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "branding-smite",
+        "name": {
+          "en": "Branding Smite",
+          "ru": "Клеймящая кара"
+        },
+        "summary": null,
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "planar-ally",
+        "name": {
+          "en": "Planar Ally",
+          "ru": "Планарный союзник"
+        },
+        "summary": null,
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "wind-walk",
+        "name": {
+          "en": "Wind Walk",
+          "ru": "Хождение по ветру"
+        },
+        "summary": null,
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "all"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once a magic bead's spell is cast, that bead can't be used again until the next dawn."
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

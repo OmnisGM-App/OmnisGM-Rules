@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": "dddf36ebc2aed83c",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once you finish creating the golem, the book is consumed in eldritch flames."
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

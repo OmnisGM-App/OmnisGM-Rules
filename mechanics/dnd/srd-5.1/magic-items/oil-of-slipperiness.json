@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "basedOn": "915439182e7556b0",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "apply-oil",
+          "name": "Apply Oil",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cover a Medium or smaller creature and its equipment; applying the oil takes 10 minutes."
+        },
+        {
+          "key": "pour-oil",
+          "name": "Pour Oil",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Pour the oil on the ground to duplicate the effect of the grease spell."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "apply-oil",
+          "name": "Нанести масло",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Покрыть существо Среднего или меньшего размера и его снаряжение; нанесение масла занимает 10 минут."
+        },
+        {
+          "key": "pour-oil",
+          "name": "Вылить масло",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Вылить масло на землю, чтобы воспроизвести эффект заклинания скольжение."
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "apply-oil",
+        "name": {
+          "en": "Apply Oil",
+          "ru": "Нанести масло"
+        },
+        "summary": {
+          "en": "Cover a Medium or smaller creature and its equipment; applying the oil takes 10 minutes.",
+          "ru": "Покрыть существо Среднего или меньшего размера и его снаряжение; нанесение масла занимает 10 минут."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "pour-oil",
+        "name": {
+          "en": "Pour Oil",
+          "ru": "Вылить масло"
+        },
+        "summary": {
+          "en": "Pour the oil on the ground to duplicate the effect of the grease spell.",
+          "ru": "Вылить масло на землю, чтобы воспроизвести эффект заклинания скольжение."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

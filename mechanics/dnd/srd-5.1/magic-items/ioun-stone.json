@@ -1,0 +1,444 @@
+{
+  "format": 1,
+  "basedOn": "647190f18792a770",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "absorption",
+          "name": "Absorption",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Cancel a qualifying spell targeting only you."
+        },
+        {
+          "key": "greater-absorption",
+          "name": "Greater Absorption",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Cancel a qualifying spell targeting only you."
+        },
+        {
+          "key": "reserve",
+          "name": "Reserve",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cast a spell stored in the stone."
+        }
+      ],
+      "effects": [
+        {
+          "target": "abilities.dex.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        },
+        {
+          "target": "abilities.con.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        },
+        {
+          "target": "abilities.wis.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        },
+        {
+          "target": "abilities.int.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        },
+        {
+          "target": "abilities.cha.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        },
+        {
+          "target": "pb",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "abilities.str.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "absorption",
+          "name": "Поглощение",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Отменить подходящее заклинание, нацеленное только на вас."
+        },
+        {
+          "key": "greater-absorption",
+          "name": "Великое поглощение",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Отменить подходящее заклинание, нацеленное только на вас."
+        },
+        {
+          "key": "reserve",
+          "name": "Накопление",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Сотворить заклинание, хранящееся в камне."
+        }
+      ],
+      "effects": [
+        {
+          "target": "abilities.dex.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        },
+        {
+          "target": "abilities.con.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        },
+        {
+          "target": "abilities.wis.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        },
+        {
+          "target": "abilities.int.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        },
+        {
+          "target": "abilities.cha.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        },
+        {
+          "target": "pb",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "abilities.str.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "absorption",
+        "name": {
+          "en": "Absorption",
+          "ru": "Поглощение"
+        },
+        "summary": {
+          "en": "Cancel a qualifying spell targeting only you.",
+          "ru": "Отменить подходящее заклинание, нацеленное только на вас."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "greater-absorption",
+        "name": {
+          "en": "Greater Absorption",
+          "ru": "Великое поглощение"
+        },
+        "summary": {
+          "en": "Cancel a qualifying spell targeting only you.",
+          "ru": "Отменить подходящее заклинание, нацеленное только на вас."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "reserve",
+        "name": {
+          "en": "Reserve",
+          "ru": "Накопление"
+        },
+        "summary": {
+          "en": "Cast a spell stored in the stone.",
+          "ru": "Сотворить заклинание, хранящееся в камне."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": "abilities.dex.score",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": 20,
+        "part": null
+      },
+      {
+        "target": "abilities.con.score",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": 20,
+        "part": null
+      },
+      {
+        "target": "abilities.wis.score",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": 20,
+        "part": null
+      },
+      {
+        "target": "abilities.int.score",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": 20,
+        "part": null
+      },
+      {
+        "target": "abilities.cha.score",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": 20,
+        "part": null
+      },
+      {
+        "target": "pb",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "ac",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "abilities.str.score",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": 20,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2",
+      "quote": "increases by 2"
+    },
+    {
+      "value": "20",
+      "quote": "to a maximum of 20"
+    },
+    {
+      "value": "1",
+      "quote": "proficiency bonus increases by 1"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "format": 1,
+  "basedOn": "c89617513472c3dd",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "charm-person",
+          "name": "Charm Person",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "command",
+          "name": "Command",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "comprehend-languages",
+          "name": "Comprehend Languages",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "turn-spell",
+          "name": "Turn the Spell",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "After succeeding on a saving throw against an enchantment spell that targets only you, turn it back on its caster as if you had cast it.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d8",
+            "bonus": 2
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "charm-person",
+          "name": "Очарование личности",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "command",
+          "name": "Приказ",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "comprehend-languages",
+          "name": "Понимание языков",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "turn-spell",
+          "name": "Обратить заклинание",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Преуспев в спасброске от заклинания школы очарования, нацеленного только на вас, обратите его на заклинателя, как если бы вы наложили это заклинание.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d8",
+            "bonus": 2
+          }
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "charm-person",
+        "name": {
+          "en": "Charm Person",
+          "ru": "Очарование личности"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "command",
+        "name": {
+          "en": "Command",
+          "ru": "Приказ"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "comprehend-languages",
+        "name": {
+          "en": "Comprehend Languages",
+          "ru": "Понимание языков"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "turn-spell",
+        "name": {
+          "en": "Turn the Spell",
+          "ru": "Обратить заклинание"
+        },
+        "summary": {
+          "en": "After succeeding on a saving throw against an enchantment spell that targets only you, turn it back on its caster as if you had cast it.",
+          "ru": "Преуспев в спасброске от заклинания школы очарования, нацеленного только на вас, обратите его на заклинателя, как если бы вы наложили это заклинание."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 10,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d8+2"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "expend 1 of its 10 charges"
+    },
+    {
+      "value": "10",
+      "quote": "10 charges"
+    },
+    {
+      "value": "1d8+2",
+      "quote": "1d8 + 2 expended charges"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

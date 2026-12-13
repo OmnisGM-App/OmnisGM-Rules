@@ -1,0 +1,763 @@
+{
+  "format": 1,
+  "basedOn": "245527ac5060f91c",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "dominate-monster-air",
+          "name": "Dominate Monster (Air Elemental)",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "chain-lightning",
+          "name": "Chain Lightning",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "gust-of-wind",
+          "name": "Gust of Wind",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "wind-wall",
+          "name": "Wind Wall",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "dominate-monster-earth",
+          "name": "Dominate Monster (Earth Elemental)",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "stone-shape",
+          "name": "Stone Shape",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "stoneskin",
+          "name": "Stoneskin",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "wall-of-stone",
+          "name": "Wall of Stone",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "dominate-monster-fire",
+          "name": "Dominate Monster (Fire Elemental)",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "burning-hands",
+          "name": "Burning Hands",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fireball",
+          "name": "Fireball",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "wall-of-fire",
+          "name": "Wall of Fire",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "dominate-monster-water",
+          "name": "Dominate Monster (Water Elemental)",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "create-or-destroy-water",
+          "name": "Create or Destroy Water",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "control-water",
+          "name": "Control Water",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "ice-storm",
+          "name": "Ice Storm",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "wall-of-ice",
+          "name": "Wall of Ice",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "incoming": true
+          },
+          "op": "disadvantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 5,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d4",
+            "bonus": 1
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "dominate-monster-air",
+          "name": "Подчинение чудовища (воздушный элементаль)",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "chain-lightning",
+          "name": "Цепная молния",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "gust-of-wind",
+          "name": "Порыв ветра",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "wind-wall",
+          "name": "Стена ветра",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "dominate-monster-earth",
+          "name": "Подчинение чудовища (земляной элементаль)",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "stone-shape",
+          "name": "Изменение формы камня",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "stoneskin",
+          "name": "Каменная кожа",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "wall-of-stone",
+          "name": "Каменная стена",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "dominate-monster-fire",
+          "name": "Подчинение чудовища (огненный элементаль)",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "burning-hands",
+          "name": "Огненные руки",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fireball",
+          "name": "Огненный шар",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "wall-of-fire",
+          "name": "Стена огня",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "dominate-monster-water",
+          "name": "Подчинение чудовища (водный элементаль)",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "create-or-destroy-water",
+          "name": "Сотворение или уничтожение воды",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "control-water",
+          "name": "Власть над водой",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "ice-storm",
+          "name": "Град",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "wall-of-ice",
+          "name": "Стена льда",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "incoming": true
+          },
+          "op": "disadvantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 5,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d4",
+            "bonus": 1
+          }
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "dominate-monster-air",
+        "name": {
+          "en": "Dominate Monster (Air Elemental)",
+          "ru": "Подчинение чудовища (воздушный элементаль)"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "chain-lightning",
+        "name": {
+          "en": "Chain Lightning",
+          "ru": "Цепная молния"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "gust-of-wind",
+        "name": {
+          "en": "Gust of Wind",
+          "ru": "Порыв ветра"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "wind-wall",
+        "name": {
+          "en": "Wind Wall",
+          "ru": "Стена ветра"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "dominate-monster-earth",
+        "name": {
+          "en": "Dominate Monster (Earth Elemental)",
+          "ru": "Подчинение чудовища (земляной элементаль)"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "stone-shape",
+        "name": {
+          "en": "Stone Shape",
+          "ru": "Изменение формы камня"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "stoneskin",
+        "name": {
+          "en": "Stoneskin",
+          "ru": "Каменная кожа"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-stone",
+        "name": {
+          "en": "Wall of Stone",
+          "ru": "Каменная стена"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "dominate-monster-fire",
+        "name": {
+          "en": "Dominate Monster (Fire Elemental)",
+          "ru": "Подчинение чудовища (огненный элементаль)"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "burning-hands",
+        "name": {
+          "en": "Burning Hands",
+          "ru": "Огненные руки"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "fireball",
+        "name": {
+          "en": "Fireball",
+          "ru": "Огненный шар"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-fire",
+        "name": {
+          "en": "Wall of Fire",
+          "ru": "Стена огня"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "dominate-monster-water",
+        "name": {
+          "en": "Dominate Monster (Water Elemental)",
+          "ru": "Подчинение чудовища (водный элементаль)"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "create-or-destroy-water",
+        "name": {
+          "en": "Create or Destroy Water",
+          "ru": "Сотворение или уничтожение воды"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "control-water",
+        "name": {
+          "en": "Control Water",
+          "ru": "Власть над водой"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      },
+      {
+        "key": "ice-storm",
+        "name": {
+          "en": "Ice Storm",
+          "ru": "Град"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-ice",
+        "name": {
+          "en": "Wall of Ice",
+          "ru": "Стена льда"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 3,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": null,
+          "statId": null,
+          "incoming": true,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "disadvantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 5,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d4+1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "0",
+      "quote": "advantage on attack rolls against elementals from the linked plane"
+    },
+    {
+      "value": "1",
+      "quote": "wind wall* (1 charge)"
+    },
+    {
+      "value": "2",
+      "quote": "expend 2 of the ring's charges"
+    },
+    {
+      "value": "3",
+      "quote": "chain lightning* (3 charges)"
+    },
+    {
+      "value": "5",
+      "quote": "5 charges"
+    },
+    {
+      "value": "1d4+1",
+      "quote": "1d4 + 1 expended charges"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

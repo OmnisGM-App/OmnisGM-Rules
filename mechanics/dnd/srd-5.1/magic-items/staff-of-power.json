@@ -1,0 +1,1017 @@
+{
+  "format": 1,
+  "basedOn": "02c6586f427ef156",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "power-strike",
+          "name": "Power Strike",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "When you hit with a melee attack using the staff, expend 1 charge to deal an extra 1d6 force damage to the target.",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "type": "Force"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "cone-of-cold",
+          "name": "Cone of Cold",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "fireball",
+          "name": "Fireball",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "5th-level version",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "globe-of-invulnerability",
+          "name": "Globe of Invulnerability",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 6
+          }
+        },
+        {
+          "key": "hold-monster",
+          "name": "Hold Monster",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "levitate",
+          "name": "Levitate",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "lightning-bolt",
+          "name": "Lightning Bolt",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "5th-level version",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "magic-missile",
+          "name": "Magic Missile",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "ray-of-enfeeblement",
+          "name": "Ray of Enfeeblement",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "wall-of-force",
+          "name": "Wall of Force",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "retributive-strike",
+          "name": "Retributive Strike",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.str",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.dex",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.con",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.int",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.wis",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.cha",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d6",
+            "type": "Force"
+          },
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 20,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "2d8",
+            "bonus": 4
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "power-strike",
+          "name": "Силовой удар",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Когда вы попадаете рукопашной атакой с помощью посоха, вы можете потратить 1 заряд, чтобы нанести цели дополнительно 1к6 урона силовым полем.",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "type": "Force"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "cone-of-cold",
+          "name": "Конус холода",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "fireball",
+          "name": "Огненный шар",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Версия 5-го уровня",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "globe-of-invulnerability",
+          "name": "Сфера неуязвимости",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 6
+          }
+        },
+        {
+          "key": "hold-monster",
+          "name": "Удержание чудовища",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "levitate",
+          "name": "Левитация",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "lightning-bolt",
+          "name": "Молния",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Версия 5-го уровня",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "magic-missile",
+          "name": "Магическая стрела",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "ray-of-enfeeblement",
+          "name": "Луч ослабления",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "wall-of-force",
+          "name": "Стена силы",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "retributive-strike",
+          "name": "Карающий удар",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.str",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.dex",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.con",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.int",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.wis",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.cha",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d6",
+            "type": "Force"
+          },
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 20,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "2d8",
+            "bonus": 4
+          }
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "power-strike",
+        "name": {
+          "en": "Power Strike",
+          "ru": "Силовой удар"
+        },
+        "summary": {
+          "en": "When you hit with a melee attack using the staff, expend 1 charge to deal an extra 1d6 force damage to the target.",
+          "ru": "Когда вы попадаете рукопашной атакой с помощью посоха, вы можете потратить 1 заряд, чтобы нанести цели дополнительно 1к6 урона силовым полем."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "bonus": null,
+            "type": "Force"
+          }
+        ],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "cone-of-cold",
+        "name": {
+          "en": "Cone of Cold",
+          "ru": "Конус холода"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "fireball",
+        "name": {
+          "en": "Fireball",
+          "ru": "Огненный шар"
+        },
+        "summary": {
+          "en": "5th-level version",
+          "ru": "Версия 5-го уровня"
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "globe-of-invulnerability",
+        "name": {
+          "en": "Globe of Invulnerability",
+          "ru": "Сфера неуязвимости"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 6,
+        "costMax": null
+      },
+      {
+        "key": "hold-monster",
+        "name": {
+          "en": "Hold Monster",
+          "ru": "Удержание чудовища"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "levitate",
+        "name": {
+          "en": "Levitate",
+          "ru": "Левитация"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 2,
+        "costMax": null
+      },
+      {
+        "key": "lightning-bolt",
+        "name": {
+          "en": "Lightning Bolt",
+          "ru": "Молния"
+        },
+        "summary": {
+          "en": "5th-level version",
+          "ru": "Версия 5-го уровня"
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "magic-missile",
+        "name": {
+          "en": "Magic Missile",
+          "ru": "Магическая стрела"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "ray-of-enfeeblement",
+        "name": {
+          "en": "Ray of Enfeeblement",
+          "ru": "Луч ослабления"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "wall-of-force",
+        "name": {
+          "en": "Wall of Force",
+          "ru": "Стена силы"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "retributive-strike",
+        "name": {
+          "en": "Retributive Strike",
+          "ru": "Карающий удар"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "half"
+        },
+        "range": {
+          "kind": "self",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "ac",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.str",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.dex",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.con",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.int",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.wis",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "saves.cha",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack",
+            "spell"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": false
+        },
+        "defence": null,
+        "op": "add",
+        "value": 2,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": null,
+          "own": true
+        },
+        "defence": null,
+        "op": "addPart",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": [
+          "optional"
+        ],
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": {
+          "dice": "1d6",
+          "bonus": null,
+          "type": "Force",
+          "save": null,
+          "on": null
+        }
+      }
+    ],
+    "uses": {
+      "max": 20,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "2d8+4"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2",
+      "quote": "+2 bonus"
+    },
+    {
+      "value": "20",
+      "quote": "20 charges"
+    },
+    {
+      "value": "2d8+4",
+      "quote": "2d8 + 4"
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    },
+    {
+      "value": "1d6",
+      "quote": "1d6 force damage"
+    },
+    {
+      "value": "5",
+      "quote": "cone of cold* (5 charges)"
+    },
+    {
+      "value": "6",
+      "quote": "globe of invulnerability* (6 charges)"
+    },
+    {
+      "value": "17",
+      "quote": "DC 17"
+    },
+    {
+      "value": "30",
+      "quote": "30-foot radius"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

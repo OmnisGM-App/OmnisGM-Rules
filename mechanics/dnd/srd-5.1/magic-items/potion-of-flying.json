@@ -1,0 +1,125 @@
+{
+  "format": 1,
+  "basedOn": "9b90793899559364",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Drink Potion",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Gain a flying speed equal to your walking speed and the ability to hover for 1 hour."
+        }
+      ],
+      "status": {
+        "name": "Potion of Flying",
+        "effects": [
+          {
+            "target": "speed.fly",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "stat": "speed"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Выпить зелье",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Получаете скорость полёта, равную скорости ходьбы, и возможность парить на 1 час."
+        }
+      ],
+      "status": {
+        "name": "Зелье полёта",
+        "effects": [
+          {
+            "target": "speed.fly",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "stat": "speed"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink Potion",
+          "ru": "Выпить зелье"
+        },
+        "summary": {
+          "en": "Gain a flying speed equal to your walking speed and the ability to hover for 1 hour.",
+          "ru": "Получаете скорость полёта, равную скорости ходьбы, и возможность парить на 1 час."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Potion of Flying",
+        "ru": "Зелье полёта"
+      },
+      "effects": [
+        {
+          "target": "speed.fly",
+          "roll": null,
+          "defence": null,
+          "op": "setBase",
+          "value": 0,
+          "dice": null,
+          "stat": "speed",
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

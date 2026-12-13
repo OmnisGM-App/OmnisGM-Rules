@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "basedOn": "888b51b9a24f304f",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "dominate-beast",
+          "name": "Dominate Beast",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Expend 1 charge to cast dominate beast on a beast with an innate swimming speed.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "dominate-beast",
+          "name": "Подчинение зверя",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Потратьте 1 заряд, чтобы наложить заклинание «подчинение зверя» на зверя с врождённой скоростью плавания.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "dominate-beast",
+        "name": {
+          "en": "Dominate Beast",
+          "ru": "Подчинение зверя"
+        },
+        "summary": {
+          "en": "Expend 1 charge to cast dominate beast on a beast with an innate swimming speed.",
+          "ru": "Потратьте 1 заряд, чтобы наложить заклинание «подчинение зверя» на зверя с врождённой скоростью плавания."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "It has 3 charges."
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    },
+    {
+      "value": "1d3",
+      "quote": "regains 1d3 expended charges daily at dawn"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

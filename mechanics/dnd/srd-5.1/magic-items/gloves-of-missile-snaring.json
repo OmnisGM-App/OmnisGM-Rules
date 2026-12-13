@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "basedOn": "c14edd7da2f6b4ac",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "reduce-damage",
+          "name": "Reduce Damage",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "When a ranged weapon attack hits you, use your reaction and a free hand to reduce its damage by 1d10 plus your Dexterity modifier."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "reduce-damage",
+          "name": "Уменьшить урон",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Когда по вам попадает дальнобойная атака оружием, реакцией уменьшите урон на 1к10 плюс модификатор Ловкости; необходима свободная рука."
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "reduce-damage",
+        "name": {
+          "en": "Reduce Damage",
+          "ru": "Уменьшить урон"
+        },
+        "summary": {
+          "en": "When a ranged weapon attack hits you, use your reaction and a free hand to reduce its damage by 1d10 plus your Dexterity modifier.",
+          "ru": "Когда по вам попадает дальнобойная атака оружием, реакцией уменьшите урон на 1к10 плюс модификатор Ловкости; необходима свободная рука."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

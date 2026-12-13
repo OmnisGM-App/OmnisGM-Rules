@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "basedOn": "ff4cb680f84b150e",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-stored-spell",
+          "name": "Cast Stored Spell",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 5,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-stored-spell",
+          "name": "Наложить хранимое заклинание",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 5,
+        "used": 0
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "cast-stored-spell",
+        "name": {
+          "en": "Cast Stored Spell",
+          "ru": "Наложить хранимое заклинание"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 5,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "5",
+      "quote": "up to 5 levels worth of spells"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

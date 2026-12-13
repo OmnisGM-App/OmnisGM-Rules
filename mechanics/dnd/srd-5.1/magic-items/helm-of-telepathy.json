@@ -1,0 +1,159 @@
+{
+  "format": 1,
+  "basedOn": "0917c7186fa98f9d",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "detect-thoughts",
+          "name": "Detect Thoughts",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "telepathic-message",
+          "name": "Telepathic Message",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Send a telepathic message to a creature you are focused on."
+        },
+        {
+          "key": "suggestion",
+          "name": "Suggestion",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "detect-thoughts",
+          "name": "Обнаружение мыслей",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "telepathic-message",
+          "name": "Телепатическое сообщение",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Отправить телепатическое сообщение существу, на которое вы сосредоточены."
+        },
+        {
+          "key": "suggestion",
+          "name": "Внушение",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "detect-thoughts",
+        "name": {
+          "en": "Detect Thoughts",
+          "ru": "Обнаружение мыслей"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "telepathic-message",
+        "name": {
+          "en": "Telepathic Message",
+          "ru": "Телепатическое сообщение"
+        },
+        "summary": {
+          "en": "Send a telepathic message to a creature you are focused on.",
+          "ru": "Отправить телепатическое сообщение существу, на которое вы сосредоточены."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "suggestion",
+        "name": {
+          "en": "Suggestion",
+          "ru": "Внушение"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once used, the *suggestion* property can't be used again until the next dawn."
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

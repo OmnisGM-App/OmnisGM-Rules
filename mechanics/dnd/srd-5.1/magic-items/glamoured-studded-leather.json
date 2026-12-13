@@ -1,0 +1,113 @@
+{
+  "format": 1,
+  "basedOn": "fc5859b74d4f181e",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "change-appearance",
+          "name": "Change Appearance",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Speak the command word to change the armor's illusory appearance."
+        }
+      ],
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "change-appearance",
+          "name": "Изменить облик",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Произнесите командное слово, чтобы изменить иллюзорный облик доспеха."
+        }
+      ],
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "change-appearance",
+        "name": {
+          "en": "Change Appearance",
+          "ru": "Изменить облик"
+        },
+        "summary": {
+          "en": "Speak the command word to change the armor's illusory appearance.",
+          "ru": "Произнесите командное слово, чтобы изменить иллюзорный облик доспеха."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": "ac",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "+1 bonus to AC"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

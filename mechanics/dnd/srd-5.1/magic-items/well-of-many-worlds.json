@@ -1,0 +1,106 @@
+{
+  "format": 1,
+  "basedOn": "ccae6f55fec8fee3",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "open-portal",
+          "name": "Open Portal",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Unfold and place the well on a solid surface to create a two-way portal.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "1d8 hours"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "open-portal",
+          "name": "Открыть портал",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Разверните и разместите колодец на твёрдой поверхности, чтобы создать двусторонний портал.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "1к8 часов"
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "open-portal",
+        "name": {
+          "en": "Open Portal",
+          "ru": "Открыть портал"
+        },
+        "summary": {
+          "en": "Unfold and place the well on a solid surface to create a two-way portal.",
+          "ru": "Разверните и разместите колодец на твёрдой поверхности, чтобы создать двусторонний портал."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "1d8 hours",
+        "ru": "1к8 часов"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once *well of many worlds* has opened a portal"
+    },
+    {
+      "value": "1d8",
+      "quote": "1d8 hours"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

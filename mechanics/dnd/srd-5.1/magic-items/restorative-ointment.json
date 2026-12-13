@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "basedOn": "523b0c4b42b28e75",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "apply",
+          "name": "Swallow or Apply",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "touch"
+          },
+          "damageParts": [
+            {
+              "dice": "2d8",
+              "type": "Healing",
+              "bonus": 2
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d4",
+          "bonus": 1
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "apply",
+          "name": "Проглотить или нанести",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "touch"
+          },
+          "damageParts": [
+            {
+              "dice": "2d8",
+              "type": "Healing",
+              "bonus": 2
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d4",
+          "bonus": 1
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "apply",
+        "name": {
+          "en": "Swallow or Apply",
+          "ru": "Проглотить или нанести"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "touch",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "2d8",
+            "bonus": 2,
+            "type": "Healing"
+          }
+        ],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": "1d4+1",
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d4+1",
+      "quote": "1d4 + 1 doses"
+    },
+    {
+      "value": "1",
+      "quote": "one dose"
+    },
+    {
+      "value": "2d8",
+      "quote": "2d8 + 2 hit points"
+    },
+    {
+      "value": "2",
+      "quote": "2d8 + 2 hit points"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

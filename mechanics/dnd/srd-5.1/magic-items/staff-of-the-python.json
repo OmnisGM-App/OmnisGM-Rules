@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "basedOn": "32075be4c17e96ec",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "transform",
+          "name": "Transform Staff",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Throw the staff on the ground; it becomes a giant constrictor snake under your control.",
+          "range": {
+            "kind": "distance",
+            "normal": 10
+          }
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "transform",
+          "name": "Превращение посоха",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Бросить посох на землю; он превращается в гигантскую удавку под вашим контролем.",
+          "range": {
+            "kind": "distance",
+            "normal": 10
+          }
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "transform",
+        "name": {
+          "en": "Transform Staff",
+          "ru": "Превращение посоха"
+        },
+        "summary": {
+          "en": "Throw the staff on the ground; it becomes a giant constrictor snake under your control.",
+          "ru": "Бросить посох на землю; он превращается в гигантскую удавку под вашим контролем."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 10,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10",
+      "quote": "within 10 feet of you"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

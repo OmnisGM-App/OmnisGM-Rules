@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "basedOn": "d498389f5d9adfb6",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "lower-hood",
+          "name": "Lower the Hood",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Lower the hood, reducing the light to dim light in a 5-foot radius."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "lower-hood",
+          "name": "Опустить заслонку",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Опустить заслонку, уменьшая свет до тусклого в радиусе 5 футов."
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "lower-hood",
+        "name": {
+          "en": "Lower the Hood",
+          "ru": "Опустить заслонку"
+        },
+        "summary": {
+          "en": "Lower the hood, reducing the light to dim light in a 5-foot radius.",
+          "ru": "Опустить заслонку, уменьшая свет до тусклого в радиусе 5 футов."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

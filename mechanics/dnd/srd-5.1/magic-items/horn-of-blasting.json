@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "basedOn": "e113dc512cb4ea02",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "blast",
+          "name": "Blow the horn",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Creatures in a 30-foot cone take thunder damage and may be deafened.",
+          "save": {
+            "ability": "con",
+            "dc": 15,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "5d6",
+              "type": "Thunder"
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "blast",
+          "name": "Протрубить в рог",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Существа в 30-футовом конусе получают урон звуком и могут быть оглушены.",
+          "save": {
+            "ability": "con",
+            "dc": 15,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "5d6",
+              "type": "Thunder"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "blast",
+        "name": {
+          "en": "Blow the horn",
+          "ru": "Протрубить в рог"
+        },
+        "summary": {
+          "en": "Creatures in a 30-foot cone take thunder damage and may be deafened.",
+          "ru": "Существа в 30-футовом конусе получают урон звуком и могут быть оглушены."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "half"
+        },
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "5d6",
+            "bonus": null,
+            "type": "Thunder"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "15",
+      "quote": "DC 15 Constitution saving throw"
+    },
+    {
+      "value": "5d6",
+      "quote": "5d6 thunder damage"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

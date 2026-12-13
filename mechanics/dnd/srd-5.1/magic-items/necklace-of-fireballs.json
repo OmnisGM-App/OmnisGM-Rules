@@ -1,0 +1,125 @@
+{
+  "format": 1,
+  "basedOn": "18f5bd9d3327943b",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "throw-beads",
+          "name": "Throw Beads",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Throw one or more beads, detonating a fireball.",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d6",
+          "bonus": 3
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "throw-beads",
+          "name": "Метнуть бусины",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Метнуть одну или несколько бусин, вызывая взрыв огненного шара.",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d6",
+          "bonus": 3
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "throw-beads",
+        "name": {
+          "en": "Throw Beads",
+          "ru": "Метнуть бусины"
+        },
+        "summary": {
+          "en": "Throw one or more beads, detonating a fireball.",
+          "ru": "Метнуть одну или несколько бусин, вызывая взрыв огненного шара."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": "1d6+3",
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d6+3",
+      "quote": "1d6 + 3 beads"
+    },
+    {
+      "value": "60",
+      "quote": "up to 60 feet away"
+    },
+    {
+      "value": "1",
+      "quote": "increase the level of the *fireball* by 1 for each bead beyond the first"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "format": 1,
+  "basedOn": "d7e921450bc20b74",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Drink",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "Potion of Climbing",
+        "effects": [
+          {
+            "target": "speed.climb",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "stat": "speed"
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Athletics"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Выпить",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "Зелье лазания",
+        "effects": [
+          {
+            "target": "speed.climb",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "stat": "speed"
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Athletics"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink",
+          "ru": "Выпить"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Potion of Climbing",
+        "ru": "Зелье лазания"
+      },
+      "effects": [
+        {
+          "target": "speed.climb",
+          "roll": null,
+          "defence": null,
+          "op": "setBase",
+          "value": 0,
+          "dice": null,
+          "stat": "speed",
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": {
+            "kind": "stat",
+            "tags": null,
+            "statId": [
+              "skills.Athletics"
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "advantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

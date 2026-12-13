@@ -1,0 +1,102 @@
+{
+  "format": 1,
+  "basedOn": "cc38f7c0fbd579de",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "activate",
+          "name": "Activate",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Transport yourself and willing creatures you can see to an extraplanar paradise.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "ten days"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "activate",
+          "name": "Активировать",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Перенесите себя и видимых согласных существ во внепланарный рай.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "десять дней"
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "activate",
+        "name": {
+          "en": "Activate",
+          "ru": "Активировать"
+        },
+        "summary": {
+          "en": "Transport yourself and willing creatures you can see to an extraplanar paradise.",
+          "ru": "Перенесите себя и видимых согласных существ во внепланарный рай."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "ten days",
+        "ru": "десять дней"
+      }
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "The rod can't be used again until ten days have passed."
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

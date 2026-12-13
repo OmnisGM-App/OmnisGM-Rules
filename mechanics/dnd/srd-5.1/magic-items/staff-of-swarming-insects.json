@@ -1,0 +1,188 @@
+{
+  "format": 1,
+  "basedOn": "1734a8047f03d03f",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "giant-insect",
+          "name": "Giant Insect",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "insect-plague",
+          "name": "Insect Plague",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "insect-cloud",
+          "name": "Insect Cloud",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 4
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "giant-insect",
+          "name": "Гигантское насекомое",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "insect-plague",
+          "name": "Нашествие насекомых",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "insect-cloud",
+          "name": "Облако насекомых",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 4
+          }
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "giant-insect",
+        "name": {
+          "en": "Giant Insect",
+          "ru": "Гигантское насекомое"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 4,
+        "costMax": null
+      },
+      {
+        "key": "insect-plague",
+        "name": {
+          "en": "Insect Plague",
+          "ru": "Нашествие насекомых"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 5,
+        "costMax": null
+      },
+      {
+        "key": "insect-cloud",
+        "name": {
+          "en": "Insect Cloud",
+          "ru": "Облако насекомых"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 10,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6+4"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10",
+      "quote": "10 charges"
+    },
+    {
+      "value": "1d6+4",
+      "quote": "1d6 + 4"
+    },
+    {
+      "value": "4",
+      "quote": "giant insect* (4 charges)"
+    },
+    {
+      "value": "5",
+      "quote": "insect plague* (5 charges)"
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 charge"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

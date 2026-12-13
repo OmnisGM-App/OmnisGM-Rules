@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "basedOn": "f64186553b419579",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Drink Potion",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Regain hit points according to the potion's rarity.",
+          "damageParts": [
+            {
+              "dice": "2d4",
+              "type": "Healing",
+              "bonus": 2
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Выпить зелье",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Восстанавливаете хиты в зависимости от редкости зелья.",
+          "damageParts": [
+            {
+              "dice": "2d4",
+              "type": "Healing",
+              "bonus": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink Potion",
+          "ru": "Выпить зелье"
+        },
+        "summary": {
+          "en": "Regain hit points according to the potion's rarity.",
+          "ru": "Восстанавливаете хиты в зависимости от редкости зелья."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [
+          {
+            "dice": "2d4",
+            "bonus": 2,
+            "type": "Healing"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2d4",
+      "quote": "2d4 + 2"
+    },
+    {
+      "value": "2",
+      "quote": "2d4 + 2"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

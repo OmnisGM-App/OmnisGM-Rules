@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "basedOn": "7bd55f407631b2c2",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [selector]: status.effects[0].roll — The effect applies to all attack rolls, but the bonus applies only to attacks made with the coated item. («the coated item is magical and has a +3 bonus to attack and damage rolls»)",
+    "critic [selector]: status.effects[1].roll — The effect applies to damage rolls for all attacks, but the bonus applies only to damage rolls made with the coated item. («the coated item is magical and has a +3 bonus to attack and damage rolls»)"
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

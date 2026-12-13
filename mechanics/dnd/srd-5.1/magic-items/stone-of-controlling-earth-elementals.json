@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "basedOn": "e4acc91299af8ee0",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "summon-earth-elemental",
+          "name": "Summon Earth Elemental",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Speak the command word while the stone is touching the ground to summon an earth elemental, as if casting conjure elemental.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "summon-earth-elemental",
+          "name": "Призвать земляного элементаля",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Произнесите командное слово, пока камень касается земли, чтобы призвать земляного элементаля, как при наложении заклинания сотворение элементаля.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "summon-earth-elemental",
+        "name": {
+          "en": "Summon Earth Elemental",
+          "ru": "Призвать земляного элементаля"
+        },
+        "summary": {
+          "en": "Speak the command word while the stone is touching the ground to summon an earth elemental, as if casting conjure elemental.",
+          "ru": "Произнесите командное слово, пока камень касается земли, чтобы призвать земляного элементаля, как при наложении заклинания сотворение элементаля."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "can't be used this way again until the next dawn"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

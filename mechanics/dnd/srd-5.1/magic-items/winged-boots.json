@@ -1,0 +1,93 @@
+{
+  "format": 1,
+  "basedOn": "3439101c90d17313",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "effects": [
+        {
+          "target": "speed.fly",
+          "op": "set",
+          "value": 0,
+          "terms": [
+            {
+              "stat": "speed"
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0
+      }
+    },
+    "ru": {
+      "effects": [
+        {
+          "target": "speed.fly",
+          "op": "set",
+          "value": 0,
+          "terms": [
+            {
+              "stat": "speed"
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0
+      }
+    }
+  },
+  "answer": {
+    "actions": [],
+    "effects": [
+      {
+        "target": "speed.fly",
+        "roll": null,
+        "defence": null,
+        "op": "set",
+        "value": 0,
+        "dice": null,
+        "stat": "speed",
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 4,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "4",
+      "quote": "up to 4 hours"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

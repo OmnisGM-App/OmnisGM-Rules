@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "basedOn": "abd1ce42ec6e1c74",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "enemy-detection",
+          "name": "Enemy Detection",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Speak the command word to sense the direction of the nearest hostile creature within 60 feet for the next minute while holding the wand.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "enemy-detection",
+          "name": "Обнаружение врагов",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Произнесите командное слово, чтобы в течение следующей минуты знать направление к ближайшему враждебному существу в пределах 60 футов, пока держите палочку.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "enemy-detection",
+        "name": {
+          "en": "Enemy Detection",
+          "ru": "Обнаружение врагов"
+        },
+        "summary": {
+          "en": "Speak the command word to sense the direction of the nearest hostile creature within 60 feet for the next minute while holding the wand.",
+          "ru": "Произнесите командное слово, чтобы в течение следующей минуты знать направление к ближайшему враждебному существу в пределах 60 футов, пока держите палочку."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 7,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6+1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "7",
+      "quote": "7 charges"
+    },
+    {
+      "value": "1",
+      "quote": "1 charge"
+    },
+    {
+      "value": "1d6+1",
+      "quote": "1d6 + 1 expended charges"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

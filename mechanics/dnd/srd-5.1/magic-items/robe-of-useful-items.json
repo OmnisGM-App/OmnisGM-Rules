@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "basedOn": "be7656b2feb1b3a0",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "detach-patch",
+          "name": "Detach a Patch",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "detach-patch",
+          "name": "Отсоединить заплатку",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "detach-patch",
+        "name": {
+          "en": "Detach a Patch",
+          "ru": "Отсоединить заплатку"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "detach one of the patches"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

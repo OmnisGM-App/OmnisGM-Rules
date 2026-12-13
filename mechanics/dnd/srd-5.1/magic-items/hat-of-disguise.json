@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "basedOn": "1676a01d0cadff67",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "disguise-self",
+          "name": "Disguise Self",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Cast disguise self from the hat."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "disguise-self",
+          "name": "Маскировка",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Сотворить заклинание «маскировка» из шляпы."
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "disguise-self",
+        "name": {
+          "en": "Disguise Self",
+          "ru": "Маскировка"
+        },
+        "summary": {
+          "en": "Cast disguise self from the hat.",
+          "ru": "Сотворить заклинание «маскировка» из шляпы."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "basedOn": "18ac2997ee40c216",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-web",
+          "name": "Cast Web",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Cast web (save DC 15).",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-web",
+          "name": "Наложить «Паутину»",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Наложить заклинание «паутина» (СЛ спасброска 15).",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "cast-web",
+        "name": {
+          "en": "Cast Web",
+          "ru": "Наложить «Паутину»"
+        },
+        "summary": {
+          "en": "Cast web (save DC 15).",
+          "ru": "Наложить заклинание «паутина» (СЛ спасброска 15)."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 7,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d6+1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "7",
+      "quote": "7 charges"
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 of its charges"
+    },
+    {
+      "value": "1d6+1",
+      "quote": "1d6 + 1"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

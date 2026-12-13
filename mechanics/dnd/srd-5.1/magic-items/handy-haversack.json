@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "basedOn": "c92eeba140da0170",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "retrieve-item",
+          "name": "Retrieve an Item",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Retrieve an item from the haversack."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "retrieve-item",
+          "name": "Извлечь предмет",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Извлечь предмет из рюкзака."
+        }
+      ]
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "retrieve-item",
+        "name": {
+          "en": "Retrieve an Item",
+          "ru": "Извлечь предмет"
+        },
+        "summary": {
+          "en": "Retrieve an item from the haversack.",
+          "ru": "Извлечь предмет из рюкзака."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

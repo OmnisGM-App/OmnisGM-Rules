@@ -1,0 +1,198 @@
+{
+  "format": 1,
+  "basedOn": "8fe64cb68d4decc0",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "spectral-ram",
+          "name": "Spectral Ram",
+          "actionType": "action",
+          "roll": "attack",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "2d10",
+              "type": "Force"
+            }
+          ],
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        {
+          "key": "break-object",
+          "name": "Break an Object",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "spectral-ram",
+          "name": "Призрачный таран",
+          "actionType": "action",
+          "roll": "attack",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "2d10",
+              "type": "Force"
+            }
+          ],
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        {
+          "key": "break-object",
+          "name": "Сломать предмет",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "spectral-ram",
+        "name": {
+          "en": "Spectral Ram",
+          "ru": "Призрачный таран"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "attack",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "2d10",
+            "bonus": null,
+            "type": "Force"
+          }
+        ],
+        "cost": 1,
+        "costMax": 3
+      },
+      {
+        "key": "break-object",
+        "name": {
+          "en": "Break an Object",
+          "ru": "Сломать предмет"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": 3
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "3 charges"
+    },
+    {
+      "value": "1d3",
+      "quote": "1d3 expended charges daily at dawn"
+    },
+    {
+      "value": "1",
+      "quote": "1 to 3 of its charges"
+    },
+    {
+      "value": "60",
+      "quote": "within 60 feet"
+    },
+    {
+      "value": "2d10",
+      "quote": "2d10 force damage"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

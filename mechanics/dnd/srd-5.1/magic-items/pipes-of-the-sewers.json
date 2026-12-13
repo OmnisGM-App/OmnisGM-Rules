@@ -1,0 +1,150 @@
+{
+  "format": 1,
+  "basedOn": "8d0a9e47d041822c",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "play",
+          "name": "Play",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Play the pipes."
+        },
+        {
+          "key": "call-rats",
+          "name": "Call Rats",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "While playing, expend charges to call rat swarms.",
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "play",
+          "name": "Играть",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Играть на свирели."
+        },
+        {
+          "key": "call-rats",
+          "name": "Призвать крыс",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Во время игры потратить заряды, чтобы призвать рои крыс.",
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d3"
+          }
+        }
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "play",
+        "name": {
+          "en": "Play",
+          "ru": "Играть"
+        },
+        "summary": {
+          "en": "Play the pipes.",
+          "ru": "Играть на свирели."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "call-rats",
+        "name": {
+          "en": "Call Rats",
+          "ru": "Призвать крыс"
+        },
+        "summary": {
+          "en": "While playing, expend charges to call rat swarms.",
+          "ru": "Во время игры потратить заряды, чтобы призвать рои крыс."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": 3
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "The pipes have 3 charges."
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 to 3 charges"
+    },
+    {
+      "value": "1d3",
+      "quote": "regain 1d3 expended charges"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}

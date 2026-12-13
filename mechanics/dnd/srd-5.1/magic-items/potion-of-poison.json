@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "basedOn": "d58f90a4a9f88649",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Drink",
+          "actionType": "other",
+          "roll": "save",
+          "save": {
+            "ability": "con",
+            "dc": 13,
+            "onSuccess": "none"
+          },
+          "damageParts": [
+            {
+              "dice": "3d6",
+              "type": "Poison"
+            }
+          ]
+        }
+      ],
+      "status": {
+        "name": "Poisoned",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Poisoned"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Выпить",
+          "actionType": "other",
+          "roll": "save",
+          "save": {
+            "ability": "con",
+            "dc": 13,
+            "onSuccess": "none"
+          },
+          "damageParts": [
+            {
+              "dice": "3d6",
+              "type": "Poison"
+            }
+          ]
+        }
+      ],
+      "status": {
+        "name": "Отравлен",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Poisoned"
+          }
+        ]
+      }
+    }
+  },
+  "answer": {
+    "actions": [
+      {
+        "key": "drink",
+        "name": {
+          "en": "Drink",
+          "ru": "Выпить"
+        },
+        "summary": null,
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 13,
+          "onSuccess": "none"
+        },
+        "range": null,
+        "damageParts": [
+          {
+            "dice": "3d6",
+            "bonus": null,
+            "type": "Poison"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Poisoned",
+        "ru": "Отравлен"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Poisoned"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "3d6",
+      "quote": "3d6 poison damage"
+    },
+    {
+      "value": "13",
+      "quote": "DC 13 Constitution saving throw"
+    }
+  ],
+  "run": {
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
+  }
+}
