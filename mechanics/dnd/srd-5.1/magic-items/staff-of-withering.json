@@ -8,66 +8,10 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "own": true
-          },
-          "op": "addPart",
-          "value": 0,
-          "part": {
-            "dice": "2d10",
-            "type": "Necrotic"
-          },
-          "when": "optional"
-        }
-      ],
-      "uses": {
-        "max": 3,
-        "used": 0,
-        "recharge": {
-          "dawn": {
-            "dice": "1d3"
-          }
-        }
-      }
-    },
-    "ru": {
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "own": true
-          },
-          "op": "addPart",
-          "value": 0,
-          "part": {
-            "dice": "2d10",
-            "type": "Necrotic"
-          },
-          "when": "optional"
-        }
-      ],
-      "uses": {
-        "max": 3,
-        "used": 0,
-        "recharge": {
-          "dawn": {
-            "dice": "1d3"
-          }
-        }
-      }
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [],
@@ -135,6 +79,9 @@
       "value": "0",
       "quote": "extra 2d10 necrotic damage"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the extra damage costs 1 charge in the text, and the sheet adds it as a free optional part."
   ],
   "run": {
     "mode": "codex",

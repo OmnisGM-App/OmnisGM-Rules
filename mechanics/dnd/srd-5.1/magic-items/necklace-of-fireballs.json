@@ -8,60 +8,10 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "throw-beads",
-          "name": "Throw Beads",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Throw one or more beads, detonating a fireball.",
-          "range": {
-            "kind": "distance",
-            "normal": 60
-          },
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "uses": {
-        "max": 6,
-        "used": 0,
-        "maxRoll": {
-          "dice": "1d6",
-          "bonus": 3
-        }
-      }
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "throw-beads",
-          "name": "Метнуть бусины",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Метнуть одну или несколько бусин, вызывая взрыв огненного шара.",
-          "range": {
-            "kind": "distance",
-            "normal": 60
-          },
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "uses": {
-        "max": 6,
-        "used": 0,
-        "maxRoll": {
-          "dice": "1d6",
-          "bonus": 3
-        }
-      }
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [
@@ -116,6 +66,9 @@
       "value": "1",
       "quote": "increase the level of the *fireball* by 1 for each bead beyond the first"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the text lets you expend 1 or more charges (or beads) at once, and the action pins a cost of 1."
   ],
   "run": {
     "mode": "codex",

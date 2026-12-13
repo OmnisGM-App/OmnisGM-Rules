@@ -8,36 +8,10 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "effects": [
-        {
-          "target": "ac",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        }
-      ]
-    },
-    "ru": {
-      "effects": [
-        {
-          "target": "ac",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [],
@@ -66,6 +40,9 @@
       "value": "1",
       "quote": "+1 bonus to AC"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the AC bonus has no inArmor condition, while the text grants it only while the armor is worn."
   ],
   "run": {
     "mode": "codex",

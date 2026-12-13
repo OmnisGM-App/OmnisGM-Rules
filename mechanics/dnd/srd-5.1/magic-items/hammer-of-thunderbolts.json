@@ -8,160 +8,10 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "hurl",
-          "name": "Hurl the Hammer",
-          "actionType": "action",
-          "roll": "attack",
-          "summary": "Expend a charge to make a ranged weapon attack with the hammer. On a hit, creatures near the target must save or be stunned.",
-          "range": {
-            "kind": "distance",
-            "normal": 20,
-            "max": 60
-          },
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "test",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "effect",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "abilities.str.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 4
-            }
-          ],
-          "cap": 30
-        }
-      ],
-      "uses": {
-        "max": 5,
-        "used": 0,
-        "recharge": {
-          "dawn": {
-            "dice": "1d4",
-            "bonus": 1
-          }
-        }
-      }
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "hurl",
-          "name": "Метнуть молот",
-          "actionType": "action",
-          "roll": "attack",
-          "summary": "Потратьте заряд и совершите дальнобойную атаку молотом. При попадании существа рядом с целью должны совершить спасбросок, иначе будут ошеломлены.",
-          "range": {
-            "kind": "distance",
-            "normal": 20,
-            "max": 60
-          },
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "test",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "effect",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "abilities.str.score",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 4
-            }
-          ],
-          "cap": 30
-        }
-      ],
-      "uses": {
-        "max": 5,
-        "used": 0,
-        "recharge": {
-          "dawn": {
-            "dice": "1d4",
-            "bonus": 1
-          }
-        }
-      }
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [
@@ -298,6 +148,9 @@
       "value": "1d4+1",
       "quote": "1d4 + 1 expended charges"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the +4 Strength needs attunement with a belt of giant strength and gauntlets of ogre power; the sheet lost that condition."
   ],
   "run": {
     "mode": "codex",

@@ -8,54 +8,10 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "lightning-bolt",
-          "name": "Lightning Bolt",
-          "actionType": "action",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "uses": {
-        "max": 7,
-        "used": 0,
-        "recharge": {
-          "dawn": {
-            "dice": "1d6",
-            "bonus": 1
-          }
-        }
-      }
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "lightning-bolt",
-          "name": "Молния",
-          "actionType": "action",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        }
-      ],
-      "uses": {
-        "max": 7,
-        "used": 0,
-        "recharge": {
-          "dawn": {
-            "dice": "1d6",
-            "bonus": 1
-          }
-        }
-      }
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [
@@ -103,6 +59,9 @@
       "value": "1d6+1",
       "quote": "1d6 + 1 expended charges"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the text lets you expend 1 or more charges (or beads) at once, and the action pins a cost of 1."
   ],
   "run": {
     "mode": "codex",

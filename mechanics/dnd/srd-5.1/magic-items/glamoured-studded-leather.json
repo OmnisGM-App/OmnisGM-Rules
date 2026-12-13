@@ -8,54 +8,10 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "change-appearance",
-          "name": "Change Appearance",
-          "actionType": "bonus",
-          "roll": "none",
-          "summary": "Speak the command word to change the armor's illusory appearance."
-        }
-      ],
-      "effects": [
-        {
-          "target": "ac",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        }
-      ]
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "change-appearance",
-          "name": "Изменить облик",
-          "actionType": "bonus",
-          "roll": "none",
-          "summary": "Произнесите командное слово, чтобы изменить иллюзорный облик доспеха."
-        }
-      ],
-      "effects": [
-        {
-          "target": "ac",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [
@@ -104,6 +60,9 @@
       "value": "1",
       "quote": "+1 bonus to AC"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the AC bonus has no inArmor condition, while the text grants it only while the armor is worn."
   ],
   "run": {
     "mode": "codex",

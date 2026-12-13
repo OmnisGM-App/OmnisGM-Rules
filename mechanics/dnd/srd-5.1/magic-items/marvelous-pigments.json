@@ -8,20 +8,10 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "uses": {
-        "max": 1000,
-        "used": 0
-      }
-    },
-    "ru": {
-      "uses": {
-        "max": 1000,
-        "used": 0
-      }
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [],
@@ -44,6 +34,9 @@
       "value": "1000",
       "quote": "1,000 square feet"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the pool counts 1,000 square feet instead of 1d4 pots, and no action spends it."
   ],
   "run": {
     "mode": "codex",
