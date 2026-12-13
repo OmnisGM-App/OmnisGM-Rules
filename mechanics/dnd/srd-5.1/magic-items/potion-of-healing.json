@@ -8,57 +8,20 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "drink",
-          "name": "Drink Potion",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Regain hit points according to the potion's rarity.",
-          "damageParts": [
-            {
-              "dice": "2d4",
-              "type": "Healing",
-              "bonus": 2
-            }
-          ]
-        }
-      ]
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "drink",
-          "name": "Выпить зелье",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Восстанавливаете хиты в зависимости от редкости зелья.",
-          "damageParts": [
-            {
-              "dice": "2d4",
-              "type": "Healing",
-              "bonus": 2
-            }
-          ]
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [
       {
         "key": "drink",
         "name": {
-          "en": "Drink Potion",
-          "ru": "Выпить зелье"
+          "en": "Drink",
+          "ru": "Выпить"
         },
-        "summary": {
-          "en": "Regain hit points according to the potion's rarity.",
-          "ru": "Восстанавливаете хиты в зависимости от редкости зелья."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -88,6 +51,9 @@
       "value": "2",
       "quote": "2d4 + 2"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: one record covers four potencies (2d4 + 2 up to 10d4 + 20 by rarity), and the answer pins the Common heal for all of them."
   ],
   "run": {
     "mode": "codex",

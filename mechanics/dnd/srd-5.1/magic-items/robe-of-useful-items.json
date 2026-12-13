@@ -8,34 +8,10 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "detach-patch",
-          "name": "Detach a Patch",
-          "actionType": "action",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        }
-      ]
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "detach-patch",
-          "name": "Отсоединить заплатку",
-          "actionType": "action",
-          "roll": "none",
-          "cost": {
-            "amount": 1
-          }
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
   "answer": {
     "actions": [
@@ -45,7 +21,10 @@
           "en": "Detach a Patch",
           "ru": "Отсоединить заплатку"
         },
-        "summary": null,
+        "summary": {
+          "en": "Detach a patch to turn it into the object or creature it represents.",
+          "ru": "Отсоедините заплатку, чтобы превратить её в изображённый предмет или существо."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -65,6 +44,9 @@
       "value": "1",
       "quote": "detach one of the patches"
     }
+  ],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: an action has a cost of 1 but the sheet has no uses pool to draw it from."
   ],
   "run": {
     "mode": "codex",

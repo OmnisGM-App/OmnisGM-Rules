@@ -8,7 +8,7 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
     "en": {},
     "ru": {}
@@ -20,6 +20,9 @@
     "status": null
   },
   "quotes": [],
+  "blocked": [
+    "review [OmnisGM-Rules#605]: the answer is empty, but the rules text states an effect that its srd-5.2 twin represents; blocked until a run represents it."
+  ],
   "run": {
     "mode": "codex",
     "at": "2026-12-13",

@@ -10,16 +10,68 @@
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "status": {
+        "name": "Wounded",
+        "effects": [
+          {
+            "op": "repeatSave",
+            "value": 0,
+            "repeatSave": {
+              "ability": "con",
+              "dc": 15,
+              "at": "turnStart",
+              "notSpell": true
+            }
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Ранен",
+        "effects": [
+          {
+            "op": "repeatSave",
+            "value": 0,
+            "repeatSave": {
+              "ability": "con",
+              "dc": 15,
+              "at": "turnStart",
+              "notSpell": true
+            }
+          }
+        ]
+      }
+    }
   },
   "answer": {
     "actions": [],
     "effects": [],
     "uses": null,
-    "status": null
+    "status": {
+      "name": {
+        "en": "Wounded",
+        "ru": "Ранен"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": {
+        "ability": "con",
+        "dc": 15,
+        "at": "turnStart"
+      },
+      "nested": null
+    }
   },
-  "quotes": [],
+  "quotes": [
+    {
+      "value": "15",
+      "quote": "DC 15 Constitution saving throw"
+    }
+  ],
   "run": {
     "mode": "codex",
     "at": "2026-12-13",
