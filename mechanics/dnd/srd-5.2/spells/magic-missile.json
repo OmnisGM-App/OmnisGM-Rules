@@ -3,7 +3,7 @@
   "basedOn": "6b9d8d64d929cfdf",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -37,8 +37,50 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "1d4",
+        "bonus": 1,
+        "type": "Force",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": {
+      "base": 3,
+      "perSlot": 1,
+      "cantripLadder": false
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d4",
+      "quote": "1d4 + 1 Force damage"
+    },
+    {
+      "value": "1",
+      "quote": "1d4 + 1 Force damage"
+    },
+    {
+      "value": "3",
+      "quote": "three glowing darts"
+    },
+    {
+      "value": "1",
+      "quote": "one more dart for each spell slot level above 1"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "75d1119b2804f274",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,60 +13,40 @@
     "en": {
       "attackType": "save",
       "saveAbility": "dex",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Faerie Fire",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "incoming": true
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "defence": {
-              "kind": "immunity",
-              "against": "Invisible"
-            },
-            "op": "add",
-            "value": 0
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     },
     "ru": {
       "attackType": "save",
       "saveAbility": "dex",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Огонь фей",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "incoming": true
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "defence": {
-              "kind": "immunity",
-              "against": "Invisible"
-            },
-            "op": "add",
-            "value": 0
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "For the duration, objects and affected creatures shed Dim Light in a 10-foot radius and can't benefit from the Invisible condition.",
+      "reason": "The spell prevents affected creatures from benefiting from Invisible after a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Attack rolls against an affected creature or object have Advantage if the attacker can see it.",
+      "reason": "The advantage applies to attacks against a target affected by a failed save and depends on the attacker seeing it.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

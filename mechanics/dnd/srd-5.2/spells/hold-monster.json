@@ -3,7 +3,7 @@
   "basedOn": "e4375c6ec9f9804e",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The target must succeed on a Wisdom saving throw or have the Paralyzed condition for the duration.",
+      "reason": "A condition imposed by a failed save cannot be represented as a status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "At the end of each of its turns, the target repeats the save, ending the spell on itself on a success.",
+      "reason": "A repeated save against the spell save DC cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You can target one additional creature for each spell slot level above 5.",
+      "reason": "Additional targets at higher slot levels cannot be represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

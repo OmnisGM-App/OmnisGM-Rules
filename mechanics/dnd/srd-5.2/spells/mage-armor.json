@@ -3,7 +3,7 @@
   "basedOn": "f3f81dfd470fa6ee",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -25,8 +25,7 @@
               {
                 "const": 13
               }
-            ],
-            "when": "noArmor"
+            ]
           }
         ]
       }
@@ -46,15 +45,65 @@
               {
                 "const": 13
               }
-            ],
-            "when": "noArmor"
+            ]
           }
         ]
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Mage Armor",
+        "ru": "Доспехи мага"
+      },
+      "effects": [
+        {
+          "target": "ac",
+          "roll": null,
+          "defence": null,
+          "op": "setBase",
+          "value": 13,
+          "dice": null,
+          "stat": "abilities.dex.mod",
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "13",
+      "quote": "the target's base AC becomes 13 plus its Dexterity modifier"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The spell ends early if the target dons armor.",
+      "reason": "Donning armor cannot end the status automatically.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "b13fccd3326a9c4b",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,42 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On each of your turns until the spell ends, you can take a Magic action to target another creature but can't target a creature again if it has succeeded on a save against this casting of the spell.",
+      "reason": "Repeated targeting and its restriction cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The target has the Unconscious condition. It wakes up if it takes any damage or if another creature takes an action to shake it awake.",
+      "reason": "The condition is imposed on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "The target has the Frightened condition. On each of its turns, the Frightened target must take the Dash action and move away from you by the safest and shortest route available. If the target moves to a space at least 60 feet away from you where it can't see you, this effect ends.",
+      "reason": "The condition and its forced movement are imposed on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "The target has the Poisoned condition.",
+      "reason": "The condition is imposed on a failed save.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "4dab79fee6acc2cc",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -57,8 +57,77 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Mind Blank",
+        "ru": "Пустой разум"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "immunity",
+            "against": "Psychic",
+            "except": null
+          },
+          "op": "set",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "immunity",
+            "against": "Charmed",
+            "except": null
+          },
+          "op": "set",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The target is also unaffected by anything that would sense its emotions or alignment, read its thoughts, or magically detect its location, and no spell—not even *Wish*—can gather information about the target, observe it remotely, or control its mind.",
+      "reason": "These protections against sensing and magical effects cannot be represented as damage or condition immunities.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

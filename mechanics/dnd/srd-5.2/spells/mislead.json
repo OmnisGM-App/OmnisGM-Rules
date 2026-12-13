@@ -3,7 +3,7 @@
   "basedOn": "093262afa539581b",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -12,7 +12,7 @@
   "sheet": {
     "en": {
       "status": {
-        "name": "Invisible",
+        "name": "Mislead",
         "effects": [
           {
             "op": "giveCondition",
@@ -20,15 +20,12 @@
             "condition": "Invisible"
           }
         ],
-        "clearsOn": [
-          "damage",
-          "attackRoll"
-        ]
+        "clearsOn": "attackRoll"
       }
     },
     "ru": {
       "status": {
-        "name": "Невидимый",
+        "name": "Введение в заблуждение",
         "effects": [
           {
             "op": "giveCondition",
@@ -36,15 +33,46 @@
             "condition": "Invisible"
           }
         ],
-        "clearsOn": [
-          "damage",
-          "attackRoll"
-        ]
+        "clearsOn": "attackRoll"
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Mislead",
+        "ru": "Введение в заблуждение"
+      },
+      "effects": [],
+      "clearsOn": [
+        "attackRoll"
+      ],
+      "conditions": [
+        "Invisible"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "the invisibility ends immediately after you make an attack roll, deal damage, or cast a spell",
+      "reason": "The sheet cannot end the invisibility when the bearer deals damage or casts a spell.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

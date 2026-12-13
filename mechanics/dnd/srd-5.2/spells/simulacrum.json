@@ -3,7 +3,7 @@
   "basedOn": "68ef699815d3bb2c",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,47 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "It uses the game statistics of the original creature at the time of casting, except it is a Construct, its Hit Point maximum is half as much, and it can't cast this spell.",
+      "reason": "The sheet cannot represent the created creature and its modified statistics.",
+      "kind": "other"
+    },
+    {
+      "quote": "The simulacrum can't gain levels, and it can't take Short or Long Rests.",
+      "reason": "The created creature's restrictions cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "If the simulacrum takes damage, the only way to restore its Hit Points is to repair it as you take a Long Rest, during which you expend components worth 100 GP per Hit Point restored.",
+      "reason": "The repair restriction and cost cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "The simulacrum lasts until it drops to 0 Hit Points, at which point it reverts to snow and melts away.",
+      "reason": "The created creature's ending cannot be tracked.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If you cast this spell again, any simulacrum you created with this spell is instantly destroyed.",
+      "reason": "The created creature's replacement cannot be tracked.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,88 +3,42 @@
   "basedOn": "7dcbc86db29cdfe5",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "higherLevels": {
-        "damageParts": [
-          {
-            "dice": "1d8",
-            "type": "Acid",
-            "typeChoices": [
-              "Acid",
-              "Cold",
-              "Fire",
-              "Lightning"
-            ]
-          }
-        ]
-      },
-      "status": {
-        "name": "Conjure Minor Elementals",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "addPart",
-            "value": 0,
-            "part": {
-              "dice": "2d8",
-              "type": "Acid"
-            },
-            "when": "optional"
-          }
-        ]
-      }
-    },
-    "ru": {
-      "higherLevels": {
-        "damageParts": [
-          {
-            "dice": "1d8",
-            "type": "Acid",
-            "typeChoices": [
-              "Acid",
-              "Cold",
-              "Fire",
-              "Lightning"
-            ]
-          }
-        ]
-      },
-      "status": {
-        "name": "Призыв малых элементалей",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "addPart",
-            "value": 0,
-            "part": {
-              "dice": "2d8",
-              "type": "Acid"
-            },
-            "when": "optional"
-          }
-        ]
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "any attack you make deals an extra 2d8 damage when you hit a creature in the Emanation. This damage is Acid, Cold, Fire, or Lightning (your choice when you make the attack).",
+      "reason": "An extra damage part cannot represent a choice of damage type on each attack.",
+      "kind": "choice"
+    },
+    {
+      "quote": "The damage increases by 1d8 for each spell slot level above 4.",
+      "reason": "The scaling applies to an extra damage part whose choice of type cannot be represented.",
+      "kind": "damage-roll"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "93b6566f4de09976",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,42 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "You gain the ability to enter a tree and move from inside it to inside another tree of the same kind within 500 feet.",
+      "reason": "Travel between trees cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "You must use 5 feet of movement to enter a tree.",
+      "reason": "The movement cost cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "You appear in a spot of your choice within 5 feet of the destination tree, using another 5 feet of movement.",
+      "reason": "The destination and additional movement cost cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "You can use this transportation ability only once on each of your turns.",
+      "reason": "The per-turn limit on transportation cannot be tracked.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

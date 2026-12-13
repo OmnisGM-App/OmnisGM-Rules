@@ -3,7 +3,7 @@
   "basedOn": "2e1d61ea6733054b",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -33,8 +33,50 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "str",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "3d6",
+        "bonus": null,
+        "type": "Bludgeoning",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3d6",
+      "quote": "3d6 Bludgeoning damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "it has the Restrained condition until the spell ends",
+      "reason": "The condition is imposed on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "A creature also makes that save if it enters the area or ends it turn there. A creature makes that save only once per turn.",
+      "reason": "The recurring area save and damage cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "A Restrained creature can take an action to make a Strength (Athletics) check against your spell save DC, ending the condition on itself on a success.",
+      "reason": "The check to escape the condition cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

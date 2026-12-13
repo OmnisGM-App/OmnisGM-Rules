@@ -3,7 +3,7 @@
   "basedOn": "f445732d36424081",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,42 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "cha",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "While there, the target has the Incapacitated condition.",
+      "reason": "The condition is imposed on a target through a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "be transported to a harmless demiplane",
+      "reason": "Transport to another plane is not represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "One creature",
+      "reason": "The number of targets is not represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "one additional creature for each spell slot level above 4",
+      "reason": "Additional targets at higher slot levels are not represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

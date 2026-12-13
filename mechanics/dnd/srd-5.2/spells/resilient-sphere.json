@@ -3,7 +3,7 @@
   "basedOn": "1941a405749eab00",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "a creature or object inside can't be damaged by attacks or effects originating from outside",
+      "reason": "Protection applies only to damage originating outside the sphere.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "nor can a creature inside the sphere damage anything outside it",
+      "reason": "The restriction on dealing damage across the barrier cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "roll the sphere at up to half the creature's Speed",
+      "reason": "The sphere's movement depends on the enclosed creature's Speed.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "7ed06db1763e95d4",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,37 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Choose up to five falling creatures within range.",
+      "reason": "The sheet cannot track the limit on affected creatures.",
+      "kind": "count"
+    },
+    {
+      "quote": "A falling creature's rate of descent slows to 60 feet per round until the spell ends.",
+      "reason": "The sheet cannot track a modified rate of descent.",
+      "kind": "movement"
+    },
+    {
+      "quote": "the creature takes no damage from the fall",
+      "reason": "The sheet cannot track immunity to damage from a particular fall.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "143e6244c0d47a5e",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,82 +13,50 @@
     "en": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Irresistible Dance",
-        "effects": [
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.dex"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "incoming": true
-            },
-            "op": "advantage",
-            "value": 0
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     },
     "ru": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Непреодолимый танец",
-        "effects": [
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.dex"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "incoming": true
-            },
-            "op": "advantage",
-            "value": 0
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On a successful save, the target dances comically until the end of its next turn, during which it must spend all its movement to dance in place.",
+      "reason": "The movement restriction after a successful save cannot be tracked.",
+      "kind": "movement"
+    },
+    {
+      "quote": "On a failed save, the target has the Charmed condition for the duration.",
+      "reason": "A condition imposed by a failed save is not carried in status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "While Charmed, the target dances comically, must use all its movement to dance in place, and has Disadvantage on Dexterity saving throws and attack rolls, and other creatures have Advantage on attack rolls against it.",
+      "reason": "The movement and roll effects depend on a condition imposed by a failed save.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "On each of its turns, the target can take an action to collect itself and repeat the save, ending the spell on itself on a success.",
+      "reason": "The optional repeated save against the spell save DC cannot be tracked.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

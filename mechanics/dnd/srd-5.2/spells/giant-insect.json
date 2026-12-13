@@ -3,21 +3,57 @@
   "basedOn": "e199502193daa3be",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
     "en": {},
     "ru": {}
   },
-  "blocked": [
-    "critic [omitted]: higherLevels — The spell explicitly adds its spell level to the damage, but higherLevels is null. («plus the spell's level Piercing damage»)"
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "It manifests in an unoccupied space you can see within range and uses the **Giant Insect** stat block.",
+      "reason": "The summoned creature and its stat block cannot be represented by the spell fields.",
+      "kind": "other"
+    },
+    {
+      "quote": "The insect makes a number of attacks equal to half this spell's level (round down).",
+      "reason": "The summoned creature's attack count depends on the spell's level.",
+      "kind": "count"
+    },
+    {
+      "quote": "*Hit:* 1d6 + 3 plus the spell's level Piercing damage plus 1d4 Poison damage.",
+      "reason": "The summoned creature's attack and its spell-level-dependent damage cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "*Hit:* 1d10 + 3 plus the spell's level Bludgeoning damage, and the target's Speed is reduced to 0 until the start of the insect's next turn.",
+      "reason": "The summoned creature's attack, damage, and speed-reducing rider cannot be represented.",
+      "kind": "rider"
+    },
+    {
+      "quote": "*Failure:* The target has the Poisoned condition until the start of the insect's next turn.",
+      "reason": "The summoned creature applies Poisoned on a failed save.",
+      "kind": "condition"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

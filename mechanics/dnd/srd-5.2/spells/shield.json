@@ -3,7 +3,7 @@
   "basedOn": "6b02af63844be690",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -47,8 +47,61 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Shield",
+        "ru": "Щит"
+      },
+      "effects": [
+        {
+          "target": "ac",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 5,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": [
+        "turnStart"
+      ],
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "5",
+      "quote": "+5 bonus to AC"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you take no damage from *Magic Missile*",
+      "reason": "Immunity to damage from a specific spell cannot be represented.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

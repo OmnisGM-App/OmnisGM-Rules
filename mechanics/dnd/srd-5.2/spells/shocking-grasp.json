@@ -3,7 +3,7 @@
   "basedOn": "efc6d85338b9fac0",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -31,8 +31,40 @@
       "scalesWithLevel": true
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Lightning",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": true,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d8",
+      "quote": "1d8 Lightning damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "it can't make Opportunity Attacks until the start of its next turn",
+      "reason": "The restriction on Opportunity Attacks after a hit cannot be tracked.",
+      "kind": "rider"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

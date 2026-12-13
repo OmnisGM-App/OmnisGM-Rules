@@ -3,82 +3,42 @@
   "basedOn": "214a5708a3a9467f",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "damageParts": [
-        {
-          "dice": "2d8",
-          "type": "Fire",
-          "typeChoices": [
-            "Fire",
-            "Cold"
-          ]
-        }
-      ],
-      "status": {
-        "name": "Fire Shield",
-        "effects": [
-          {
-            "defence": {
-              "kind": "resistance",
-              "against": "Cold"
-            },
-            "op": "add",
-            "value": 0
-          },
-          {
-            "defence": {
-              "kind": "resistance",
-              "against": "Fire"
-            },
-            "op": "add",
-            "value": 0
-          }
-        ]
-      }
-    },
-    "ru": {
-      "damageParts": [
-        {
-          "dice": "2d8",
-          "type": "Fire",
-          "typeChoices": [
-            "Fire",
-            "Cold"
-          ]
-        }
-      ],
-      "status": {
-        "name": "Огненный щит",
-        "effects": [
-          {
-            "defence": {
-              "kind": "resistance",
-              "against": "Cold"
-            },
-            "op": "add",
-            "value": 0
-          },
-          {
-            "defence": {
-              "kind": "resistance",
-              "against": "Fire"
-            },
-            "op": "add",
-            "value": 0
-          }
-        ]
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The warm shield grants you Resistance to Cold damage, and the chill shield grants you Resistance to Fire damage.",
+      "reason": "The sheet cannot represent a choice between resistances tied to the selected shield.",
+      "kind": "choice"
+    },
+    {
+      "quote": "whenever a creature within 5 feet of you hits you with a melee attack roll, the shield erupts with flame. The attacker takes 2d8 Fire damage from a warm shield or 2d8 Cold damage from a chill shield.",
+      "reason": "The retaliation damages another creature when it hits the bearer, with the type fixed by the shield choice.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

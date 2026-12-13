@@ -3,7 +3,7 @@
   "basedOn": "e6e7b9e427323164",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,32 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "have the Charmed condition until the spell ends",
+      "reason": "The condition is imposed on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "After moving in this way, a target repeats the save, ending the spell on itself on a success.",
+      "reason": "The repeated save is against the caster's spell save DC and occurs after movement.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

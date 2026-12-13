@@ -3,7 +3,7 @@
   "basedOn": "eb921ee9cae1b89b",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,42 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "It has AC 10, 1 Hit Point, and a Strength of 2, and it can't attack.",
+      "reason": "The servant's statistics belong to another creature.",
+      "kind": "other"
+    },
+    {
+      "quote": "If it drops to 0 Hit Points, the spell ends.",
+      "reason": "The spell ends when the servant reaches zero hit points.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "you can mentally command the servant to move up to 15 feet and interact with an object.",
+      "reason": "The servant's commanded movement cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "If you command the servant to perform a task that would move it more than 60 feet away from you, the spell ends.",
+      "reason": "The distance-based ending cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

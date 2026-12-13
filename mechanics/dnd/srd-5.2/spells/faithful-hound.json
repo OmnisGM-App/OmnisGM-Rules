@@ -3,7 +3,7 @@
   "basedOn": "d44dbb7821d62877",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -33,8 +33,50 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "4d8",
+        "bonus": null,
+        "type": "Force",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "4d8",
+      "quote": "4d8 Force damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The hound has Truesight with a range of 30 feet.",
+      "reason": "The sense belongs to the hound rather than the spellcaster.",
+      "kind": "sense"
+    },
+    {
+      "quote": "At the start of each of your turns, the hound attempts to bite one enemy within 5 feet of it.",
+      "reason": "The saving throw and damage recur at the start of the caster's turns.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "On your later turns, you can take a Magic action to move the hound up to 30 feet.",
+      "reason": "The movement applies to the hound.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

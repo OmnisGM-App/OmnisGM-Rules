@@ -3,7 +3,7 @@
   "basedOn": "f88195bbd836f10e",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -33,8 +33,50 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "str",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "6d10",
+        "bonus": null,
+        "type": "Bludgeoning",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "6d10",
+      "quote": "6d10 Bludgeoning damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Any Huge or smaller creature inside the wall or whose space the wall enters when it moves must succeed on a Strength saving throw or take 5d10 Bludgeoning damage.",
+      "reason": "Recurring damage to creatures in or entering the moving wall cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "At the end of the turn, the wall's height is reduced by 50 feet, and the damage the wall deals on later rounds is reduced by 1d10.",
+      "reason": "The recurring damage decreases each round.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "the creature must succeed on a Strength (Athletics) check against your spell save DC to move at all.",
+      "reason": "The movement restriction and required check cannot be represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

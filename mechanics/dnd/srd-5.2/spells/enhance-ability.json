@@ -3,21 +3,42 @@
   "basedOn": "9432742159780834",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
     "en": {},
     "ru": {}
   },
-  "blocked": [
-    "critic [selector]: status.effects[0].roll.statId — The answer grants Advantage on checks for all five abilities, but the text limits it to the one ability chosen for the target. («Advantage on ability checks using the chosen ability»)"
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "For the duration, the target has Advantage on ability checks using the chosen ability.",
+      "reason": "The sheet cannot represent the ability chosen for each target.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You can target one additional creature for each spell slot level above 2.",
+      "reason": "The sheet cannot track additional targets by slot level.",
+      "kind": "count"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

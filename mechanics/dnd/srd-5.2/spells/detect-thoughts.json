@@ -3,7 +3,7 @@
   "basedOn": "7a0befc92cdfc8cc",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,32 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "You sense the presence of thoughts within 30 feet of yourself that belong to creatures that know languages or are telepathic.",
+      "reason": "The sheet has no address for sensing thoughts.",
+      "kind": "sense"
+    },
+    {
+      "quote": "the target can take an action on its turn to make an Intelligence (Arcana) check against your spell save DC, ending the spell on a success",
+      "reason": "The target's check to end the spell cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

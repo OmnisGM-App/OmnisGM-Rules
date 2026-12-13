@@ -3,28 +3,552 @@
   "basedOn": "f2a2735e8e3602bc",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "status": {
+        "name": "Warding Bond",
+        "effects": [
+          {
+            "target": "ac",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.str",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.dex",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.con",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.int",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.wis",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.cha",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Bludgeoning"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Piercing"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Slashing"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Acid"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Cold"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Fire"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Force"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Lightning"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Necrotic"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Poison"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Psychic"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Radiant"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Thunder"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Защитные узы",
+        "effects": [
+          {
+            "target": "ac",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.str",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.dex",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.con",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.int",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.wis",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.cha",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Bludgeoning"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Piercing"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Slashing"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Acid"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Cold"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Fire"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Force"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Lightning"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Necrotic"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Poison"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Psychic"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Radiant"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Thunder"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    }
   },
-  "blocked": [
-    "critic [when]: status.effects[0].when — The AC bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
-    "critic [when]: status.effects[1].when — The Strength saving throw bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
-    "critic [when]: status.effects[2].when — The Dexterity saving throw bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
-    "critic [when]: status.effects[3].when — The Constitution saving throw bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
-    "critic [when]: status.effects[4].when — The Intelligence saving throw bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
-    "critic [when]: status.effects[5].when — The Wisdom saving throw bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
-    "critic [when]: status.effects[6].when — The Charisma saving throw bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
-    "critic [when]: status.effects[7].when — The resistance applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it has Resistance to all damage»)"
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Warding Bond",
+        "ru": "Защитные узы"
+      },
+      "effects": [
+        {
+          "target": "ac",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.str",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.dex",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.con",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.int",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.wis",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.cha",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "resistance",
+            "against": "all",
+            "except": null
+          },
+          "op": "add",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "+1 bonus to AC and saving throws"
+    },
+    {
+      "value": "0",
+      "quote": "drop to 0 Hit Points"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "While the target is within 60 feet of you",
+      "reason": "The distance restriction on the benefits cannot be tracked.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "each time it takes damage, you take the same amount of damage",
+      "reason": "Damage transferred to the caster cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The spell ends if you drop to 0 Hit Points or if you and the target become separated by more than 60 feet. It also ends if the spell is cast again on either of the connected creatures.",
+      "reason": "These endings cannot be tracked by the status.",
+      "kind": "trigger"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

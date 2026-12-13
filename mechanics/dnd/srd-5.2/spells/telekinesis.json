@@ -3,7 +3,7 @@
   "basedOn": "d8adb2ca17c10b04",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "str",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you move it up to 30 feet in any direction within the spell's range",
+      "reason": "Movement of another creature cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "the creature has the Restrained condition",
+      "reason": "The condition is applied on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "as a Magic action on your later turns before the spell ends",
+      "reason": "The spell permits repeated effects on later turns.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "e3ef5e12a8fcd984",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,42 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "If you move up or down, every foot of movement costs an extra foot.",
+      "reason": "The conditional movement cost cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "you can't see anything there more than 60 feet away",
+      "reason": "The situational limit on sight cannot be represented.",
+      "kind": "sense"
+    },
+    {
+      "quote": "If you appear in an occupied space, you are shunted to the nearest unoccupied space and take Force damage equal to twice the number of feet you are moved.",
+      "reason": "The movement and distance-dependent damage cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You can target up to three willing creatures (including yourself) for each spell slot level above 7.",
+      "reason": "The additional target count per slot level cannot be represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

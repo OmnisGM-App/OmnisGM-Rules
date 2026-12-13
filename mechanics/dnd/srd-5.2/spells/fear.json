@@ -3,7 +3,7 @@
   "basedOn": "4b5964e4b61066a2",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "have the Frightened condition for the duration",
+      "reason": "The condition is imposed on a failed saving throw.",
+      "kind": "condition"
+    },
+    {
+      "quote": "A Frightened creature takes the Dash action and moves away from you by the safest route on each of its turns unless there is nowhere to move.",
+      "reason": "The affected creature must move on its turns.",
+      "kind": "movement"
+    },
+    {
+      "quote": "If the creature ends its turn in a space where it doesn't have line of sight to you, the creature makes a Wisdom saving throw.",
+      "reason": "The conditional repeat save uses the caster's spell save DC.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

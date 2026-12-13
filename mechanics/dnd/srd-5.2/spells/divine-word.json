@@ -3,7 +3,7 @@
   "basedOn": "02ad9eaa044b2106",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,42 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "cha",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "0–20       | The target dies.",
+      "reason": "Death depends on the target's current Hit Points after a failed save.",
+      "kind": "other"
+    },
+    {
+      "quote": "21–30      | The target has the Blinded, Deafened, and Stunned conditions for 1 hour.",
+      "reason": "Conditions depend on a failed save and the target's current Hit Points.",
+      "kind": "condition"
+    },
+    {
+      "quote": "31–40      | The target has the Blinded and Deafened conditions for 10 minutes.",
+      "reason": "Conditions depend on a failed save and the target's current Hit Points.",
+      "kind": "condition"
+    },
+    {
+      "quote": "41–50      | The target has the Deafened condition for 1 minute.",
+      "reason": "The condition depends on a failed save and the target's current Hit Points.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "6a8a71bf6fdaee62",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,37 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Roll 1d6 at the end of each of your turns for the duration. On a roll of 4–6, you vanish from your current plane of existence and appear in the Ethereal Plane",
+      "reason": "The recurring roll and conditional planar movement are not represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "you can't see anything there more than 60 feet away",
+      "reason": "This situational limit on perception is not represented.",
+      "kind": "sense"
+    },
+    {
+      "quote": "You return to an unoccupied space of your choice that you can see within 10 feet of the space you left.",
+      "reason": "The return movement is not represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

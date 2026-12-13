@@ -3,7 +3,7 @@
   "basedOn": "31c711fd87e081a3",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -18,7 +18,8 @@
             "roll": {
               "kind": "action",
               "tags": [
-                "attack"
+                "attack",
+                "weapon"
               ],
               "slot": "test"
             },
@@ -34,7 +35,8 @@
             "roll": {
               "kind": "action",
               "tags": [
-                "attack"
+                "attack",
+                "weapon"
               ],
               "slot": "effect"
             },
@@ -57,7 +59,8 @@
             "roll": {
               "kind": "action",
               "tags": [
-                "attack"
+                "attack",
+                "weapon"
               ],
               "slot": "test"
             },
@@ -73,7 +76,8 @@
             "roll": {
               "kind": "action",
               "tags": [
-                "attack"
+                "attack",
+                "weapon"
               ],
               "slot": "effect"
             },
@@ -89,8 +93,94 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Magic Weapon",
+        "ru": "Волшебное оружие"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "weapon"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": "test",
+            "own": false
+          },
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "weapon"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": "effect",
+            "own": false
+          },
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "+1 bonus to attack rolls and damage rolls"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The bonus increases to +2 with a level 3–5 spell slot. The bonus increases to +3 with a level 6+ spell slot.",
+      "reason": "The status bonus varies by spell slot level, which the schema cannot express.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "adc3c4cd4a8cc130",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -45,8 +45,57 @@
       }
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "3d6",
+        "bonus": null,
+        "type": "Necrotic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d6",
+        "bonus": null,
+        "type": "Necrotic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3d6",
+      "quote": "3d6 Necrotic damage"
+    },
+    {
+      "value": "1d6",
+      "quote": "increases by 1d6"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you regain Hit Points equal to half the amount of Necrotic damage dealt",
+      "reason": "Healing depends on the damage dealt.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "you can make the attack again on each of your turns as a Magic action",
+      "reason": "The repeated attack is not represented by the spell damage fields.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

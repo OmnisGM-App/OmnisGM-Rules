@@ -3,7 +3,7 @@
   "basedOn": "8ef45a360f7934b8",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,42 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "that target can't take Bonus Actions or Reactions and must roll 1d10 at the start of each of its turns to determine its behavior for that turn",
+      "reason": "The restrictions and behavior roll after a failed save cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Roll 1d4 for the direction: 1, north; 2, east; 3, south; or 4, west.",
+      "reason": "The random movement direction cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "At the end of each of its turns, an affected target repeats the save, ending the spell on itself on a success.",
+      "reason": "The repeated save is against the caster's spell save DC.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The Sphere's radius increases by 5 feet for each spell slot level above 4.",
+      "reason": "The increase to the spell's area cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

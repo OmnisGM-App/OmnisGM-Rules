@@ -3,7 +3,7 @@
   "basedOn": "a8f3e93683b7afa9",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "It does so with Advantage if you or your allies are fighting it.",
+      "reason": "The conditional advantage on the target's saving throw cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "On a failed save, the target has the Charmed condition until the spell ends or until you or your allies damage it.",
+      "reason": "A condition imposed on a target through a failed save is not represented as a status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "You can target one additional creature for each spell slot level above 4.",
+      "reason": "Additional targets at higher slot levels cannot be represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

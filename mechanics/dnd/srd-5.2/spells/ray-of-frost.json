@@ -3,21 +3,68 @@
   "basedOn": "c15fc146a761f7b9",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "1d8",
+          "type": "Cold"
+        }
+      ],
+      "scalesWithLevel": true
+    },
+    "ru": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "1d8",
+          "type": "Cold"
+        }
+      ],
+      "scalesWithLevel": true
+    }
   },
-  "blocked": [
-    "critic [when]: status.clearsOn — The reduction ends at the start of the caster's next turn, not at the bearer's turn start; this ending on another creature's turn should have clearsOn set to null. («until the start of your next turn»)"
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Cold",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": true,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d8",
+      "quote": "1d8 Cold damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "its Speed is reduced by 10 feet until the start of your next turn",
+      "reason": "The speed reduction applies to another creature on a hit.",
+      "kind": "movement"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

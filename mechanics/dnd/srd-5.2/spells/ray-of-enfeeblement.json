@@ -3,21 +3,55 @@
   "basedOn": "c5f871cd07a27b9c",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none"
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none"
+    }
   },
-  "blocked": [
-    "critic [selector]: status.effects[0].roll.tags — This effect is correctly limited to attack rolls, but the answer omits that it applies only to the next attack roll; its generic optional selector does not preserve the stated one-roll limitation. («the target has Disadvantage on the next attack roll it makes until the start of your next turn»)"
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On a successful save, the target has Disadvantage on the next attack roll it makes until the start of your next turn.",
+      "reason": "The debuff depends on the target's saving throw and ends on the caster's turn.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "On a failed save, the target has Disadvantage on Strength-based D20 Tests for the duration. During that time, it also subtracts 1d8 from all its damage rolls.",
+      "reason": "The debuff is imposed by the target's failed save.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The target repeats the save at the end of each of its turns, ending the spell on a success.",
+      "reason": "The repeated save uses the caster's spell save DC.",
+      "kind": "trigger"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

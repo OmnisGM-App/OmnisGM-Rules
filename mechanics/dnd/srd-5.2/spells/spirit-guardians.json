@@ -3,7 +3,7 @@
   "basedOn": "336a1dfc0eb982b8",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -65,8 +65,63 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "3d8",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": [
+          "Radiant",
+          "Necrotic"
+        ],
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": [
+          "Radiant",
+          "Necrotic"
+        ],
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3d8",
+      "quote": "3d8 Radiant damage"
+    },
+    {
+      "value": "1d8",
+      "quote": "The damage increases by 1d8"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Any other creature's Speed is halved in the Emanation",
+      "reason": "The speed change applies to other creatures in the area.",
+      "kind": "movement"
+    },
+    {
+      "quote": "whenever the Emanation enters a creature's space and whenever a creature enters the Emanation or ends its turn there, the creature must make a Wisdom saving throw",
+      "reason": "The saving throw and damage recur when creatures enter or end their turns in the area.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

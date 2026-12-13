@@ -3,82 +3,57 @@
   "basedOn": "db4dacaf2cca176f",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "status": {
-        "name": "Freedom of Movement",
-        "effects": [
-          {
-            "target": "speed.swim",
-            "op": "set",
-            "value": 0,
-            "terms": [
-              {
-                "stat": "speed"
-              }
-            ]
-          },
-          {
-            "defence": {
-              "kind": "immunity",
-              "against": "Paralyzed"
-            },
-            "op": "add",
-            "value": 0
-          },
-          {
-            "defence": {
-              "kind": "immunity",
-              "against": "Restrained"
-            },
-            "op": "add",
-            "value": 0
-          }
-        ]
-      }
-    },
-    "ru": {
-      "status": {
-        "name": "Свобода перемещения",
-        "effects": [
-          {
-            "target": "speed.swim",
-            "op": "set",
-            "value": 0,
-            "terms": [
-              {
-                "stat": "speed"
-              }
-            ]
-          },
-          {
-            "defence": {
-              "kind": "immunity",
-              "against": "Paralyzed"
-            },
-            "op": "add",
-            "value": 0
-          },
-          {
-            "defence": {
-              "kind": "immunity",
-              "against": "Restrained"
-            },
-            "op": "add",
-            "value": 0
-          }
-        ]
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "the target's movement is unaffected by Difficult Terrain",
+      "reason": "The sheet cannot track immunity to difficult terrain.",
+      "kind": "movement"
+    },
+    {
+      "quote": "spells and other magical effects can neither reduce the target's Speed nor cause the target to have the Paralyzed or Restrained conditions",
+      "reason": "Protection limited to magical effects cannot be represented as unconditional immunity.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "The target also has a Swim Speed equal to its Speed.",
+      "reason": "A swim speed equal to another speed cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "the target can spend 5 feet of movement to automatically escape from nonmagical restraints",
+      "reason": "The movement cost and automatic escape cannot be tracked.",
+      "kind": "movement"
+    },
+    {
+      "quote": "You can target one additional creature for each spell slot level above 4.",
+      "reason": "Additional targets at higher slot levels are not represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

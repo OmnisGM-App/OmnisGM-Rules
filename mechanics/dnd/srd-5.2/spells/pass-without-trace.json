@@ -3,7 +3,7 @@
   "basedOn": "63c84e7de1da2dca",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -22,8 +22,7 @@
               {
                 "const": 10
               }
-            ],
-            "when": "optional"
+            ]
           }
         ]
       }
@@ -40,15 +39,59 @@
               {
                 "const": 10
               }
-            ],
-            "when": "optional"
+            ]
           }
         ]
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Pass without Trace",
+        "ru": "Бесследное передвижение"
+      },
+      "effects": [
+        {
+          "target": "skills.Stealth",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 10,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "10",
+      "quote": "+10 bonus to Dexterity (Stealth) checks"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

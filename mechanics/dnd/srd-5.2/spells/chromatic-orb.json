@@ -3,7 +3,7 @@
   "basedOn": "42dd73a4efc09b4f",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -77,8 +77,71 @@
       }
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "3d8",
+        "bonus": null,
+        "type": "Acid",
+        "typeChoices": [
+          "Acid",
+          "Cold",
+          "Fire",
+          "Lightning",
+          "Poison",
+          "Thunder"
+        ],
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Acid",
+        "typeChoices": [
+          "Acid",
+          "Cold",
+          "Fire",
+          "Lightning",
+          "Poison",
+          "Thunder"
+        ],
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3d8",
+      "quote": "3d8 damage"
+    },
+    {
+      "value": "1d8",
+      "quote": "increases by 1d8"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "If you roll the same number on two or more of the d8s, the orb leaps to a different target of your choice within 30 feet of the target. Make an attack roll against the new target, and make a new damage roll.",
+      "reason": "The conditional leap and additional attack and damage roll cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The orb can leap a maximum number of times equal to the level of the slot expended, and a creature can be targeted only once by each casting of this spell.",
+      "reason": "The slot-dependent leap limit and targeting restriction cannot be represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

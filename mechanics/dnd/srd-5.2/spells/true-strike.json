@@ -3,7 +3,7 @@
   "basedOn": "d797bc882ba04339",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -11,7 +11,6 @@
   "status": "done",
   "sheet": {
     "en": {
-      "scalesWithLevel": true,
       "status": {
         "name": "True Strike",
         "effects": [
@@ -28,27 +27,11 @@
             "types": [
               "Radiant"
             ]
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ]
-            },
-            "op": "addPart",
-            "value": 0,
-            "part": {
-              "dice": "1d6",
-              "type": "Radiant"
-            }
           }
         ]
       }
     },
     "ru": {
-      "scalesWithLevel": true,
       "status": {
         "name": "Верный удар",
         "effects": [
@@ -65,28 +48,76 @@
             "types": [
               "Radiant"
             ]
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ]
-            },
-            "op": "addPart",
-            "value": 0,
-            "part": {
-              "dice": "1d6",
-              "type": "Radiant"
-            }
           }
         ]
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "True Strike",
+        "ru": "Верный удар"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "weapon"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "typeChoice",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": [
+            "Radiant"
+          ],
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The attack uses your spellcasting ability for the attack and damage rolls instead of using Strength or Dexterity.",
+      "reason": "Replacing the weapon attack and damage ability with the spellcasting ability cannot be represented.",
+      "kind": "ability-mod"
+    },
+    {
+      "quote": "the attack deals extra Radiant damage when you reach levels 5 (1d6), 11 (2d6), and 17 (3d6).",
+      "reason": "The extra weapon damage depends on character level and has no base damage die.",
+      "kind": "damage-roll"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

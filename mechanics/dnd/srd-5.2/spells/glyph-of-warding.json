@@ -3,7 +3,7 @@
   "basedOn": "b2a4ecac50077bbd",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -77,8 +77,69 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "5d8",
+        "bonus": null,
+        "type": "Acid",
+        "typeChoices": [
+          "Acid",
+          "Cold",
+          "Fire",
+          "Lightning",
+          "Thunder"
+        ],
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Acid",
+        "typeChoices": [
+          "Acid",
+          "Cold",
+          "Fire",
+          "Lightning",
+          "Thunder"
+        ],
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "5d8",
+      "quote": "5d8 Acid, Cold, Fire, Lightning, or Thunder damage"
+    },
+    {
+      "value": "1d8",
+      "quote": "increases by 1d8"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You can store a prepared spell of level 3 or lower in the glyph by casting it as part of creating the glyph.",
+      "reason": "The stored spell and its later effect cannot be represented.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you create a spell glyph, you can store any spell of up to the same level as the spell slot you use for the *Glyph of Warding*.",
+      "reason": "The scaling limit on the stored spell cannot be represented.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "2bfd84f198f7e1a7",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -51,8 +51,56 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "10d6",
+        "bonus": 40,
+        "type": "Force",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "3d6",
+        "bonus": null,
+        "type": "Force",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10d6",
+      "quote": "10d6 + 40 Force damage"
+    },
+    {
+      "value": "40",
+      "quote": "10d6 + 40 Force damage"
+    },
+    {
+      "value": "3d6",
+      "quote": "increases by 3d6"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "If this damage reduces it to 0 Hit Points, it and everything nonmagical it is wearing and carrying are disintegrated into gray dust. The target can be revived only by a *True Resurrection* or a *Wish* spell.",
+      "reason": "Disintegration and the restriction on revival cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

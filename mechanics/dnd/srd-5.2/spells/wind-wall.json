@@ -3,7 +3,7 @@
   "basedOn": "e83443bd7d6a678a",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -33,8 +33,40 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "str",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "4d8",
+        "bonus": null,
+        "type": "Bludgeoning",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "4d8",
+      "quote": "4d8 Bludgeoning damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Arrows, bolts, and other ordinary projectiles launched at targets behind the wall are deflected upward and miss automatically.",
+      "reason": "Automatic misses for projectiles against targets behind the wall cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

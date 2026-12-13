@@ -3,7 +3,7 @@
   "basedOn": "6ca90d59a1807a14",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -12,7 +12,7 @@
   "sheet": {
     "en": {
       "status": {
-        "name": "Speed Increase",
+        "name": "Longstrider",
         "effects": [
           {
             "target": "speed",
@@ -29,7 +29,7 @@
     },
     "ru": {
       "status": {
-        "name": "Увеличение скорости",
+        "name": "Скороход",
         "effects": [
           {
             "target": "speed",
@@ -45,8 +45,59 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Longstrider",
+        "ru": "Скороход"
+      },
+      "effects": [
+        {
+          "target": "speed",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 10,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "10",
+      "quote": "The target's Speed increases by 10 feet until the spell ends."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You can target one additional creature for each spell slot level above 1.",
+      "reason": "Additional targets at higher slot levels cannot be tracked.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

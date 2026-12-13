@@ -3,7 +3,7 @@
   "basedOn": "081a5df0cf4e8383",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,26 +13,45 @@
     "en": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Polymorph",
-        "effects": [],
-        "clearsOn": "tempHp"
-      }
+      "saveOnSuccess": "none"
     },
     "ru": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Превращение",
-        "effects": [],
-        "clearsOn": "tempHp"
-      }
+      "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The target's game statistics are replaced by the stat block of the chosen Beast, but the target retains its alignment, personality, creature type, Hit Points, and Hit Point Dice.",
+      "reason": "The sheet cannot represent the replacement of the target's statistics with a chosen Beast's statistics.",
+      "kind": "other"
+    },
+    {
+      "quote": "The target gains a number of Temporary Hit Points equal to the Hit Points of the Beast form.",
+      "reason": "The Temporary Hit Points depend on the chosen Beast's Hit Points.",
+      "kind": "other"
+    },
+    {
+      "quote": "The target is limited in the actions it can perform by the anatomy of its new form, and it can't speak or cast spells.",
+      "reason": "The sheet cannot track these restrictions.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

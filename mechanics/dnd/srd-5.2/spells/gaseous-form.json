@@ -3,7 +3,7 @@
   "basedOn": "18c1c179fbf6b816",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -16,7 +16,7 @@
         "effects": [
           {
             "target": "speed.fly",
-            "op": "set",
+            "op": "setBase",
             "value": 0,
             "terms": [
               {
@@ -77,7 +77,7 @@
         "effects": [
           {
             "target": "speed.fly",
-            "op": "set",
+            "op": "setBase",
             "value": 0,
             "terms": [
               {
@@ -133,8 +133,181 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Gaseous Form",
+        "ru": "Газообразная форма"
+      },
+      "effects": [
+        {
+          "target": "speed.fly",
+          "roll": null,
+          "defence": null,
+          "op": "setBase",
+          "value": 10,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "resistance",
+            "against": "Bludgeoning",
+            "except": null
+          },
+          "op": "set",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "resistance",
+            "against": "Piercing",
+            "except": null
+          },
+          "op": "set",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "resistance",
+            "against": "Slashing",
+            "except": null
+          },
+          "op": "set",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "immunity",
+            "against": "Prone",
+            "except": null
+          },
+          "op": "set",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": {
+            "kind": "stat",
+            "tags": null,
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con"
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "advantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "10",
+      "quote": "a Fly Speed of 10 feet"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The spell ends on the target if it drops to 0 Hit Points",
+      "reason": "Ending the status at 0 Hit Points is not a supported clearing event.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "the target's only method of movement is a Fly Speed of 10 feet",
+      "reason": "The restriction on other methods of movement cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "it can hover",
+      "reason": "Hovering cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "the target can't attack or cast spells",
+      "reason": "The sheet cannot track these action restrictions.",
+      "kind": "other"
+    },
+    {
+      "quote": "You can target one additional creature for each spell slot level above 3.",
+      "reason": "Additional targets at higher slot levels are not represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

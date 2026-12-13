@@ -3,7 +3,7 @@
   "basedOn": "dc34aa78a93b90cb",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -37,8 +37,55 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "4d8",
+        "bonus": 15,
+        "type": "Healing",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Regenerate",
+        "ru": "Регенерация"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "4d8",
+      "quote": "4d8 + 15 Hit Points"
+    },
+    {
+      "value": "15",
+      "quote": "4d8 + 15 Hit Points"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the target regains 1 Hit Point at the start of each of its turns",
+      "reason": "A recurring flat healing amount has no die for turnRoll.",
+      "kind": "damage-roll"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

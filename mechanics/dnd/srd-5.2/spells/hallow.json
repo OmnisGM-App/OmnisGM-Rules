@@ -3,7 +3,7 @@
   "basedOn": "b5278def26649fa7",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,52 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "any creature that is possessed by or that has the Charmed or Frightened condition from such creatures isn't possessed, Charmed, or Frightened by them while in the area",
+      "reason": "Suppression of possession and conditions from chosen creature types cannot be represented.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Creatures of any types you choose can't gain the Frightened condition while in the area.",
+      "reason": "Conditional immunity for chosen creature types in the area cannot be represented.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "Creatures of any types you choose have the Frightened condition while in the area.",
+      "reason": "A condition applied to chosen creature types while in the area cannot be represented.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Creatures of any types you choose have Resistance to one damage type of your choice while in the area.",
+      "reason": "Resistance to a chosen damage type for chosen creature types in the area cannot be represented.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Creatures of any types you choose have Vulnerability to one damage type of your choice while in the area.",
+      "reason": "Vulnerability to a chosen damage type for chosen creature types in the area cannot be represented.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Creatures of any types you choose can't enter or exit the area using teleportation or interplanar travel.",
+      "reason": "The restriction on movement for chosen creature types cannot be represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

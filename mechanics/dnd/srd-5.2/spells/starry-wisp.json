@@ -3,7 +3,7 @@
   "basedOn": "7f91fbf857ac2e09",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -31,8 +31,40 @@
       "scalesWithLevel": true
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": true,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d8",
+      "quote": "1d8 Radiant damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "until the end of your next turn, it emits Dim Light in a 10-foot radius and can't benefit from the Invisible condition",
+      "reason": "The target's inability to benefit from Invisible after a hit cannot be represented.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

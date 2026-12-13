@@ -3,7 +3,7 @@
   "basedOn": "489b0546dbb5d215",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,7 +13,7 @@
     "en": {
       "attackType": "save",
       "saveAbility": "con",
-      "saveOnSuccess": "half",
+      "saveOnSuccess": "none",
       "damageParts": [
         {
           "dice": "2d6",
@@ -24,7 +24,7 @@
     "ru": {
       "attackType": "save",
       "saveAbility": "con",
-      "saveOnSuccess": "half",
+      "saveOnSuccess": "none",
       "damageParts": [
         {
           "dice": "2d6",
@@ -33,8 +33,65 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "2d6",
+        "bonus": null,
+        "type": "Thunder",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2d6",
+      "quote": "2d6 Thunder damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "have the Deafened condition for the duration",
+      "reason": "The condition is imposed by a failed saving throw.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Each creature and object under the cloud takes 4d6 Acid damage.",
+      "reason": "Damage occurs on a later turn.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You call six bolts of lightning from the cloud to strike six different creatures or objects beneath it. Each target makes a Dexterity saving throw, taking 10d6 Lightning damage on a failed save or half as much damage on a successful one.",
+      "reason": "The later turn has a separate target count, saving throw, and damage.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Each creature under the cloud takes 2d6 Bludgeoning damage.",
+      "reason": "Damage occurs on a later turn.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Each creature there takes 1d6 Cold damage.",
+      "reason": "Damage occurs on later turns.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "ranged attacks with weapons are impossible there",
+      "reason": "The restriction applies to attacks made in the affected area.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

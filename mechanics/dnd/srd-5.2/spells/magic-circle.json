@@ -3,7 +3,7 @@
   "basedOn": "594cb27579b0c605",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -11,44 +11,42 @@
   "status": "done",
   "sheet": {
     "en": {
-      "status": {
-        "name": "Magic Circle",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          }
-        ]
-      }
+      "attackType": "save",
+      "saveAbility": "cha",
+      "saveOnSuccess": "none"
     },
     "ru": {
-      "status": {
-        "name": "Магический круг",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          }
-        ]
-      }
+      "attackType": "save",
+      "saveAbility": "cha",
+      "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "cha",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The creature has Disadvantage on attack rolls against targets within the Cylinder.",
+      "reason": "The disadvantage applies to selected creature types attacking targets inside the circle; the spell does not put a status on those creatures.",
+      "kind": "other"
+    },
+    {
+      "quote": "Targets within the Cylinder can't be possessed by or gain the Charmed or Frightened condition from the creature.",
+      "reason": "The protection applies only against creatures of the chosen types.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

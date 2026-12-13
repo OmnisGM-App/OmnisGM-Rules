@@ -3,52 +3,42 @@
   "basedOn": "afeb204e328be298",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "attackType": "save",
-      "saveAbility": "dex",
-      "saveOnSuccess": "half",
-      "damageParts": [
-        {
-          "dice": "2d6",
-          "type": "Acid",
-          "typeChoices": [
-            "Acid",
-            "Cold",
-            "Fire",
-            "Lightning",
-            "Poison"
-          ]
-        }
-      ]
-    },
-    "ru": {
-      "attackType": "save",
-      "saveAbility": "dex",
-      "saveOnSuccess": "half",
-      "damageParts": [
-        {
-          "dice": "2d6",
-          "type": "Acid",
-          "typeChoices": [
-            "Acid",
-            "Cold",
-            "Fire",
-            "Lightning",
-            "Poison"
-          ]
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "When you summon the spirit, choose one of its Resistances. You have Resistance to the chosen damage type until the spell ends.",
+      "reason": "The sheet cannot represent a resistance chosen from these options when the spell is cast.",
+      "kind": "choice"
+    },
+    {
+      "quote": "It manifests in an unoccupied space that you can see within range and uses the **Draconic Spirit** stat block.",
+      "reason": "The summoned creature and its stat block are not represented by the spell schema.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

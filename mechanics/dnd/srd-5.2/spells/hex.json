@@ -3,7 +3,7 @@
   "basedOn": "078257a9bb6184d6",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -26,7 +26,8 @@
             "part": {
               "dice": "1d6",
               "type": "Necrotic"
-            }
+            },
+            "when": "optional"
           }
         ]
       }
@@ -47,14 +48,88 @@
             "part": {
               "dice": "1d6",
               "type": "Necrotic"
-            }
+            },
+            "when": "optional"
           }
         ]
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Hex",
+        "ru": "Сглаз"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "addPart",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": {
+            "dice": "1d6",
+            "bonus": null,
+            "type": "Necrotic",
+            "save": null,
+            "on": null
+          }
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1d6",
+      "quote": "1d6 Necrotic damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "choose one ability when you cast the spell. The target has Disadvantage on ability checks made with the chosen ability.",
+      "reason": "The ability chosen at casting cannot be specified in the status.",
+      "kind": "choice"
+    },
+    {
+      "quote": "If the target drops to 0 Hit Points before this spell ends, you can take a Bonus Action on a later turn to curse a new creature.",
+      "reason": "Moving the curse to a new target is conditional on the previous target dropping to 0 Hit Points.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

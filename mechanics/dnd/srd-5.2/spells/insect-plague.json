@@ -3,7 +3,7 @@
   "basedOn": "8af5815270076d89",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -49,8 +49,52 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "4d10",
+        "bonus": null,
+        "type": "Piercing",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d10",
+        "bonus": null,
+        "type": "Piercing",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "4d10",
+      "quote": "4d10 Piercing damage"
+    },
+    {
+      "value": "1d10",
+      "quote": "increases by 1d10"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "A creature also makes this save when it enters the spell's area for the first time on a turn or ends its turn there. A creature makes this save only once per turn.",
+      "reason": "The recurring saving throw and damage triggers cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

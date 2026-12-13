@@ -3,18 +3,129 @@
   "basedOn": "7029307e23ed85a6",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "status": {
+        "name": "Meld into Stone",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Perception"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Слияние с камнем",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Perception"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Meld into Stone",
+        "ru": "Слияние с камнем"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "stat",
+            "tags": null,
+            "statId": [
+              "skills.Perception"
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "disadvantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "You can use 5 feet of movement to leave the stone where you entered it",
+      "reason": "The movement cost to leave the stone cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "You otherwise can't move.",
+      "reason": "The movement restriction cannot be represented without an explicit speed value.",
+      "kind": "movement"
+    },
+    {
+      "quote": "its partial destruction or a change in its shape (to the extent that you no longer fit within it) expels you and deals 6d6 Force damage to you",
+      "reason": "Conditional damage on expulsion cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The stone's complete destruction (or transmutation into a different substance) expels you and deals 50 Force damage to you.",
+      "reason": "Conditional damage on expulsion cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If expelled, you move into an unoccupied space closest to where you first entered and have the Prone condition.",
+      "reason": "The condition applies only upon expulsion.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

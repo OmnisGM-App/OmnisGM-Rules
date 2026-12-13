@@ -3,7 +3,7 @@
   "basedOn": "6ad6f5356eadf549",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The target gains a number of Temporary Hit Points equal to the Hit Points of the new form.",
+      "reason": "Temporary Hit Points based on the chosen form cannot be represented as a fixed part.",
+      "kind": "other"
+    },
+    {
+      "quote": "The target's game statistics are replaced by the stat block of the new form, but it retains its Hit Points, Hit Point Dice, alignment, and personality.",
+      "reason": "Replacing the target's statistics with those of a chosen form cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "The creature's statistics become those of the object",
+      "reason": "Replacing the target's statistics with those of an object cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

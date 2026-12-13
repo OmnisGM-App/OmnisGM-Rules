@@ -3,7 +3,7 @@
   "basedOn": "6920dffde02880cf",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,47 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On a failed save, it has the Restrained condition for the duration.",
+      "reason": "The condition is applied on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "On a successful save, its Speed is 0 until the start of your next turn.",
+      "reason": "The target's speed is changed until another creature's turn.",
+      "kind": "movement"
+    },
+    {
+      "quote": "Constructs automatically succeed on the save.",
+      "reason": "Automatic success for a specific target type cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "A Restrained target makes another Constitution saving throw at the end of each of its turns. If it successfully saves against this spell three times, the spell ends. If it fails its saves three times, it is turned to stone and has the Petrified condition for the duration.",
+      "reason": "The repeated saves, their accumulated outcomes, and the resulting condition cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If you maintain your Concentration on this spell for the entire possible duration, the target is Petrified until the condition is ended by *Greater Restoration* or similar magic.",
+      "reason": "The extended Petrified condition depends on maintaining concentration for the full duration.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

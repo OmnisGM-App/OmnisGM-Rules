@@ -3,7 +3,7 @@
   "basedOn": "211725d7e7479152",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -29,7 +29,7 @@
         ]
       },
       "status": {
-        "name": "Phantasmal Killer debuff",
+        "name": "Phantasmal Killer",
         "effects": [
           {
             "roll": {
@@ -40,7 +40,25 @@
                 "checks.con",
                 "checks.int",
                 "checks.wis",
-                "checks.cha"
+                "checks.cha",
+                "skills.Acrobatics",
+                "skills.Animal Handling",
+                "skills.Arcana",
+                "skills.Athletics",
+                "skills.Deception",
+                "skills.History",
+                "skills.Insight",
+                "skills.Intimidation",
+                "skills.Investigation",
+                "skills.Medicine",
+                "skills.Nature",
+                "skills.Perception",
+                "skills.Performance",
+                "skills.Persuasion",
+                "skills.Religion",
+                "skills.Sleight of Hand",
+                "skills.Stealth",
+                "skills.Survival"
               ]
             },
             "op": "disadvantage",
@@ -78,7 +96,7 @@
         ]
       },
       "status": {
-        "name": "Ослабление призрачного убийцы",
+        "name": "Призрачный убийца",
         "effects": [
           {
             "roll": {
@@ -89,7 +107,25 @@
                 "checks.con",
                 "checks.int",
                 "checks.wis",
-                "checks.cha"
+                "checks.cha",
+                "skills.Acrobatics",
+                "skills.Animal Handling",
+                "skills.Arcana",
+                "skills.Athletics",
+                "skills.Deception",
+                "skills.History",
+                "skills.Insight",
+                "skills.Intimidation",
+                "skills.Investigation",
+                "skills.Medicine",
+                "skills.Nature",
+                "skills.Perception",
+                "skills.Performance",
+                "skills.Persuasion",
+                "skills.Religion",
+                "skills.Sleight of Hand",
+                "skills.Stealth",
+                "skills.Survival"
               ]
             },
             "op": "disadvantage",
@@ -109,8 +145,135 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "4d10",
+        "bonus": null,
+        "type": "Psychic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d10",
+        "bonus": null,
+        "type": "Psychic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Phantasmal Killer",
+        "ru": "Призрачный убийца"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "stat",
+            "tags": null,
+            "statId": [
+              "checks.str",
+              "checks.dex",
+              "checks.con",
+              "checks.int",
+              "checks.wis",
+              "checks.cha",
+              "skills.Acrobatics",
+              "skills.Animal Handling",
+              "skills.Arcana",
+              "skills.Athletics",
+              "skills.Deception",
+              "skills.History",
+              "skills.Insight",
+              "skills.Intimidation",
+              "skills.Investigation",
+              "skills.Medicine",
+              "skills.Nature",
+              "skills.Perception",
+              "skills.Performance",
+              "skills.Persuasion",
+              "skills.Religion",
+              "skills.Sleight of Hand",
+              "skills.Stealth",
+              "skills.Survival"
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "disadvantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "disadvantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "4d10",
+      "quote": "4d10 Psychic damage"
+    },
+    {
+      "value": "1d10",
+      "quote": "increases by 1d10"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "For the duration, the target makes a Wisdom saving throw at the end of each of its turns. On a failed save, it takes the Psychic damage again. On a successful save, the spell ends.",
+      "reason": "The recurring save is against the spell save DC, and the damage depends on its result.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

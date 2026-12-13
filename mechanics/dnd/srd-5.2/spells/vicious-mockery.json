@@ -3,7 +3,7 @@
   "basedOn": "b2c1cd0c5fe99163",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -20,27 +20,7 @@
           "type": "Psychic"
         }
       ],
-      "scalesWithLevel": true,
-      "status": {
-        "name": "Disadvantage",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          }
-        ],
-        "clearsOn": [
-          "attackRoll",
-          "turnEnd"
-        ]
-      }
+      "scalesWithLevel": true
     },
     "ru": {
       "attackType": "save",
@@ -52,31 +32,43 @@
           "type": "Psychic"
         }
       ],
-      "scalesWithLevel": true,
-      "status": {
-        "name": "Помеха",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          }
-        ],
-        "clearsOn": [
-          "attackRoll",
-          "turnEnd"
-        ]
-      }
+      "scalesWithLevel": true
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "1d6",
+        "bonus": null,
+        "type": "Psychic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": true,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d6",
+      "quote": "1d6 Psychic damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "have Disadvantage on the next attack roll it makes before the end of its next turn",
+      "reason": "The disadvantage applies to a target after a failed save.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

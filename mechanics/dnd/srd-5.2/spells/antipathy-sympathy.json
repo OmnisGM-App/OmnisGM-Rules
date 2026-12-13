@@ -3,7 +3,7 @@
   "basedOn": "96e621383ba1af32",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -21,8 +21,47 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The creature has the Frightened condition.",
+      "reason": "The condition follows a failed saving throw.",
+      "kind": "condition"
+    },
+    {
+      "quote": "The creature has the Charmed condition.",
+      "reason": "The condition follows a failed saving throw.",
+      "kind": "condition"
+    },
+    {
+      "quote": "If the target damages the Charmed creature, that creature can make a Wisdom saving throw to end the effect",
+      "reason": "The conditional repeat save cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If the Frightened or Charmed creature ends its turn more than 120 feet away from the target, the creature makes a Wisdom saving throw.",
+      "reason": "The conditional repeat save cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "A creature that successfully saves against this effect is immune to it for 1 minute",
+      "reason": "Temporary immunity to this effect cannot be represented.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

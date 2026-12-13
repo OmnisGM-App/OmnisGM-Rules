@@ -3,7 +3,7 @@
   "basedOn": "56806c1c97e4e48a",
   "contract": {
     "group": "spell",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,32 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "As part of that action, you can move the hand up to 30 feet.",
+      "reason": "Movement of the hand cannot be tracked.",
+      "kind": "movement"
+    },
+    {
+      "quote": "The hand can't attack, activate magic items, or carry more than 10 pounds.",
+      "reason": "The hand's carrying limit cannot be tracked.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }
