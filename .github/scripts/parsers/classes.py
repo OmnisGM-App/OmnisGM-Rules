@@ -7,6 +7,7 @@ until generate_api.align_classes copies them by position.
 """
 
 import re
+from collections import Counter
 
 from .base import slugify
 
@@ -497,8 +498,8 @@ _ARRAY_CAPTION = "Table: Standard Array by Class"
 def parse_standard_arrays(text: str) -> dict[str, dict[str, int]]:
     """EN class name → ability code → score, from the «Standard Array by Class» table of the character creation chapter.
 
-    Raises ValueError when the table is missing, its header differs, a row is not six integers
-    or a row is not the same six scores as the first one."""
+    Raises ValueError when the table is missing or empty, its header differs, a class has two rows,
+    a row is not six integers or a row holds other scores than most rows."""
     lines = text.split("\n")
     if lines.count(_ARRAY_CAPTION) != 1:
         raise ValueError(f"Standard Array by Class: {lines.count(_ARRAY_CAPTION)} tables")
@@ -514,10 +515,14 @@ def parse_standard_arrays(text: str) -> dict[str, dict[str, int]]:
     for name, *cells in rows[2:]:
         if len(cells) != 6 or not all(cell.isdigit() for cell in cells):
             raise ValueError(f"Standard Array by Class: «{name}» is not six scores")
+        if name in out:
+            raise ValueError(f"Standard Array by Class: «{name}» has two rows")
         out[name] = dict(zip(ABILITY_CODES.values(), map(int, cells)))
-    scores = sorted(next(iter(out.values()), {}).values())
-    uneven = [name for name, row in out.items() if sorted(row.values()) != scores]
-    if not out or uneven:
+    if not out:
+        raise ValueError("Standard Array by Class: no rows")
+    scores = Counter(tuple(sorted(row.values())) for row in out.values()).most_common(1)[0][0]
+    uneven = [name for name, row in out.items() if tuple(sorted(row.values())) != scores]
+    if uneven:
         raise ValueError(f"Standard Array by Class: rows with other scores {uneven}")
     return out
 

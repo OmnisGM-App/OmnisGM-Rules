@@ -1056,6 +1056,9 @@ eq("класс без standard_array не проходит схему",
 eq("standard_array без одной характеристики не проходит схему",
    jsonschema.Draft7Validator(CLASS_SCHEMA["properties"]["standard_array"]).is_valid(
        {k: v for k, v in ARRAYS["Bard"].items() if k != "cha"}), False)
+for bad in (0, "15", 15.5):
+    eq(f"standard_array со значением {bad!r} не проходит схему",
+       jsonschema.Draft7Validator(CLASS_SCHEMA["properties"]["standard_array"]).is_valid({**ARRAYS["Bard"], "cha": bad}), False)
 eq("standard_array с лишним ключом не проходит схему",
    jsonschema.Draft7Validator(CLASS_SCHEMA["properties"]["standard_array"]).is_valid({**ARRAYS["Bard"], "luck": 10}), False)
 
@@ -1084,6 +1087,19 @@ eq("строка с пропущенным значением роняет сб�
 eq("строка с нечислом роняет сборку",
    array_error("| Bard      | 8    | 14   | 12   | 13   | 10   | 15   |", "| Bard      | 8    | 14   | 12   | 13   | 10   | —    |"),
    "Standard Array by Class: «Bard» is not six scores")
+eq("строка с седьмым значением роняет сборку",
+   array_error("| Bard      | 8    | 14   | 12   | 13   | 10   | 15   |", "| Bard      | 8    | 14   | 12   | 13   | 10   | 15   | 9    |"),
+   "Standard Array by Class: «Bard» is not six scores")
+eq("вторая строка того же класса роняет сборку",
+   array_error("| Bard      | 8    | 14   | 12   | 13   | 10   | 15   |",
+               "| Bard      | 8    | 14   | 12   | 13   | 10   | 15   |\n| Bard      | 15   | 14   | 12   | 13   | 10   | 8    |"),
+   "Standard Array by Class: «Bard» has two rows")
+eq("другие значения в первой строке: ошибка называет её, а не остальные",
+   array_error("| Barbarian | 15   | 13   | 14   | 10   | 12   | 8    |", "| Barbarian | 16   | 13   | 14   | 10   | 12   | 8    |"),
+   "Standard Array by Class: rows with other scores ['Barbarian']")
+eq("таблица без строк роняет сборку",
+   array_error(CREATION[CREATION.index("| Barbarian | 15"):CREATION.index("#### Adjust Ability Scores")], "\n"),
+   "Standard Array by Class: no rows")
 eq("строка с другими значениями роняет сборку",
    array_error("| Bard      | 8    | 14   | 12   | 13   | 10   | 15   |", "| Bard      | 8    | 14   | 12   | 13   | 10   | 16   |"),
    "Standard Array by Class: rows with other scores ['Bard']")
