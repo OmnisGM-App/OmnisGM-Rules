@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "basedOn": "baad72b35f03c787",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Wind Walk",
+        "effects": [
+          {
+            "target": "speed.fly",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "const": 300
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Хождение по ветру",
+        "effects": [
+          {
+            "target": "speed.fly",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "const": 300
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

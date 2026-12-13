@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "basedOn": "214a5708a3a9467f",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "damageParts": [
+        {
+          "dice": "2d8",
+          "type": "Fire",
+          "typeChoices": [
+            "Fire",
+            "Cold"
+          ]
+        }
+      ],
+      "status": {
+        "name": "Fire Shield",
+        "effects": [
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Cold"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Fire"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "damageParts": [
+        {
+          "dice": "2d8",
+          "type": "Fire",
+          "typeChoices": [
+            "Fire",
+            "Cold"
+          ]
+        }
+      ],
+      "status": {
+        "name": "Огненный щит",
+        "effects": [
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Cold"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "resistance",
+              "against": "Fire"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

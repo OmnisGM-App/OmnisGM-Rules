@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "basedOn": "c2be3efe417ed3b1",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "press-face",
+          "name": "Press a Cube Face",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 36,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d20"
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "press-face",
+          "name": "Нажать грань куба",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 36,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d20"
+          }
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

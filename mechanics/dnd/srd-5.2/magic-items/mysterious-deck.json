@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "basedOn": "15aa0c0950683dd5",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [omitted]: effects — The answer leaves out this representable D20 Tests Disadvantage effect. («**_Fool._** You have Disadvantage on D20 Tests for the next 72 hours.»)",
+    "critic [omitted]: effects — The answer leaves out this representable D20 Tests Advantage effect. («**_Jester._** You have Advantage on D20 Tests for the next 72 hours»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

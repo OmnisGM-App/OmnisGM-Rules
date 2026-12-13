@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "basedOn": "6f9a6d7964c29aa8",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "hood",
+          "name": "Pull the hood up or down",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "Hood up",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Perception"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Stealth"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "hood",
+          "name": "Поднять или опустить капюшон",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "Капюшон поднят",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Perception"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Stealth"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "basedOn": "df9a060142ea0471",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "damageParts": [
+        {
+          "dice": "",
+          "type": "Healing",
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "damageParts": [
+        {
+          "dice": "",
+          "type": "Healing",
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

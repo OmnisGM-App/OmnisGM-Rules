@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "basedOn": "b92aed7309522afe",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [selector]: status.effects[0].roll.tags — The answer applies disadvantage to all attack rolls, but the text restricts it to attack rolls against the caster. («disadvantage on attack rolls against you»)",
+    "critic [selector]: status.effects[1].roll.tags — The combined tags [\"attack\",\"spell\"] narrow the selector to attacks that are spells; the text applies the damage to attacks and to spells as separate categories. («your attacks and spells deal an extra 1d8 necrotic damage to the target»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

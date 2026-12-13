@@ -1,0 +1,102 @@
+{
+  "format": 1,
+  "basedOn": "5f107b16bd525350",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "3d8",
+          "type": "Radiant",
+          "typeChoices": [
+            "Radiant",
+            "Necrotic"
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Radiant",
+            "typeChoices": [
+              "Radiant",
+              "Necrotic"
+            ]
+          }
+        ]
+      },
+      "status": {
+        "name": "Spirit Guardians speed reduction",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "multiply",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "3d8",
+          "type": "Radiant",
+          "typeChoices": [
+            "Radiant",
+            "Necrotic"
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Radiant",
+            "typeChoices": [
+              "Radiant",
+              "Necrotic"
+            ]
+          }
+        ]
+      },
+      "status": {
+        "name": "Замедление духовными стражами",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "multiply",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

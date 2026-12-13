@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "basedOn": "bbf0617df1a84799",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "toss",
+          "name": "Toss the Sword",
+          "actionType": "bonus",
+          "roll": "attack",
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          }
+        },
+        {
+          "key": "move-and-attack",
+          "name": "Move and Attack with the Sword",
+          "actionType": "bonus",
+          "roll": "attack",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          }
+        }
+      ],
+      "status": {
+        "name": "Hovering",
+        "effects": []
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "toss",
+          "name": "Подбросить меч",
+          "actionType": "bonus",
+          "roll": "attack",
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          }
+        },
+        {
+          "key": "move-and-attack",
+          "name": "Переместить меч и атаковать",
+          "actionType": "bonus",
+          "roll": "attack",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          }
+        }
+      ],
+      "status": {
+        "name": "Парит",
+        "effects": []
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

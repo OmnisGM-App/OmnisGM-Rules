@@ -1,0 +1,136 @@
+{
+  "format": 1,
+  "basedOn": "765bd71c902fccce",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "melee",
+              "weapon"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d6",
+            "type": "Force"
+          }
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0
+      }
+    },
+    "ru": {
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "melee",
+              "weapon"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d6",
+            "type": "Force"
+          }
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

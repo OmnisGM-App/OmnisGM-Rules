@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "basedOn": "9aa6ae7e10a042b4",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-scorching-ray",
+          "name": "Cast Scorching Ray",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 5
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-scorching-ray",
+          "name": "Сотворить Палящий луч",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 5
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "basedOn": "3c07621e09b72587",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [omitted]: higherLevels — The stated 9th-level duration increase is omitted. («When you cast this spell with a 9th-level spell slot, the duration is concentration, up to 8 hours.»)",
+    "critic [omitted]: effects — The situational advantage on the Wisdom saving throw is representable as a roll effect but omitted. («If you or creatures that are friendly to you are fighting it, it has advantage on the saving throw.»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "basedOn": "38bb7efa9c67d314",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "draw-card",
+          "name": "Draw a Card",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Draw a card at random and throw it to the ground at a point within 30 feet.",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          }
+        },
+        {
+          "key": "move-illusion",
+          "name": "Move the Illusion",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Move the illusory creature magically anywhere within 30 feet of its card.",
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          }
+        },
+        {
+          "key": "inspect-illusion",
+          "name": "Inspect the Illusion",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Visually inspect the creature to identify it as illusory."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "draw-card",
+          "name": "Вытянуть карту",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Вытянуть случайную карту и бросить её на землю в точке в пределах 30 футов.",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          }
+        },
+        {
+          "key": "move-illusion",
+          "name": "Переместить иллюзию",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Магически переместить иллюзорное существо куда угодно в пределах 30 футов от его карты.",
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          }
+        },
+        {
+          "key": "inspect-illusion",
+          "name": "Осмотреть иллюзию",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Визуально осмотреть существо, чтобы определить, что оно иллюзорное."
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

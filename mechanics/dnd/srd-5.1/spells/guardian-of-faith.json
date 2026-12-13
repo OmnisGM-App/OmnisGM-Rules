@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "basedOn": "9c72aee3ddbb3109",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "",
+          "type": "Radiant",
+          "terms": [
+            {
+              "const": 20
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "",
+          "type": "Radiant",
+          "terms": [
+            {
+              "const": 20
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "basedOn": "bdbf4b7ca5cfa753",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "become-target",
+          "name": "Become the target of the attack",
+          "actionType": "reaction",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          }
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "become-target",
+          "name": "Стать целью атаки",
+          "actionType": "reaction",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          }
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

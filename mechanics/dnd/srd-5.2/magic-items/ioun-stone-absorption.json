@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "basedOn": "54a06383e87486d5",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "orbit-stone",
+          "name": "Orbit the Ioun Stone",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "cancel-spell",
+          "name": "Cancel a Spell",
+          "actionType": "reaction",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 20,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "orbit-stone",
+          "name": "Запустить камень на орбиту",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "cancel-spell",
+          "name": "Отменить заклинание",
+          "actionType": "reaction",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 20,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "basedOn": "e71a18a1c78a0405",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "open-close",
+          "name": "Open or Close the Bottle",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "open-close",
+          "name": "Открыть или закрыть колбу",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

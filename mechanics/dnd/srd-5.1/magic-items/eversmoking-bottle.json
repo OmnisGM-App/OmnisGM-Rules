@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "basedOn": "418db3700fa6bbd3",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "open",
+          "name": "Remove the stopper",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "A cloud of thick smoke pours out from the bottle."
+        },
+        {
+          "key": "close",
+          "name": "Close the bottle",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Speak the command word to close the bottle."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "open",
+          "name": "Вытащить пробку",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Из бутылки вырывается облако густого дыма."
+        },
+        {
+          "key": "close",
+          "name": "Закрыть бутылку",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Произнести командное слово, чтобы закрыть бутылку."
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

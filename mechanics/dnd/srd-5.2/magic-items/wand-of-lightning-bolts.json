@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "basedOn": "579c938656a6a00b",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "lightning-bolt",
+          "name": "Lightning Bolt",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "lightning-bolt",
+          "name": "Молния",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

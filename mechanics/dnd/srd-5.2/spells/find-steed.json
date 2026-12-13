@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "basedOn": "e869911baaa9a68b",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "1d8",
+          "type": "Radiant",
+          "typeChoices": [
+            "Radiant",
+            "Psychic",
+            "Necrotic"
+          ]
+        },
+        {
+          "dice": "2d8",
+          "type": "Healing"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "",
+            "type": "Radiant",
+            "typeChoices": [
+              "Radiant",
+              "Psychic",
+              "Necrotic"
+            ],
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "dice": "",
+            "type": "Healing",
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "1d8",
+          "type": "Radiant",
+          "typeChoices": [
+            "Radiant",
+            "Psychic",
+            "Necrotic"
+          ]
+        },
+        {
+          "dice": "2d8",
+          "type": "Healing"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "",
+            "type": "Radiant",
+            "typeChoices": [
+              "Radiant",
+              "Psychic",
+              "Necrotic"
+            ],
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "dice": "",
+            "type": "Healing",
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

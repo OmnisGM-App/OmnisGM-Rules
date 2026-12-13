@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "basedOn": "81609ec729a9cf45",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "animate-figurine",
+          "name": "Animate Figurine",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "7 days"
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "animate-figurine",
+          "name": "Оживить фигурку",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "7 дней"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "basedOn": "c5569418a82128ff",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Beacon of Hope",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.wis"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "deathSave"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Маяк надежды",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.wis"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "deathSave"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

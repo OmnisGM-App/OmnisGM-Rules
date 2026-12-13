@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "basedOn": "03eb246dc02f1783",
+  "contract": {
+    "group": "feature",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "level-1-spell",
+          "name": "Level 1 Spell",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "level-1-spell",
+          "name": "Заклинание 1-го уровня",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

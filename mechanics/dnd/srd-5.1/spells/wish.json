@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "basedOn": "f2bb1423f712ed46",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "quote check: quote «up to 25,000 gp in value» does not contain «25,000»"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

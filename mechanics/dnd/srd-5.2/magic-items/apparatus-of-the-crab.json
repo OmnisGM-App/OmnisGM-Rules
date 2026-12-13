@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "basedOn": "db8f250d6e5cbbd6",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "move-levers",
+          "name": "Move the Levers",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Move as many as two of the apparatus's levers up or down."
+        },
+        {
+          "key": "claw-attack",
+          "name": "Claw Attack",
+          "actionType": "other",
+          "roll": "attack",
+          "summary": "Each extended claw makes a melee attack.",
+          "range": {
+            "kind": "touch"
+          },
+          "damageParts": [
+            {
+              "dice": "2d6",
+              "type": "Bludgeoning",
+              "bonus": 7
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "move-levers",
+          "name": "Переместить рычаги",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Переместить до двух рычагов аппарата вверх или вниз."
+        },
+        {
+          "key": "claw-attack",
+          "name": "Атака клешнёй",
+          "actionType": "other",
+          "roll": "attack",
+          "summary": "Каждая выдвинутая клешня совершает рукопашную атаку.",
+          "range": {
+            "kind": "touch"
+          },
+          "damageParts": [
+            {
+              "dice": "2d6",
+              "type": "Bludgeoning",
+              "bonus": 7
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

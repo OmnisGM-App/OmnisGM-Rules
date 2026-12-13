@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "basedOn": "cc7518895c6bbb47",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "hold-monster",
+          "name": "Cast Hold Monster",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "hold-person",
+          "name": "Cast Hold Person",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "hold-monster",
+          "name": "Сотворить «Удержание чудовища»",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "hold-person",
+          "name": "Сотворить «Удержание личности»",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

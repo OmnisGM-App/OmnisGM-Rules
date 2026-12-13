@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "basedOn": "f342c57b2ea91a23",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Mage Armor",
+        "effects": [
+          {
+            "target": "ac",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 13
+              }
+            ]
+          },
+          {
+            "target": "ac",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "stat": "abilities.dex.mod"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Доспехи мага",
+        "effects": [
+          {
+            "target": "ac",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 13
+              }
+            ]
+          },
+          {
+            "target": "ac",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "stat": "abilities.dex.mod"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

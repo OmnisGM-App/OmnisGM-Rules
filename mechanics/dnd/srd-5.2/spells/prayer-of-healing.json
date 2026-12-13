@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "basedOn": "63630e5eb8135e85",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "damageParts": [
+        {
+          "dice": "2d8",
+          "type": "Healing"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Healing"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "damageParts": [
+        {
+          "dice": "2d8",
+          "type": "Healing"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Healing"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

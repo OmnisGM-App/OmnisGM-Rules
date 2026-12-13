@@ -1,0 +1,184 @@
+{
+  "format": 1,
+  "basedOn": "a40bc79949a33de5",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "ranged",
+              "weapon"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "dice": {
+                "count": 1,
+                "die": 8
+              }
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "ranged",
+              "weapon"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "dice": {
+                "count": 1,
+                "die": 8
+              }
+            }
+          ],
+          "when": "optional"
+        }
+      ]
+    },
+    "ru": {
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "ranged",
+              "weapon"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "dice": {
+                "count": 1,
+                "die": 8
+              }
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "ranged",
+              "weapon"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "dice": {
+                "count": 1,
+                "die": 8
+              }
+            }
+          ],
+          "when": "optional"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

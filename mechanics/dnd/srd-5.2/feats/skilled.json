@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "basedOn": "5a7897c79f105e96",
+  "contract": {
+    "group": "feature",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "summary": "Gain proficiency in any combination of three skills or tools."
+    },
+    "ru": {
+      "summary": "Получите владение любой комбинацией из трёх навыков или инструментов."
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

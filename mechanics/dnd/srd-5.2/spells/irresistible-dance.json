@@ -1,0 +1,94 @@
+{
+  "format": 1,
+  "basedOn": "143e6244c0d47a5e",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Irresistible Dance",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.dex"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Непреодолимый танец",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.dex"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

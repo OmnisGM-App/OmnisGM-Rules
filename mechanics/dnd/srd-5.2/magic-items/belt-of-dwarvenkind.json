@@ -1,0 +1,122 @@
+{
+  "format": 1,
+  "basedOn": "f7b5cbfe991b6435",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "checks.cha",
+              "skills.Persuasion"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "target": "abilities.con.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Poison"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    },
+    "ru": {
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "checks.cha",
+              "skills.Persuasion"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "target": "abilities.con.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "cap": 20
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Poison"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

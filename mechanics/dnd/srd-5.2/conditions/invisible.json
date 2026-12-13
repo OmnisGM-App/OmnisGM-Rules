@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "basedOn": "c33a65eedd55419b",
+  "contract": {
+    "group": "condition",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Invisible",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "initiative"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Невидимый",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "initiative"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

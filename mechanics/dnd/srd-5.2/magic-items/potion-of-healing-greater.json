@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "basedOn": "2766af7039814c66",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "drink-potion",
+          "name": "Drink the potion",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "You regain Hit Points.",
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "4d4",
+              "type": "Healing",
+              "bonus": 4
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink-potion",
+          "name": "Выпить зелье",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Вы восстанавливаете хиты.",
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "4d4",
+              "type": "Healing",
+              "bonus": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

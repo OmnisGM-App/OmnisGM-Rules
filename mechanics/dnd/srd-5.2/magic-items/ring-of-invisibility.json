@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "basedOn": "987888af442785f3",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "become-invisible",
+          "name": "Become Invisible",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "self"
+          }
+        }
+      ],
+      "status": {
+        "name": "Invisible",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Invisible"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "become-invisible",
+          "name": "Стать невидимым",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "self"
+          }
+        }
+      ],
+      "status": {
+        "name": "Невидимый",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Invisible"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "basedOn": "5dae646f6b685ff3",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "orbit-stone",
+          "name": "Orbit the Stone",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Toss the stone into the air so it orbits your head and confers its benefit."
+        },
+        {
+          "key": "stow-stones",
+          "name": "Stow Ioun Stones",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Seize and stow any number of orbiting Ioun Stones."
+        }
+      ],
+      "status": {
+        "name": "Orbiting",
+        "effects": [
+          {
+            "target": "abilities.int.score",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 2
+              }
+            ],
+            "cap": 20
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "orbit-stone",
+          "name": "Запустить камень на орбиту",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Подбросить камень в воздух, чтобы он кружил вокруг головы и давал преимущество."
+        },
+        {
+          "key": "stow-stones",
+          "name": "Убрать камни Иуна",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Схватить и убрать любое число камней Иуна, кружащих вокруг головы."
+        }
+      ],
+      "status": {
+        "name": "На орбите",
+        "effects": [
+          {
+            "target": "abilities.int.score",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 2
+              }
+            ],
+            "cap": 20
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

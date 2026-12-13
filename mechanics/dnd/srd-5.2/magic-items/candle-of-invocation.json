@@ -1,0 +1,200 @@
+{
+  "format": 1,
+  "basedOn": "df783777e4d90434",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "light",
+          "name": "Light the candle",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "cast-gate",
+          "name": "Cast Gate",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "Lit",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "check"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "initiative",
+                "deathSave",
+                "checks.str",
+                "checks.dex",
+                "checks.con",
+                "checks.int",
+                "checks.wis",
+                "checks.cha",
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha",
+                "attack.spell.str",
+                "attack.spell.dex",
+                "attack.spell.con",
+                "attack.spell.int",
+                "attack.spell.wis",
+                "attack.spell.cha",
+                "skills.Acrobatics",
+                "skills.Animal Handling",
+                "skills.Arcana",
+                "skills.Athletics",
+                "skills.Deception",
+                "skills.History",
+                "skills.Insight",
+                "skills.Intimidation",
+                "skills.Investigation",
+                "skills.Medicine",
+                "skills.Nature",
+                "skills.Perception",
+                "skills.Performance",
+                "skills.Persuasion",
+                "skills.Religion",
+                "skills.Sleight of Hand",
+                "skills.Stealth",
+                "skills.Survival"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "light",
+          "name": "Зажечь свечу",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "cast-gate",
+          "name": "Сотворить Врата",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "Зажжённая",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "check"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "initiative",
+                "deathSave",
+                "checks.str",
+                "checks.dex",
+                "checks.con",
+                "checks.int",
+                "checks.wis",
+                "checks.cha",
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha",
+                "attack.spell.str",
+                "attack.spell.dex",
+                "attack.spell.con",
+                "attack.spell.int",
+                "attack.spell.wis",
+                "attack.spell.cha",
+                "skills.Acrobatics",
+                "skills.Animal Handling",
+                "skills.Arcana",
+                "skills.Athletics",
+                "skills.Deception",
+                "skills.History",
+                "skills.Insight",
+                "skills.Intimidation",
+                "skills.Investigation",
+                "skills.Medicine",
+                "skills.Nature",
+                "skills.Perception",
+                "skills.Performance",
+                "skills.Persuasion",
+                "skills.Religion",
+                "skills.Sleight of Hand",
+                "skills.Stealth",
+                "skills.Survival"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

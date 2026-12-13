@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "basedOn": "73d61e2a325a5e31",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Alter Self",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "melee"
+              ]
+            },
+            "op": "typeChoice",
+            "value": 0,
+            "types": [
+              "Slashing",
+              "Piercing",
+              "Bludgeoning"
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Смена обличья",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "melee"
+              ]
+            },
+            "op": "typeChoice",
+            "value": 0,
+            "types": [
+              "Slashing",
+              "Piercing",
+              "Bludgeoning"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

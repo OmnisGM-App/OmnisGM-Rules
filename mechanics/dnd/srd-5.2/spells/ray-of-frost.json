@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "basedOn": "c15fc146a761f7b9",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [when]: status.clearsOn — The reduction ends at the start of the caster's next turn, not at the bearer's turn start; this ending on another creature's turn should have clearsOn set to null. («until the start of your next turn»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

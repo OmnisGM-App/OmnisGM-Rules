@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "basedOn": "9491de92018be896",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "3d12",
+          "type": "Psychic",
+          "terms": [
+            {
+              "dice": {
+                "count": 3,
+                "die": 12
+              }
+            },
+            {
+              "const": 1,
+              "times": {
+                "var": "spellMod"
+              }
+            }
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d12",
+            "type": "Psychic"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "3d12",
+          "type": "Psychic",
+          "terms": [
+            {
+              "dice": {
+                "count": 3,
+                "die": 12
+              }
+            },
+            {
+              "const": 1,
+              "times": {
+                "var": "spellMod"
+              }
+            }
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d12",
+            "type": "Psychic"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "basedOn": "a1df079cc5fee84e",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "apply-oil",
+          "name": "Apply the Oil",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Apply the oil to a creature; it takes 10 minutes and grants the effect of Freedom of Movement."
+        },
+        {
+          "key": "pour-on-ground",
+          "name": "Pour on the Ground",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Pour the oil on the ground as a Magic action, duplicating the effect of Grease."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "apply-oil",
+          "name": "Нанести масло",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Нанести масло на существо; это занимает 10 минут и даёт эффект Свободы перемещения."
+        },
+        {
+          "key": "pour-on-ground",
+          "name": "Вылить на землю",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Вылить масло на землю действием «Магия», воспроизводя эффект «Скольжения»."
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

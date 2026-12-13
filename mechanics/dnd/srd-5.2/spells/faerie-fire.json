@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "basedOn": "75d1119b2804f274",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Faerie Fire",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Invisible"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Огонь фей",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Invisible"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "format": 1,
+  "basedOn": "8a604fa113bebeb7",
+  "contract": {
+    "group": "feature",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "stonecunning",
+          "name": "Stonecunning",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Gain Tremorsense for 10 minutes while on or touching stone.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "speed",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "const": 30
+            }
+          ]
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Poison"
+          },
+          "op": "add",
+          "value": 0
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "target": "hp.max",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": "PB",
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
+      },
+      "status": {
+        "name": "Stonecunning",
+        "effects": [
+          {
+            "target": "senses.tremorsense",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 60
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "stonecunning",
+          "name": "Чутьё камня",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Получите чувство вибрации на 10 минут, находясь на каменной поверхности или касаясь её.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "speed",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "const": 30
+            }
+          ]
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Poison"
+          },
+          "op": "add",
+          "value": 0
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "target": "hp.max",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": "PB",
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
+      },
+      "status": {
+        "name": "Чутьё камня",
+        "effects": [
+          {
+            "target": "senses.tremorsense",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 60
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

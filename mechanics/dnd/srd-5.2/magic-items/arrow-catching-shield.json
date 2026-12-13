@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "basedOn": "0dd14bf5d1aa8871",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "redirect-attack",
+          "name": "Redirect the Attack",
+          "actionType": "reaction",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "incoming": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "when": [
+            "optional",
+            "withShield"
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "redirect-attack",
+          "name": "Перенаправить атаку",
+          "actionType": "reaction",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "incoming": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "when": [
+            "optional",
+            "withShield"
+          ]
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

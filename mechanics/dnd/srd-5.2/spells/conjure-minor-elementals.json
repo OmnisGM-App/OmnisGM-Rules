@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "basedOn": "7dcbc86db29cdfe5",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Acid",
+            "typeChoices": [
+              "Acid",
+              "Cold",
+              "Fire",
+              "Lightning"
+            ]
+          }
+        ]
+      },
+      "status": {
+        "name": "Conjure Minor Elementals",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "2d8",
+              "type": "Acid"
+            },
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d8",
+            "type": "Acid",
+            "typeChoices": [
+              "Acid",
+              "Cold",
+              "Fire",
+              "Lightning"
+            ]
+          }
+        ]
+      },
+      "status": {
+        "name": "Призыв малых элементалей",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "2d8",
+              "type": "Acid"
+            },
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

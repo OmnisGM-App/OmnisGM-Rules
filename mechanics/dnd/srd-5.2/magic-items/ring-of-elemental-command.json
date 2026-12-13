@@ -1,0 +1,132 @@
+{
+  "format": 1,
+  "basedOn": "62912faa680f3865",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "elemental-compulsion",
+          "name": "Elemental Compulsion",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "wis",
+            "dc": 18,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          }
+        },
+        {
+          "key": "cast-spell",
+          "name": "Spellcasting",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "incoming": true
+          },
+          "op": "disadvantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 5,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d4",
+            "bonus": 1
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "elemental-compulsion",
+          "name": "Принуждение стихий",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "wis",
+            "dc": 18,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          }
+        },
+        {
+          "key": "cast-spell",
+          "name": "Сотворение заклинаний",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "incoming": true
+          },
+          "op": "disadvantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 5,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d4",
+            "bonus": 1
+          }
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

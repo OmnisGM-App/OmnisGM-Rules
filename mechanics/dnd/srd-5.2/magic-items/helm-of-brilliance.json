@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "basedOn": "aa9c4b56bda621a5",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "fire-opal-flames",
+          "name": "Fire Opal Flames",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "cast-spell",
+          "name": "Spells",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Fire"
+          },
+          "op": "add",
+          "value": 0
+        }
+      ],
+      "status": {
+        "name": "Fire Opal Flames",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "1d6",
+              "type": "Fire"
+            }
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "fire-opal-flames",
+          "name": "Пламя огненного опала",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "cast-spell",
+          "name": "Заклинания",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Fire"
+          },
+          "op": "add",
+          "value": 0
+        }
+      ],
+      "status": {
+        "name": "Пламя огненного опала",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "1d6",
+              "type": "Fire"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

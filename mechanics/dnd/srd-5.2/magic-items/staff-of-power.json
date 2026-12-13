@@ -1,0 +1,482 @@
+{
+  "format": 1,
+  "basedOn": "fdbb6b6c9952e683",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-cone-of-cold",
+          "name": "Cast Cone of Cold",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "cast-fireball",
+          "name": "Cast Fireball",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "cast-globe-of-invulnerability",
+          "name": "Cast Globe of Invulnerability",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 6
+          }
+        },
+        {
+          "key": "cast-hold-monster",
+          "name": "Cast Hold Monster",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "cast-levitate",
+          "name": "Cast Levitate",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "cast-lightning-bolt",
+          "name": "Cast Lightning Bolt",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "cast-magic-missile",
+          "name": "Cast Magic Missile",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "cast-ray-of-enfeeblement",
+          "name": "Cast Ray of Enfeeblement",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "cast-wall-of-force",
+          "name": "Cast Wall of Force",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "retributive-strike",
+          "name": "Retributive Strike",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.str",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.dex",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.con",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.int",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.wis",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.cha",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 20,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "2d8",
+            "bonus": 4
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-cone-of-cold",
+          "name": "Сотворить Конус холода",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "cast-fireball",
+          "name": "Сотворить Огненный шар",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "cast-globe-of-invulnerability",
+          "name": "Сотворить Сферу неуязвимости",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 6
+          }
+        },
+        {
+          "key": "cast-hold-monster",
+          "name": "Сотворить Удержание чудовища",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "cast-levitate",
+          "name": "Сотворить Левитацию",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "cast-lightning-bolt",
+          "name": "Сотворить Молнию",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "cast-magic-missile",
+          "name": "Сотворить Магическую стрелу",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "cast-ray-of-enfeeblement",
+          "name": "Сотворить Луч ослабления",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "cast-wall-of-force",
+          "name": "Сотворить Стену силы",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "retributive-strike",
+          "name": "Возмездный удар",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.str",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.dex",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.con",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.int",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.wis",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.cha",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 20,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "2d8",
+            "bonus": 4
+          }
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

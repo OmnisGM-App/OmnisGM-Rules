@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "basedOn": "df9530bca1ef21bf",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "attach-horseshoe",
+          "name": "Attach a horseshoe",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "touch"
+          }
+        },
+        {
+          "key": "remove-horseshoe",
+          "name": "Remove a horseshoe",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "attach-horseshoe",
+          "name": "Прикрепить подкову",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "touch"
+          }
+        },
+        {
+          "key": "remove-horseshoe",
+          "name": "Снять подкову",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

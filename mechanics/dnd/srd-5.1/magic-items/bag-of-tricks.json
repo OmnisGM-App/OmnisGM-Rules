@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "basedOn": "ae58654578f4c4bf",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "pull-and-throw",
+          "name": "Pull and throw a fuzzy object",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 20
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "command-creature",
+          "name": "Command the creature",
+          "actionType": "bonus",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "pull-and-throw",
+          "name": "Достать и бросить пушистый предмет",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 20
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "command-creature",
+          "name": "Командовать существом",
+          "actionType": "bonus",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

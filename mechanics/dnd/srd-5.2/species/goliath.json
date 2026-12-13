@@ -1,0 +1,300 @@
+{
+  "format": 1,
+  "basedOn": "eb516ad9516949dc",
+  "contract": {
+    "group": "feature",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "clouds-jaunt",
+          "name": "Cloud's Jaunt",
+          "actionType": "bonus",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fires-burn",
+          "name": "Fire's Burn",
+          "actionType": "other",
+          "roll": "none",
+          "damageParts": [
+            {
+              "dice": "1d10",
+              "type": "Fire"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "frosts-chill",
+          "name": "Frost's Chill",
+          "actionType": "other",
+          "roll": "none",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "type": "Cold"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "hills-tumble",
+          "name": "Hill's Tumble",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "stones-endurance",
+          "name": "Stone's Endurance",
+          "actionType": "reaction",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "storms-thunder",
+          "name": "Storm's Thunder",
+          "actionType": "reaction",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "type": "Thunder"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "large-form",
+          "name": "Large Form",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "checks.str",
+              "checks.dex",
+              "checks.con",
+              "checks.int",
+              "checks.wis",
+              "checks.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": "PB",
+        "used": 0
+      },
+      "status": {
+        "name": "Large Form",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      },
+      "summary": "Choose a giant ancestry boon; Large Form increases Strength-check advantage and Speed."
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "clouds-jaunt",
+          "name": "Прыжок облака",
+          "actionType": "bonus",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fires-burn",
+          "name": "Ожог огня",
+          "actionType": "other",
+          "roll": "none",
+          "damageParts": [
+            {
+              "dice": "1d10",
+              "type": "Fire"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "frosts-chill",
+          "name": "Холод мороза",
+          "actionType": "other",
+          "roll": "none",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "type": "Cold"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "hills-tumble",
+          "name": "Опрокидывание холма",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "stones-endurance",
+          "name": "Стойкость камня",
+          "actionType": "reaction",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "storms-thunder",
+          "name": "Гром бури",
+          "actionType": "reaction",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "type": "Thunder"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "large-form",
+          "name": "Большая форма",
+          "actionType": "bonus",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "checks.str",
+              "checks.dex",
+              "checks.con",
+              "checks.int",
+              "checks.wis",
+              "checks.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": "PB",
+        "used": 0
+      },
+      "status": {
+        "name": "Большая форма",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 10
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      },
+      "summary": "Выберите дар происхождения великана; Большая форма даёт преимущество на проверки Силы и увеличивает скорость."
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

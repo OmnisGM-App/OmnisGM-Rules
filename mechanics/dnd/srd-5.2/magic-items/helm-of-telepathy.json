@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "basedOn": "db54cf7c2525ea8c",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "detect-thoughts",
+          "name": "Detect Thoughts",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cast Detect Thoughts from the helm.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "suggestion",
+          "name": "Suggestion",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cast Suggestion from the helm.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "detect-thoughts",
+          "name": "Обнаружение мыслей",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Сотворить «Обнаружение мыслей» из шлема.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "suggestion",
+          "name": "Внушение",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Сотворить «Внушение» из шлема.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

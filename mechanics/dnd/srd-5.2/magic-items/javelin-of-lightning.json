@@ -1,0 +1,116 @@
+{
+  "format": 1,
+  "basedOn": "bf9833bdd5b255aa",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "lightning-bolt",
+          "name": "Lightning Bolt",
+          "actionType": "other",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 13,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "damageParts": [
+            {
+              "dice": "4d6",
+              "type": "Lightning"
+            }
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "weapon"
+            ],
+            "own": true
+          },
+          "op": "typeChoice",
+          "value": 0,
+          "types": [
+            "Lightning"
+          ]
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "lightning-bolt",
+          "name": "Удар молнии",
+          "actionType": "other",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 13,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "damageParts": [
+            {
+              "dice": "4d6",
+              "type": "Lightning"
+            }
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "weapon"
+            ],
+            "own": true
+          },
+          "op": "typeChoice",
+          "value": 0,
+          "types": [
+            "Lightning"
+          ]
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

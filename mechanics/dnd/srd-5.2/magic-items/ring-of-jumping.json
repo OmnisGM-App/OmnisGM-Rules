@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "basedOn": "1a69e47d9fc370c1",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-jump",
+          "name": "Cast Jump",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "You cast Jump from the ring, targeting only yourself.",
+          "range": {
+            "kind": "self"
+          }
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-jump",
+          "name": "Сотворить Прыжок",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Вы сотворяете Прыжок из кольца, нацеливаясь только на себя.",
+          "range": {
+            "kind": "self"
+          }
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

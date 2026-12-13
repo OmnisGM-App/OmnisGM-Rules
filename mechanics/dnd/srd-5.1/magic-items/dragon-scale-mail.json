@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "basedOn": "9782b66a5fc181e9",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "discern-dragon",
+          "name": "Discern the nearest dragon",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Discern the distance and direction to the closest dragon of the armor's type within 30 miles.",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ],
+          "when": "inArmor"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "discern-dragon",
+          "name": "Определить ближайшего дракона",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Определить расстояние и направление до ближайшего дракона того же типа, что и доспех, в пределах 30 миль.",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ],
+          "when": "inArmor"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

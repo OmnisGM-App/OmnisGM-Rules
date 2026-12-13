@@ -1,0 +1,136 @@
+{
+  "format": 1,
+  "basedOn": "0f90255f84923d09",
+  "contract": {
+    "group": "condition",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Paralyzed",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0
+              }
+            ]
+          },
+          {
+            "target": "speed",
+            "op": "setMax",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0
+              }
+            ]
+          },
+          {
+            "target": "saves.str",
+            "op": "autoFail",
+            "value": 0
+          },
+          {
+            "target": "saves.dex",
+            "op": "autoFail",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "critFrom",
+            "value": 0,
+            "terms": [
+              {
+                "const": 2
+              }
+            ],
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Парализованный",
+        "effects": [
+          {
+            "target": "speed",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0
+              }
+            ]
+          },
+          {
+            "target": "speed",
+            "op": "setMax",
+            "value": 0,
+            "terms": [
+              {
+                "const": 0
+              }
+            ]
+          },
+          {
+            "target": "saves.str",
+            "op": "autoFail",
+            "value": 0
+          },
+          {
+            "target": "saves.dex",
+            "op": "autoFail",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "critFrom",
+            "value": 0,
+            "terms": [
+              {
+                "const": 2
+              }
+            ],
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

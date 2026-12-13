@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "basedOn": "09bdbd48621e3946",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "first-command-word",
+          "name": "First Command Word",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "The box unfolds into a Rowboat."
+        },
+        {
+          "key": "second-command-word",
+          "name": "Second Command Word",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "The box unfolds into a Keelboat."
+        },
+        {
+          "key": "third-command-word",
+          "name": "Third Command Word",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "The Folding Boat folds back into a box if no creatures are aboard."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "first-command-word",
+          "name": "Первое командное слово",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Ящик разворачивается в гребную лодку."
+        },
+        {
+          "key": "second-command-word",
+          "name": "Второе командное слово",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Ящик разворачивается в килевую лодку."
+        },
+        {
+          "key": "third-command-word",
+          "name": "Третье командное слово",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Складная лодка складывается обратно в ящик, если на борту нет существ."
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

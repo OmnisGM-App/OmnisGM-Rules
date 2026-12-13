@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "basedOn": "f133272517633b33",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "",
+            "type": "Slashing",
+            "terms": [
+              {
+                "const": 14
+              }
+            ],
+            "on": "natural20"
+          },
+          "when": "optional"
+        }
+      ]
+    },
+    "ru": {
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "",
+            "type": "Slashing",
+            "terms": [
+              {
+                "const": 14
+              }
+            ],
+            "on": "natural20"
+          },
+          "when": "optional"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

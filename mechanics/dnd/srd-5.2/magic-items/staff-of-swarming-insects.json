@@ -1,0 +1,106 @@
+{
+  "format": 1,
+  "basedOn": "1a5762ca30fa1178",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "insect-cloud",
+          "name": "Insect Cloud",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "giant-insect",
+          "name": "Giant Insect",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "insect-plague",
+          "name": "Insect Plague",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 4
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "insect-cloud",
+          "name": "Облако насекомых",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "giant-insect",
+          "name": "Гигантское насекомое",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "insect-plague",
+          "name": "Нашествие насекомых",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 4
+          }
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

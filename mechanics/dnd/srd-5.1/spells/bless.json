@@ -1,0 +1,116 @@
+{
+  "format": 1,
+  "basedOn": "75f42ae955648a89",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Bless",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ],
+              "slot": "test"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 4
+                }
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha"
+              ]
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 4
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Благословение",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ],
+              "slot": "test"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 4
+                }
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha"
+              ]
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 4
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

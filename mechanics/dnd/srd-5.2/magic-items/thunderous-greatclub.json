@@ -1,0 +1,210 @@
+{
+  "format": 1,
+  "basedOn": "ba97257e4a087183",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "clap-of-thunder",
+          "name": "Clap of Thunder",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "str",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "3d8",
+              "type": "Thunder"
+            }
+          ]
+        },
+        {
+          "key": "earthquake",
+          "name": "Earthquake",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 20,
+            "onSuccess": "none"
+          },
+          "damageParts": [
+            {
+              "dice": "",
+              "type": "Bludgeoning",
+              "terms": [
+                {
+                  "const": 50
+                }
+              ]
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "abilities.str.score",
+          "op": "setMin",
+          "value": 0,
+          "terms": [
+            {
+              "const": 20
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d8",
+            "type": "Thunder"
+          }
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "3d8",
+            "type": "Thunder"
+          },
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "clap-of-thunder",
+          "name": "Раскат грома",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "str",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "3d8",
+              "type": "Thunder"
+            }
+          ]
+        },
+        {
+          "key": "earthquake",
+          "name": "Землетрясение",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 20,
+            "onSuccess": "none"
+          },
+          "damageParts": [
+            {
+              "dice": "",
+              "type": "Bludgeoning",
+              "terms": [
+                {
+                  "const": 50
+                }
+              ]
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "target": "abilities.str.score",
+          "op": "setMin",
+          "value": 0,
+          "terms": [
+            {
+              "const": 20
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "1d8",
+            "type": "Thunder"
+          }
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "3d8",
+            "type": "Thunder"
+          },
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

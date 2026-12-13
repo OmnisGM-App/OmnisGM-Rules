@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "basedOn": "207a3dc8f868d777",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Holy Aura",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Аура святости",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

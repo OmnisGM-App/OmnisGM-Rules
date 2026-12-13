@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "basedOn": "1a25cf1a2c2899f0",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "use-wand",
+          "name": "Use the Wand",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Choose a point within 120 feet; the wand determines a spell or magical effect there.",
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "use-wand",
+          "name": "Использовать палочку",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Выберите точку в пределах 120 футов; палочка определяет заклинание или магический эффект в этой точке.",
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

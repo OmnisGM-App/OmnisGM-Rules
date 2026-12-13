@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "basedOn": "4dab79fee6acc2cc",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Mind Blank",
+        "effects": [
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Psychic"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Charmed"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Пустой разум",
+        "effects": [
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Psychic"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Charmed"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

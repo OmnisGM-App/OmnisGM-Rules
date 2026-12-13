@@ -1,0 +1,136 @@
+{
+  "format": 1,
+  "basedOn": "60a0f094e8807d35",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Protection from Evil and Good",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Charmed"
+            },
+            "op": "add",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Frightened"
+            },
+            "op": "add",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Possessed"
+            },
+            "op": "add",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Защита от добра и зла",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Charmed"
+            },
+            "op": "add",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Frightened"
+            },
+            "op": "add",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Possessed"
+            },
+            "op": "add",
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha"
+              ]
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "basedOn": "8017683709487685",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "4d8",
+          "type": "Force"
+        },
+        {
+          "dice": "2d6",
+          "type": "Bludgeoning",
+          "terms": [
+            {
+              "dice": {
+                "count": 2,
+                "die": 6
+              }
+            },
+            {
+              "const": 1,
+              "times": {
+                "var": "spellMod"
+              }
+            }
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "2d8",
+            "type": "Force"
+          },
+          {
+            "dice": "2d6",
+            "type": "Bludgeoning"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "4d8",
+          "type": "Force"
+        },
+        {
+          "dice": "2d6",
+          "type": "Bludgeoning",
+          "terms": [
+            {
+              "dice": {
+                "count": 2,
+                "die": 6
+              }
+            },
+            {
+              "const": 1,
+              "times": {
+                "var": "spellMod"
+              }
+            }
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "2d8",
+            "type": "Force"
+          },
+          {
+            "dice": "2d6",
+            "type": "Bludgeoning"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

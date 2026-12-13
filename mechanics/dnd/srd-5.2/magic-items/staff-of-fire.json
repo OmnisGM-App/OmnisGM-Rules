@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "basedOn": "739b5aaa1785aa42",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "burning-hands",
+          "name": "Cast Burning Hands",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fireball",
+          "name": "Cast Fireball",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "wall-of-fire",
+          "name": "Cast Wall of Fire",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        }
+      ],
+      "effects": [
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Fire"
+          },
+          "op": "add",
+          "value": 0
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 4
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "burning-hands",
+          "name": "Сотворить «Огненные руки»",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "fireball",
+          "name": "Сотворить «Огненный шар»",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "wall-of-fire",
+          "name": "Сотворить «Стена огня»",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        }
+      ],
+      "effects": [
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Fire"
+          },
+          "op": "add",
+          "value": 0
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 4
+          }
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

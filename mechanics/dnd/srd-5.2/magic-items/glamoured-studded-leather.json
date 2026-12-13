@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "basedOn": "50f497f514e626cf",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "change-appearance",
+          "name": "Change the Armor's Appearance",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Cause the armor to assume the appearance of normal clothing or another kind of armor."
+        }
+      ],
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ],
+          "when": "inArmor"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "change-appearance",
+          "name": "Изменить внешний вид доспеха",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Заставить доспех принять вид обычной одежды или другого вида доспеха."
+        }
+      ],
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ],
+          "when": "inArmor"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "basedOn": "4541e1f22d0857f9",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "3d6",
+          "type": "Acid",
+          "typeChoices": [
+            "Acid",
+            "Cold",
+            "Fire",
+            "Lightning",
+            "Poison"
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "type": "Acid",
+            "typeChoices": [
+              "Acid",
+              "Cold",
+              "Fire",
+              "Lightning",
+              "Poison"
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "3d6",
+          "type": "Acid",
+          "typeChoices": [
+            "Acid",
+            "Cold",
+            "Fire",
+            "Lightning",
+            "Poison"
+          ]
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "type": "Acid",
+            "typeChoices": [
+              "Acid",
+              "Cold",
+              "Fire",
+              "Lightning",
+              "Poison"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

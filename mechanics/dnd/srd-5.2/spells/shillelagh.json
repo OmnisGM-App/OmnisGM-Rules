@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "basedOn": "d18f05dce36ce57e",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Shillelagh",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "melee",
+                "weapon"
+              ]
+            },
+            "op": "typeChoice",
+            "value": 0,
+            "types": [
+              "Force"
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Дубинка",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "melee",
+                "weapon"
+              ]
+            },
+            "op": "typeChoice",
+            "value": 0,
+            "types": [
+              "Force"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "basedOn": "37815184b36bc915",
+  "contract": {
+    "group": "feature",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    },
+    "ru": {
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "basedOn": "69c9945bcff64258",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "int",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "6d6",
+          "type": "Psychic"
+        }
+      ]
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "int",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "6d6",
+          "type": "Psychic"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

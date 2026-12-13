@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "basedOn": "57f240ac56fd1b03",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "first-command-word",
+          "name": "First Command Word",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "second-command-word",
+          "name": "Second Command Word",
+          "actionType": "action",
+          "roll": "save",
+          "ability": "con",
+          "save": {
+            "ability": "con",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "third-command-word",
+          "name": "Third Command Word",
+          "actionType": "action",
+          "roll": "save",
+          "ability": "con",
+          "save": {
+            "ability": "con",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 5
+          }
+        }
+      ],
+      "uses": {
+        "max": 50,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "first-command-word",
+          "name": "Первое командное слово",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "second-command-word",
+          "name": "Второе командное слово",
+          "actionType": "action",
+          "roll": "save",
+          "ability": "con",
+          "save": {
+            "ability": "con",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "third-command-word",
+          "name": "Третье командное слово",
+          "actionType": "action",
+          "roll": "save",
+          "ability": "con",
+          "save": {
+            "ability": "con",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 5
+          }
+        }
+      ],
+      "uses": {
+        "max": 50,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

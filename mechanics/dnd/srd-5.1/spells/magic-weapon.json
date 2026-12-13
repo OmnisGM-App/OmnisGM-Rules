@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "basedOn": "2ac28671759d39db",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Magic Weapon",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ],
+              "slot": "test"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ],
+              "slot": "effect"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Волшебное оружие",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ],
+              "slot": "test"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ],
+              "slot": "effect"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

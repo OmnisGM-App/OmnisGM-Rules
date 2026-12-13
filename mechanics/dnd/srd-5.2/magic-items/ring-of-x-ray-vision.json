@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "basedOn": "bec8d6ece7ec1959",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "gain-x-ray-vision",
+          "name": "Gain X-ray Vision",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Gain X-ray vision for 1 minute."
+        }
+      ],
+      "status": {
+        "name": "X-ray Vision",
+        "effects": []
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "gain-x-ray-vision",
+          "name": "Получить рентгеновское зрение",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Получить рентгеновское зрение на 1 минуту."
+        }
+      ],
+      "status": {
+        "name": "Рентгеновское зрение",
+        "effects": []
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

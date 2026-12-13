@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "basedOn": "c4b1fada2564871d",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "1d10",
+          "type": "Fire"
+        }
+      ],
+      "scalesWithLevel": true
+    },
+    "ru": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "1d10",
+          "type": "Fire"
+        }
+      ],
+      "scalesWithLevel": true
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "format": 1,
+  "basedOn": "b6ea75f58471d30c",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "activate",
+          "name": "Activate the Boots",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d4"
+          }
+        }
+      },
+      "status": {
+        "name": "Flight",
+        "effects": [
+          {
+            "target": "speed.fly",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 30
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "activate",
+          "name": "Активировать сапоги",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d4"
+          }
+        }
+      },
+      "status": {
+        "name": "Полёт",
+        "effects": [
+          {
+            "target": "speed.fly",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 30
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

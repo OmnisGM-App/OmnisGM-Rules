@@ -1,0 +1,104 @@
+{
+  "format": 1,
+  "basedOn": "a3a2429201c32d28",
+  "contract": {
+    "group": "feature",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "create-clockwork-device",
+          "name": "Create Clockwork Device",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "activate-clockwork-device",
+          "name": "Activate Clockwork Device",
+          "actionType": "bonus",
+          "roll": "none",
+          "range": {
+            "kind": "touch"
+          }
+        },
+        {
+          "key": "dismantle-clockwork-device",
+          "name": "Dismantle Clockwork Device",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "touch"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0
+        }
+      ],
+      "summary": "Gnomish lineage grants spellcasting and Rock Gnomes can create clockwork devices."
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "create-clockwork-device",
+          "name": "Создать заводное устройство",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "activate-clockwork-device",
+          "name": "Активировать заводное устройство",
+          "actionType": "bonus",
+          "roll": "none",
+          "range": {
+            "kind": "touch"
+          }
+        },
+        {
+          "key": "dismantle-clockwork-device",
+          "name": "Разобрать заводное устройство",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "touch"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0
+        }
+      ],
+      "summary": "Гномья родословная дарует заклинания, а скальные гномы могут создавать заводные устройства."
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

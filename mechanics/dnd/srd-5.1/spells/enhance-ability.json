@@ -1,0 +1,164 @@
+{
+  "format": 1,
+  "basedOn": "1db3e20dc68c2220",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "damageParts": [
+        {
+          "dice": "2d6",
+          "type": "TempHP"
+        }
+      ],
+      "status": {
+        "name": "Enhance Ability",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.con"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.dex"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.cha"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.int"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.wis"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "damageParts": [
+        {
+          "dice": "2d6",
+          "type": "TempHP"
+        }
+      ],
+      "status": {
+        "name": "Улучшение характеристики",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.con"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.dex"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.cha"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.int"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.wis"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "format": 1,
+  "basedOn": "f564bd00cf1ad099",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Sickened",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str",
+                "checks.dex",
+                "checks.con",
+                "checks.int",
+                "checks.wis",
+                "checks.cha",
+                "skills.Acrobatics",
+                "skills.Animal Handling",
+                "skills.Arcana",
+                "skills.Athletics",
+                "skills.Deception",
+                "skills.History",
+                "skills.Insight",
+                "skills.Intimidation",
+                "skills.Investigation",
+                "skills.Medicine",
+                "skills.Nature",
+                "skills.Perception",
+                "skills.Performance",
+                "skills.Persuasion",
+                "skills.Religion",
+                "skills.Sleight of Hand",
+                "skills.Stealth",
+                "skills.Survival"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Тошнота",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str",
+                "checks.dex",
+                "checks.con",
+                "checks.int",
+                "checks.wis",
+                "checks.cha",
+                "skills.Acrobatics",
+                "skills.Animal Handling",
+                "skills.Arcana",
+                "skills.Athletics",
+                "skills.Deception",
+                "skills.History",
+                "skills.Insight",
+                "skills.Intimidation",
+                "skills.Investigation",
+                "skills.Medicine",
+                "skills.Nature",
+                "skills.Perception",
+                "skills.Performance",
+                "skills.Persuasion",
+                "skills.Religion",
+                "skills.Sleight of Hand",
+                "skills.Stealth",
+                "skills.Survival"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "format": 1,
+  "basedOn": "77a60a8003f4f1a5",
+  "contract": {
+    "group": "condition",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Poisoned",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str",
+                "checks.dex",
+                "checks.con",
+                "checks.int",
+                "checks.wis",
+                "checks.cha",
+                "skills.Acrobatics",
+                "skills.Animal Handling",
+                "skills.Arcana",
+                "skills.Athletics",
+                "skills.Deception",
+                "skills.History",
+                "skills.Insight",
+                "skills.Intimidation",
+                "skills.Investigation",
+                "skills.Medicine",
+                "skills.Nature",
+                "skills.Perception",
+                "skills.Performance",
+                "skills.Persuasion",
+                "skills.Religion",
+                "skills.Sleight of Hand",
+                "skills.Stealth",
+                "skills.Survival"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Отравленный",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str",
+                "checks.dex",
+                "checks.con",
+                "checks.int",
+                "checks.wis",
+                "checks.cha",
+                "skills.Acrobatics",
+                "skills.Animal Handling",
+                "skills.Arcana",
+                "skills.Athletics",
+                "skills.Deception",
+                "skills.History",
+                "skills.Insight",
+                "skills.Intimidation",
+                "skills.Investigation",
+                "skills.Medicine",
+                "skills.Nature",
+                "skills.Perception",
+                "skills.Performance",
+                "skills.Persuasion",
+                "skills.Religion",
+                "skills.Sleight of Hand",
+                "skills.Stealth",
+                "skills.Survival"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

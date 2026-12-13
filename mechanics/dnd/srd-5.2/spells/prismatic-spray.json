@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "basedOn": "c5e102b9dedb2760",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "12d6",
+          "type": "Fire",
+          "typeChoices": [
+            "Fire",
+            "Acid",
+            "Lightning",
+            "Poison",
+            "Cold"
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "12d6",
+          "type": "Fire",
+          "typeChoices": [
+            "Fire",
+            "Acid",
+            "Lightning",
+            "Poison",
+            "Cold"
+          ]
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

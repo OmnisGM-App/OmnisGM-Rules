@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "basedOn": "85cbd5b64f357261",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Stunned",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Stunned"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "con",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Ошеломлённая",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Stunned"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "basedOn": "35e1c7b002a5a379",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "20d6",
+          "type": "Fire"
+        },
+        {
+          "dice": "20d6",
+          "type": "Bludgeoning"
+        }
+      ]
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "20d6",
+          "type": "Fire"
+        },
+        {
+          "dice": "20d6",
+          "type": "Bludgeoning"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

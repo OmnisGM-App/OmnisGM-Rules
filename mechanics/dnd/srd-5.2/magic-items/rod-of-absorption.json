@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "basedOn": "5f55fb0f0b621948",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "absorb-spell",
+          "name": "Absorb a Spell",
+          "actionType": "reaction",
+          "roll": "none",
+          "range": {
+            "kind": "self"
+          }
+        },
+        {
+          "key": "convert-energy",
+          "name": "Convert Stored Energy",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 50,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "absorb-spell",
+          "name": "Поглотить заклинание",
+          "actionType": "reaction",
+          "roll": "none",
+          "range": {
+            "kind": "self"
+          }
+        },
+        {
+          "key": "convert-energy",
+          "name": "Преобразовать хранящуюся энергию",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 50,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

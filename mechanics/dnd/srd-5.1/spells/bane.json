@@ -1,0 +1,130 @@
+{
+  "format": 1,
+  "basedOn": "c283b244ea39e0c3",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "cha",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Bane",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ],
+              "slot": "test"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 4
+                },
+                "times": -1
+              }
+            ],
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha"
+              ]
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 4
+                },
+                "times": -1
+              }
+            ],
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "cha",
+      "saveOnSuccess": "none",
+      "status": {
+        "name": "Порча",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ],
+              "slot": "test"
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 4
+                },
+                "times": -1
+              }
+            ],
+            "when": "optional"
+          },
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha"
+              ]
+            },
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "dice": {
+                  "count": 1,
+                  "die": 4
+                },
+                "times": -1
+              }
+            ],
+            "when": "optional"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

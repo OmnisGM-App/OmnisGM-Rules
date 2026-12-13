@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "basedOn": "92da05e1cb3b6755",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "4d12",
+          "type": "Healing",
+          "terms": [
+            {
+              "dice": {
+                "count": 4,
+                "die": 12
+              }
+            },
+            {
+              "const": 1,
+              "times": {
+                "var": "spellMod"
+              }
+            }
+          ]
+        },
+        {
+          "dice": "6d12",
+          "type": "Radiant"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d12",
+            "type": "Healing"
+          },
+          {
+            "dice": "1d12",
+            "type": "Radiant"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "4d12",
+          "type": "Healing",
+          "terms": [
+            {
+              "dice": {
+                "count": 4,
+                "die": 12
+              }
+            },
+            {
+              "const": 1,
+              "times": {
+                "var": "spellMod"
+              }
+            }
+          ]
+        },
+        {
+          "dice": "6d12",
+          "type": "Radiant"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d12",
+            "type": "Healing"
+          },
+          {
+            "dice": "1d12",
+            "type": "Radiant"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

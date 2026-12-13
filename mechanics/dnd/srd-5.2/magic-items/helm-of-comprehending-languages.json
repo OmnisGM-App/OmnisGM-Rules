@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "basedOn": "de9b9e973d4ab0d1",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-comprehend-languages",
+          "name": "Cast Comprehend Languages",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cast Comprehend Languages from the helm."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-comprehend-languages",
+          "name": "Сотворить «Понимание языков»",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Сотворить «Понимание языков» из шлема."
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

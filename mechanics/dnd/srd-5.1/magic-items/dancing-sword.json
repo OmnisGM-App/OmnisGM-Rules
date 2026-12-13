@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "basedOn": "df878220df498093",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "animate-sword",
+          "name": "Animate the Sword",
+          "actionType": "bonus",
+          "roll": "attack",
+          "summary": "Toss the sword into the air and command it to hover, fly, and attack a creature within 5 feet of it.",
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          }
+        },
+        {
+          "key": "move-and-attack",
+          "name": "Move and Attack",
+          "actionType": "bonus",
+          "roll": "attack",
+          "summary": "Cause the hovering sword to fly to another spot and attack a creature within 5 feet of it.",
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          }
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "animate-sword",
+          "name": "Оживить меч",
+          "actionType": "bonus",
+          "roll": "attack",
+          "summary": "Подбросить меч в воздух и приказать ему парить, лететь и атаковать существо в пределах 5 футов от него.",
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          }
+        },
+        {
+          "key": "move-and-attack",
+          "name": "Переместить и атаковать",
+          "actionType": "bonus",
+          "roll": "attack",
+          "summary": "Заставить парящий меч перелететь в другое место и атаковать существо в пределах 5 футов от него.",
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          }
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

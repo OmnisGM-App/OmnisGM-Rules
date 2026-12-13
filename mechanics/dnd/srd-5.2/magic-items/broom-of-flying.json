@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "basedOn": "68d04a539a5f26cc",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "activate-broom",
+          "name": "Activate Broom",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "send-broom",
+          "name": "Send Broom",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 1
+          }
+        },
+        {
+          "key": "recall-broom",
+          "name": "Recall Broom",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 1
+          }
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "activate-broom",
+          "name": "Активировать метлу",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "send-broom",
+          "name": "Отправить метлу",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 1
+          }
+        },
+        {
+          "key": "recall-broom",
+          "name": "Вернуть метлу",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "distance",
+            "normal": 1
+          }
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

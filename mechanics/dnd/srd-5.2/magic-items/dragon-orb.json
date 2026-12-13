@@ -1,0 +1,196 @@
+{
+  "format": 1,
+  "basedOn": "80248550b0709f17",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "peer-into-orb",
+          "name": "Peer into the Orb",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "cha",
+            "dc": 15,
+            "onSuccess": "none"
+          }
+        },
+        {
+          "key": "suggestion",
+          "name": "Suggestion",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "cure-wounds",
+          "name": "Cure Wounds",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "daylight",
+          "name": "Daylight",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "death-ward",
+          "name": "Death Ward",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "detect-magic",
+          "name": "Detect Magic",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "scrying",
+          "name": "Scrying",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "call-dragons",
+          "name": "Call Dragons",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d4",
+            "bonus": 3
+          }
+        }
+      },
+      "status": {
+        "name": "Charmed by the Orb",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Charmed"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "peer-into-orb",
+          "name": "Заглянуть в сферу",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "cha",
+            "dc": 15,
+            "onSuccess": "none"
+          }
+        },
+        {
+          "key": "suggestion",
+          "name": "Внушение",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "cure-wounds",
+          "name": "Лечение ран",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 4
+          }
+        },
+        {
+          "key": "daylight",
+          "name": "Дневной свет",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "death-ward",
+          "name": "Защита от смерти",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "detect-magic",
+          "name": "Обнаружение магии",
+          "actionType": "other",
+          "roll": "none"
+        },
+        {
+          "key": "scrying",
+          "name": "Наблюдение",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 3
+          }
+        },
+        {
+          "key": "call-dragons",
+          "name": "Призыв драконов",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d4",
+            "bonus": 3
+          }
+        }
+      },
+      "status": {
+        "name": "Очарован сферой",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Charmed"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

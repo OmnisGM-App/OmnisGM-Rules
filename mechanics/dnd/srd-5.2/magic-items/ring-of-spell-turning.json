@@ -1,0 +1,176 @@
+{
+  "format": 1,
+  "basedOn": "7a065c6f0f32a673",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "deflect-spell",
+          "name": "Deflect Spell",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Deflect a spell that targeted only you and didn't create an area of effect back at its caster."
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.dex"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.con"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.int"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.wis"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "deflect-spell",
+          "name": "Отразить заклинание",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Реакцией отразить обратно в заклинателя заклинание, нацеленное только на вас и не создающее области воздействия."
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.str"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.dex"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.con"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.int"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.wis"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

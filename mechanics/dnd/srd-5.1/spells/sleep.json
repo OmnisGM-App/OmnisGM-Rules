@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "basedOn": "14fd7eeb3a03faad",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Sleep",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Unconscious"
+          }
+        ],
+        "clearsOn": "damage"
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Усыпление",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Unconscious"
+          }
+        ],
+        "clearsOn": "damage"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

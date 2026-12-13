@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "basedOn": "3b083b313d40ee88",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "toggle-hood",
+          "name": "Pull Hood Up or Down",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "Hood Up",
+        "effects": [
+          {
+            "target": "speed.swim",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 60
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "toggle-hood",
+          "name": "Поднять или опустить капюшон",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "status": {
+        "name": "Капюшон поднят",
+        "effects": [
+          {
+            "target": "speed.swim",
+            "op": "setBase",
+            "value": 0,
+            "terms": [
+              {
+                "const": 60
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

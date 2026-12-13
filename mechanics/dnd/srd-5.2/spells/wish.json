@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "basedOn": "22c610aa015c796a",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Wish",
+        "effects": [
+          {
+            "target": "abilities.str.score",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "const": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Исполнение желаний",
+        "effects": [
+          {
+            "target": "abilities.str.score",
+            "op": "set",
+            "value": 0,
+            "terms": [
+              {
+                "const": 3
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

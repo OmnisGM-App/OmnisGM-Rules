@@ -1,0 +1,150 @@
+{
+  "format": 1,
+  "basedOn": "5d4782ab41fe1a1b",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Alter Self",
+        "effects": [
+          {
+            "op": "giveStatus",
+            "value": 0,
+            "status": {
+              "name": "Aquatic Adaptation",
+              "effects": []
+            }
+          },
+          {
+            "op": "giveStatus",
+            "value": 0,
+            "status": {
+              "name": "Change Appearance",
+              "effects": []
+            }
+          },
+          {
+            "op": "giveStatus",
+            "value": 0,
+            "status": {
+              "name": "Natural Weapons",
+              "effects": [
+                {
+                  "roll": {
+                    "kind": "action",
+                    "tags": [
+                      "attack",
+                      "weapon"
+                    ],
+                    "slot": "test"
+                  },
+                  "op": "add",
+                  "value": 0,
+                  "terms": [
+                    {
+                      "const": 1
+                    }
+                  ]
+                },
+                {
+                  "roll": {
+                    "kind": "action",
+                    "tags": [
+                      "attack",
+                      "weapon"
+                    ],
+                    "slot": "effect"
+                  },
+                  "op": "add",
+                  "value": 0,
+                  "terms": [
+                    {
+                      "const": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Смена обличья",
+        "effects": [
+          {
+            "op": "giveStatus",
+            "value": 0,
+            "status": {
+              "name": "Водная адаптация",
+              "effects": []
+            }
+          },
+          {
+            "op": "giveStatus",
+            "value": 0,
+            "status": {
+              "name": "Изменение внешности",
+              "effects": []
+            }
+          },
+          {
+            "op": "giveStatus",
+            "value": 0,
+            "status": {
+              "name": "Природное оружие",
+              "effects": [
+                {
+                  "roll": {
+                    "kind": "action",
+                    "tags": [
+                      "attack",
+                      "weapon"
+                    ],
+                    "slot": "test"
+                  },
+                  "op": "add",
+                  "value": 0,
+                  "terms": [
+                    {
+                      "const": 1
+                    }
+                  ]
+                },
+                {
+                  "roll": {
+                    "kind": "action",
+                    "tags": [
+                      "attack",
+                      "weapon"
+                    ],
+                    "slot": "effect"
+                  },
+                  "op": "add",
+                  "value": 0,
+                  "terms": [
+                    {
+                      "const": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

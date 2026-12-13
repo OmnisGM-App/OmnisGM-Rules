@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "basedOn": "1c17c51dc48a4469",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "10d6",
+          "type": "Cold"
+        },
+        {
+          "dice": "5d6",
+          "type": "Cold"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "2d6",
+            "type": "Cold"
+          },
+          {
+            "dice": "1d6",
+            "type": "Cold"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "10d6",
+          "type": "Cold"
+        },
+        {
+          "dice": "5d6",
+          "type": "Cold"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "2d6",
+            "type": "Cold"
+          },
+          {
+            "dice": "1d6",
+            "type": "Cold"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

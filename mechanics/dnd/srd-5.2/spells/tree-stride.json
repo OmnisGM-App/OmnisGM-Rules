@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "basedOn": "93b6566f4de09976",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

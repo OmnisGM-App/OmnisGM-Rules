@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "basedOn": "803e7dbc6584a224",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "throw",
+          "name": "Throw the Sphere",
+          "actionType": "action",
+          "roll": "attack",
+          "summary": "Throw the sphere at a Huge or smaller creature you can see.",
+          "ability": "dex",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "release",
+          "name": "Release the Bands",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Issue a command that releases the Restrained creature."
+        },
+        {
+          "key": "break",
+          "name": "Break the Bands",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Make a Strength (Athletics) check to break the iron bands.",
+          "range": {
+            "kind": "touch"
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "throw",
+          "name": "Бросить сферу",
+          "actionType": "action",
+          "roll": "attack",
+          "summary": "Бросить сферу в видимое существо Огромного размера или меньше.",
+          "ability": "dex",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "release",
+          "name": "Освободить оковы",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Отдать команду, которая освобождает Опутанное существо."
+        },
+        {
+          "key": "break",
+          "name": "Сломать оковы",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Совершить проверку Силы (Атлетика), чтобы сломать железные оковы.",
+          "range": {
+            "kind": "touch"
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

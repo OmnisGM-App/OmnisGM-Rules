@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "basedOn": "36af1037321ca259",
+  "contract": {
+    "group": "condition",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Incapacitated",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "initiative"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Недееспособный",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "initiative"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

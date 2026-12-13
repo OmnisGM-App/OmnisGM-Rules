@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "basedOn": "96b4cf56cad1e201",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "throw-bead",
+          "name": "Throw the bead",
+          "actionType": "action",
+          "roll": "save",
+          "ability": "dex",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "5d4",
+              "type": "Force"
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "throw-bead",
+          "name": "Бросить бусину",
+          "actionType": "action",
+          "roll": "save",
+          "ability": "dex",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "damageParts": [
+            {
+              "dice": "5d4",
+              "type": "Force"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

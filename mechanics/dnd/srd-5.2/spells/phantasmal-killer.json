@@ -1,0 +1,116 @@
+{
+  "format": 1,
+  "basedOn": "211725d7e7479152",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "4d10",
+          "type": "Psychic"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d10",
+            "type": "Psychic"
+          }
+        ]
+      },
+      "status": {
+        "name": "Phantasmal Killer debuff",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str",
+                "checks.dex",
+                "checks.con",
+                "checks.int",
+                "checks.wis",
+                "checks.cha"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "4d10",
+          "type": "Psychic"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d10",
+            "type": "Psychic"
+          }
+        ]
+      },
+      "status": {
+        "name": "Ослабление призрачного убийцы",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "checks.str",
+                "checks.dex",
+                "checks.con",
+                "checks.int",
+                "checks.wis",
+                "checks.cha"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "basedOn": "afbd174071f86450",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-sending",
+          "name": "Cast Sending",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cast Sending from one stone while touching it; the target is the bearer of the other stone.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-sending",
+          "name": "Сотворить «Послание»",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Сотворите «Послание» из одного камня, касаясь его; целью становится носитель другого камня.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

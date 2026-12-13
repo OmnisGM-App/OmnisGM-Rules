@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "basedOn": "b7f6d99f6e50ecb1",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "quote check: quote «1,000 GP per hour» does not contain «1,000»",
+    "quote check: quote «10,000 GP per day» does not contain «10,000»"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

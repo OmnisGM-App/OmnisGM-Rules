@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "basedOn": "feff67a113cb86a1",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Drink the Potion",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "target": "speed.climb",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "stat": "speed"
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "checks.str",
+              "skills.Athletics"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Выпить зелье",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "target": "speed.climb",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "stat": "speed"
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "checks.str",
+              "skills.Athletics"
+            ]
+          },
+          "op": "advantage",
+          "value": 0,
+          "when": "optional"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

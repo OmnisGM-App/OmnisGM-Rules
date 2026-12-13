@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "basedOn": "f2a2735e8e3602bc",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [when]: status.effects[0].when — The AC bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
+    "critic [when]: status.effects[1].when — The Strength saving throw bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
+    "critic [when]: status.effects[2].when — The Dexterity saving throw bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
+    "critic [when]: status.effects[3].when — The Constitution saving throw bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
+    "critic [when]: status.effects[4].when — The Intelligence saving throw bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
+    "critic [when]: status.effects[5].when — The Wisdom saving throw bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
+    "critic [when]: status.effects[6].when — The Charisma saving throw bonus applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws»)",
+    "critic [when]: status.effects[7].when — The resistance applies only while the target is within 60 feet, but when is null. («While the target is within 60 feet of you, it has Resistance to all damage»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

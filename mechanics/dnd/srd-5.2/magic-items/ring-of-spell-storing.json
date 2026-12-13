@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "basedOn": "39199236bfc5c97f",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "blocked",
+  "sheet": {
+    "en": {},
+    "ru": {}
+  },
+  "blocked": [
+    "critic [omitted]: actions — The answer omits the action for storing a spell in the ring; this is a holder-activatable operation with no named item action cost, so it should be represented as an action. («Any creature can cast a spell of level 1 through 5 into the ring by touching the ring as the spell is cast.»)"
+  ],
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

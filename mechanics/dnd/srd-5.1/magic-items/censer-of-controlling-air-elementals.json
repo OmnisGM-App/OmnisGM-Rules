@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "basedOn": "6ac7b587143f836a",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "summon-air-elemental",
+          "name": "Summon an Air Elemental",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "summon-air-elemental",
+          "name": "Призвать воздушного элементаля",
+          "actionType": "action",
+          "roll": "none"
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

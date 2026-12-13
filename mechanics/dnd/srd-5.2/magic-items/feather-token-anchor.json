@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "basedOn": "5f017db05708c1d6",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "anchor-vessel",
+          "name": "Anchor Vessel",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "touch"
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "anchor-vessel",
+          "name": "Заякорить судно",
+          "actionType": "action",
+          "roll": "none",
+          "range": {
+            "kind": "touch"
+          }
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

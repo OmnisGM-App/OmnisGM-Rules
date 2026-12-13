@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "basedOn": "d3161ed3afc811d8",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cancel-spell",
+          "name": "Cancel a spell",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Cancel a spell of level 8 or lower cast by a creature you can see."
+        }
+      ],
+      "uses": {
+        "max": 20,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cancel-spell",
+          "name": "Отменить заклинание",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Отменить заклинание 8-го уровня или ниже, сотворённое видимым вами существом."
+        }
+      ],
+      "uses": {
+        "max": 20,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

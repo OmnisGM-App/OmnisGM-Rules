@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "basedOn": "d2ff899a4eeec375",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "4d6",
+          "type": "Radiant"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "type": "Radiant"
+          }
+        ]
+      },
+      "status": {
+        "name": "Guiding Bolt",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ],
+        "clearsOn": "attackRoll"
+      }
+    },
+    "ru": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "4d6",
+          "type": "Radiant"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "type": "Radiant"
+          }
+        ]
+      },
+      "status": {
+        "name": "Направляющий снаряд",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "incoming": true
+            },
+            "op": "advantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ],
+        "clearsOn": "attackRoll"
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

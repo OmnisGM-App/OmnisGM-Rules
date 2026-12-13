@@ -1,0 +1,260 @@
+{
+  "format": 1,
+  "basedOn": "62544440456e3689",
+  "contract": {
+    "group": "feature",
+    "version": 16,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "merge-with-shadows",
+          "name": "Merge with Shadows",
+          "actionType": "bonus",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Bludgeoning"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Piercing"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Slashing"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Acid"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Cold"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Fire"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Force"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Lightning"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Necrotic"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Poison"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Thunder"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "status": {
+        "name": "Merge with Shadows",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Invisible"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "merge-with-shadows",
+          "name": "Слияние с тенями",
+          "actionType": "bonus",
+          "roll": "none"
+        }
+      ],
+      "effects": [
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Bludgeoning"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Piercing"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Slashing"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Acid"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Cold"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Fire"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Force"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Lightning"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Necrotic"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Poison"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        },
+        {
+          "defence": {
+            "kind": "resistance",
+            "against": "Thunder"
+          },
+          "op": "add",
+          "value": 0,
+          "when": "optional"
+        }
+      ],
+      "status": {
+        "name": "Слияние с тенями",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Invisible"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

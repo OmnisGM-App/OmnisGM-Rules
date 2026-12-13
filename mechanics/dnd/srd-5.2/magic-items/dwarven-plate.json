@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "basedOn": "7c9da61257417bc9",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "reduce-movement",
+          "name": "Reduce Forced Movement",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Reduce the distance you are moved against your will along the ground."
+        }
+      ],
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "when": "inArmor"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "reduce-movement",
+          "name": "Сократить принудительное перемещение",
+          "actionType": "reaction",
+          "roll": "none",
+          "summary": "Сократить расстояние перемещения против вашей воли по земле."
+        }
+      ],
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ],
+          "when": "inArmor"
+        }
+      ]
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

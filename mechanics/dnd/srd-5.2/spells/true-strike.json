@@ -1,0 +1,92 @@
+{
+  "format": 1,
+  "basedOn": "d797bc882ba04339",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "scalesWithLevel": true,
+      "status": {
+        "name": "True Strike",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ]
+            },
+            "op": "typeChoice",
+            "value": 0,
+            "types": [
+              "Radiant"
+            ]
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "1d6",
+              "type": "Radiant"
+            }
+          }
+        ]
+      }
+    },
+    "ru": {
+      "scalesWithLevel": true,
+      "status": {
+        "name": "Верный удар",
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ]
+            },
+            "op": "typeChoice",
+            "value": 0,
+            "types": [
+              "Radiant"
+            ]
+          },
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "1d6",
+              "type": "Radiant"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

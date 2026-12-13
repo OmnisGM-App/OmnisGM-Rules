@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "basedOn": "e8db1e131b311485",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "status": {
+        "name": "Barkskin",
+        "effects": [
+          {
+            "target": "ac",
+            "op": "setMin",
+            "value": 0,
+            "terms": [
+              {
+                "const": 17
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Кора",
+        "effects": [
+          {
+            "target": "ac",
+            "op": "setMin",
+            "value": 0,
+            "terms": [
+              {
+                "const": 17
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

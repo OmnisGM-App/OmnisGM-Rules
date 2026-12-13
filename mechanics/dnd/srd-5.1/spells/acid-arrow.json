@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "basedOn": "8a615fc9da8b1468",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "4d4",
+          "type": "Acid"
+        },
+        {
+          "dice": "2d4",
+          "type": "Acid"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d4",
+            "type": "Acid"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "attackType": "attack",
+      "damageParts": [
+        {
+          "dice": "4d4",
+          "type": "Acid"
+        },
+        {
+          "dice": "2d4",
+          "type": "Acid"
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d4",
+            "type": "Acid"
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

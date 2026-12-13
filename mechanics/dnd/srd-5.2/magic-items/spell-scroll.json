@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "basedOn": "ca1fff780495d97f",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cast-scroll-spell",
+          "name": "Cast the Scroll's Spell",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "If the spell is on your spell list, you can read the scroll and cast its spell without Material components."
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-scroll-spell",
+          "name": "Сотворить заклинание со свитка",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Если заклинание есть в вашем списке заклинаний, вы можете прочитать свиток и сотворить его заклинание без Материальных компонентов."
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

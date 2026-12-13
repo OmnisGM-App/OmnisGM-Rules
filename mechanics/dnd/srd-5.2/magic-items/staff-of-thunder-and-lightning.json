@@ -1,0 +1,312 @@
+{
+  "format": 1,
+  "basedOn": "b30e97b030b50406",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "lightning",
+          "name": "Lightning",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "When you hit with a melee attack using the staff, cause the target to take extra Lightning damage.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "thunder",
+          "name": "Thunder",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "When you hit with a melee attack using the staff, emit thunder; the target makes a Constitution save or is Stunned.",
+          "ability": "con",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "thunder-and-lightning",
+          "name": "Thunder and Lightning",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Immediately after hitting with a melee attack using the staff, use the Lightning and Thunder properties simultaneously.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "lightning-strike",
+          "name": "Lightning Strike",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Cause a bolt of lightning to leap from the staff's tip in a 5-foot-wide, 120-foot-long line; creatures in it make Dexterity saves, taking Lightning damage.",
+          "save": {
+            "ability": "dex",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "damageParts": [
+            {
+              "dice": "9d6",
+              "type": "Lightning"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "thunderclap",
+          "name": "Thunderclap",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Produce a thunderclap; creatures in a 60-foot emanation originating from you make Constitution saves, taking Thunder damage and becoming Deafened on a failure.",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "2d6",
+              "type": "Thunder"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "melee",
+              "weapon"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "2d6",
+            "type": "Lightning"
+          },
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "lightning",
+          "name": "Молния",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Когда вы попадаете рукопашной атакой посохом, заставьте цель получить дополнительный урон Электричеством.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "thunder",
+          "name": "Гром",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "Когда вы попадаете рукопашной атакой посохом, издайте раскат грома; цель совершает спасбросок Телосложения или получает состояние «Ошеломлённый».",
+          "ability": "con",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "thunder-and-lightning",
+          "name": "Гром и молния",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Сразу после попадания рукопашной атакой посохом используйте свойства «Молния» и «Гром» одновременно.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "lightning-strike",
+          "name": "Удар молнии",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Заставьте молнию сорваться с кончика посоха линией шириной 5 футов и длиной 120 футов; существа на ней совершают спасброски Ловкости и получают урон Электричеством.",
+          "save": {
+            "ability": "dex",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          },
+          "damageParts": [
+            {
+              "dice": "9d6",
+              "type": "Lightning"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "thunderclap",
+          "name": "Раскат грома",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Произведите раскат грома; существа в 60-футовой эманации, исходящей от вас, совершают спасброски Телосложения, получают урон Громом и при провале становятся Оглохшими.",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "2d6",
+              "type": "Thunder"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "melee",
+              "weapon"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "2d6",
+            "type": "Lightning"
+          },
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "format": 1,
+  "basedOn": "babf5026ab6885f6",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "paralysis-ray",
+          "name": "Paralysis Ray",
+          "actionType": "action",
+          "roll": "save",
+          "ability": "con",
+          "save": {
+            "ability": "con",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      },
+      "status": {
+        "name": "Paralyzed",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Paralyzed"
+          },
+          {
+            "op": "repeatSave",
+            "value": 0,
+            "repeatSave": {
+              "ability": "con",
+              "dc": 15,
+              "at": "turnEnd",
+              "notSpell": true
+            }
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "paralysis-ray",
+          "name": "Луч паралича",
+          "actionType": "action",
+          "roll": "save",
+          "ability": "con",
+          "save": {
+            "ability": "con",
+            "dc": 15,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      },
+      "status": {
+        "name": "Парализован",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Paralyzed"
+          },
+          {
+            "op": "repeatSave",
+            "value": 0,
+            "repeatSave": {
+              "ability": "con",
+              "dc": 15,
+              "at": "turnEnd",
+              "notSpell": true
+            }
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "format": 1,
+  "basedOn": "312f7a453e7c8ce8",
+  "contract": {
+    "group": "item",
+    "version": 19,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "actions": [
+        {
+          "key": "cure-wounds",
+          "name": "Cure Wounds",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "min": 1,
+            "max": 4
+          }
+        },
+        {
+          "key": "lesser-restoration",
+          "name": "Lesser Restoration",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "mass-cure-wounds",
+          "name": "Mass Cure Wounds",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 4
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cure-wounds",
+          "name": "Лечение ран",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "min": 1,
+            "max": 4
+          }
+        },
+        {
+          "key": "lesser-restoration",
+          "name": "Малое восстановление",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "mass-cure-wounds",
+          "name": "Массовое исцеление ран",
+          "actionType": "other",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        }
+      ],
+      "uses": {
+        "max": 10,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 4
+          }
+        }
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

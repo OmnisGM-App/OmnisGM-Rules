@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "basedOn": "b46e3388dc9dbd69",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "damageParts": [
+        {
+          "dice": "",
+          "type": "TempHP",
+          "terms": [
+            {
+              "const": 0
+            },
+            {
+              "const": 1,
+              "times": {
+                "var": "spellMod"
+              }
+            }
+          ]
+        }
+      ],
+      "status": {
+        "name": "Heroism",
+        "effects": [
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Frightened"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "ru": {
+      "damageParts": [
+        {
+          "dice": "",
+          "type": "TempHP",
+          "terms": [
+            {
+              "const": 0
+            },
+            {
+              "const": 1,
+              "times": {
+                "var": "spellMod"
+              }
+            }
+          ]
+        }
+      ],
+      "status": {
+        "name": "Героизм",
+        "effects": [
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Frightened"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}

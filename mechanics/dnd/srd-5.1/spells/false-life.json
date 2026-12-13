@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "basedOn": "ae9ad5f81945ae3e",
+  "contract": {
+    "group": "spell",
+    "version": 17,
+    "pack": 1
+  },
+  "by": "codex",
+  "reviewed": false,
+  "status": "done",
+  "sheet": {
+    "en": {
+      "damageParts": [
+        {
+          "dice": "1d4",
+          "type": "TempHP",
+          "bonus": 4
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "",
+            "type": "TempHP",
+            "terms": [
+              {
+                "const": 5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ru": {
+      "damageParts": [
+        {
+          "dice": "1d4",
+          "type": "TempHP",
+          "bonus": 4
+        }
+      ],
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "",
+            "type": "TempHP",
+            "terms": [
+              {
+                "const": 5
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "mode": "seed",
+    "at": "2026-12-13"
+  }
+}
