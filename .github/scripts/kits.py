@@ -38,7 +38,9 @@ FACT = re.compile(r"^\*\*([^*]+?):\*\*\s*([\s\S]*)\Z")
 
 
 class KitError(ValueError):
-    pass
+    def __init__(self, *messages: str):
+        super().__init__("\n".join(messages))
+        self.messages = list(messages)
 
 
 def _options(where: str, line: str) -> list[dict]:
@@ -257,16 +259,22 @@ def kit_line(where: str, resource: str, en: dict, record: dict) -> str:
 
 
 def records_kits(resource: str, records: list[dict], en_records: list[dict], en_catalog: dict, catalog: dict) -> dict[str, list]:
-    """Kits of every record by slug; the EN record of the same slug gives the structure."""
+    """Kits of every record by slug; the EN record of the same slug gives the structure. Raises one KitError with the
+    messages of every refused record."""
     en_by_slug = {record["slug"]: record for record in en_records}
-    kits = {}
+    kits, refused = {}, []
     for record in records:
         where = f"{resource}/{record['slug']}"
         en = en_by_slug.get(record["slug"])
-        if en is None:
-            raise KitError(f"{where}: missing in en")
-        kits[record["slug"]] = parse_kits(where, kit_line(where, resource, en, en), kit_line(where, resource, en, record),
-                                          en_catalog, catalog)
+        try:
+            if en is None:
+                raise KitError(f"{where}: missing in en")
+            kits[record["slug"]] = parse_kits(where, kit_line(where, resource, en, en),
+                                              kit_line(where, resource, en, record), en_catalog, catalog)
+        except KitError as err:
+            refused += err.messages
+    if refused:
+        raise KitError(*refused)
     return kits
 
 
@@ -280,7 +288,7 @@ def attach_kits(all_data: dict) -> list[str]:
         try:
             kits = records_kits(resource, records, all_data.get((ver, "en", resource), []), catalog("en"), catalog(lang))
         except KitError as err:
-            errors.append(f"{ver}/{lang}: {err}")
+            errors += [f"{ver}/{lang}: {message}" for message in err.messages]
             continue
         for record in records:
             record["kits"] = kits[record["slug"]]
