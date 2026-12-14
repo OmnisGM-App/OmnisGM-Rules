@@ -161,6 +161,7 @@ with tempfile.TemporaryDirectory() as tmp:
         "site": ["--mapped-root", str(tmp / "ok"), "--site-data"],
         "schema": ["--mapped-root", str(tree(tmp / "gen-schema", {"srd-5.2/weapons/club.json": {**mapper_file(), "description": "x"}}))],
         "text": ["--mapped-root", str(tree(tmp / "gen-text", {"srd-5.2/weapons/club.json": mapper_file(en={**part(), "data": {"a": {"$text": "a"}}})}))],
+        "noval": ["--no-validate", "--mapped-root", str(tree(tmp / "gen-noval", {"srd-5.2/weapons/club.json": {k: v for k, v in mapper_file().items() if k != "mapper"}}))],
         "layout": ["--mapped-root", str(tree(tmp / "gen-layout", {"srd-5.2/classes/a.json": mapper_file()}))],
     }
     procs = {key: subprocess.Popen([sys.executable, str(SCRIPTS / "generate_api.py"), "--src-root", str(ROOT / "src/dnd"),
@@ -218,6 +219,7 @@ with tempfile.TemporaryDirectory() as tmp:
     eq("generator: an unknown key fails the run", done["schema"], 1)
     eq("generator: the schema error names the file", "'club'" in errs["schema"], True)
     eq("generator: a bad $text fails the run", (done["text"], "'club'" in errs["text"]), (1, True))
+    eq("generator --no-validate: a file without mapper fails the run", (done["noval"], "no mapper" in errs["noval"]), (1, True))
     eq("generator: a bad layout fails the run", (done["layout"], "has no mapper for «classes»" in errs["layout"]), (1, True))
 
 if failures:

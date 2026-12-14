@@ -29,7 +29,7 @@ def file_resource(groups: dict[str, str], api_resource: str, record: dict) -> st
     """The resource whose file `record` of `api_resource` takes: a derived resource (ammunition) takes the records of
     its own `group` (Table `ammunitionRecords`), the resource of the same name the rest."""
     group = record.get("group")
-    if group != api_resource and groups.get(group) == api_resource:
+    if groups.get(group) == api_resource:
         return group
     return api_resource if groups.get(api_resource) == api_resource else None
 
