@@ -3,180 +3,23 @@
   "basedOn": "a3a2429201c32d28",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "activate-device",
-          "name": "Activate Clockwork Device",
-          "actionType": "bonus",
-          "roll": "none",
-          "summary": "Activate a clockwork device by touch.",
-          "range": {
-            "kind": "touch"
-          }
-        }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.int",
-              "saves.wis",
-              "saves.cha"
-            ]
-          },
-          "op": "advantage",
-          "value": 0
-        }
-      ],
-      "uses": {
-        "max": "PB",
-        "used": 0,
-        "recharge": {
-          "long": "all"
-        }
-      }
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "activate-device",
-          "name": "Активировать заводное устройство",
-          "actionType": "bonus",
-          "roll": "none",
-          "summary": "Активируйте заводное устройство касанием.",
-          "range": {
-            "kind": "touch"
-          }
-        }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.int",
-              "saves.wis",
-              "saves.cha"
-            ]
-          },
-          "op": "advantage",
-          "value": 0
-        }
-      ],
-      "uses": {
-        "max": "PB",
-        "used": 0,
-        "recharge": {
-          "long": "all"
-        }
-      }
-    }
+    "en": {},
+    "ru": {}
   },
-  "answer": {
-    "actions": [
-      {
-        "key": "activate-device",
-        "name": {
-          "en": "Activate Clockwork Device",
-          "ru": "Активировать заводное устройство"
-        },
-        "summary": {
-          "en": "Activate a clockwork device by touch.",
-          "ru": "Активируйте заводное устройство касанием."
-        },
-        "actionType": "bonus",
-        "roll": "none",
-        "ability": null,
-        "save": null,
-        "range": {
-          "kind": "touch",
-          "normal": null,
-          "max": null
-        },
-        "damageParts": [],
-        "cost": null,
-        "costMax": null
-      }
-    ],
-    "effects": [
-      {
-        "target": null,
-        "roll": {
-          "kind": "stat",
-          "tags": null,
-          "statId": [
-            "saves.int",
-            "saves.wis",
-            "saves.cha"
-          ],
-          "incoming": false,
-          "slot": null,
-          "own": false
-        },
-        "defence": null,
-        "op": "advantage",
-        "value": 0,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      }
-    ],
-    "uses": {
-      "max": null,
-      "maxFrom": "PB",
-      "recharge": {
-        "short": null,
-        "long": "all",
-        "dawn": null
-      }
-    },
-    "status": null,
-    "summary": null
-  },
-  "quotes": [
-    {
-      "value": "PB",
-      "quote": "a number of times equal to your Proficiency Bonus"
-    },
-    {
-      "value": "all",
-      "quote": "regain all expended uses when you finish a Long Rest"
-    }
-  ],
-  "gaps": [
-    {
-      "quote": "Choose one of the following options",
-      "reason": "The lineage determines the granted spells and clockwork ability.",
-      "kind": "choice"
-    },
-    {
-      "quote": "a Tiny clockwork device (AC 5, 1 HP)",
-      "reason": "The device's AC and hit points are not the character's sheet numbers.",
-      "kind": "other"
-    },
-    {
-      "quote": "You can have three such devices in existence at a time",
-      "reason": "The number of clockwork devices is not tracked.",
-      "kind": "count"
-    }
+  "blocked": [
+    "quote check: quote «You can cast it without a spell slot a number of times equal to your Proficiency Bonus» does not contain «1»",
+    "quote check: «1» has no quote from the text"
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
