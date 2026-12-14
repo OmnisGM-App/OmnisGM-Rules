@@ -3,8 +3,8 @@
   "basedOn": "c7abe75ba5d99e39",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,37 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The hand vanishes if it is ever more than 30 feet away from you",
+      "reason": "The hand's distance limit and disappearance are not tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "You can move the hand up to 30 feet each time you use it.",
+      "reason": "Movement of the hand is not tracked.",
+      "kind": "movement"
+    },
+    {
+      "quote": "The hand can't attack, activate magic items, or carry more than 10 pounds.",
+      "reason": "The hand's restrictions and carrying limit are not tracked.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

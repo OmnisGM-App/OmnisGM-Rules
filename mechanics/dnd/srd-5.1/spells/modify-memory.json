@@ -3,21 +3,45 @@
   "basedOn": "a8e56ec9edc3c403",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none"
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none"
+    }
   },
-  "blocked": [
-    "critic [omitted]: higherLevels — The spell has a stated higher-level rule, but higherLevels is null. («If you cast this spell using a spell slot of 6th level or higher, you can alter the target's memories of an event that took place up to 7 days ago (6th level), 30 days ago (7th level), 1 year ago (8th level), or any time in the creature's past (9th level).»)"
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On a failed save, the target becomes charmed by you for the duration. The charmed target is incapacitated",
+      "reason": "Charmed and Incapacitated are imposed on a failed save.",
+      "kind": "condition"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

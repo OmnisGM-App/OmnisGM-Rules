@@ -3,8 +3,8 @@
   "basedOn": "c12426718142c576",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,57 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Your game statistics are replaced by the statistics of the chosen creature, though you retain your alignment and Intelligence, Wisdom, and Charisma scores.",
+      "reason": "The sheet cannot replace statistics with those of a chosen creature while retaining specified scores.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You also retain all of your skill and saving throw proficiencies, in addition to gaining those of the creature.",
+      "reason": "Proficiencies depend on the chosen creature.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You assume the hit points and Hit Dice of the new form.",
+      "reason": "Hit points and Hit Dice depend on the chosen creature.",
+      "kind": "other"
+    },
+    {
+      "quote": "When you revert to your normal form, you return to the number of hit points you had before you transformed.",
+      "reason": "The sheet cannot track and restore the previous hit point total.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If you revert as a result of dropping to 0 hit points, any excess damage carries over to your normal form.",
+      "reason": "The sheet cannot track excess damage carried over between forms.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You can't use any special senses you have (for example, darkvision) unless your new form also has that sense.",
+      "reason": "Available senses depend on the chosen form.",
+      "kind": "sense"
+    },
+    {
+      "quote": "During this spell's duration, you can use your action to assume a different form following the same restrictions and rules for the original form, with one exception: if your new form has more hit points than your current one, your hit points remain at their current value.",
+      "reason": "Changing forms and retaining the current hit point total cannot be tracked.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

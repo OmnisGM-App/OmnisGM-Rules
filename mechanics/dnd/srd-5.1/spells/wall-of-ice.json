@@ -3,8 +3,8 @@
   "basedOn": "1c17c51dc48a4469",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -18,20 +18,12 @@
         {
           "dice": "10d6",
           "type": "Cold"
-        },
-        {
-          "dice": "5d6",
-          "type": "Cold"
         }
       ],
       "higherLevels": {
         "damageParts": [
           {
             "dice": "2d6",
-            "type": "Cold"
-          },
-          {
-            "dice": "1d6",
             "type": "Cold"
           }
         ]
@@ -45,10 +37,6 @@
         {
           "dice": "10d6",
           "type": "Cold"
-        },
-        {
-          "dice": "5d6",
-          "type": "Cold"
         }
       ],
       "higherLevels": {
@@ -56,17 +44,67 @@
           {
             "dice": "2d6",
             "type": "Cold"
-          },
-          {
-            "dice": "1d6",
-            "type": "Cold"
           }
         ]
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "10d6",
+        "bonus": null,
+        "type": "Cold",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "2d6",
+        "bonus": null,
+        "type": "Cold",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10d6",
+      "quote": "10d6 cold damage"
+    },
+    {
+      "value": "2d6",
+      "quote": "damage the wall deals when it appears increases by 2d6"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "It has AC 12 and 30 hit points per 10-foot section, and it is vulnerable to fire damage.",
+      "reason": "The wall's defenses and hit points cannot be represented as character effects.",
+      "kind": "other"
+    },
+    {
+      "quote": "A creature moving through the sheet of frigid air for the first time on a turn must make a Constitution saving throw. That creature takes 5d6 cold damage on a failed save, or half as much damage on a successful one.",
+      "reason": "The separate Constitution save and damage triggered by passing through the frigid air cannot be represented alongside the initial save.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "the damage from passing through the sheet of frigid air increases by 1d6, for each slot level above 6th",
+      "reason": "The increase belongs to the separately triggered frigid-air damage.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

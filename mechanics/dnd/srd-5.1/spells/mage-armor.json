@@ -3,8 +3,8 @@
   "basedOn": "f342c57b2ea91a23",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -20,17 +20,10 @@
             "value": 0,
             "terms": [
               {
-                "const": 13
-              }
-            ]
-          },
-          {
-            "target": "ac",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
                 "stat": "abilities.dex.mod"
+              },
+              {
+                "const": 13
               }
             ]
           }
@@ -47,17 +40,10 @@
             "value": 0,
             "terms": [
               {
-                "const": 13
-              }
-            ]
-          },
-          {
-            "target": "ac",
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
                 "stat": "abilities.dex.mod"
+              },
+              {
+                "const": 13
               }
             ]
           }
@@ -65,8 +51,59 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Mage Armor",
+        "ru": "Доспехи мага"
+      },
+      "effects": [
+        {
+          "target": "ac",
+          "roll": null,
+          "defence": null,
+          "op": "setBase",
+          "value": 13,
+          "dice": null,
+          "stat": "abilities.dex.mod",
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "13",
+      "quote": "13 + its Dexterity modifier"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The spell ends if the target dons armor",
+      "reason": "The status ending when armor is donned is not tracked.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

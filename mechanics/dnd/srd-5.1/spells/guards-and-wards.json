@@ -3,21 +3,62 @@
   "basedOn": "5c89e30952fd3b2c",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
     "en": {},
     "ru": {}
   },
-  "blocked": [
-    "quote check: quote «up to 2,500 square feet» does not contain «2,500»"
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "there is a 50 percent chance that a creature other than you will believe it is going in the opposite direction from the one it chooses",
+      "reason": "The chance of misdirection cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "Webs fill all stairs in the warded area from top to bottom, as the *web* spell.",
+      "reason": "The effects of the referenced web spell cannot be represented here.",
+      "kind": "spell"
+    },
+    {
+      "quote": "You can place your choice of one of the following magical effects within the warded area of the stronghold.",
+      "reason": "The choice among additional spell effects cannot be represented.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Place stinking cloud in two locations.",
+      "reason": "The effects of the referenced spell cannot be represented here.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Place a constant gust of wind in one corridor or room.",
+      "reason": "The effects of the referenced spell cannot be represented here.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Place a suggestion in one location.",
+      "reason": "The effects of the referenced spell cannot be represented here.",
+      "kind": "spell"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

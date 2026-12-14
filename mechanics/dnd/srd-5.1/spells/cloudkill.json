@@ -3,8 +3,8 @@
   "basedOn": "541c11d0021a4454",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -49,8 +49,52 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "5d8",
+        "bonus": null,
+        "type": "Poison",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Poison",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "5d8",
+      "quote": "5d8 poison damage"
+    },
+    {
+      "value": "1d8",
+      "quote": "damage increases by 1d8"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "When a creature enters the spell's area for the first time on a turn or starts its turn there, that creature must make a Constitution saving throw.",
+      "reason": "The recurring area trigger cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

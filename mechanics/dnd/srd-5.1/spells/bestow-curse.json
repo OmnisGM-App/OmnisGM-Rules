@@ -3,22 +3,60 @@
   "basedOn": "b92aed7309522afe",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none"
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none"
+    }
   },
-  "blocked": [
-    "critic [selector]: status.effects[0].roll.tags — The answer applies disadvantage to all attack rolls, but the text restricts it to attack rolls against the caster. («disadvantage on attack rolls against you»)",
-    "critic [selector]: status.effects[1].roll.tags — The combined tags [\"attack\",\"spell\"] narrow the selector to attacks that are spells; the text applies the damage to attacks and to spells as separate categories. («your attacks and spells deal an extra 1d8 necrotic damage to the target»)"
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Choose one ability score. While cursed, the target has disadvantage on ability checks and saving throws made with that ability score.",
+      "reason": "The chosen curse applies to a target through a failed saving throw.",
+      "kind": "choice"
+    },
+    {
+      "quote": "While cursed, the target has disadvantage on attack rolls against you.",
+      "reason": "The curse applies to attacks against the caster after a failed saving throw.",
+      "kind": "condition"
+    },
+    {
+      "quote": "While cursed, the target must make a Wisdom saving throw at the start of each of its turns. If it fails, it wastes its action that turn doing nothing.",
+      "reason": "The recurring save and lost action cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "While the target is cursed, your attacks and spells deal an extra 1d8 necrotic damage to the target.",
+      "reason": "The extra damage applies only to the cursed target.",
+      "kind": "trigger"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

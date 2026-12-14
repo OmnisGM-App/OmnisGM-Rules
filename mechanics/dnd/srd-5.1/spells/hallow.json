@@ -3,8 +3,8 @@
   "basedOn": "6398f81917bfbf45",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,57 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "cha",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "nor can such creatures charm, frighten, or possess creatures within it",
+      "reason": "The area prevents specified creatures from applying these effects.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "When a creature that would be affected enters the spell's area for the first time on a turn or starts its turn there, it can make a Charisma saving throw.",
+      "reason": "The area-triggered saving throw cannot be tracked.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Affected creatures can't be frightened while in the area.",
+      "reason": "The selected area effect grants conditional immunity to a condition.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "Affected creatures in the area have resistance to one damage type of your choice, except for bludgeoning, piercing, or slashing.",
+      "reason": "The chosen resistance applies conditionally to creatures in the area.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Affected creatures in the area have vulnerability to one damage type of your choice, except for bludgeoning, piercing, or slashing.",
+      "reason": "The chosen vulnerability applies conditionally to creatures in the area.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Affected creatures are frightened while in the area.",
+      "reason": "The condition is applied by an area effect subject to a saving throw.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Affected creatures can't move or travel using teleportation or by extradimensional or interplanar means.",
+      "reason": "The area restricts specified forms of movement.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

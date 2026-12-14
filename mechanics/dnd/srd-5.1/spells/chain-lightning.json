@@ -3,8 +3,8 @@
   "basedOn": "9fa8ac8eb7a536cb",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -19,7 +19,10 @@
           "dice": "10d8",
           "type": "Lightning"
         }
-      ]
+      ],
+      "projectiles": {
+        "perSlot": 1
+      }
     },
     "ru": {
       "attackType": "save",
@@ -30,11 +33,54 @@
           "dice": "10d8",
           "type": "Lightning"
         }
-      ]
+      ],
+      "projectiles": {
+        "perSlot": 1
+      }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "10d8",
+        "bonus": null,
+        "type": "Lightning",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": {
+      "base": null,
+      "perSlot": 1,
+      "cantripLadder": false
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10d8",
+      "quote": "10d8 lightning damage"
+    },
+    {
+      "value": "1",
+      "quote": "one additional bolt leaps from the first target to another target for each slot level above 6th"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You create a bolt of lightning that arcs toward a target of your choice that you can see within range. Three bolts then leap from that target to as many as three other targets",
+      "reason": "The initial bolt and three secondary bolts total four, but that total is not printed as a number in the text.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "d70bc88d8fc7eae5",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,32 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Choose a spell of 5th level or lower that you can cast, that has a casting time of 1 action, and that can target you.",
+      "reason": "The choice and restrictions on the contingent spell cannot be represented.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You cast that spell-called the contingent spell-as part of casting *contingency*, expending spell slots for both, but the contingent spell doesn't come into effect.",
+      "reason": "The additional spell slot expenditure and deferred spell cannot be tracked.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

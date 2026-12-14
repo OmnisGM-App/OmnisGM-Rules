@@ -3,8 +3,8 @@
   "basedOn": "85b5a3ab513e6039",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "if it succeeds, it is immune to this spell if you cast it again",
+      "reason": "Immunity to this particular spell cannot be represented.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "The target is restrained until the spell ends",
+      "reason": "The restrained condition is imposed through a failed saving throw.",
+      "kind": "condition"
+    },
+    {
+      "quote": "The target falls asleep and can't be awoken.",
+      "reason": "Sleep is imposed through a failed saving throw.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

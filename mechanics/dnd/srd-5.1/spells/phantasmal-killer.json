@@ -3,8 +3,8 @@
   "basedOn": "52b3b7c7d0750f8e",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -49,8 +49,57 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "4d10",
+        "bonus": null,
+        "type": "Psychic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d10",
+        "bonus": null,
+        "type": "Psychic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "4d10",
+      "quote": "4d10 psychic damage"
+    },
+    {
+      "value": "1d10",
+      "quote": "the damage increases by 1d10"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "On a failed save, the target becomes frightened for the duration.",
+      "reason": "The condition follows a failed save and cannot be represented as a status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "At the end of each of the target's turns before the spell ends, the target must succeed on a Wisdom saving throw or take 4d10 psychic damage. On a successful save, the spell ends.",
+      "reason": "The recurring save and its damage depend on the spell save DC and the save result.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

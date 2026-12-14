@@ -3,40 +3,47 @@
   "basedOn": "14d0c47f8baf6fe6",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "status": {
-        "name": "Invisible",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Invisible"
-          }
-        ]
-      }
-    },
-    "ru": {
-      "status": {
-        "name": "Невидимый",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Invisible"
-          }
-        ]
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "It has AC 10, 1 hit point, and a Strength of 2, and it can't attack. If it drops to 0 hit points, the spell ends.",
+      "reason": "The servant's statistics and ending condition cannot be represented on the caster's sheet.",
+      "kind": "other"
+    },
+    {
+      "quote": "Once on each of your turns as a bonus action, you can mentally command the servant to move up to 15 feet and interact with an object.",
+      "reason": "The servant's commanded movement cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "If you command the servant to perform a task that would move it more than 60 feet away from you, the spell ends.",
+      "reason": "The distance-dependent ending requires manual tracking.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "b51111dfa0abea07",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -12,7 +12,7 @@
   "sheet": {
     "en": {
       "status": {
-        "name": "Invisible",
+        "name": "Sequester",
         "effects": [
           {
             "op": "giveCondition",
@@ -25,7 +25,7 @@
     },
     "ru": {
       "status": {
-        "name": "Невидимость",
+        "name": "Изоляция",
         "effects": [
           {
             "op": "giveCondition",
@@ -37,8 +37,47 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Sequester",
+        "ru": "Изоляция"
+      },
+      "effects": [],
+      "clearsOn": [
+        "damage"
+      ],
+      "conditions": [
+        "Invisible"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "can't be targeted by divination spells or perceived through scrying sensors created by divination spells",
+      "reason": "The sheet cannot represent this protection from divination spells and scrying sensors.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "it falls into a state of suspended animation",
+      "reason": "Suspended animation is not an available condition.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }
