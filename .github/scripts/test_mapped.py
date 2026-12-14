@@ -44,7 +44,11 @@ def part(category="weapon", **extra):
 
 def mapper_file(**extra):
     return {"format": 1, "basedOn": {"en": H1, "ru": H2}, "deps": {}, "mapper": {"version": 1},
-            "en": part(mechanics=True), "ru": part(mechanics=True), **extra}
+            "en": part(mechanics=True), "ru": part("оружие", mechanics=True), **extra}
+
+
+def served_key(file, lang):
+    return {"basedOn": file["basedOn"], "deps": file["deps"], "mapper": file["mapper"], **file[lang]}
 
 
 # --- hash ---
@@ -93,8 +97,9 @@ for bad, why in (({"$text": "traits/0"}, "without a leading slash"), ({"$text": 
                  ({"$text": "/a", "or": "b"}, "with a second key"), ({"$text": "/a~2b"}, "with a bad escape")):
     eq(f"schema: a $text {why}", bool(errors(MAPPED_SCHEMA, {**ok, "en": {**part(), "data": {"x": [{"y": bad}]}}})), True)
 served = mapped.inline(mapper_file(deps={"equipment/arrows": {"en": H1, "ru": H2}}), "ru")
-eq("inline: envelope and the language part", served,
-   {"basedOn": {"en": H1, "ru": H2}, "deps": {"equipment/arrows": {"en": H1, "ru": H2}}, "mapper": {"version": 1}, **part(mechanics=True)})
+eq("inline: envelope and the RU part", served,
+   {"basedOn": {"en": H1, "ru": H2}, "deps": {"equipment/arrows": {"en": H1, "ru": H2}}, "mapper": {"version": 1},
+    **part("оружие", mechanics=True)})
 eq("inline schema: the served key passes", errors(INLINE_MAPPED_SCHEMA, served), [])
 eq("inline schema: a served key with format fails", bool(errors(INLINE_MAPPED_SCHEMA, {**served, "format": 1})), True)
 
@@ -181,13 +186,13 @@ with tempfile.TemporaryDirectory() as tmp:
 
         for lang in ("en", "ru"):
             eq(f"inline: a weapon carries its file's {lang} part",
-               records(out, "srd52", lang, "weapons")["longsword"].get("mapped"), mapped.inline(FILES["srd-5.2/weapons/longsword.json"], lang))
+               records(out, "srd52", lang, "weapons")["longsword"].get("mapped"), served_key(FILES["srd-5.2/weapons/longsword.json"], lang))
             eq(f"inline: a spell with a float cost carries its file's {lang} part",
-               records(out, "srd52", lang, "spells")["identify"].get("mapped"), mapped.inline(FILES["srd-5.2/spells/identify.json"], lang))
+               records(out, "srd52", lang, "spells")["identify"].get("mapped"), served_key(FILES["srd-5.2/spells/identify.json"], lang))
             eq(f"inline: the ammunition file lands on its equipment record, {lang}",
-               records(out, "srd52", lang, "equipment")["arrows"].get("mapped"), mapped.inline(FILES["srd-5.2/ammunition/arrows.json"], lang))
+               records(out, "srd52", lang, "equipment")["arrows"].get("mapped"), served_key(FILES["srd-5.2/ammunition/arrows.json"], lang))
             eq(f"inline: an equipment file lands on its record, {lang}",
-               records(out, "srd52", lang, "equipment")["backpack"].get("mapped"), mapped.inline(FILES["srd-5.2/equipment/backpack.json"], lang))
+               records(out, "srd52", lang, "equipment")["backpack"].get("mapped"), served_key(FILES["srd-5.2/equipment/backpack.json"], lang))
         eq("inline: a record without a file has no mapped key", "mapped" in records(out, "srd52", "en", "weapons")["dagger"], False)
         eq("inline: srd51 records of a version without files have none",
            [s for s, r in records(out, "srd51", "en", "weapons").items() if "mapped" in r], [])
@@ -200,6 +205,8 @@ with tempfile.TemporaryDirectory() as tmp:
                            for f in ("all.json", "index.html")))
         eq("generator: the carriers' schema page allows mapped",
            "&quot;mapped&quot;" in (out / "dnd/srd52/en/weapons/index.html").read_text(encoding="utf-8"), True)
+        eq("generator: the schema page of a resource without files does not",
+           "&quot;mapped&quot;" in (out / "dnd/srd52/en/armor/index.html").read_text(encoding="utf-8"), False)
 
         fresh = {}
         for rel, item in FILES.items():

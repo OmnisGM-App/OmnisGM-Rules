@@ -54,8 +54,6 @@ def _js_number(value: int | float, path: str) -> str:
         return str(value)
     if not math.isfinite(value):
         raise ValueError(f"{path}: {value} has no JSON spelling")
-    if value == 0:
-        return "0"
     if value < 0:
         return "-" + _js_number(-value, path)
     sign, digits, exp = Decimal(repr(value)).normalize().as_tuple()

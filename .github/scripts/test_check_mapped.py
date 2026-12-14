@@ -138,7 +138,8 @@ eq("an API dir without a resource the tree needs: named", lines, ["❌ dnd/srd52
 code, lines = run({"classes/a.json": SWORD_FILE})
 eq("a broken tree: exit 1", (code, lines[0].startswith("❌ mapper tree:")), (1, True))
 code, lines = run({"weapons/sword.json": file_of(SWORD, SWORD_RU)}, {**API, ("srd52", "en", "weapons"): [{**SWORD, "n": 2**60}, AXE]})
-eq("a record the hash cannot read: a finding, not a crash", (code, findings(lines)[0].endswith("beyond the integers a JS number holds exactly")), (0, True))
+eq("a record the hash cannot read: a finding, not a crash",
+   (code, [line.endswith("beyond the integers a JS number holds exactly") for line in findings(lines)]), (0, [True]))
 
 if failures:
     print(f"❌ check_mapped ({len(failures)}):")
