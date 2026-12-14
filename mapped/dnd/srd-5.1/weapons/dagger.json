@@ -1,0 +1,185 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2539f6d26258121d",
+    "ru": "9bc863527a0985d4"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 4
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Dagger",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 4
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "thrown",
+          "name": "Dagger (thrown)",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 60,
+            "normal": 20
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 2,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "properties": [
+          "Finesse",
+          "Light",
+          "Thrown (Range 20/60)"
+        ],
+        "propertyIds": [
+          "finesse",
+          "light",
+          "thrown"
+        ],
+        "type": "melee"
+      },
+      "weight": 1
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 4
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Кинжал",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 4
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "thrown",
+          "name": "Кинжал (метание)",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 60,
+            "normal": 20
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 2,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "properties": [
+          "Фехтовальное",
+          "лёгкое",
+          "метательное (дистанция 20/60)"
+        ],
+        "propertyIds": [
+          "finesse",
+          "light",
+          "thrown"
+        ],
+        "type": "melee"
+      },
+      "weight": 1
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  }
+}

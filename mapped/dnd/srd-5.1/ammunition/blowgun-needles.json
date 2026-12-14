@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "be5a6e95582f732e",
+    "ru": "db25d51ef441f69f"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "ammunition": {
+        "type": "needle"
+      },
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "quantity": 50,
+      "tags": [
+        "needle"
+      ],
+      "type": "consumable",
+      "weight": 0.02
+    },
+    "mechanics": true,
+    "subcategory": "Adventuring Gear"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "ammunition": {
+        "type": "needle"
+      },
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "quantity": 50,
+      "tags": [
+        "игла"
+      ],
+      "type": "consumable",
+      "weight": 0.02
+    },
+    "mechanics": true,
+    "subcategory": "Adventuring Gear"
+  }
+}

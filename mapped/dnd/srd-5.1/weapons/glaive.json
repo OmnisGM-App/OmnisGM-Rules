@@ -1,0 +1,125 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "08cb33e3efb2c6a5",
+    "ru": "14adb0c96e5f5263"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d10",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 10
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "attack",
+          "name": "Glaive",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 20,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "properties": [
+          "Heavy",
+          "Reach",
+          "Two-Handed"
+        ],
+        "propertyIds": [
+          "heavy",
+          "reach",
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 6
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d10",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 10
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "attack",
+          "name": "Глефа",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 20,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "properties": [
+          "Тяжёлое",
+          "досягаемость",
+          "двуручное"
+        ],
+        "propertyIds": [
+          "heavy",
+          "reach",
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 6
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}

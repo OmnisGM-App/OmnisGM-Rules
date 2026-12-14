@@ -1,0 +1,185 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "eb2812752154166e",
+    "ru": "939c865161f55705"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 4
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "attack",
+          "name": "Light Hammer",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 4
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "thrown",
+          "name": "Light Hammer (thrown)",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 60,
+            "normal": 20
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 2,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "mastery": "Nick",
+        "masteryId": "nick",
+        "properties": [
+          "Light",
+          "Thrown (Range 20/60)"
+        ],
+        "propertyIds": [
+          "light",
+          "thrown"
+        ],
+        "type": "melee"
+      },
+      "weight": 2
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 4
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "attack",
+          "name": "Лёгкий молот",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 4
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "thrown",
+          "name": "Лёгкий молот (метание)",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 60,
+            "normal": 20
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 2,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "mastery": "Порез",
+        "masteryId": "nick",
+        "properties": [
+          "Лёгкое",
+          "метательное (дистанция 20/60)"
+        ],
+        "propertyIds": [
+          "light",
+          "thrown"
+        ],
+        "type": "melee"
+      },
+      "weight": 2
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  }
+}

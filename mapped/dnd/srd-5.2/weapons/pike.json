@@ -1,0 +1,129 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "54fa52629d12736e",
+    "ru": "1b8e475968d083d4"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d10",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 10
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Pike",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 5,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "mastery": "Push",
+        "masteryId": "push",
+        "properties": [
+          "Heavy",
+          "Reach",
+          "Two-Handed"
+        ],
+        "propertyIds": [
+          "heavy",
+          "reach",
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 18
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d10",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 10
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Пика",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 5,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "mastery": "Толчок",
+        "masteryId": "push",
+        "properties": [
+          "Тяжёлое",
+          "досягаемость",
+          "двуручное"
+        ],
+        "propertyIds": [
+          "heavy",
+          "reach",
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 18
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}

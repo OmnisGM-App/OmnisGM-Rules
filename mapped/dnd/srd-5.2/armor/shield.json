@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "99760dac7044134f",
+    "ru": "e9c214a7e03ac554"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "armor",
+    "data": {
+      "armor": {
+        "base": 2,
+        "category": "shield"
+      },
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "type": "armor",
+      "weight": 6
+    },
+    "mechanics": true,
+    "subcategory": "shield"
+  },
+  "ru": {
+    "category": "armor",
+    "data": {
+      "armor": {
+        "base": 2,
+        "category": "shield"
+      },
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "type": "armor",
+      "weight": 6
+    },
+    "mechanics": true,
+    "subcategory": "shield"
+  }
+}

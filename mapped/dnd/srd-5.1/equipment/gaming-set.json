@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "503a2a82fd3226b2",
+    "ru": "adee3c1936c41357"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "type": "gear"
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "type": "gear"
+    },
+    "subcategory": "Tools"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "0946378fe201cf65",
+    "ru": "06eb38d754dfedc6"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [
+          "Ink",
+          "*Spell Scroll*"
+        ],
+        "utilize": "Write text with impressive flourishes that guard against forgery (DC 15)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [
+          "Чернила",
+          "*свиток заклинания*"
+        ],
+        "utilize": "Написать текст с впечатляющими завитками, защищающими от подделки (СЛ 15)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  }
+}

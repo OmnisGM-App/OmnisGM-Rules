@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "646b2c05a7abbc17",
+    "ru": "94855bec9f670e19"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "ammunition": {
+        "type": "sling-bullet"
+      },
+      "cost": {
+        "amount": 4,
+        "currency": "cp"
+      },
+      "quantity": 20,
+      "tags": [
+        "sling-bullet"
+      ],
+      "type": "consumable",
+      "weight": 0.075
+    },
+    "mechanics": true,
+    "subcategory": "Adventuring Gear"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "ammunition": {
+        "type": "sling-bullet"
+      },
+      "cost": {
+        "amount": 4,
+        "currency": "cp"
+      },
+      "quantity": 20,
+      "tags": [
+        "снаряд-для-пращи"
+      ],
+      "type": "consumable",
+      "weight": 0.075
+    },
+    "mechanics": true,
+    "subcategory": "Adventuring Gear"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b232431a57e65e97",
+    "ru": "3ae3a47986f85ae0"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 8
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Rapier",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "properties": [
+          "Finesse"
+        ],
+        "propertyIds": [
+          "finesse"
+        ],
+        "type": "melee"
+      },
+      "weight": 2
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 8
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Рапира",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "properties": [
+          "Фехтовальное"
+        ],
+        "propertyIds": [
+          "finesse"
+        ],
+        "type": "melee"
+      },
+      "weight": 2
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}

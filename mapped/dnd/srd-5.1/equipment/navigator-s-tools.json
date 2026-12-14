@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "dc4a4c5d35551d0c",
+    "ru": "2540f21dadff0361"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "type": "gear",
+      "weight": 2
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "type": "gear",
+      "weight": 2
+    },
+    "subcategory": "Tools"
+  }
+}

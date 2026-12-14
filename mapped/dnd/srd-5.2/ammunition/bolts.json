@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "15cbdb2eb90ad49f",
+    "ru": "fb284498b83ec8e3"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "ammunition": {
+        "type": "bolt"
+      },
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "quantity": 20,
+      "tags": [
+        "bolt"
+      ],
+      "type": "consumable",
+      "weight": 0.075
+    },
+    "mechanics": true,
+    "subcategory": "Adventuring Gear"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "ammunition": {
+        "type": "bolt"
+      },
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "quantity": 20,
+      "tags": [
+        "болт"
+      ],
+      "type": "consumable",
+      "weight": 0.075
+    },
+    "mechanics": true,
+    "subcategory": "Adventuring Gear"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "7597b8bd81757333",
+    "ru": "a8ae82dbf2e8eaa9"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Basic Poison"
+        ],
+        "utilize": "Detect a poisoned object (DC 10)"
+      },
+      "type": "gear",
+      "weight": 2
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Простой яд"
+        ],
+        "utilize": "Обнаружить отравленный предмет (СЛ 10)"
+      },
+      "type": "gear",
+      "weight": 2
+    },
+    "subcategory": "Tools"
+  }
+}

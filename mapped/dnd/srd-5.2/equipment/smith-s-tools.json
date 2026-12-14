@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "eee7d041a64873ba",
+    "ru": "25bc4ac82f60f353"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 20,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "str",
+        "craft": [
+          "Any Melee weapon (except Club",
+          "Greatclub",
+          "Quarterstaff",
+          "and Whip)",
+          "Medium armor (except Hide)",
+          "Heavy armor",
+          "Ball Bearings",
+          "Bucket",
+          "Caltrops",
+          "Chain",
+          "Crowbar",
+          "Firearm Bullets",
+          "Grappling Hook",
+          "Iron Pot",
+          "Iron Spikes",
+          "Sling Bullets"
+        ],
+        "utilize": "Pry open a door or container (DC 20)"
+      },
+      "type": "gear",
+      "weight": 8
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 20,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "str",
+        "craft": [
+          "Any Melee weapon (except Club",
+          "Greatclub",
+          "Quarterstaff",
+          "and Whip)",
+          "Medium armor (except Hide)",
+          "Heavy armor",
+          "Ball Bearings",
+          "Bucket",
+          "Caltrops",
+          "Chain",
+          "Crowbar",
+          "Firearm Bullets",
+          "Grappling Hook",
+          "Iron Pot",
+          "Iron Spikes",
+          "Sling Bullets"
+        ],
+        "utilize": "Вскрыть дверь или контейнер (СЛ 20)"
+      },
+      "type": "gear",
+      "weight": 8
+    },
+    "subcategory": "Tools"
+  }
+}

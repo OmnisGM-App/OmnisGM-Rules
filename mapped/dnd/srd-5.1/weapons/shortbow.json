@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "13da1d7a18b5a578",
+    "ru": "3919845004a26e0d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Shortbow",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 320,
+            "normal": 80
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "arrow"
+      },
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "arrow"
+        },
+        "category": "simple",
+        "properties": [
+          "Ammunition (Range 80/320; Arrow)",
+          "Two-Handed"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "two-handed"
+        ],
+        "type": "ranged"
+      },
+      "weight": 2
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Короткий лук",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 320,
+            "normal": 80
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "стрела"
+      },
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "arrow"
+        },
+        "category": "simple",
+        "properties": [
+          "Боеприпас (дистанция 80/320; стрела)",
+          "двуручное"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "two-handed"
+        ],
+        "type": "ranged"
+      },
+      "weight": 2
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  }
+}

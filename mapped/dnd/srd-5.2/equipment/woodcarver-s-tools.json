@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "111f2062e69a0622",
+    "ru": "90bcdc139f7f0347"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [
+          "Club",
+          "Greatclub",
+          "Quarterstaff",
+          "Ranged weapons (except Pistol",
+          "Musket",
+          "and Sling)",
+          "Arcane Focus",
+          "Arrows",
+          "Bolts",
+          "Druidic Focus",
+          "Ink Pen",
+          "Needles"
+        ],
+        "utilize": "Carve a pattern in wood (DC 10)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [
+          "Club",
+          "Greatclub",
+          "Quarterstaff",
+          "Ranged weapons (except Pistol",
+          "Musket",
+          "and Sling)",
+          "Arcane Focus",
+          "Arrows",
+          "Bolts",
+          "Druidic Focus",
+          "Ink Pen",
+          "Needles"
+        ],
+        "utilize": "Вырезать узор на дереве (СЛ 10)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  }
+}

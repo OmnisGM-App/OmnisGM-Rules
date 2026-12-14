@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "5c588b2e312458e8",
+    "ru": "c51f18a08ba02157"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 30,
+        "currency": "gp"
+      },
+      "group": "musical-instrument",
+      "type": "gear",
+      "weight": 2
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 30,
+        "currency": "gp"
+      },
+      "group": "musical-instrument",
+      "type": "gear",
+      "weight": 2
+    },
+    "subcategory": "Tools"
+  }
+}

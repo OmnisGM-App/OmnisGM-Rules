@@ -1,0 +1,125 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ad8e8a9d918159e3",
+    "ru": "b5a7ccb09ffd9068"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "2d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 2,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "attack",
+          "name": "Greatsword",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "mastery": "Graze",
+        "masteryId": "graze",
+        "properties": [
+          "Heavy",
+          "Two-Handed"
+        ],
+        "propertyIds": [
+          "heavy",
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 6
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "2d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 2,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "attack",
+          "name": "Двуручный меч",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "mastery": "Скольжение",
+        "masteryId": "graze",
+        "properties": [
+          "Тяжёлое",
+          "двуручное"
+        ],
+        "propertyIds": [
+          "heavy",
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 6
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d4e3c1335847b366",
+    "ru": "2d1bb36672f49a07"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [],
+        "utilize": "Pick a lock (DC 15), or disarm a trap (DC 15)"
+      },
+      "type": "gear",
+      "weight": 1
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [],
+        "utilize": "Вскрыть замок (СЛ 15) или обезвредить ловушку (СЛ 15)"
+      },
+      "type": "gear",
+      "weight": 1
+    },
+    "subcategory": "Tools"
+  }
+}

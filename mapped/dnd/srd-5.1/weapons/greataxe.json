@@ -1,0 +1,121 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "bdfdda48bdce08bd",
+    "ru": "c07231e4d0b632ff"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d12",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 12
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "attack",
+          "name": "Greataxe",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 30,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "properties": [
+          "Heavy",
+          "Two-Handed"
+        ],
+        "propertyIds": [
+          "heavy",
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 7
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d12",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 12
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "attack",
+          "name": "Секира",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 30,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "properties": [
+          "Тяжёлое",
+          "двуручное"
+        ],
+        "propertyIds": [
+          "heavy",
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 7
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "37084e616b3d86ff",
+    "ru": "d0d3820cad026fab"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "attack",
+          "name": "Quarterstaff",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 8
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "two-handed",
+          "name": "Quarterstaff (two-handed)",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 2,
+        "currency": "sp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "properties": [
+          "Versatile (1d8)"
+        ],
+        "propertyIds": [
+          "versatile"
+        ],
+        "type": "melee"
+      },
+      "weight": 4
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "attack",
+          "name": "Боевой посох",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 8
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "two-handed",
+          "name": "Боевой посох (двумя руками)",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 2,
+        "currency": "sp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "properties": [
+          "Универсальное (1к8)"
+        ],
+        "propertyIds": [
+          "versatile"
+        ],
+        "type": "melee"
+      },
+      "weight": 4
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  }
+}

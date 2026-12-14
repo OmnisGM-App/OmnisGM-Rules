@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "31ddc2963966a375",
+    "ru": "95f7bf70221fa64a"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {},
+    "subcategory": "mastery"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {},
+    "subcategory": "mastery"
+  }
+}

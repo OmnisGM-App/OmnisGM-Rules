@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "1eb96d7a837a19e9",
+    "ru": "61b40c594ad96b68"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 5,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [
+          "Sling",
+          "Whip",
+          "Hide Armor",
+          "Leather Armor",
+          "Studded Leather Armor",
+          "Backpack",
+          "Crossbow Bolt Case",
+          "Map or Scroll Case",
+          "Parchment",
+          "Pouch",
+          "Quiver",
+          "Waterskin"
+        ],
+        "utilize": "Add a design to a leather item (DC 10)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 5,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [
+          "Праща",
+          "кнут",
+          "шкурный доспех",
+          "кожаный доспех",
+          "проклёпанный кожаный доспех",
+          "рюкзак",
+          "футляр для арбалетных болтов",
+          "футляр для карты или свитка",
+          "пергамент",
+          "кошель",
+          "колчан",
+          "бурдюк"
+        ],
+        "utilize": "Добавить узор на кожаный предмет (СЛ 10)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "bb2b1ac88b3833d2",
+    "ru": "b67412fd54843032"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 4
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Dart",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 60,
+            "normal": 20
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 5,
+        "currency": "cp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "mastery": "Vex",
+        "masteryId": "vex",
+        "properties": [
+          "Finesse",
+          "Thrown (Range 20/60)"
+        ],
+        "propertyIds": [
+          "finesse",
+          "thrown"
+        ],
+        "type": "ranged"
+      },
+      "weight": 0.25
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 4
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Дротик",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 60,
+            "normal": 20
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 5,
+        "currency": "cp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "mastery": "Досаждение",
+        "masteryId": "vex",
+        "properties": [
+          "Фехтовальное",
+          "метательное (дистанция 20/60)"
+        ],
+        "propertyIds": [
+          "finesse",
+          "thrown"
+        ],
+        "type": "ranged"
+      },
+      "weight": 0.25
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  }
+}

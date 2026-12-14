@@ -1,0 +1,121 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e3ada5ed3c9b3ea1",
+    "ru": "8711c98c9cb5ce96"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d12",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 12
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Lance",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "properties": [
+          "Reach",
+          "Special"
+        ],
+        "propertyIds": [
+          "reach",
+          "special"
+        ],
+        "type": "melee"
+      },
+      "weight": 6
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d12",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 12
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Пика",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "properties": [
+          "Досягаемость",
+          "особое"
+        ],
+        "propertyIds": [
+          "reach",
+          "special"
+        ],
+        "type": "melee"
+      },
+      "weight": 6
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}

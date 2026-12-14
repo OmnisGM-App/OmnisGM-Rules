@@ -1,0 +1,149 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d1ba4e44e3a150a6",
+    "ru": "f50cf0e46620999e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d10",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 10
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Heavy Crossbow",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 400,
+            "normal": 100
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "bolt"
+      },
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "bolt"
+        },
+        "category": "martial",
+        "mastery": "Push",
+        "masteryId": "push",
+        "properties": [
+          "Ammunition (Range 100/400; Bolt)",
+          "Heavy",
+          "Loading",
+          "Two-Handed"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "heavy",
+          "loading",
+          "two-handed"
+        ],
+        "type": "ranged"
+      },
+      "weight": 18
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d10",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 10
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Тяжёлый арбалет",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 400,
+            "normal": 100
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "болт"
+      },
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "bolt"
+        },
+        "category": "martial",
+        "mastery": "Толчок",
+        "masteryId": "push",
+        "properties": [
+          "Боеприпас (дистанция 100/400; болт)",
+          "тяжёлое",
+          "перезарядка",
+          "двуручное"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "heavy",
+          "loading",
+          "two-handed"
+        ],
+        "type": "ranged"
+      },
+      "weight": 18
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}

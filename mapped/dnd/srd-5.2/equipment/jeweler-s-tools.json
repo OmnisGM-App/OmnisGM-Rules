@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "8b238571d625db72",
+    "ru": "e7690d2858217cd0"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Arcane Focus",
+          "Holy Symbol"
+        ],
+        "utilize": "Discern a gem's value (DC 15)"
+      },
+      "type": "gear",
+      "weight": 2
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Магический фокус",
+          "священный символ"
+        ],
+        "utilize": "Оценить стоимость драгоценного камня (СЛ 15)"
+      },
+      "type": "gear",
+      "weight": 2
+    },
+    "subcategory": "Tools"
+  }
+}

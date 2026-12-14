@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "7cab3951bc51d8a6",
+    "ru": "ddc7e4a7ff80d735"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 8
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "attack",
+          "name": "Greatclub",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 2,
+        "currency": "sp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "properties": [
+          "Two-Handed"
+        ],
+        "propertyIds": [
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 10
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 8
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "attack",
+          "name": "Большая дубина",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 2,
+        "currency": "sp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "properties": [
+          "Двуручное"
+        ],
+        "propertyIds": [
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 10
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  }
+}

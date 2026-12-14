@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2ee073875f3daf15",
+    "ru": "ca48f67ec0c0716d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [
+          "Musket",
+          "Pistol",
+          "Bell",
+          "Bullseye Lantern",
+          "Flask",
+          "Hooded Lantern",
+          "Hunting Trap",
+          "Lock",
+          "Manacles",
+          "Mirror",
+          "Shovel",
+          "Signal Whistle",
+          "Tinderbox"
+        ],
+        "utilize": "Assemble a Tiny item composed of scrap, which falls apart in 1 minute (DC 20)"
+      },
+      "type": "gear",
+      "weight": 10
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [
+          "Мушкет",
+          "пистолет",
+          "колокольчик",
+          "бычий фонарь",
+          "фляга",
+          "закрытый фонарь",
+          "охотничий капкан",
+          "замок",
+          "кандалы",
+          "зеркало",
+          "лопата",
+          "сигнальный свисток",
+          "трутница"
+        ],
+        "utilize": "Собрать Крошечный предмет из хлама, который развалится через 1 минуту (СЛ 20)"
+      },
+      "type": "gear",
+      "weight": 10
+    },
+    "subcategory": "Tools"
+  }
+}

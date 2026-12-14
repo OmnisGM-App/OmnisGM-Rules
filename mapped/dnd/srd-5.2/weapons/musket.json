@@ -1,0 +1,145 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "08a0cbf172c4497e",
+    "ru": "9e4e3a2357bca08b"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d12",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 12
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Musket",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 120,
+            "normal": 40
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "firearm-bullet"
+      },
+      "cost": {
+        "amount": 500,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "firearm-bullet"
+        },
+        "category": "martial",
+        "mastery": "Slow",
+        "masteryId": "slow",
+        "properties": [
+          "Ammunition (Range 40/120; Bullet)",
+          "Loading",
+          "Two-Handed"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "loading",
+          "two-handed"
+        ],
+        "type": "ranged"
+      },
+      "weight": 10
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d12",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 12
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Мушкет",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 120,
+            "normal": 40
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "пуля"
+      },
+      "cost": {
+        "amount": 500,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "firearm-bullet"
+        },
+        "category": "martial",
+        "mastery": "Замедление",
+        "masteryId": "slow",
+        "properties": [
+          "Боеприпас (дистанция 40/120; пуля)",
+          "перезарядка",
+          "двуручное"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "loading",
+          "two-handed"
+        ],
+        "type": "ranged"
+      },
+      "weight": 10
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}

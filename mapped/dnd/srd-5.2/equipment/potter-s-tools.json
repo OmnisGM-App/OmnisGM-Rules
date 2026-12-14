@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4ba5707420f91c00",
+    "ru": "749ca6cf6e6e9fb6"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Jug",
+          "Lamp"
+        ],
+        "utilize": "Discern what a ceramic object held in the past 24 hours (DC 15)"
+      },
+      "type": "gear",
+      "weight": 3
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Кувшин",
+          "лампа"
+        ],
+        "utilize": "Определить, что содержал керамический предмет в последние 24 часа (СЛ 15)"
+      },
+      "type": "gear",
+      "weight": 3
+    },
+    "subcategory": "Tools"
+  }
+}

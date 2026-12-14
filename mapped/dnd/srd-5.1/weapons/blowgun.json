@@ -1,0 +1,131 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "5064e8f1d6f3f361",
+    "ru": "73386866e13fe7a7"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "",
+              "terms": [
+                {
+                  "const": 1
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Blowgun",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 100,
+            "normal": 25
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "needle"
+      },
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "needle"
+        },
+        "category": "martial",
+        "properties": [
+          "Ammunition (Range 25/100; Needle)",
+          "Loading"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "loading"
+        ],
+        "type": "ranged"
+      },
+      "weight": 1
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "",
+              "terms": [
+                {
+                  "const": 1
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Духовая трубка",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 100,
+            "normal": 25
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "игла"
+      },
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "needle"
+        },
+        "category": "martial",
+        "properties": [
+          "Боеприпас (дистанция 25/100; игла)",
+          "перезарядка"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "loading"
+        ],
+        "type": "ranged"
+      },
+      "weight": 1
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}

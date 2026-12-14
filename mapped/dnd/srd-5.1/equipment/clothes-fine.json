@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b80f2927a560681a",
+    "ru": "5ed5583aac028b67"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 15,
+        "currency": "gp"
+      },
+      "type": "gear",
+      "weight": 6
+    },
+    "subcategory": "Adventuring Gear"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 15,
+        "currency": "gp"
+      },
+      "type": "gear",
+      "weight": 6
+    },
+    "subcategory": "Adventuring Gear"
+  }
+}

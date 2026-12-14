@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "78b77c2a3edda462",
+    "ru": "c9eaa7a9c3e2f8dc"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d10",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 10
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Pistol",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 90,
+            "normal": 30
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "firearm-bullet"
+      },
+      "cost": {
+        "amount": 250,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "firearm-bullet"
+        },
+        "category": "martial",
+        "mastery": "Vex",
+        "masteryId": "vex",
+        "properties": [
+          "Ammunition (Range 30/90; Bullet)",
+          "Loading"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "loading"
+        ],
+        "type": "ranged"
+      },
+      "weight": 3
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d10",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 10
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Пистолет",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 90,
+            "normal": 30
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "пуля"
+      },
+      "cost": {
+        "amount": 250,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "firearm-bullet"
+        },
+        "category": "martial",
+        "mastery": "Досаждение",
+        "masteryId": "vex",
+        "properties": [
+          "Боеприпас (дистанция 30/90; пуля)",
+          "перезарядка"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "loading"
+        ],
+        "type": "ranged"
+      },
+      "weight": 3
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}

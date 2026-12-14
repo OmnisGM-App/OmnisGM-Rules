@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "242dbaa9bc89f99b",
+    "ru": "519bf0ebb8d20035"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 15,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "wis",
+        "craft": [
+          "Map"
+        ],
+        "utilize": "Draft a map of a small area (DC 15)"
+      },
+      "type": "gear",
+      "weight": 6
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 15,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "wis",
+        "craft": [
+          "Карта"
+        ],
+        "utilize": "Составить карту небольшой области (СЛ 15)"
+      },
+      "type": "gear",
+      "weight": 6
+    },
+    "subcategory": "Tools"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "3c52a6343c32888b",
+    "ru": "f08fdd43f73bebac"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Hand Crossbow",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 120,
+            "normal": 30
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "bolt"
+      },
+      "cost": {
+        "amount": 75,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "bolt"
+        },
+        "category": "martial",
+        "mastery": "Vex",
+        "masteryId": "vex",
+        "properties": [
+          "Ammunition (Range 30/120; Bolt)",
+          "Light",
+          "Loading"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "light",
+          "loading"
+        ],
+        "type": "ranged"
+      },
+      "weight": 3
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Ручной арбалет",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 120,
+            "normal": 30
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "болт"
+      },
+      "cost": {
+        "amount": 75,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "bolt"
+        },
+        "category": "martial",
+        "mastery": "Досаждение",
+        "masteryId": "vex",
+        "properties": [
+          "Боеприпас (дистанция 30/120; болт)",
+          "лёгкое",
+          "перезарядка"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "light",
+          "loading"
+        ],
+        "type": "ranged"
+      },
+      "weight": 3
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}
