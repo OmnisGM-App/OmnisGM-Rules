@@ -127,9 +127,12 @@ eq("summary: a file with two findings counts once",
    "srd52/weapons: 2 records, 1 files, 1 without a file, 0 orphan, 1 stale" in run({"weapons/sword.json": with_dep}, two_why)[1], True)
 for bad, why in (({k: v for k, v in SWORD_FILE.items() if k != "basedOn"}, "without basedOn"),
                  ({**SWORD_FILE, "deps": {"equipment/pack": "x"}}, "with a dep that is not an object")):
-    code, lines = run({"weapons/sword.json": bad})
-    eq(f"broken tree: a file {why} is a mapper tree error, exit 1",
-       (code, [line.split(":")[0] for line in lines if line.startswith("❌")]), (1, ["❌ mapper tree"]))
+    try:
+        code, lines = run({"weapons/sword.json": bad})
+        got = (code, [line.split(":")[0] for line in lines if line.startswith("❌")])
+    except Exception as err:  # noqa: BLE001 — a crash is the failure this case pins
+        got = type(err).__name__
+    eq(f"broken tree: a file {why} is a mapper tree error, exit 1", got, (1, ["❌ mapper tree"]))
 
 code, lines = run({"weapons/bow.json": SWORD_FILE, "equipment/arrows.json": file_of(ARROWS, None), "ammunition/pack.json": file_of(PACK, PACK_RU)})
 eq("orphans: a file without a record, an equipment file on an ammunition bundle, an ammunition file on other equipment",
