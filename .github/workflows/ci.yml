@@ -214,6 +214,7 @@ jobs:
         run: python3 .github/scripts/test_check_mapped.py
 
       - name: Validate JSON API schema
+        id: api
         run: |
           python3 .github/scripts/generate_api.py \
             --src-root src/dnd --output-dir "$RUNNER_TEMP/api-validate"
@@ -245,7 +246,9 @@ jobs:
           exit $rc
 
       # A report: stale mapper files are rewritten by Table's refresh run, a content PR is not stopped by them (Table#2568).
+      # Runs after a failed mechanics check too: it reads only the API build above.
       - name: Mapper files — freshness report
+        if: ${{ !cancelled() && steps.api.outcome == 'success' }}
         run: python3 .github/scripts/check_mapped.py --api "$RUNNER_TEMP/api-validate"
 
       # Инварианты сборки <meta description> markdown-страниц (#213): сниппет берётся из

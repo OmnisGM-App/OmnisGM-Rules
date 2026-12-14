@@ -90,6 +90,11 @@ eq("schema: mechanics false", bool(errors(MAPPED_SCHEMA, {**ok, "en": part(mecha
 eq("schema: no ru part", bool(errors(MAPPED_SCHEMA, {k: v for k, v in ok.items() if k != "ru"})), True)
 eq("schema: basedOn.ru missing", bool(errors(MAPPED_SCHEMA, {**ok, "basedOn": {"en": H1}})), True)
 eq("schema: a short hash", bool(errors(MAPPED_SCHEMA, {**ok, "basedOn": {"en": H1[:15], "ru": None}})), True)
+eq("schema: a hash with a trailing newline", bool(errors(MAPPED_SCHEMA, {**ok, "basedOn": {"en": H1 + "\n", "ru": None}})), True)
+eq("schema: a dep key with a trailing newline",
+   bool(errors(MAPPED_SCHEMA, {**ok, "deps": {"equipment/pack\n": {"en": H1, "ru": None}}})), True)
+for bad, why in (({"$text": 3}, "a bad $text"), ({"$text": "/a", "other": 1}, "$text with a second key")):
+    eq(f"schema: data itself as {why}", bool(errors(MAPPED_SCHEMA, {**ok, "en": {**part(), "data": bad}})), True)
 eq("schema: a dep key without a slug", bool(errors(MAPPED_SCHEMA, {**ok, "deps": {"equipment": {"en": H1, "ru": None}}})), True)
 eq("schema: mapper version 0", bool(errors(MAPPED_SCHEMA, {**ok, "mapper": {"version": 0}})), True)
 eq("schema: format 2", bool(errors(MAPPED_SCHEMA, {**ok, "format": 2})), True)

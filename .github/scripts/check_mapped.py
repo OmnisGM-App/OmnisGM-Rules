@@ -15,7 +15,9 @@ from pathlib import Path
 SCRIPTS = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS))
 import config  # noqa: E402
+import jsonschema  # noqa: E402
 import mapped  # noqa: E402
+from schemas import MAPPED_SCHEMA  # noqa: E402
 
 GAME = "dnd"
 
@@ -70,6 +72,12 @@ def stale(item: dict, ver: str, en: dict, ru: dict | None, api: Api) -> list[str
 def check(root: Path, api: Api) -> tuple[list[str], list[str], list[str]]:
     """(one summary line per resource, findings, API files the tree needs and the dir lacks)."""
     tree = mapped.load_tree(root, GAME, config.SOURCES)
+    validator = jsonschema.Draft202012Validator(MAPPED_SCHEMA)
+    for (ver, resource), items in sorted(tree.items()):
+        for item in items:
+            errors = mapped.file_errors(item) or [e.message for e in validator.iter_errors(item)]
+            if errors:
+                raise ValueError(f"{ver}/{resource}/{item['slug']}: {errors[0]}")
     groups = mapped.mapped_groups()
     summary, findings, missing = [], [], []
     for (ver, resource), items in tree.items():

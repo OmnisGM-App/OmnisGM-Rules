@@ -1624,7 +1624,7 @@ def with_mechanics(schema: dict) -> dict:
 
 # Mapper file under mapped/<game>/<srd dir>/<resource>/<slug>.json (Table#2568). A string of `data` may stand as a text
 # reference `{"$text": <JSON pointer into the record>}`; where it lands is the importer's check.
-_HASH = {"type": "string", "pattern": "^[0-9a-f]{16}$"}
+_HASH = {"type": "string", "pattern": "^[0-9a-f]{16}$", "minLength": 16, "maxLength": 16}
 _HASH_PAIR = {
     "type": "object", "additionalProperties": False, "required": ["en", "ru"],
     "properties": {"en": _HASH, "ru": {"anyOf": [_HASH, {"type": "null"}]}},
@@ -1632,6 +1632,7 @@ _HASH_PAIR = {
 _MAPPED_DATA = {
     "$id": "urn:omnisgm:mapped-data",
     "type": "object",
+    "not": {"required": ["$text"]},
     "additionalProperties": {"$ref": "#/$defs/value"},
     "$defs": {"value": {"anyOf": [
         {"type": ["string", "number", "boolean", "null"]},
@@ -1649,7 +1650,7 @@ _MAPPED_PART = {
 }
 _MAPPED_ENVELOPE = {
     "basedOn": _HASH_PAIR,
-    "deps": {"type": "object", "propertyNames": {"pattern": "^[a-z0-9-]+/[a-z0-9-]+$"}, "additionalProperties": _HASH_PAIR},
+    "deps": {"type": "object", "propertyNames": {"pattern": "^[a-z0-9-]+/[a-z0-9-]+$", "not": {"pattern": "\\s"}}, "additionalProperties": _HASH_PAIR},
     "mapper": {"type": "object", "additionalProperties": False, "required": ["version"],
                "properties": {"version": {"type": "integer", "minimum": 1}}},
 }
