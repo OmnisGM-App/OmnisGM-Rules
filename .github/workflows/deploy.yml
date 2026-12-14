@@ -315,3 +315,22 @@ jobs:
         with:
           path: web/.indexnow/manifest.json
           key: indexnow-manifest-${{ github.sha }}
+
+      # The Table compendium import reads this API through the edge (Table#2568): after a deploy
+      # whose earlier steps passed (`success()`, the purge included), it starts on both stands.
+      - name: Start the Table compendium import
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.TABLE_DISPATCH_TOKEN }}
+        run: |
+          set -uo pipefail
+          [ -n "${GH_TOKEN:-}" ] || { echo "::error::TABLE_DISPATCH_TOKEN is not set"; exit 1; }
+          failed=0
+          for pair in staging:dev production:master; do
+            if gh workflow run compendium-import.yml --repo OmnisGM-App/OmnisGM-Table --ref "${pair#*:}" -f target="${pair%%:*}"; then
+              echo "Table compendium import started: ${pair%%:*}"
+            else
+              echo "::error::Table compendium import did not start: ${pair%%:*}"; failed=1
+            fi
+          done
+          exit "$failed"

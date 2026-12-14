@@ -43,6 +43,7 @@ import mapped
 import mechanics
 from choices import SCHOOLS, attach_choices, build_choice_lists
 from kits import attach_kits
+from option_lists import SOURCE as OPTION_LIST_SOURCE, build_option_lists
 
 
 def load_game_config(game: str):
@@ -1170,6 +1171,17 @@ def attach_images(all_data: dict, system: str, images_root: Path, origin: str) -
     return count
 
 
+def served_option_lists(all_data: dict) -> dict[str, set[str]]:
+    """Builds the class option lists next to every served resource name; exits 1 on any list error."""
+    option_lists, list_errors = build_option_lists(all_data, set(RESOURCE_SCHEMAS))
+    if list_errors:
+        print("Error: class option lists (Table#2568):", file=sys.stderr)
+        for msg in list_errors:
+            print(f"  {msg}", file=sys.stderr)
+        sys.exit(1)
+    return option_lists
+
+
 def main():
     parser = argparse.ArgumentParser(description="Generate D&D SRD JSON API")
     parser.add_argument("--src-root", required=True, help="Root directory of SRD markdown sources")
@@ -1487,10 +1499,11 @@ def main():
                     print(f"\nMapper file error in {ver}/mapped — {resource}, entity '{item['slug']}':\n  {errors[0]}", file=sys.stderr)
                     sys.exit(1)
         mapped_carriers = mapped.attach(all_data, mapped_tree)
+    option_lists: dict[str, set[str]] = {} if args.site_data else served_option_lists(all_data)
 
     def record_schema(ver: str, resource: str) -> dict | None:
         """The schema a record of `resource` is validated and published with: `mechanics` for a Codex resource, `mapped` for a resource whose records carry a mapper file."""
-        schema = RESOURCE_SCHEMAS.get(resource)
+        schema = RESOURCE_SCHEMAS.get(OPTION_LIST_SOURCE if resource in option_lists.get(ver, ()) else resource)
         if schema and (ver, resource) in mechanics_tree:
             schema = with_mechanics(schema)
         return with_mapped(schema) if schema and (ver, resource) in mapped_carriers else schema
@@ -1543,28 +1556,6 @@ def main():
             sorted(entities, key=lambda e: e["slug"]),
         )
         file_count += 1
-
-    # Mechanics files (Table#2042): a resource of a Codex group without files is written as [].
-    if mechanics_tree:
-        for (ver, resource), items in sorted(mechanics_tree.items()):
-            res_dir = system_dir / ver / "mechanics" / resource
-            write_json(res_dir / "all.json", items)
-            slugs = [e["slug"] for e in items]
-            write_json(res_dir / "meta.json", {"resource": resource, "total": len(slugs), "slugs": slugs})
-            write_index_html(res_dir / "index.html", f"{resource} — mechanics — {VERSION_NAMES.get(ver, ver)}",
-                             [{"href": "all.json", "label": "all.json", "badge": f"{len(slugs)} items"}],
-                             [{"href": "../../../../", "label": "api"}, {"href": "../../../", "label": SYSTEM},
-                              {"href": "../../", "label": VERSION_NAMES.get(ver, ver)},
-                              {"href": "../", "label": "mechanics"}, {"href": None, "label": resource}],
-                             schema=MECHANICS_SCHEMA)
-            file_count += 3
-        for ver in sorted({key[0] for key in mechanics_tree}):
-            resources = sorted(r for v, r in mechanics_tree if v == ver)
-            write_index_html(system_dir / ver / "mechanics" / "index.html", f"mechanics — {VERSION_NAMES.get(ver, ver)}",
-                             [{"href": f"{r}/", "label": r, "badge": str(len(mechanics_tree[(ver, r)]))} for r in resources],
-                             [{"href": "../../../", "label": "api"}, {"href": "../../", "label": SYSTEM},
-                              {"href": "../", "label": VERSION_NAMES.get(ver, ver)}, {"href": None, "label": "mechanics"}])
-            file_count += 1
 
     # --- Hierarchical meta.json + index.html files ---
 
@@ -1626,8 +1617,6 @@ def main():
         links = [{"href": "system.json", "label": "system.json"}]
         for lang in sorted(langs):
             links.append({"href": f"{lang}/", "label": lang})
-        if any(v == ver for v, _ in mechanics_tree):
-            links.append({"href": "mechanics/", "label": "mechanics"})
 
         bc = [
             {"href": "../../", "label": "api"},
