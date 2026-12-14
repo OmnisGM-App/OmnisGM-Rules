@@ -3,7 +3,7 @@
   "basedOn": "4f2239e24ae19bf4",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -24,7 +24,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
