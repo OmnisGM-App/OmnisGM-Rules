@@ -177,15 +177,7 @@ with tempfile.TemporaryDirectory() as tmp:
     out = tmp / "out-tree" / "dnd"
     eq("generator: the tree run passes", done["tree"][0], 0)
     if done["tree"][0] == 0:
-        written = sorted(str(p.relative_to(out)) for p in out.glob("*/mechanics/*/all.json"))
-        eq("generator: every Codex resource is written",
-           written, sorted(f"{v}/mechanics/{r}/all.json" for v, rs in GROUPS.items() for r in rs))
-        spells = json.loads((out / "srd52/mechanics/spells/all.json").read_text(encoding="utf-8"))
-        eq("generator: files are served sorted, each with its slug", spells,
-           [{**VALID[f"srd-5.2/spells/{slug}.json"], "slug": slug} for slug in SERVED])
-        eq("generator: an empty resource is []", json.loads((out / "srd52/mechanics/species/all.json").read_text()), [])
-        eq("generator: meta.json", json.loads((out / "srd51/mechanics/magic-items/meta.json").read_text()),
-           {"resource": "magic-items", "total": 1, "slugs": ["plain-ring"]})
+        eq("generator: no separate mechanics branch is served (#2568)", list(out.glob("*/mechanics")), [])
         def record(lang, resource, slug):
             path = out / "srd52" / lang / resource / "all.json"
             return next(r for r in json.loads(path.read_text(encoding="utf-8")) if r["slug"] == slug)
@@ -211,11 +203,8 @@ with tempfile.TemporaryDirectory() as tmp:
         eq("inline: the schema of a resource without Codex files does not",
            '&quot;mechanics&quot;' in (out / "srd52/en/weapons/index.html").read_text(encoding="utf-8"), False)
         index = (out / "srd52/index.html").read_text(encoding="utf-8")
-        eq("generator: the version index links languages and mechanics",
-           [h for h in ("en/", "ru/", "mechanics/") if f'href="{h}"' in index], ["en/", "ru/", "mechanics/"])
-        eq("generator: mechanics index lists its resources",
-           'href="conditions/"' in (out / "srd52/mechanics/index.html").read_text(encoding="utf-8"), True)
-        eq("generator: a resource index exists", (out / "srd52/mechanics/feats/index.html").is_file(), True)
+        eq("generator: the version index links the languages, no mechanics branch",
+           [h for h in ("en/", "ru/", "mechanics/") if f'href="{h}"' in index], ["en/", "ru/"])
     eq("generator --site-data: passes", done["site"][0], 0)
     eq("generator --site-data: no mechanics", list((tmp / "out-site").glob("dnd/*/mechanics")), [])
     eq("generator --site-data: no record carries mechanics",

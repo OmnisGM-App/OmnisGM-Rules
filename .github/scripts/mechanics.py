@@ -1,7 +1,7 @@
 """Mechanics files: the sheet form of a record for both languages, under `mechanics/<game>/<srd dir>/<resource>/<slug>.json`.
 
-Read, validated and served as `/api/<game>/<ver>/mechanics/<resource>/all.json` by generate_api.py, and inside each
-record of the language API as its `mechanics` key (Table#2568); the hash of the rules text a file was written for is `hash_rules_text` (the same canonical form as the importer that reads the API).
+Read and validated by generate_api.py and served inside each record of the language API as its `mechanics` key
+(Table#2568); the hash of the rules text a file was written for is `hash_rules_text` (the same canonical form as the importer that reads the API).
 """
 
 import hashlib
