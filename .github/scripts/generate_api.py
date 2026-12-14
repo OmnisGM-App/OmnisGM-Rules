@@ -38,7 +38,7 @@ from parsers import (parse_spells, parse_monsters, parse_proficiency_by_cr, pars
                      parse_table_terms, parse_languages, parse_price_tables, parse_toolbox)
 from parsers.base import slugify
 from parsers.spell import parse_area_51
-from schemas import MECHANICS_SCHEMA, RESOURCE_SCHEMAS, SYSTEM_SCHEMA
+from schemas import MECHANICS_SCHEMA, RESOURCE_SCHEMAS, SYSTEM_SCHEMA, with_mechanics
 import mechanics
 from choices import SCHOOLS, attach_choices, build_choice_lists
 
@@ -1439,6 +1439,25 @@ def main():
     if img_count:
         print(f"  images: {img_count} entities got `image`")
 
+    # Mechanics files, checked and put into their records before the records are validated (Table#2042, #2568).
+    mechanics_tree: dict[tuple[str, str], list[dict]] = {}
+    if SYSTEM == "dnd" and not args.site_data:
+        try:
+            mechanics_tree = mechanics.load_tree(Path(args.mechanics_root), SYSTEM, SOURCES)
+        except ValueError as exc:
+            print(f"\nMechanics tree error: {exc}", file=sys.stderr)
+            sys.exit(1)
+        for (ver, resource), items in sorted(mechanics_tree.items()):
+            label = f"{ver}/mechanics"
+            if jsonschema is not None and not args.no_validate:
+                validate_entities(items, MECHANICS_SCHEMA, resource, label)
+            for item in items:
+                errors = mechanics.file_errors(item, ver, resource)
+                if errors:
+                    print(f"\nMechanics error in {label} — {resource}, entity '{item['slug']}':\n  {errors[0]}", file=sys.stderr)
+                    sys.exit(1)
+        mechanics.attach(all_data, mechanics_tree)
+
     # Write files and collect hierarchy info
     file_count = 0
 
@@ -1453,6 +1472,8 @@ def main():
         for (ver, lang, resource), entities in all_data.items():
             schema = RESOURCE_SCHEMAS.get(resource)
             if schema:
+                if (ver, resource) in mechanics_tree:
+                    schema = with_mechanics(schema)
                 validate_entities(entities, schema, resource, f"{ver}/{lang}")
         for ver, descriptor in descriptors.items():
             validate_entities([descriptor], SYSTEM_SCHEMA, "system", ver)
@@ -1489,22 +1510,9 @@ def main():
         file_count += 1
 
     # Mechanics files (Table#2042): a resource of a Codex group without files is written as [].
-    mechanics_tree: dict[tuple[str, str], list[dict]] = {}
-    if SYSTEM == "dnd" and not args.site_data:
-        try:
-            mechanics_tree = mechanics.load_tree(Path(args.mechanics_root), SYSTEM, SOURCES)
-        except ValueError as exc:
-            print(f"\nMechanics tree error: {exc}", file=sys.stderr)
-            sys.exit(1)
+    if mechanics_tree:
         for (ver, resource), items in sorted(mechanics_tree.items()):
             label = f"{ver}/mechanics"
-            if jsonschema is not None and not args.no_validate:
-                validate_entities(items, MECHANICS_SCHEMA, resource, label)
-            for item in items:
-                errors = mechanics.file_errors(item, ver, resource)
-                if errors:
-                    print(f"\nMechanics error in {label} — {resource}, entity '{item['slug']}':\n  {errors[0]}", file=sys.stderr)
-                    sys.exit(1)
             res_dir = system_dir / ver / "mechanics" / resource
             write_json(res_dir / "all.json", items)
             slugs = [e["slug"] for e in items]

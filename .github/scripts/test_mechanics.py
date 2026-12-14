@@ -111,7 +111,10 @@ for case in CASES["valid"]:
 VALID["srd-5.2/spells/acid-mist.json"] = VALID["srd-5.2/spells/ember-burst.json"]
 VALID["srd-5.2/spells/shield.json"] = VALID["srd-5.2/spells/ember-burst.json"]
 VALID["srd-5.2/spells/shield-of-faith.json"] = VALID["srd-5.2/spells/ember-burst.json"]
-SERVED = ["acid-mist", "ember-burst", "flare-ward", "shield", "shield-of-faith"]
+VALID["srd-5.2/spells/fireball.json"] = VALID["srd-5.2/spells/flare-ward.json"]
+VALID["srd-5.2/conditions/blinded.json"] = VALID["srd-5.2/conditions/dazzled.json"]
+VALID["srd-5.2/feats/alert.json"] = VALID["srd-5.2/feats/quick-wits.json"]
+SERVED = ["acid-mist", "ember-burst", "fireball", "flare-ward", "shield", "shield-of-faith"]
 
 with tempfile.TemporaryDirectory() as tmp:
     tmp = Path(tmp)
@@ -172,6 +175,24 @@ with tempfile.TemporaryDirectory() as tmp:
         eq("generator: an empty resource is []", json.loads((out / "srd52/mechanics/species/all.json").read_text()), [])
         eq("generator: meta.json", json.loads((out / "srd51/mechanics/magic-items/meta.json").read_text()),
            {"resource": "magic-items", "total": 1, "slugs": ["plain-ring"]})
+        def record(lang, resource, slug):
+            path = out / "srd52" / lang / resource / "all.json"
+            return next(r for r in json.loads(path.read_text(encoding="utf-8")) if r["slug"] == slug)
+
+        def inline(file, lang, *extra):
+            return {**{k: file[k] for k in ("status", "basedOn", "contract", "by", "reviewed", *extra)}, "sheet": file["sheet"][lang]}
+
+        dazzled = VALID["srd-5.2/conditions/dazzled.json"]
+        eq("inline: a record carries its file's sheet in its own language, en",
+           record("en", "conditions", "blinded")["mechanics"], inline(dazzled, "en"))
+        eq("inline: a record carries its file's sheet in its own language, ru",
+           record("ru", "conditions", "blinded")["mechanics"], inline(dazzled, "ru"))
+        eq("inline: the gaps of a file come along",
+           record("en", "spells", "fireball")["mechanics"], inline(VALID["srd-5.2/spells/flare-ward.json"], "en", "gaps"))
+        eq("inline: a blocked file serves its status and reasons",
+           record("en", "feats", "alert")["mechanics"], inline(VALID["srd-5.2/feats/quick-wits.json"], "en", "blocked"))
+        eq("inline: a record without a file has no mechanics key", "mechanics" in record("en", "spells", "light"), False)
+        eq("inline: a record of a resource without Codex files has none", "mechanics" in record("en", "weapons", "longsword"), False)
         index = (out / "srd52/index.html").read_text(encoding="utf-8")
         eq("generator: the version index links languages and mechanics",
            [h for h in ("en/", "ru/", "mechanics/") if f'href="{h}"' in index], ["en/", "ru/", "mechanics/"])
@@ -180,6 +201,8 @@ with tempfile.TemporaryDirectory() as tmp:
         eq("generator: a resource index exists", (out / "srd52/mechanics/feats/index.html").is_file(), True)
     eq("generator --site-data: passes", done["site"][0], 0)
     eq("generator --site-data: no mechanics", list((tmp / "out-site").glob("dnd/*/mechanics")), [])
+    eq("generator --site-data: no record carries mechanics",
+       [p.name for p in (tmp / "out-site").rglob("*.json") if '"mechanics"' in p.read_text(encoding="utf-8")], [])
     eq("generator: a schema error fails the run", done["schema"][0], 1)
     eq("generator: the schema error names the file", "'broken'" in done["schema"][1], True)
     eq("generator: a wrong group fails the run", done["group"][0], 1)

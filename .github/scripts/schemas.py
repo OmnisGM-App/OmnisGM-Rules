@@ -1541,3 +1541,22 @@ MECHANICS_SCHEMA = {
          "then": {"properties": {"run": {"required": ["model"]}}}},
     ],
 }
+
+
+# The `mechanics` key of a record of a Codex resource (Table#2568): `mechanics.inline` of its file, one language.
+INLINE_MECHANICS_SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": ["status", "basedOn", "contract", "by", "reviewed", "sheet"],
+    "properties": {
+        **{key: MECHANICS_SCHEMA["properties"][key] for key in ("status", "basedOn", "contract", "by", "reviewed", "gaps", "blocked")},
+        "sheet": {"type": "object"},
+    },
+}
+
+
+def with_mechanics(schema: dict) -> dict:
+    """`schema` of a record (or each branch of its `oneOf`) that also allows its `mechanics` key."""
+    if "oneOf" in schema:
+        return {**schema, "oneOf": [with_mechanics(branch) for branch in schema["oneOf"]]}
+    return {**schema, "properties": {**schema["properties"], "mechanics": INLINE_MECHANICS_SCHEMA}}

@@ -1,7 +1,7 @@
 """Mechanics files: the sheet form of a record for both languages, under `mechanics/<game>/<srd dir>/<resource>/<slug>.json`.
 
-Read, validated and served as `/api/<game>/<ver>/mechanics/<resource>/all.json` by generate_api.py; the hash of the
-rules text a file was written for is `hash_rules_text` (the same canonical form as the importer that reads the API).
+Read, validated and served as `/api/<game>/<ver>/mechanics/<resource>/all.json` by generate_api.py, and inside each
+record of the language API as its `mechanics` key (Table#2568); the hash of the rules text a file was written for is `hash_rules_text` (the same canonical form as the importer that reads the API).
 """
 
 import hashlib
@@ -101,3 +101,26 @@ def load_tree(root: Path, game: str, sources: list[dict]) -> dict[tuple[str, str
                     raise ValueError(f"{entry}: a mechanics file is an object without «slug» (the file name is the slug)")
                 out[(ver, res_dir.name)].append({**data, "slug": entry.stem})
     return out
+
+
+INLINE_KEYS = ("status", "basedOn", "contract", "by", "reviewed")
+
+
+def inline(item: dict, lang: str) -> dict:
+    """The `mechanics` key of a record in `lang`: the file's state, its sheet in that language, its gaps and block reasons."""
+    out = {key: item[key] for key in INLINE_KEYS}
+    out["sheet"] = item["sheet"][lang]
+    for key in ("gaps", "blocked"):
+        if key in item:
+            out[key] = item[key]
+    return out
+
+
+def attach(all_data: dict[tuple[str, str, str], list[dict]], tree: dict[tuple[str, str], list[dict]]) -> None:
+    """Put `inline(file, lang)` into every record of (version, lang, resource) that has a file in the tree."""
+    for (ver, lang, resource), records in all_data.items():
+        files = {item["slug"]: item for item in tree.get((ver, resource), [])}
+        for record in records:
+            item = files.get(record["slug"])
+            if item is not None:
+                record["mechanics"] = inline(item, lang)
