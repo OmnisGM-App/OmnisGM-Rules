@@ -3,8 +3,8 @@
   "basedOn": "afe2ba878e0301d8",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -49,8 +49,57 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "12d6",
+        "bonus": null,
+        "type": "Fire",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d6",
+        "bonus": null,
+        "type": "Fire",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "12d6",
+      "quote": "The spell's base damage is 12d6."
+    },
+    {
+      "value": "1d6",
+      "quote": "the base damage increases by 1d6"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "If at the end of your turn the bead has not yet detonated, the damage increases by 1d6.",
+      "reason": "The accumulated damage increases each turn before detonation.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "If the glowing bead is touched before the interval has expired, the creature touching it must make a Dexterity saving throw.",
+      "reason": "The additional saving throw triggers when the bead is touched.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

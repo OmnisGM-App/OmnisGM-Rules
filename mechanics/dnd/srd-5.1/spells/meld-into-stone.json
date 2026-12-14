@@ -3,18 +3,119 @@
   "basedOn": "dad54b0b0805de6e",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "status": {
+        "name": "Meld into Stone",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Perception"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Слияние с камнем",
+        "effects": [
+          {
+            "roll": {
+              "kind": "stat",
+              "statId": [
+                "skills.Perception"
+              ]
+            },
+            "op": "disadvantage",
+            "value": 0,
+            "when": "optional"
+          }
+        ]
+      }
+    }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Meld into Stone",
+        "ru": "Слияние с камнем"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "stat",
+            "tags": null,
+            "statId": [
+              "skills.Perception"
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "disadvantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "its partial destruction or a change in its shape (to the extent that you no longer fit within it) expels you and deals 6d6 bludgeoning damage to you",
+      "reason": "Damage triggered by a change to the stone cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The stone's complete destruction (or transmutation into a different substance) expels you and deals 50 bludgeoning damage to you.",
+      "reason": "Damage triggered by destruction or transmutation of the stone cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If expelled, you fall prone in an unoccupied space closest to where you first entered.",
+      "reason": "The conditional Prone condition cannot be represented in the ongoing status.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

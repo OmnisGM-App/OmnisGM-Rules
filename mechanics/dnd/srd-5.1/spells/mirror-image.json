@@ -3,8 +3,8 @@
   "basedOn": "82249b74ae153c6b",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,42 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Three illusory duplicates of yourself appear in your space.",
+      "reason": "The number of duplicates cannot be tracked.",
+      "kind": "count"
+    },
+    {
+      "quote": "Each time a creature targets you with an attack during the spell's duration, roll a d20 to determine whether the attack instead targets one of your duplicates.",
+      "reason": "The roll to redirect an attack cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If you have three duplicates, you must roll a 6 or higher to change the attack's target to a duplicate. With two duplicates, you must roll an 8 or higher. With one duplicate, you must roll an 11 or higher.",
+      "reason": "The redirection thresholds depend on the number of remaining duplicates.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "A duplicate's AC equals 10 + your Dexterity modifier.",
+      "reason": "The duplicate's AC is not the bearer's AC.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

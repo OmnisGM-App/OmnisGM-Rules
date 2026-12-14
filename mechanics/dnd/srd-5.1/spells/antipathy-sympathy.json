@@ -3,8 +3,8 @@
   "basedOn": "ccb8a7028d64839b",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,47 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "When such a creature can see the target or comes within 60 feet of it, the creature must succeed on a Wisdom saving throw or become frightened.",
+      "reason": "The frightened condition follows a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "If the target damages or otherwise harms an affected creature, the affected creature can make a Wisdom saving throw to end the effect, as described below.",
+      "reason": "A save triggered by harm cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If an affected creature ends its turn while not within 60 feet of the target or able to see it, the creature makes a Wisdom saving throw.",
+      "reason": "The conditional repeat save cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "In addition, a creature affected by the spell is allowed another Wisdom saving throw every 24 hours while the spell persists.",
+      "reason": "The recurring save cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "A creature that successfully saves against this effect is immune to it for 1 minute, after which time it can be affected again.",
+      "reason": "Temporary immunity to this spell cannot be represented.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

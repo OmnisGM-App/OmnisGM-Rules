@@ -3,8 +3,8 @@
   "basedOn": "0a128bd4e6aca847",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -27,8 +27,50 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "4d6",
+        "bonus": null,
+        "type": "Force",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "4d6",
+      "quote": "4d6 force damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You teleport yourself from your current location to any other spot within range.",
+      "reason": "Teleportation is not represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "You can also bring one willing creature of your size or smaller",
+      "reason": "The accompanying creature and its teleportation are not represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "If you would arrive in a place already occupied by an object or a creature, you and any creature traveling with you each take 4d6 force damage, and the spell fails to teleport you.",
+      "reason": "The damage occurs only when the destination is occupied.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

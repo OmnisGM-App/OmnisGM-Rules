@@ -3,8 +3,8 @@
   "basedOn": "9c72aee3ddbb3109",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -43,8 +43,45 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "20",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "20",
+      "quote": "20 radiant damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Any creature hostile to you that moves to a space within 10 feet of the guardian for the first time on a turn must succeed on a Dexterity saving throw.",
+      "reason": "The guardian's proximity trigger cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The guardian vanishes when it has delat a total of 60 damage.",
+      "reason": "The guardian's cumulative damage limit cannot be tracked.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

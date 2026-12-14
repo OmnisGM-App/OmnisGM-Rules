@@ -3,8 +3,8 @@
   "basedOn": "83130685d170eb78",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,8 +17,62 @@
       "attackType": "attack"
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On a hit, the target is poisoned.",
+      "reason": "A condition applied on a hit cannot be represented as a status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "At the end of each of the poisoned target's turns, the target must make a Constitution saving throw. If the target succeeds on three of these saves, it is no longer poisoned, and the spell ends. If the target fails three of these saves, the target is no longer poisoned, but choose one of the diseases below.",
+      "reason": "The repeated saves, accumulated successes and failures, and resulting disease choice cannot be tracked.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The creature has disadvantage on Wisdom checks and Wisdom saving throws and is blinded.",
+      "reason": "The disease and condition follow failed saves and cannot be represented as a status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "The creature has disadvantage on Strength checks, Strength saving throws, and attack rolls that use Strength.",
+      "reason": "The chosen disease follows failed saves and its effects cannot be represented as a status.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The creature has disadvantage on Charisma checks and vulnerability to all damage.",
+      "reason": "The chosen disease follows failed saves and its effects cannot be represented as a status.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The creature has disadvantage on Intelligence checks and Intelligence saving throws, and the creature behaves as if under the effects of the *confusion* spell during combat.",
+      "reason": "The chosen disease follows failed saves and its effects cannot be represented as a status.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The creature has disadvantage on Dexterity checks, Dexterity saving throws, and attack rolls that use Dexterity.",
+      "reason": "The chosen disease follows failed saves and its effects cannot be represented as a status.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The creature has disadvantage on Constitution checks and Constitution saving throws. In addition, whenever the creature takes damage, it is stunned until the end of its next turn.",
+      "reason": "The chosen disease follows failed saves, and its effects and triggered condition cannot be represented as a status.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

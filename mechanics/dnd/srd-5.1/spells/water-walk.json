@@ -3,8 +3,8 @@
   "basedOn": "6fa8588a14b74ac3",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,37 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Up to ten willing creatures",
+      "reason": "The number of targets cannot be represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "the ability to move across any liquid surface-such as water, acid, mud, snow, quicksand, or lava-as if it were harmless solid ground",
+      "reason": "Movement across liquid surfaces cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "the spell carries the target to the surface of the liquid at a rate of 60 feet per round.",
+      "reason": "Movement of the target to the surface cannot be represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

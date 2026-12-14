@@ -3,8 +3,8 @@
   "basedOn": "ac5ac8df6165e03b",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,37 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Choose up to three corpses of Medium or Small humanoids within range. Each corpse becomes a ghoul under your control.",
+      "reason": "The sheet cannot track the number of creatures animated.",
+      "kind": "count"
+    },
+    {
+      "quote": "This use of the spell reasserts your control over up to three creatures you have animated with this spell, rather than animating new ones.",
+      "reason": "The sheet cannot track the number of creatures whose control is reasserted.",
+      "kind": "count"
+    },
+    {
+      "quote": "When you cast this spell using a 7th-level spell slot, you can animate or reassert control over four ghouls. When you cast this spell using an 8th-level spell slot, you can animate or reassert control over five ghouls or two ghasts or wights. When you cast this spell using a 9th-level spell slot, you can animate or reassert control over six ghouls, three ghasts or wights, or two mummies.",
+      "reason": "The sheet cannot track the higher-level creature counts and choices.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

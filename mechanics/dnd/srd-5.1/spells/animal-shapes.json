@@ -3,8 +3,8 @@
   "basedOn": "32a36fadef4d0b9b",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,37 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "You transform each target into the form of a Large or smaller beast with a challenge rating of 4 or lower.",
+      "reason": "The chosen beast form and its challenge rating limit are not represented.",
+      "kind": "choice"
+    },
+    {
+      "quote": "A target's game statistics are replaced by the statistics of the chosen beast, though the target retains its alignment and Intelligence, Wisdom, and Charisma scores.",
+      "reason": "Replacing another creature's statistics with those of a chosen beast is not represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "The target assumes the hit points of its new form, and when it reverts to its normal form, it returns to the number of hit points it had before it transformed.",
+      "reason": "The transformed creature's separate hit points and restoration are not represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

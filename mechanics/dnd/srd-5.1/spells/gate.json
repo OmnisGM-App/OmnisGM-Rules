@@ -3,8 +3,8 @@
   "basedOn": "02865d27c63b6188",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,32 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Anything that does so is instantly transported to the other plane, appearing in the unoccupied space nearest to the portal.",
+      "reason": "Travel through the portal cannot be tracked.",
+      "kind": "movement"
+    },
+    {
+      "quote": "the portal opens in the named creature's immediate vicinity and draws the creature through it to the nearest unoccupied space on your side of the portal",
+      "reason": "The named creature's movement through the portal cannot be tracked.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

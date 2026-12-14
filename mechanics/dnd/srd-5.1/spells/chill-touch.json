@@ -3,8 +3,8 @@
   "basedOn": "7f5d102ca002f4fa",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -31,8 +31,45 @@
       "scalesWithLevel": true
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Necrotic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": true,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d8",
+      "quote": "1d8 necrotic damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "it can't regain hit points until the start of your next turn",
+      "reason": "The restriction on regaining hit points after a hit is not represented.",
+      "kind": "rider"
+    },
+    {
+      "quote": "If you hit an undead target, it also has disadvantage on attack rolls against you until the end of your next turn.",
+      "reason": "The conditional disadvantage imposed on a hit is not represented.",
+      "kind": "rider"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

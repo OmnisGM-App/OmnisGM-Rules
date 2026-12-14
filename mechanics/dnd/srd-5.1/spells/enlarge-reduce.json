@@ -3,8 +3,8 @@
   "basedOn": "034137ce029bfbd7",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,200 +13,55 @@
     "en": {
       "attackType": "save",
       "saveAbility": "con",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Enlarge/Reduce",
-        "effects": [
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.str"
-              ]
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.str"
-              ]
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.str"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.str"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ],
-              "slot": "effect"
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ],
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ],
-              "slot": "effect"
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                },
-                "times": -1
-              }
-            ],
-            "when": "optional"
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     },
     "ru": {
       "attackType": "save",
       "saveAbility": "con",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Увеличение/уменьшение",
-        "effects": [
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.str"
-              ]
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.str"
-              ]
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.str"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.str"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ],
-              "slot": "effect"
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                }
-              }
-            ],
-            "when": "optional"
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ],
-              "slot": "effect"
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "dice": {
-                  "count": 1,
-                  "die": 4
-                },
-                "times": -1
-              }
-            ],
-            "when": "optional"
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "You cause a creature or an object you can see within range to grow larger or smaller for the duration.",
+      "reason": "The chosen enlargement or reduction and their opposing effects cannot be represented as alternatives in one status.",
+      "kind": "choice"
+    },
+    {
+      "quote": "The target's size doubles in all dimensions, and its weight is multiplied by eight.",
+      "reason": "Changes to size and weight cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "While these weapons are enlarged, the target's attacks with them deal 1d4 extra damage.",
+      "reason": "This damage bonus applies only to the enlarged weapons in the chosen enlargement mode.",
+      "kind": "choice"
+    },
+    {
+      "quote": "The target's size is halved in all dimensions, and its weight is reduced to one-eighth of normal.",
+      "reason": "Changes to size and weight cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "While these weapons are reduced, the target's attacks with them deal 1d4 less damage (this can't reduce the damage below 1).",
+      "reason": "The conditional damage reduction and its minimum cannot be represented as a chosen mode.",
+      "kind": "damage-roll"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }
