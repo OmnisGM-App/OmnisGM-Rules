@@ -42,6 +42,7 @@ from schemas import MECHANICS_SCHEMA, RESOURCE_SCHEMAS, SYSTEM_SCHEMA, with_mech
 import mechanics
 from choices import SCHOOLS, attach_choices, build_choice_lists
 from kits import attach_kits
+from option_lists import SOURCE as OPTION_LIST_SOURCE, build_option_lists
 
 
 def load_game_config(game: str):
@@ -1466,9 +1467,18 @@ def main():
                     sys.exit(1)
         mechanics.attach(all_data, mechanics_tree)
 
+    option_lists: dict[str, set[str]] = {}
+    if not args.site_data:
+        option_lists, list_errors = build_option_lists(all_data, set(RESOURCE_SCHEMAS))
+        if list_errors:
+            print("Error: class option lists (Table#2568):", file=sys.stderr)
+            for msg in list_errors:
+                print(f"  {msg}", file=sys.stderr)
+            sys.exit(1)
+
     def record_schema(ver: str, resource: str) -> dict | None:
         """The schema a record of `resource` is validated and published with; a Codex resource allows `mechanics`."""
-        schema = RESOURCE_SCHEMAS.get(resource)
+        schema = RESOURCE_SCHEMAS.get(OPTION_LIST_SOURCE if resource in option_lists.get(ver, ()) else resource)
         return with_mechanics(schema) if schema and (ver, resource) in mechanics_tree else schema
 
     # Write files and collect hierarchy info
