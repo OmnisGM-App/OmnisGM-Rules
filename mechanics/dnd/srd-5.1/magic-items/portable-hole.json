@@ -3,8 +3,8 @@
   "basedOn": "839dac8ec548dd0a",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,10 +14,24 @@
       "actions": [
         {
           "key": "unfold",
-          "name": "Unfold",
+          "name": "Unfold Portable Hole",
           "actionType": "action",
           "roll": "none",
-          "summary": "Unfold the portable hole and place it on or against a solid surface."
+          "summary": "Unfold the hole and place it on or against a solid surface."
+        },
+        {
+          "key": "close",
+          "name": "Close Portable Hole",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Take hold of the cloth's edges and fold it up."
+        },
+        {
+          "key": "escape",
+          "name": "Escape Portable Hole",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "A creature inside the folded hole can attempt to force its way out."
         }
       ]
     },
@@ -25,10 +39,24 @@
       "actions": [
         {
           "key": "unfold",
-          "name": "Развернуть",
+          "name": "Развернуть переносную дыру",
           "actionType": "action",
           "roll": "none",
-          "summary": "Развернуть переносную дыру и положить её на твёрдую поверхность или прислонить к ней."
+          "summary": "Разверните дыру и положите её на твёрдую поверхность или прислоните к ней."
+        },
+        {
+          "key": "close",
+          "name": "Закрыть переносную дыру",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Возьмитесь за края ткани и сложите её."
+        },
+        {
+          "key": "escape",
+          "name": "Выбраться из переносной дыры",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Существо внутри сложенной дыры может попытаться выбраться наружу."
         }
       ]
     }
@@ -38,12 +66,50 @@
       {
         "key": "unfold",
         "name": {
-          "en": "Unfold",
-          "ru": "Развернуть"
+          "en": "Unfold Portable Hole",
+          "ru": "Развернуть переносную дыру"
         },
         "summary": {
-          "en": "Unfold the portable hole and place it on or against a solid surface.",
-          "ru": "Развернуть переносную дыру и положить её на твёрдую поверхность или прислонить к ней."
+          "en": "Unfold the hole and place it on or against a solid surface.",
+          "ru": "Разверните дыру и положите её на твёрдую поверхность или прислоните к ней."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "close",
+        "name": {
+          "en": "Close Portable Hole",
+          "ru": "Закрыть переносную дыру"
+        },
+        "summary": {
+          "en": "Take hold of the cloth's edges and fold it up.",
+          "ru": "Возьмитесь за края ткани и сложите её."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "escape",
+        "name": {
+          "en": "Escape Portable Hole",
+          "ru": "Выбраться из переносной дыры"
+        },
+        "summary": {
+          "en": "A creature inside the folded hole can attempt to force its way out.",
+          "ru": "Существо внутри сложенной дыры может попытаться выбраться наружу."
         },
         "actionType": "action",
         "roll": "none",
@@ -60,9 +126,31 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "use an action to make a DC 10 Strength check",
+      "reason": "The action's ability check and DC cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "appears within 5 feet of the *portable hole* or the creature carrying it",
+      "reason": "The forced movement on a successful check cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "can survive for up to 10 minutes, after which time it begins to suffocate",
+      "reason": "The suffocation limit cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "Any creature within 10 feet of the gate is sucked through it and deposited in a random location on the Astral Plane",
+      "reason": "The gate's forced movement cannot be represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

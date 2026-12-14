@@ -3,8 +3,8 @@
   "basedOn": "5dffe94b3471c673",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "summon-water-elemental",
-          "name": "Summon a Water Elemental",
+          "key": "summon",
+          "name": "Summon Water Elemental",
           "actionType": "action",
           "roll": "none",
+          "summary": "Speak the command word while the bowl is filled with water to summon a water elemental.",
           "cost": {
             "amount": 1
           }
@@ -24,16 +25,20 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
       "actions": [
         {
-          "key": "summon-water-elemental",
+          "key": "summon",
           "name": "Призвать водного элементаля",
           "actionType": "action",
           "roll": "none",
+          "summary": "Произнесите командное слово, пока чаша наполнена водой, чтобы призвать водного элементаля.",
           "cost": {
             "amount": 1
           }
@@ -41,12 +46,65 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "summon",
+        "name": {
+          "en": "Summon Water Elemental",
+          "ru": "Призвать водного элементаля"
+        },
+        "summary": {
+          "en": "Speak the command word while the bowl is filled with water to summon a water elemental.",
+          "ru": "Произнесите командное слово, пока чаша наполнена водой, чтобы призвать водного элементаля."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "all"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "The bowl can't be used this way again until the next dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "summon a water elemental, as if you had cast the *conjure elemental* spell",
+      "reason": "The sheet cannot represent the summoned creature or the spell effect.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

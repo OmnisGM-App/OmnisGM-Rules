@@ -3,8 +3,8 @@
   "basedOn": "f11cda7c550a35de",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,6 +17,7 @@
           "name": "Fireball",
           "actionType": "action",
           "roll": "none",
+          "summary": "Cast fireball, increasing its spell slot level for each additional charge spent.",
           "cost": {
             "min": 1,
             "max": 7
@@ -41,6 +42,7 @@
           "name": "Огненный шар",
           "actionType": "action",
           "roll": "none",
+          "summary": "Наложить огненный шар, повышая уровень ячейки за каждый дополнительный заряд.",
           "cost": {
             "min": 1,
             "max": 7
@@ -67,7 +69,10 @@
           "en": "Fireball",
           "ru": "Огненный шар"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast fireball, increasing its spell slot level for each additional charge spent.",
+          "ru": "Наложить огненный шар, повышая уровень ячейки за каждый дополнительный заряд."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -99,16 +104,28 @@
     },
     {
       "value": "1",
-      "quote": "1 or more of its charges"
+      "quote": "expend 1 or more of its charges"
     },
     {
       "value": "1d6+1",
-      "quote": "1d6 + 1 expended charges"
+      "quote": "1d6 + 1 expended charges daily at dawn"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast the *fireball* spell (save DC 15)",
+      "reason": "The item casts a spell with a specified save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the wand's last charge, roll a d20. On a 1, the wand crumbles into ashes and is destroyed.",
+      "reason": "The sheet cannot track the destruction roll.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

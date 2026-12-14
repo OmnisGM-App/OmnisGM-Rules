@@ -3,8 +3,8 @@
   "basedOn": "c1975fe4048a3590",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,110 +13,63 @@
     "en": {
       "actions": [
         {
-          "key": "cast-scrying",
-          "name": "Cast Scrying",
+          "key": "scrying",
+          "name": "Scrying",
           "actionType": "other",
-          "roll": "none"
-        },
-        {
-          "key": "cast-detect-thoughts",
-          "name": "Cast Detect Thoughts",
-          "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 30
-          }
-        },
-        {
-          "key": "cast-suggestion",
-          "name": "Cast Suggestion",
-          "actionType": "action",
-          "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 30
-          },
-          "cost": {
-            "amount": 1
-          }
+          "summary": "While touching the crystal ball, cast scrying with it."
         }
-      ],
-      "effects": [
-        {
-          "target": "senses.truesight",
-          "op": "setBase",
-          "value": 0,
-          "terms": [
-            {
-              "const": 120
-            }
-          ]
-        }
-      ],
-      "uses": {
-        "max": 1,
-        "used": 0,
-        "recharge": {
-          "dawn": "all"
-        }
-      }
+      ]
     },
     "ru": {
       "actions": [
         {
-          "key": "cast-scrying",
-          "name": "Сотворить наблюдение",
+          "key": "scrying",
+          "name": "Наблюдение",
           "actionType": "other",
-          "roll": "none"
-        },
-        {
-          "key": "cast-detect-thoughts",
-          "name": "Сотворить обнаружение мыслей",
-          "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 30
-          }
-        },
-        {
-          "key": "cast-suggestion",
-          "name": "Сотворить внушение",
-          "actionType": "action",
-          "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 30
-          },
-          "cost": {
-            "amount": 1
-          }
+          "summary": "Касаясь кристального шара, сотворите с его помощью наблюдение."
         }
-      ],
-      "effects": [
-        {
-          "target": "senses.truesight",
-          "op": "setBase",
-          "value": 0,
-          "terms": [
-            {
-              "const": 120
-            }
-          ]
-        }
-      ],
-      "uses": {
-        "max": 1,
-        "used": 0,
-        "recharge": {
-          "dawn": "all"
-        }
-      }
+      ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "scrying",
+        "name": {
+          "en": "Scrying",
+          "ru": "Наблюдение"
+        },
+        "summary": {
+          "en": "While touching the crystal ball, cast scrying with it.",
+          "ru": "Касаясь кристального шара, сотворите с его помощью наблюдение."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "you can cast the *scrying* spell (save DC 17) with it",
+      "reason": "The item casts a spell with a stated save DC.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

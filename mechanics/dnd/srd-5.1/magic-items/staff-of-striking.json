@@ -3,8 +3,8 @@
   "basedOn": "5f434caa0c90e2ee",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "striking",
-          "name": "Striking",
+          "name": "Strike",
           "actionType": "other",
           "roll": "none",
-          "summary": "For each charge expended, the target takes an extra 1d6 force damage.",
+          "summary": "When you hit with a melee attack using the staff, expend up to 3 charges to deal 1d6 extra force damage per charge.",
           "damageParts": [
             {
               "dice": "1d6",
@@ -81,10 +81,10 @@
       "actions": [
         {
           "key": "striking",
-          "name": "Поражение",
+          "name": "Удар",
           "actionType": "other",
           "roll": "none",
-          "summary": "За каждый потраченный заряд цель получает дополнительно 1к6 урона силовым полем.",
+          "summary": "При попадании рукопашной атакой посохом потратьте до 3 зарядов, чтобы нанести дополнительно 1к6 урона силовым полем за каждый заряд.",
           "damageParts": [
             {
               "dice": "1d6",
@@ -150,12 +150,12 @@
       {
         "key": "striking",
         "name": {
-          "en": "Striking",
-          "ru": "Поражение"
+          "en": "Strike",
+          "ru": "Удар"
         },
         "summary": {
-          "en": "For each charge expended, the target takes an extra 1d6 force damage.",
-          "ru": "За каждый потраченный заряд цель получает дополнительно 1к6 урона силовым полем."
+          "en": "When you hit with a melee attack using the staff, expend up to 3 charges to deal 1d6 extra force damage per charge.",
+          "ru": "При попадании рукопашной атакой посохом потратьте до 3 зарядов, чтобы нанести дополнительно 1к6 урона силовым полем за каждый заряд."
         },
         "actionType": "other",
         "roll": "none",
@@ -246,21 +246,33 @@
       "quote": "10 charges"
     },
     {
+      "value": "1d6+4",
+      "quote": "1d6 + 4"
+    },
+    {
       "value": "1",
       "quote": "On a 1"
     },
     {
       "value": "1d6",
       "quote": "1d6 force damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "For each charge you expend, the target takes an extra 1d6 force damage.",
+      "reason": "Damage scales with the number of charges spent.",
+      "kind": "damage-roll"
     },
     {
-      "value": "1d6+4",
-      "quote": "1d6 + 4"
+      "quote": "If you expend the last charge, roll a d20. On a 1, the staff becomes a nonmagical quarterstaff.",
+      "reason": "The sheet cannot track the last-charge outcome.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

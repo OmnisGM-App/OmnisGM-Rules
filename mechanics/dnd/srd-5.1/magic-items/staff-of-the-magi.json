@@ -3,8 +3,8 @@
   "basedOn": "217dc6dbb01c5cba",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,7 +17,7 @@
           "name": "Spell Absorption",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Absorb a spell that targets only you, canceling it and gaining charges equal to its level."
+          "summary": "Absorb a spell targeting only you, canceling it and gaining charges equal to its level."
         },
         {
           "key": "conjure-elemental",
@@ -42,7 +42,7 @@
           "name": "Fireball",
           "actionType": "action",
           "roll": "none",
-          "summary": "Cast the 7th-level version.",
+          "summary": "7th-level version.",
           "cost": {
             "amount": 7
           }
@@ -88,7 +88,7 @@
           "name": "Lightning Bolt",
           "actionType": "action",
           "roll": "none",
-          "summary": "Cast the 7th-level version.",
+          "summary": "7th-level version.",
           "cost": {
             "amount": 7
           }
@@ -179,7 +179,7 @@
           "name": "Retributive Strike",
           "actionType": "action",
           "roll": "save",
-          "summary": "Break the staff, destroying it and releasing an explosion.",
+          "summary": "Break the staff, destroying it and releasing its remaining magic.",
           "save": {
             "ability": "dex",
             "dc": 17,
@@ -277,7 +277,7 @@
           "name": "Поглощение заклинаний",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Поглотить заклинание, нацеленное только на вас, отменив его и получив количество зарядов, равное его уровню."
+          "summary": "Поглотите заклинание, нацеленное только на вас, отменяя его эффект и получая заряды в количестве, равном его уровню."
         },
         {
           "key": "conjure-elemental",
@@ -302,7 +302,7 @@
           "name": "Огненный шар",
           "actionType": "action",
           "roll": "none",
-          "summary": "Наложить версию 7-го уровня.",
+          "summary": "Версия 7-го уровня.",
           "cost": {
             "amount": 7
           }
@@ -348,7 +348,7 @@
           "name": "Молния",
           "actionType": "action",
           "roll": "none",
-          "summary": "Наложить версию 7-го уровня.",
+          "summary": "Версия 7-го уровня.",
           "cost": {
             "amount": 7
           }
@@ -439,7 +439,7 @@
           "name": "Карающий удар",
           "actionType": "action",
           "roll": "save",
-          "summary": "Сломать посох, уничтожив его и вызвав взрыв.",
+          "summary": "Сломайте посох, уничтожая его и высвобождая оставшуюся магию.",
           "save": {
             "ability": "dex",
             "dc": 17,
@@ -540,8 +540,8 @@
           "ru": "Поглощение заклинаний"
         },
         "summary": {
-          "en": "Absorb a spell that targets only you, canceling it and gaining charges equal to its level.",
-          "ru": "Поглотить заклинание, нацеленное только на вас, отменив его и получив количество зарядов, равное его уровню."
+          "en": "Absorb a spell targeting only you, canceling it and gaining charges equal to its level.",
+          "ru": "Поглотите заклинание, нацеленное только на вас, отменяя его эффект и получая заряды в количестве, равном его уровню."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -591,8 +591,8 @@
           "ru": "Огненный шар"
         },
         "summary": {
-          "en": "Cast the 7th-level version.",
-          "ru": "Наложить версию 7-го уровня."
+          "en": "7th-level version.",
+          "ru": "Версия 7-го уровня."
         },
         "actionType": "action",
         "roll": "none",
@@ -674,8 +674,8 @@
           "ru": "Молния"
         },
         "summary": {
-          "en": "Cast the 7th-level version.",
-          "ru": "Наложить версию 7-го уровня."
+          "en": "7th-level version.",
+          "ru": "Версия 7-го уровня."
         },
         "actionType": "action",
         "roll": "none",
@@ -869,8 +869,8 @@
           "ru": "Карающий удар"
         },
         "summary": {
-          "en": "Break the staff, destroying it and releasing an explosion.",
-          "ru": "Сломать посох, уничтожив его и вызвав взрыв."
+          "en": "Break the staff, destroying it and releasing its remaining magic.",
+          "ru": "Сломайте посох, уничтожая его и высвобождая оставшуюся магию."
         },
         "actionType": "action",
         "roll": "save",
@@ -1013,48 +1013,85 @@
   "quotes": [
     {
       "value": "2",
-      "quote": "+2 bonus"
-    },
-    {
-      "value": "50",
-      "quote": "50 charges"
-    },
-    {
-      "value": "4d6+2",
-      "quote": "4d6 + 2 expended charges daily at dawn"
+      "quote": "a +2 bonus to attack and damage rolls made with it"
     },
     {
       "value": "0",
       "quote": "advantage on saving throws against spells"
     },
     {
+      "value": "50",
+      "quote": "The staff has 50 charges for the following properties"
+    },
+    {
+      "value": "4d6+2",
+      "quote": "regains 4d6 + 2 expended charges daily at dawn"
+    },
+    {
       "value": "7",
-      "quote": "conjure elemental (7 charges)"
+      "quote": "*conjure elemental* (7 charges)"
     },
     {
       "value": "3",
-      "quote": "dispel magic (3 charges)"
+      "quote": "*dispel magic* (3 charges)"
     },
     {
       "value": "4",
-      "quote": "ice storm (4 charges)"
+      "quote": "*ice storm* (4 charges)"
     },
     {
       "value": "5",
-      "quote": "passwall (5 charges)"
+      "quote": "*passwall* (5 charges)"
     },
     {
       "value": "17",
-      "quote": "DC 17 Dexterity saving throw"
+      "quote": "a DC 17 Dexterity saving throw"
     },
     {
       "value": "30",
-      "quote": "30-foot radius sphere"
+      "quote": "a 30-foot radius sphere"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "On a 20, the staff regains 1d12 + 1 charges.",
+      "reason": "The conditional recharge after the last charge is expended is not represented.",
+      "kind": "recharge"
+    },
+    {
+      "quote": "gaining a number of charges equal to the absorbed spell's level",
+      "reason": "The number of charges gained depends on the absorbed spell.",
+      "kind": "charges"
+    },
+    {
+      "quote": "cast one of the following spells from it",
+      "reason": "The staff casts the listed spells.",
+      "kind": "spell"
+    },
+    {
+      "quote": "cast one of the following spells from the staff without using any charges",
+      "reason": "The staff casts the listed spells without charges.",
+      "kind": "spell"
+    },
+    {
+      "quote": "a 50 percent chance to instantly travel to a random plane of existence",
+      "reason": "The random planar travel is not represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "you take force damage equal to 16 × the number of charges in the staff",
+      "reason": "Damage depends on remaining charges.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "8 × the number of charges in the staff",
+      "reason": "Explosion damage depends on remaining charges and distance.",
+      "kind": "damage-roll"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

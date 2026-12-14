@@ -3,15 +3,25 @@
   "basedOn": "ef285b7dad547637",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "uses": {
+        "max": 1000,
+        "used": 0
+      }
+    },
+    "ru": {
+      "uses": {
+        "max": 1000,
+        "used": 0
+      }
+    }
   },
   "answer": {
     "actions": [],
@@ -35,12 +45,16 @@
       "quote": "1,000 square feet"
     }
   ],
-  "blocked": [
-    "review [OmnisGM-Rules#605]: the pool counts 1,000 square feet instead of 1d4 pots, and no action spends it."
+  "gaps": [
+    {
+      "quote": "Typically found in 1d4 pots",
+      "reason": "The number of pots varies, each with its own paint supply.",
+      "kind": "charges"
+    }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

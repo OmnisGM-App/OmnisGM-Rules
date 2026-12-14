@@ -3,15 +3,63 @@
   "basedOn": "1d0f79560dec20ac",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "lightning-bolt",
+          "name": "Lightning Bolt",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Cast lightning bolt, increasing its spell slot level for each additional charge spent.",
+          "cost": {
+            "min": 1,
+            "max": 7
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "lightning-bolt",
+          "name": "Молния",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Наложить молнию, повышая уровень ячейки за каждый дополнительный заряд.",
+          "cost": {
+            "min": 1,
+            "max": 7
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d6",
+            "bonus": 1
+          }
+        }
+      }
+    }
   },
   "answer": {
     "actions": [
@@ -21,7 +69,10 @@
           "en": "Lightning Bolt",
           "ru": "Молния"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast lightning bolt, increasing its spell slot level for each additional charge spent.",
+          "ru": "Наложить молнию, повышая уровень ячейки за каждый дополнительный заряд."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -29,7 +80,7 @@
         "range": null,
         "damageParts": [],
         "cost": 1,
-        "costMax": null
+        "costMax": 7
       }
     ],
     "effects": [],
@@ -53,19 +104,28 @@
     },
     {
       "value": "1",
-      "quote": "1 or more of its charges"
+      "quote": "expend 1 or more of its charges"
     },
     {
       "value": "1d6+1",
-      "quote": "1d6 + 1 expended charges"
+      "quote": "1d6 + 1 expended charges daily at dawn"
     }
   ],
-  "blocked": [
-    "review [OmnisGM-Rules#605]: the text lets you expend 1 or more charges (or beads) at once, and the action pins a cost of 1."
+  "gaps": [
+    {
+      "quote": "cast the *lightning bolt* spell (save DC 15)",
+      "reason": "The item casts a spell with a specified save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the wand's last charge, roll a d20. On a 1, the wand crumbles into ashes and is destroyed.",
+      "reason": "The sheet cannot track the destruction roll.",
+      "kind": "other"
+    }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

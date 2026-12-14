@@ -3,8 +3,8 @@
   "basedOn": "3169422e79a650f5",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,11 +17,7 @@
           "name": "Extinguish Flames",
           "actionType": "other",
           "roll": "none",
-          "summary": "When you draw the sword, extinguish all nonmagical flames within 30 feet.",
-          "range": {
-            "kind": "distance",
-            "normal": 30
-          },
+          "summary": "When you draw the sword, extinguish nonmagical flames within 30 feet.",
           "cost": {
             "amount": 1
           }
@@ -65,11 +61,7 @@
           "name": "Потушить пламя",
           "actionType": "other",
           "roll": "none",
-          "summary": "Когда вы обнажаете меч, потушите все немагические источники пламени в пределах 30 футов.",
-          "range": {
-            "kind": "distance",
-            "normal": 30
-          },
+          "summary": "Когда вы обнажаете меч, потушите немагическое пламя в пределах 30 футов.",
           "cost": {
             "amount": 1
           }
@@ -116,18 +108,14 @@
           "ru": "Потушить пламя"
         },
         "summary": {
-          "en": "When you draw the sword, extinguish all nonmagical flames within 30 feet.",
-          "ru": "Когда вы обнажаете меч, потушите все немагические источники пламени в пределах 30 футов."
+          "en": "When you draw the sword, extinguish nonmagical flames within 30 feet.",
+          "ru": "Когда вы обнажаете меч, потушите немагическое пламя в пределах 30 футов."
         },
         "actionType": "other",
         "roll": "none",
         "ability": null,
         "save": null,
-        "range": {
-          "kind": "distance",
-          "normal": 30,
-          "max": null
-        },
+        "range": null,
         "damageParts": [],
         "cost": 1,
         "costMax": null
@@ -172,7 +160,7 @@
           "against": "Fire",
           "except": null
         },
-        "op": "add",
+        "op": "set",
         "value": 0,
         "dice": null,
         "stat": null,
@@ -206,21 +194,14 @@
       "quote": "an extra 1d6 cold damage"
     },
     {
-      "value": "30",
-      "quote": "within 30 feet of you"
-    },
-    {
       "value": "1",
-      "quote": "no more than once per hour"
-    },
-    {
-      "value": "0",
-      "quote": "an extra 1d6 cold damage"
+      "quote": "once per hour"
     }
   ],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

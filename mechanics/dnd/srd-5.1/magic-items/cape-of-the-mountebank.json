@@ -3,8 +3,8 @@
   "basedOn": "442cee3b27ed6eee",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,33 +14,97 @@
       "actions": [
         {
           "key": "dimension-door",
-          "name": "Cast Dimension Door",
+          "name": "Dimension Door",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cast dimension door while wearing the cape.",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
       "actions": [
         {
           "key": "dimension-door",
-          "name": "Сотворить дверь измерений",
+          "name": "Дверь измерений",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Сотворите дверь измерений, пока носите плащ.",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "dimension-door",
+        "name": {
+          "en": "Dimension Door",
+          "ru": "Дверь измерений"
+        },
+        "summary": {
+          "en": "Cast dimension door while wearing the cape.",
+          "ru": "Сотворите дверь измерений, пока носите плащ."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "all"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "can't be used again until the next dawn"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast the *dimension door* spell",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

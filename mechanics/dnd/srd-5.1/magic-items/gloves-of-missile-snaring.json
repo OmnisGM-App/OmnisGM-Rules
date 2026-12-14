@@ -3,8 +3,8 @@
   "basedOn": "c14edd7da2f6b4ac",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,22 +13,22 @@
     "en": {
       "actions": [
         {
-          "key": "reduce-damage",
-          "name": "Reduce Damage",
+          "key": "snare-missile",
+          "name": "Snare Missile",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "When a ranged weapon attack hits you, use your reaction and a free hand to reduce its damage by 1d10 plus your Dexterity modifier."
+          "summary": "Use your reaction when a ranged weapon attack hits you to reduce its damage, provided you have a free hand."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "reduce-damage",
-          "name": "Уменьшить урон",
+          "key": "snare-missile",
+          "name": "Похитить снаряд",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Когда по вам попадает дальнобойная атака оружием, реакцией уменьшите урон на 1к10 плюс модификатор Ловкости; необходима свободная рука."
+          "summary": "Используйте реакцию, когда по вам попадает дальнобойная атака оружием, чтобы уменьшить её урон, если у вас свободна одна рука."
         }
       ]
     }
@@ -36,14 +36,14 @@
   "answer": {
     "actions": [
       {
-        "key": "reduce-damage",
+        "key": "snare-missile",
         "name": {
-          "en": "Reduce Damage",
-          "ru": "Уменьшить урон"
+          "en": "Snare Missile",
+          "ru": "Похитить снаряд"
         },
         "summary": {
-          "en": "When a ranged weapon attack hits you, use your reaction and a free hand to reduce its damage by 1d10 plus your Dexterity modifier.",
-          "ru": "Когда по вам попадает дальнобойная атака оружием, реакцией уменьшите урон на 1к10 плюс модификатор Ловкости; необходима свободная рука."
+          "en": "Use your reaction when a ranged weapon attack hits you to reduce its damage, provided you have a free hand.",
+          "ru": "Используйте реакцию, когда по вам попадает дальнобойная атака оружием, чтобы уменьшить её урон, если у вас свободна одна рука."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -60,9 +60,16 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "reduce the damage by 1d10+your Dexterity modifier",
+      "reason": "The schema cannot represent this reaction's damage reduction.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "0612511f40b2e214",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,11 +13,10 @@
     "en": {
       "actions": [
         {
-          "key": "use-wand",
-          "name": "Use the Wand",
+          "key": "wand-of-wonder",
+          "name": "Wand of Wonder",
           "actionType": "action",
           "roll": "none",
-          "summary": "Expend a charge, choose a target, and roll on the Wand of Wonder table.",
           "range": {
             "kind": "distance",
             "normal": 120
@@ -41,11 +40,10 @@
     "ru": {
       "actions": [
         {
-          "key": "use-wand",
-          "name": "Использовать палочку",
+          "key": "wand-of-wonder",
+          "name": "Волшебная палочка чудес",
           "actionType": "action",
           "roll": "none",
-          "summary": "Потратьте заряд, выберите цель и бросьте по таблице палочки чудес.",
           "range": {
             "kind": "distance",
             "normal": 120
@@ -70,15 +68,12 @@
   "answer": {
     "actions": [
       {
-        "key": "use-wand",
+        "key": "wand-of-wonder",
         "name": {
-          "en": "Use the Wand",
-          "ru": "Использовать палочку"
+          "en": "Wand of Wonder",
+          "ru": "Волшебная палочка чудес"
         },
-        "summary": {
-          "en": "Expend a charge, choose a target, and roll on the Wand of Wonder table.",
-          "ru": "Потратьте заряд, выберите цель и бросьте по таблице палочки чудес."
-        },
+        "summary": null,
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -125,9 +120,51 @@
       "quote": "1d6 + 1 expended charges daily at dawn"
     }
   ],
+  "gaps": [
+    {
+      "quote": "Roll d100 and consult the following table to discover what happens.",
+      "reason": "The action produces a randomly determined table effect.",
+      "kind": "other"
+    },
+    {
+      "quote": "If the effect causes you to cast a spell from the wand, the spell's save DC is 15.",
+      "reason": "The table can cast spells with a specified save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you expend the wand's last charge, roll a d20. On a 1, the wand crumbles into dust and is destroyed.",
+      "reason": "The last charge can destroy the wand based on a roll.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You are stunned until the start of your next turn",
+      "reason": "A random table result applies a condition.",
+      "kind": "condition"
+    },
+    {
+      "quote": "If you didn't target a creature, you instead take 1d6 psychic damage.",
+      "reason": "A random table result deals conditional damage to the holder.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Each gem deals 1 bludgeoning damage, and the total damage of the gems is divided equally among all creatures in the line.",
+      "reason": "Randomly generated damage is divided among creatures.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "You and each creature in the area that can see must succeed on a DC 15 Constitution saving throw or become blinded for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "reason": "A random table result applies blindness with a repeat save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "If the saving throw fails by 5 or more, the target is instantly petrified. On any other failed save, the target is restrained and begins to turn to stone. While restrained in this way, the target must repeat the saving throw at the end of its next turn, becoming petrified on a failure or ending the effect on a success.",
+      "reason": "A random table result applies conditions depending on the save result.",
+      "kind": "condition"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "8eb3d4a25ba8aaca",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,7 +17,7 @@
           "name": "Levitate Sphere",
           "actionType": "action",
           "roll": "none",
-          "summary": "Levitate a controlled sphere of annihilation."
+          "summary": "Move a controlled sphere of annihilation."
         }
       ]
     },
@@ -25,10 +25,10 @@
       "actions": [
         {
           "key": "levitate-sphere",
-          "name": "Левитировать сферу",
+          "name": "Левитация сферы",
           "actionType": "action",
           "roll": "none",
-          "summary": "Левитировать контролируемую сферу уничтожения."
+          "summary": "Переместите контролируемую сферу уничтожения."
         }
       ]
     }
@@ -39,11 +39,11 @@
         "key": "levitate-sphere",
         "name": {
           "en": "Levitate Sphere",
-          "ru": "Левитировать сферу"
+          "ru": "Левитация сферы"
         },
         "summary": {
-          "en": "Levitate a controlled sphere of annihilation.",
-          "ru": "Левитировать контролируемую сферу уничтожения."
+          "en": "Move a controlled sphere of annihilation.",
+          "ru": "Переместите контролируемую сферу уничтожения."
         },
         "actionType": "action",
         "roll": "none",
@@ -60,9 +60,21 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "When you make an Intelligence (Arcana) check to control a *sphere of annihilation* while you are holding this talisman, you double your proficiency bonus on the check.",
+      "reason": "Doubling the proficiency bonus on this situational check cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "you can use an action to levitate it 10 feet plus a number of additional feet equal to 10 × your Intelligence modifier.",
+      "reason": "The sphere's movement depends on the holder's Intelligence modifier.",
+      "kind": "movement"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

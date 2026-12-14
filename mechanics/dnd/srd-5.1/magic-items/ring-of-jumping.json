@@ -3,8 +3,8 @@
   "basedOn": "2afd4d521d0f598d",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,7 +17,7 @@
           "name": "Cast Jump",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Cast jump on yourself.",
+          "summary": "Cast jump targeting only yourself.",
           "range": {
             "kind": "self"
           }
@@ -31,7 +31,7 @@
           "name": "Наложить «Прыжок»",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Наложить заклинание «прыжок» на себя.",
+          "summary": "Наложить «Прыжок» только на себя.",
           "range": {
             "kind": "self"
           }
@@ -48,8 +48,8 @@
           "ru": "Наложить «Прыжок»"
         },
         "summary": {
-          "en": "Cast jump on yourself.",
-          "ru": "Наложить заклинание «прыжок» на себя."
+          "en": "Cast jump targeting only yourself.",
+          "ru": "Наложить «Прыжок» только на себя."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -70,9 +70,16 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "you can cast the *jump* spell",
+      "reason": "The spell's mechanics are not included in the item action.",
+      "kind": "spell"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

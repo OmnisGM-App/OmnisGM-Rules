@@ -3,8 +3,8 @@
   "basedOn": "39409aba22f7f9d0",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,7 +17,7 @@
           "name": "Evasion",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "When you fail a Dexterity saving throw, expend a charge to succeed instead.",
+          "summary": "Use your reaction after failing a Dexterity saving throw to succeed instead.",
           "cost": {
             "amount": 1
           }
@@ -40,7 +40,7 @@
           "name": "Уклонение",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Когда вы проваливаете спасбросок Ловкости, потратьте заряд, чтобы вместо этого преуспеть.",
+          "summary": "Реакцией после провала спасброска Ловкости преуспейте в нём вместо этого.",
           "cost": {
             "amount": 1
           }
@@ -66,8 +66,8 @@
           "ru": "Уклонение"
         },
         "summary": {
-          "en": "When you fail a Dexterity saving throw, expend a charge to succeed instead.",
-          "ru": "Когда вы проваливаете спасбросок Ловкости, потратьте заряд, чтобы вместо этого преуспеть."
+          "en": "Use your reaction after failing a Dexterity saving throw to succeed instead.",
+          "ru": "Реакцией после провала спасброска Ловкости преуспейте в нём вместо этого."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -96,20 +96,27 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "3 charges"
+      "quote": "This ring has 3 charges"
     },
     {
       "value": "1d3",
-      "quote": "1d3 expended charges"
+      "quote": "it regains 1d3 expended charges daily at dawn."
     },
     {
       "value": "1",
       "quote": "expend 1 of its charges"
     }
   ],
+  "gaps": [
+    {
+      "quote": "When you fail a Dexterity saving throw while wearing it, you can use your reaction to expend 1 of its charges to succeed on that saving throw instead.",
+      "reason": "Changing a failed saving throw into a success cannot be represented by the action.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

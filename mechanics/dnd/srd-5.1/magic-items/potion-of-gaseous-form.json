@@ -3,8 +3,8 @@
   "basedOn": "6fb4c72965d85ccd",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,10 +14,9 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink Potion",
+          "name": "Drink",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Gain the effect of gaseous form for 1 hour without concentration."
+          "roll": "none"
         }
       ]
     },
@@ -25,10 +24,9 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
+          "name": "Выпить",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Получаете эффект заклинания «газообразная форма» на 1 час без концентрации."
+          "roll": "none"
         }
       ]
     }
@@ -38,13 +36,10 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink Potion",
-          "ru": "Выпить зелье"
+          "en": "Drink",
+          "ru": "Выпить"
         },
-        "summary": {
-          "en": "Gain the effect of gaseous form for 1 hour without concentration.",
-          "ru": "Получаете эффект заклинания «газообразная форма» на 1 час без концентрации."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -60,9 +55,16 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "you gain the effect of the *gaseous form* spell",
+      "reason": "The spell's effects are not specified in the item text.",
+      "kind": "spell"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

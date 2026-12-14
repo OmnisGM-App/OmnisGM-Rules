@@ -3,8 +3,8 @@
   "basedOn": "aa314d6c13fa6f0a",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "retrieve-item",
-          "name": "Retrieve an item from the bag",
+          "name": "Retrieve an Item",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Retrieve an item from the bag."
         }
       ]
     },
@@ -24,15 +25,56 @@
       "actions": [
         {
           "key": "retrieve-item",
-          "name": "Извлечь предмет из сумки",
+          "name": "Извлечь предмет",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Извлечь предмет из сумки."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "retrieve-item",
+        "name": {
+          "en": "Retrieve an Item",
+          "ru": "Извлечь предмет"
+        },
+        "summary": {
+          "en": "Retrieve an item from the bag.",
+          "ru": "Извлечь предмет из сумки."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Breathing creatures inside the bag can survive up to a number of minutes equal to 10 divided by the number of creatures (minimum 1 minute), after which time they begin to suffocate.",
+      "reason": "The variable time before suffocation is not represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "Any creature within 10 feet of the gate is sucked through it to a random location on the Astral Plane.",
+      "reason": "The gate transports nearby creatures.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

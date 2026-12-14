@@ -3,22 +3,73 @@
   "basedOn": "ccf329f6ebb3bf2a",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "break-gem",
+          "name": "Break the Gem",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Break the gem to summon an elemental; the gem's magic is lost."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "break-gem",
+          "name": "Разбить самоцвет",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Разбейте самоцвет, чтобы призвать элементаля; магия самоцвета теряется."
+        }
+      ]
+    }
   },
-  "blocked": [
-    "quote check: quote «the gem's magic is lost» does not contain «1»",
-    "quote check: «1» has no quote from the text"
+  "answer": {
+    "actions": [
+      {
+        "key": "break-gem",
+        "name": {
+          "en": "Break the Gem",
+          "ru": "Разбить самоцвет"
+        },
+        "summary": {
+          "en": "Break the gem to summon an elemental; the gem's magic is lost.",
+          "ru": "Разбейте самоцвет, чтобы призвать элементаля; магия самоцвета теряется."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "an elemental is summoned as if you had cast the *conjure elemental* spell",
+      "reason": "The sheet cannot represent the spell's summoning effect.",
+      "kind": "spell"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

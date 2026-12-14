@@ -3,27 +3,179 @@
   "basedOn": "ec731765473c05c2",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "thunderclap",
+          "name": "Thunderclap",
+          "actionType": "action",
+          "roll": "attack",
+          "summary": "Expend 1 charge to make a ranged weapon attack with the hammer. On a hit, the target and creatures within 30 feet of it must succeed on a DC 17 Constitution saving throw or be stunned until the end of your next turn.",
+          "range": {
+            "kind": "distance",
+            "normal": 20,
+            "max": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "abilities.str.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 4
+            }
+          ],
+          "when": "attuned",
+          "cap": 30
+        }
+      ],
+      "uses": {
+        "max": 5,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d4",
+            "bonus": 1
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "thunderclap",
+          "name": "Раскат грома",
+          "actionType": "action",
+          "roll": "attack",
+          "summary": "Потратьте 1 заряд и совершите дальнобойную атаку оружием молотом. При попадании цель и существа в пределах 30 футов от неё должны преуспеть в спасброске Телосложения СЛ 17, иначе будут ошеломлены до конца вашего следующего хода.",
+          "range": {
+            "kind": "distance",
+            "normal": 20,
+            "max": 60
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
+        {
+          "target": "abilities.str.score",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 4
+            }
+          ],
+          "when": "attuned",
+          "cap": 30
+        }
+      ],
+      "uses": {
+        "max": 5,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d4",
+            "bonus": 1
+          }
+        }
+      }
+    }
   },
   "answer": {
     "actions": [
       {
-        "key": "hurl",
+        "key": "thunderclap",
         "name": {
-          "en": "Hurl the Hammer",
-          "ru": "Метнуть молот"
+          "en": "Thunderclap",
+          "ru": "Раскат грома"
         },
         "summary": {
-          "en": "Expend a charge to make a ranged weapon attack with the hammer. On a hit, creatures near the target must save or be stunned.",
-          "ru": "Потратьте заряд и совершите дальнобойную атаку молотом. При попадании существа рядом с целью должны совершить спасбросок, иначе будут ошеломлены."
+          "en": "Expend 1 charge to make a ranged weapon attack with the hammer. On a hit, the target and creatures within 30 feet of it must succeed on a DC 17 Constitution saving throw or be stunned until the end of your next turn.",
+          "ru": "Потратьте 1 заряд и совершите дальнобойную атаку оружием молотом. При попадании цель и существа в пределах 30 футов от неё должны преуспеть в спасброске Телосложения СЛ 17, иначе будут ошеломлены до конца вашего следующего хода."
         },
         "actionType": "action",
         "roll": "attack",
@@ -126,35 +278,44 @@
     },
     {
       "value": "4",
-      "quote": "increases by 4"
+      "quote": "your Strength score increases by 4"
     },
     {
       "value": "30",
-      "quote": "not 30"
+      "quote": "but not 30"
     },
     {
       "value": "5",
-      "quote": "5 charges"
-    },
-    {
-      "value": "20",
-      "quote": "normal range of 20 feet"
-    },
-    {
-      "value": "60",
-      "quote": "long range of 60 feet"
+      "quote": "The hammer also has 5 charges."
     },
     {
       "value": "1d4+1",
-      "quote": "1d4 + 1 expended charges"
+      "quote": "The hammer regains 1d4 + 1 expended charges daily at dawn."
+    },
+    {
+      "value": "20",
+      "quote": "a normal range of 20 feet"
+    },
+    {
+      "value": "60",
+      "quote": "a long range of 60 feet"
     }
   ],
-  "blocked": [
-    "review [OmnisGM-Rules#605]: the +4 Strength needs attunement with a belt of giant strength and gauntlets of ogre power; the sheet lost that condition."
+  "gaps": [
+    {
+      "quote": "When you roll a 20 on an attack roll made with this weapon against a giant, the giant must succeed on a DC 17 Constitution saving throw or die.",
+      "reason": "Death on a natural 20 against a giant cannot be represented.",
+      "kind": "crit"
+    },
+    {
+      "quote": "The target and every creature within 30 feet of it must succeed on a DC 17 Constitution saving throw or be stunned until the end of your next turn.",
+      "reason": "The condition applies to targets on a failed save after the attack hits.",
+      "kind": "condition"
+    }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

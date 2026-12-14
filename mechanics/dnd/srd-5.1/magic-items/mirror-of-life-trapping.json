@@ -3,8 +3,8 @@
   "basedOn": "8814924a2b43669b",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,21 +14,24 @@
       "actions": [
         {
           "key": "activate",
-          "name": "Activate",
+          "name": "Activate the Mirror",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Speak the command word while within 5 feet of the hanging mirror."
         },
         {
-          "key": "view-creature",
-          "name": "View Trapped Creature",
+          "key": "view-prisoner",
+          "name": "View a Trapped Creature",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Name a trapped creature or a cell while within 5 feet of the mirror to communicate with its occupant."
         },
         {
-          "key": "free-creature",
-          "name": "Free Trapped Creature",
+          "key": "free-prisoner",
+          "name": "Free a Trapped Creature",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Speak the second command word to free one trapped creature."
         }
       ]
     },
@@ -36,21 +39,24 @@
       "actions": [
         {
           "key": "activate",
-          "name": "Активировать",
+          "name": "Активировать зеркало",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Произнесите командное слово, находясь в пределах 5 футов от висящего зеркала."
         },
         {
-          "key": "view-creature",
-          "name": "Показать заточённое существо",
+          "key": "view-prisoner",
+          "name": "Посмотреть на заточённое существо",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Находясь в пределах 5 футов от зеркала, назовите заточённое существо или камеру, чтобы общаться с её обитателем."
         },
         {
-          "key": "free-creature",
+          "key": "free-prisoner",
           "name": "Освободить заточённое существо",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Произнесите второе командное слово, чтобы освободить одно заточённое существо."
         }
       ]
     }
@@ -60,10 +66,13 @@
       {
         "key": "activate",
         "name": {
-          "en": "Activate",
-          "ru": "Активировать"
+          "en": "Activate the Mirror",
+          "ru": "Активировать зеркало"
         },
-        "summary": null,
+        "summary": {
+          "en": "Speak the command word while within 5 feet of the hanging mirror.",
+          "ru": "Произнесите командное слово, находясь в пределах 5 футов от висящего зеркала."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -74,12 +83,15 @@
         "costMax": null
       },
       {
-        "key": "view-creature",
+        "key": "view-prisoner",
         "name": {
-          "en": "View Trapped Creature",
-          "ru": "Показать заточённое существо"
+          "en": "View a Trapped Creature",
+          "ru": "Посмотреть на заточённое существо"
         },
-        "summary": null,
+        "summary": {
+          "en": "Name a trapped creature or a cell while within 5 feet of the mirror to communicate with its occupant.",
+          "ru": "Находясь в пределах 5 футов от зеркала, назовите заточённое существо или камеру, чтобы общаться с её обитателем."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -90,12 +102,15 @@
         "costMax": null
       },
       {
-        "key": "free-creature",
+        "key": "free-prisoner",
         "name": {
-          "en": "Free Trapped Creature",
+          "en": "Free a Trapped Creature",
           "ru": "Освободить заточённое существо"
         },
-        "summary": null,
+        "summary": {
+          "en": "Speak the second command word to free one trapped creature.",
+          "ru": "Произнесите второе командное слово, чтобы освободить одно заточённое существо."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -111,9 +126,31 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "it has AC 11, 10 hit points, and vulnerability to bludgeoning damage",
+      "reason": "These statistics belong to the mirror.",
+      "kind": "other"
+    },
+    {
+      "quote": "Any creature other than you that sees its reflection in the activated mirror while within 30 feet of it must succeed on a DC 15 Charisma saving throw or be trapped",
+      "reason": "The activated mirror triggers a saving throw and traps a creature; the schema cannot represent this trigger.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "This saving throw is made with advantage if the creature knows the mirror's nature, and constructs succeed on the saving throw automatically.",
+      "reason": "The saving throw has target-dependent exceptions.",
+      "kind": "other"
+    },
+    {
+      "quote": "the mirror's twelve extradimensional cells",
+      "reason": "The mirror has a capacity of twelve prisoners.",
+      "kind": "count"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

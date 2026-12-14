@@ -3,8 +3,8 @@
   "basedOn": "1676a01d0cadff67",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,7 +17,7 @@
           "name": "Disguise Self",
           "actionType": "action",
           "roll": "none",
-          "summary": "Cast disguise self from the hat."
+          "summary": "Cast disguise self at will. The spell ends if the hat is removed."
         }
       ]
     },
@@ -28,7 +28,7 @@
           "name": "Маскировка",
           "actionType": "action",
           "roll": "none",
-          "summary": "Сотворить заклинание «маскировка» из шляпы."
+          "summary": "Сотворите заклинание «маскировка» по желанию. Заклинание оканчивается, если шляпа снята."
         }
       ]
     }
@@ -42,8 +42,8 @@
           "ru": "Маскировка"
         },
         "summary": {
-          "en": "Cast disguise self from the hat.",
-          "ru": "Сотворить заклинание «маскировка» из шляпы."
+          "en": "Cast disguise self at will. The spell ends if the hat is removed.",
+          "ru": "Сотворите заклинание «маскировка» по желанию. Заклинание оканчивается, если шляпа снята."
         },
         "actionType": "action",
         "roll": "none",
@@ -60,9 +60,16 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "cast the *disguise self* spell",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

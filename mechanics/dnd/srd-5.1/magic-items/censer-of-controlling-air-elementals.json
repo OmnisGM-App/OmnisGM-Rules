@@ -3,8 +3,8 @@
   "basedOn": "6ac7b587143f836a",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,14 +14,21 @@
       "actions": [
         {
           "key": "summon-air-elemental",
-          "name": "Summon an Air Elemental",
+          "name": "Summon Air Elemental",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "While incense burns in the censer, speak its command word to summon an air elemental as if casting conjure elemental.",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
@@ -30,17 +37,74 @@
           "key": "summon-air-elemental",
           "name": "Призвать воздушного элементаля",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Пока в кадильнице горят благовония, произнесите её командное слово, чтобы призвать воздушного элементаля, как заклинанием сотворение элементаля.",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "summon-air-elemental",
+        "name": {
+          "en": "Summon Air Elemental",
+          "ru": "Призвать воздушного элементаля"
+        },
+        "summary": {
+          "en": "While incense burns in the censer, speak its command word to summon an air elemental as if casting conjure elemental.",
+          "ru": "Пока в кадильнице горят благовония, произнесите её командное слово, чтобы призвать воздушного элементаля, как заклинанием сотворение элементаля."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "all"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "can't be used this way again until the next dawn"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "summon an air elemental, as if you had cast the *conjure elemental* spell",
+      "reason": "The summoning effect cannot be represented by the action fields.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

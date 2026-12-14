@@ -3,8 +3,8 @@
   "basedOn": "374e82e4ebdcd1bf",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,11 +13,28 @@
     "en": {
       "actions": [
         {
-          "key": "cast-spells",
-          "name": "Spells",
+          "key": "detect-evil-and-good",
+          "name": "Detect Evil and Good",
           "actionType": "action",
-          "roll": "none",
-          "summary": "Cast detect evil and good, detect magic, detect poison and disease, or see invisibility."
+          "roll": "none"
+        },
+        {
+          "key": "detect-magic",
+          "name": "Detect Magic",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "detect-poison-and-disease",
+          "name": "Detect Poison and Disease",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "see-invisibility",
+          "name": "See Invisibility",
+          "actionType": "action",
+          "roll": "none"
         },
         {
           "key": "protective-aura",
@@ -63,11 +80,28 @@
     "ru": {
       "actions": [
         {
-          "key": "cast-spells",
-          "name": "Заклинания",
+          "key": "detect-evil-and-good",
+          "name": "Обнаружение добра и зла",
           "actionType": "action",
-          "roll": "none",
-          "summary": "Наложите обнаружение добра и зла, обнаружение магии, обнаружение яда и болезни или видение невидимого."
+          "roll": "none"
+        },
+        {
+          "key": "detect-magic",
+          "name": "Обнаружение магии",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "detect-poison-and-disease",
+          "name": "Обнаружение яда и болезни",
+          "actionType": "action",
+          "roll": "none"
+        },
+        {
+          "key": "see-invisibility",
+          "name": "Видение невидимого",
+          "actionType": "action",
+          "roll": "none"
         },
         {
           "key": "protective-aura",
@@ -114,15 +148,60 @@
   "answer": {
     "actions": [
       {
-        "key": "cast-spells",
+        "key": "detect-evil-and-good",
         "name": {
-          "en": "Spells",
-          "ru": "Заклинания"
+          "en": "Detect Evil and Good",
+          "ru": "Обнаружение добра и зла"
         },
-        "summary": {
-          "en": "Cast detect evil and good, detect magic, detect poison and disease, or see invisibility.",
-          "ru": "Наложите обнаружение добра и зла, обнаружение магии, обнаружение яда и болезни или видение невидимого."
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "detect-magic",
+        "name": {
+          "en": "Detect Magic",
+          "ru": "Обнаружение магии"
         },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "detect-poison-and-disease",
+        "name": {
+          "en": "Detect Poison and Disease",
+          "ru": "Обнаружение яда и болезни"
+        },
+        "summary": null,
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "see-invisibility",
+        "name": {
+          "en": "See Invisibility",
+          "ru": "Видение невидимого"
+        },
+        "summary": null,
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -221,9 +300,26 @@
       "quote": "This property can't be used again until the next dawn."
     }
   ],
+  "gaps": [
+    {
+      "quote": "cast one of the following spells from it: *detect evil and good*, *detect magic*, *detect poison and disease*, or *see invisibility.*",
+      "reason": "The spells' mechanics are not included in the item text.",
+      "kind": "spell"
+    },
+    {
+      "quote": "While in that bright light, you and any creature that is friendly to you gain a +1 bonus to AC and saving throws",
+      "reason": "The aura's conditional bonuses to creatures in its light cannot be represented as a continuous holder effect.",
+      "kind": "other"
+    },
+    {
+      "quote": "can sense the location of any invisible hostile creature that is also in the bright light",
+      "reason": "This situational sense has no sheet address.",
+      "kind": "sense"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

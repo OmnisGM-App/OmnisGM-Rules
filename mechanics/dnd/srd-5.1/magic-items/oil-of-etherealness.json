@@ -3,8 +3,8 @@
   "basedOn": "dc5eb508f1f58c52",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,7 +17,7 @@
           "name": "Apply Oil",
           "actionType": "other",
           "roll": "none",
-          "summary": "Apply the oil to a creature over 10 minutes."
+          "summary": "Apply the oil over 10 minutes to give the affected creature the effect of etherealness for 1 hour."
         }
       ]
     },
@@ -28,7 +28,7 @@
           "name": "Нанести масло",
           "actionType": "other",
           "roll": "none",
-          "summary": "Наносить масло на существо в течение 10 минут."
+          "summary": "Нанесите масло за 10 минут, чтобы на существо действовал эффект эфирности в течение 1 часа."
         }
       ]
     }
@@ -42,8 +42,8 @@
           "ru": "Нанести масло"
         },
         "summary": {
-          "en": "Apply the oil to a creature over 10 minutes.",
-          "ru": "Наносить масло на существо в течение 10 минут."
+          "en": "Apply the oil over 10 minutes to give the affected creature the effect of etherealness for 1 hour.",
+          "ru": "Нанесите масло за 10 минут, чтобы на существо действовал эффект эфирности в течение 1 часа."
         },
         "actionType": "other",
         "roll": "none",
@@ -60,9 +60,21 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "The affected creature then gains the effect of the *etherealness* spell for 1 hour.",
+      "reason": "The oil applies a spell effect.",
+      "kind": "spell"
+    },
+    {
+      "quote": "one additional vial is required for each size category above Medium",
+      "reason": "The number of vials required depends on the creature's size.",
+      "kind": "charges"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

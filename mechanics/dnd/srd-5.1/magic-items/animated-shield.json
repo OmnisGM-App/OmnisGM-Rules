@@ -3,8 +3,8 @@
   "basedOn": "1288063cfda268e2",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,13 +14,14 @@
       "actions": [
         {
           "key": "animate",
-          "name": "Animate the Shield",
+          "name": "Animate Shield",
           "actionType": "bonus",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Speak the command word to animate the shield, which protects you while leaving your hands free."
         }
       ],
       "status": {
-        "name": "Animated",
+        "name": "Animated Shield",
         "effects": [],
         "clearsOn": "incapacitated"
       }
@@ -31,18 +32,67 @@
           "key": "animate",
           "name": "Оживить щит",
           "actionType": "bonus",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Произнесите командное слово, чтобы оживить щит, который защищает вас, оставляя руки свободными."
         }
       ],
       "status": {
-        "name": "Оживлённый",
+        "name": "Анимированный щит",
         "effects": [],
         "clearsOn": "incapacitated"
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "animate",
+        "name": {
+          "en": "Animate Shield",
+          "ru": "Оживить щит"
+        },
+        "summary": {
+          "en": "Speak the command word to animate the shield, which protects you while leaving your hands free.",
+          "ru": "Произнесите командное слово, чтобы оживить щит, который защищает вас, оставляя руки свободными."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Animated Shield",
+        "ru": "Анимированный щит"
+      },
+      "effects": [],
+      "clearsOn": [
+        "incapacitated"
+      ],
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "protect you as if you were wielding it, leaving your hands free",
+      "reason": "The shield's protection while leaving both hands free cannot be represented as a numeric effect from the text.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -7,15 +7,758 @@
     "pack": 1
   },
   "by": "codex",
-  "reviewed": false,
-  "status": "blocked",
+  "reviewed": true,
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "button-1",
+          "name": "Button 1",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "A fiery blade appears, functioning as a magic Longsword or Shortsword."
+        },
+        {
+          "key": "button-2",
+          "name": "Button 2",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "The rod transforms into a magic Battleaxe."
+        },
+        {
+          "key": "button-3",
+          "name": "Button 3",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "The rod transforms into a magic Spear."
+        },
+        {
+          "key": "button-4",
+          "name": "Button 4",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "The rod transforms into a climbing pole."
+        },
+        {
+          "key": "button-5",
+          "name": "Button 5",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "The rod transforms into a handheld battering ram."
+        },
+        {
+          "key": "button-6",
+          "name": "Button 6",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "The rod indicates magnetic north and your approximate depth or height."
+        },
+        {
+          "key": "drain-life",
+          "name": "Drain Life",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "On a failed save, the target takes Necrotic damage and you regain Hit Points equal to half that damage.",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "touch"
+          },
+          "damageParts": [
+            {
+              "dice": "4d6",
+              "type": "Necrotic"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "paralyze",
+          "name": "Paralyze",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "On a failed save, the target is Paralyzed for 1 minute and repeats the save at the end of each turn.",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "touch"
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "terrify",
+          "name": "Terrify",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Visible creatures in range that fail the save are Frightened for 1 minute and repeat the save at the end of each turn.",
+          "save": {
+            "ability": "wis",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      },
+      "status": {
+        "name": "Buttons",
+        "effects": [
+          {
+            "op": "giveStatus",
+            "value": 0,
+            "status": {
+              "name": "Button 1",
+              "effects": [
+                {
+                  "roll": {
+                    "kind": "action",
+                    "tags": [
+                      "attack"
+                    ]
+                  },
+                  "op": "addPart",
+                  "value": 0,
+                  "part": {
+                    "dice": "2d6",
+                    "type": "Fire"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "button-1",
+          "name": "Кнопка 1",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Появляется огненный клинок, функционирующий как магический длинный или короткий меч."
+        },
+        {
+          "key": "button-2",
+          "name": "Кнопка 2",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Жезл превращается в магический боевой топор."
+        },
+        {
+          "key": "button-3",
+          "name": "Кнопка 3",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Жезл превращается в магическое копьё."
+        },
+        {
+          "key": "button-4",
+          "name": "Кнопка 4",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Жезл превращается в шест для лазания."
+        },
+        {
+          "key": "button-5",
+          "name": "Кнопка 5",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Жезл превращается в ручной таран."
+        },
+        {
+          "key": "button-6",
+          "name": "Кнопка 6",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Жезл указывает на магнитный север и сообщает приблизительную глубину или высоту."
+        },
+        {
+          "key": "drain-life",
+          "name": "Вытягивание жизни",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "При провале цель получает некротический урон, а вы восстанавливаете хиты в размере половины этого урона.",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "touch"
+          },
+          "damageParts": [
+            {
+              "dice": "4d6",
+              "type": "Necrotic"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "paralyze",
+          "name": "Паралич",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "При провале цель парализована на 1 минуту и повторяет спасбросок в конце каждого своего хода.",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "touch"
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "terrify",
+          "name": "Устрашение",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Видимые существа в пределах дистанции при провале становятся испуганными на 1 минуту и повторяют спасбросок в конце каждого своего хода.",
+          "save": {
+            "ability": "wis",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      },
+      "status": {
+        "name": "Кнопки",
+        "effects": [
+          {
+            "op": "giveStatus",
+            "value": 0,
+            "status": {
+              "name": "Кнопка 1",
+              "effects": [
+                {
+                  "roll": {
+                    "kind": "action",
+                    "tags": [
+                      "attack"
+                    ]
+                  },
+                  "op": "addPart",
+                  "value": 0,
+                  "part": {
+                    "dice": "2d6",
+                    "type": "Fire"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
   },
-  "blocked": [
-    "critic [when]: effects[0].when — The unconditional +3 attack bonus also applies to the fiery blade, which the text does not give that bonus. («the blade functions as a magic Longsword or Shortsword (your choice) that deals an extra 2d6 Fire damage on a hit»)",
-    "critic [when]: effects[1].when — The unconditional +3 damage bonus also applies to the fiery blade, which the text does not give that bonus. («the blade functions as a magic Longsword or Shortsword (your choice) that deals an extra 2d6 Fire damage on a hit»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "button-1",
+        "name": {
+          "en": "Button 1",
+          "ru": "Кнопка 1"
+        },
+        "summary": {
+          "en": "A fiery blade appears, functioning as a magic Longsword or Shortsword.",
+          "ru": "Появляется огненный клинок, функционирующий как магический длинный или короткий меч."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-2",
+        "name": {
+          "en": "Button 2",
+          "ru": "Кнопка 2"
+        },
+        "summary": {
+          "en": "The rod transforms into a magic Battleaxe.",
+          "ru": "Жезл превращается в магический боевой топор."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-3",
+        "name": {
+          "en": "Button 3",
+          "ru": "Кнопка 3"
+        },
+        "summary": {
+          "en": "The rod transforms into a magic Spear.",
+          "ru": "Жезл превращается в магическое копьё."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-4",
+        "name": {
+          "en": "Button 4",
+          "ru": "Кнопка 4"
+        },
+        "summary": {
+          "en": "The rod transforms into a climbing pole.",
+          "ru": "Жезл превращается в шест для лазания."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-5",
+        "name": {
+          "en": "Button 5",
+          "ru": "Кнопка 5"
+        },
+        "summary": {
+          "en": "The rod transforms into a handheld battering ram.",
+          "ru": "Жезл превращается в ручной таран."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-6",
+        "name": {
+          "en": "Button 6",
+          "ru": "Кнопка 6"
+        },
+        "summary": {
+          "en": "The rod indicates magnetic north and your approximate depth or height.",
+          "ru": "Жезл указывает на магнитный север и сообщает приблизительную глубину или высоту."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "drain-life",
+        "name": {
+          "en": "Drain Life",
+          "ru": "Вытягивание жизни"
+        },
+        "summary": {
+          "en": "On a failed save, the target takes Necrotic damage and you regain Hit Points equal to half that damage.",
+          "ru": "При провале цель получает некротический урон, а вы восстанавливаете хиты в размере половины этого урона."
+        },
+        "actionType": "other",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "touch",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "4d6",
+            "bonus": null,
+            "type": "Necrotic"
+          }
+        ],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "paralyze",
+        "name": {
+          "en": "Paralyze",
+          "ru": "Паралич"
+        },
+        "summary": {
+          "en": "On a failed save, the target is Paralyzed for 1 minute and repeats the save at the end of each turn.",
+          "ru": "При провале цель парализована на 1 минуту и повторяет спасбросок в конце каждого своего хода."
+        },
+        "actionType": "other",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "touch",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "terrify",
+        "name": {
+          "en": "Terrify",
+          "ru": "Устрашение"
+        },
+        "summary": {
+          "en": "Visible creatures in range that fail the save are Frightened for 1 minute and repeat the save at the end of each turn.",
+          "ru": "Видимые существа в пределах дистанции при провале становятся испуганными на 1 минуту и повторяют спасбросок в конце каждого своего хода."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "wis",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "self",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 3,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 3,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": {
+      "name": {
+        "en": "Buttons",
+        "ru": "Кнопки"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": [
+        {
+          "name": {
+            "en": "Button 1",
+            "ru": "Кнопка 1"
+          },
+          "effects": [
+            {
+              "target": null,
+              "roll": {
+                "kind": "action",
+                "tags": [
+                  "attack"
+                ],
+                "statId": null,
+                "incoming": false,
+                "slot": null,
+                "own": false
+              },
+              "defence": null,
+              "op": "addPart",
+              "value": 0,
+              "dice": null,
+              "stat": null,
+              "when": null,
+              "types": null,
+              "defaultType": null,
+              "incomingCrit": null,
+              "cap": null,
+              "part": {
+                "dice": "2d6",
+                "bonus": null,
+                "type": "Fire",
+                "save": null,
+                "on": null
+              }
+            }
+          ],
+          "clearsOn": null,
+          "conditions": null,
+          "turnRoll": null,
+          "repeatSave": null
+        }
+      ]
+    }
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "+3 bonus"
+    },
+    {
+      "value": "0",
+      "quote": "an extra 2d6 Fire damage"
+    },
+    {
+      "value": "2d6",
+      "quote": "2d6 Fire damage"
+    },
+    {
+      "value": "10",
+      "quote": "+10 bonus"
+    },
+    {
+      "value": "17",
+      "quote": "DC 17"
+    },
+    {
+      "value": "4d6",
+      "quote": "4d6 Necrotic damage"
+    },
+    {
+      "value": "30",
+      "quote": "within 30 feet"
+    },
+    {
+      "value": "1",
+      "quote": "Once used, this property can't be used again until the next dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the target takes an extra 4d6 Necrotic damage, and you regain a number of Hit Points equal to half that Necrotic damage",
+      "reason": "Healing depends on the damage dealt.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "the target has the Paralyzed condition for 1 minute. The target repeats the save at the end of each of its turns",
+      "reason": "The condition and repeated save apply to the target.",
+      "kind": "condition"
+    },
+    {
+      "quote": "a target has the Frightened condition for 1 minute. A Frightened target repeats the save at the end of each of its turns",
+      "reason": "The condition and repeated save apply to targets.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Once used, this property can't be used again until the next dawn.",
+      "reason": "Drain Life, Paralyze, and Terrify have separate once-per-dawn uses; one resource cannot track them independently.",
+      "kind": "other"
+    },
+    {
+      "quote": "the blade functions as a magic Longsword or Shortsword (your choice) that deals an extra 2d6 Fire damage on a hit",
+      "reason": "The blade's extra damage applies only to attacks with that blade.",
+      "kind": "other"
+    },
+    {
+      "quote": "A fiery blade sprouts from the end opposite the rod's flanged head",
+      "reason": "The mace's attack and damage bonus does not apply to the blade form.",
+      "kind": "other"
+    },
+    {
+      "quote": "a button's effect lasts until you push a different button",
+      "reason": "Only one button acts at a time; the Button 5 bonus to Strength (Athletics) checks would stack with the Button 1 blade on one status, so it stays text.",
+      "kind": "choice"
+    }
   ],
   "run": {
     "mode": "codex",

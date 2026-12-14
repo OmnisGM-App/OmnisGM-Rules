@@ -3,8 +3,8 @@
   "basedOn": "38bb7efa9c67d314",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,10 +17,13 @@
           "name": "Draw a Card",
           "actionType": "action",
           "roll": "none",
-          "summary": "Draw a card at random and throw it to the ground at a point within 30 feet.",
+          "summary": "Draw a random card and throw it to a point on the ground.",
           "range": {
             "kind": "distance",
             "normal": 30
+          },
+          "cost": {
+            "amount": 1
           }
         },
         {
@@ -28,20 +31,17 @@
           "name": "Move the Illusion",
           "actionType": "action",
           "roll": "none",
-          "summary": "Move the illusory creature magically anywhere within 30 feet of its card.",
+          "summary": "Move a visible illusory creature while you are within 120 feet of it.",
           "range": {
             "kind": "distance",
             "normal": 120
           }
-        },
-        {
-          "key": "inspect-illusion",
-          "name": "Inspect the Illusion",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Visually inspect the creature to identify it as illusory."
         }
-      ]
+      ],
+      "uses": {
+        "max": 34,
+        "used": 0
+      }
     },
     "ru": {
       "actions": [
@@ -50,10 +50,13 @@
           "name": "Вытянуть карту",
           "actionType": "action",
           "roll": "none",
-          "summary": "Вытянуть случайную карту и бросить её на землю в точке в пределах 30 футов.",
+          "summary": "Вытяните случайную карту и бросьте её на землю в выбранную точку.",
           "range": {
             "kind": "distance",
             "normal": 30
+          },
+          "cost": {
+            "amount": 1
           }
         },
         {
@@ -61,24 +64,125 @@
           "name": "Переместить иллюзию",
           "actionType": "action",
           "roll": "none",
-          "summary": "Магически переместить иллюзорное существо куда угодно в пределах 30 футов от его карты.",
+          "summary": "Переместите видимое иллюзорное существо, находясь в пределах 120 футов от него.",
           "range": {
             "kind": "distance",
             "normal": 120
           }
-        },
-        {
-          "key": "inspect-illusion",
-          "name": "Осмотреть иллюзию",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Визуально осмотреть существо, чтобы определить, что оно иллюзорное."
         }
-      ]
+      ],
+      "uses": {
+        "max": 34,
+        "used": 0
+      }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "draw-card",
+        "name": {
+          "en": "Draw a Card",
+          "ru": "Вытянуть карту"
+        },
+        "summary": {
+          "en": "Draw a random card and throw it to a point on the ground.",
+          "ru": "Вытяните случайную карту и бросьте её на землю в выбранную точку."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "move-illusion",
+        "name": {
+          "en": "Move the Illusion",
+          "ru": "Переместить иллюзию"
+        },
+        "summary": {
+          "en": "Move a visible illusory creature while you are within 120 feet of it.",
+          "ru": "Переместите видимое иллюзорное существо, находясь в пределах 120 футов от него."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 120,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 34,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "34",
+      "quote": "A full deck has 34 cards"
+    },
+    {
+      "value": "1",
+      "quote": "1d20-1"
+    },
+    {
+      "value": "30",
+      "quote": "a point within 30 feet of you"
+    },
+    {
+      "value": "120",
+      "quote": "within 120 feet of the illusory creature"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "usually missing 1d20-1 cards",
+      "reason": "The number of cards missing from a found deck varies.",
+      "kind": "charges"
+    },
+    {
+      "quote": "move it magically anywhere within 30 feet of its card",
+      "reason": "The illusion's movement is measured from its card.",
+      "kind": "movement"
+    },
+    {
+      "quote": "a successful DC 15 Intelligence (Investigation) check",
+      "reason": "Another creature can make a check to identify the illusion.",
+      "kind": "other"
+    },
+    {
+      "quote": "An illusion of one or more creatures forms over the thrown card",
+      "reason": "The number and kind of illusory creatures depend on the card drawn.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

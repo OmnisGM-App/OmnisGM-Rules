@@ -3,14 +3,23 @@
   "basedOn": "02a637a5026723c6",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
     "en": {
+      "actions": [
+        {
+          "key": "shed-light",
+          "name": "Shed Light",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Speak the command word to make the blade shed light."
+        }
+      ],
       "effects": [
         {
           "roll": {
@@ -26,11 +35,21 @@
             "dice": "4d6",
             "type": "Slashing",
             "on": "natural20"
-          }
+          },
+          "when": "optional"
         }
       ]
     },
     "ru": {
+      "actions": [
+        {
+          "key": "shed-light",
+          "name": "Испускать свет",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Произнесите командное слово, чтобы клинок начал испускать свет."
+        }
+      ],
       "effects": [
         {
           "roll": {
@@ -46,13 +65,34 @@
             "dice": "4d6",
             "type": "Slashing",
             "on": "natural20"
-          }
+          },
+          "when": "optional"
         }
       ]
     }
   },
   "answer": {
-    "actions": [],
+    "actions": [
+      {
+        "key": "shed-light",
+        "name": {
+          "en": "Shed Light",
+          "ru": "Испускать свет"
+        },
+        "summary": {
+          "en": "Speak the command word to make the blade shed light.",
+          "ru": "Произнесите командное слово, чтобы клинок начал испускать свет."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
     "effects": [
       {
         "target": null,
@@ -71,7 +111,9 @@
         "value": 0,
         "dice": null,
         "stat": null,
-        "when": null,
+        "when": [
+          "optional"
+        ],
         "types": null,
         "defaultType": null,
         "incomingCrit": null,
@@ -91,12 +133,28 @@
   "quotes": [
     {
       "value": "4d6",
-      "quote": "extra 4d6 slashing damage"
+      "quote": "an extra 4d6 slashing damage"
+    },
+    {
+      "value": "0",
+      "quote": "roll a 20 on the attack roll"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "When you attack an object with this magic sword and hit, maximize your weapon damage dice against the target.",
+      "reason": "The sheet cannot maximize weapon damage dice against objects.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "Then roll another d20. If you roll a 20, you lop off one of the target's limbs",
+      "reason": "The additional roll and severing effect cannot be tracked.",
+      "kind": "crit"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

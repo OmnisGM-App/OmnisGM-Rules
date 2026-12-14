@@ -3,8 +3,8 @@
   "basedOn": "523b0c4b42b28e75",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,13 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "apply",
-          "name": "Swallow or Apply",
+          "key": "apply-dose",
+          "name": "Use Ointment",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "touch"
-          },
+          "summary": "Swallow one dose or apply it to a creature's skin. The recipient regains hit points, ceases to be poisoned, and is cured of disease.",
           "damageParts": [
             {
               "dice": "2d8",
@@ -44,13 +42,11 @@
     "ru": {
       "actions": [
         {
-          "key": "apply",
-          "name": "Проглотить или нанести",
+          "key": "apply-dose",
+          "name": "Использовать мазь",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "touch"
-          },
+          "summary": "Проглотить одну дозу или нанести её на кожу существа. Получившее её существо восстанавливает хиты, перестаёт быть отравленным и излечивается от болезни.",
           "damageParts": [
             {
               "dice": "2d8",
@@ -76,21 +72,20 @@
   "answer": {
     "actions": [
       {
-        "key": "apply",
+        "key": "apply-dose",
         "name": {
-          "en": "Swallow or Apply",
-          "ru": "Проглотить или нанести"
+          "en": "Use Ointment",
+          "ru": "Использовать мазь"
         },
-        "summary": null,
+        "summary": {
+          "en": "Swallow one dose or apply it to a creature's skin. The recipient regains hit points, ceases to be poisoned, and is cured of disease.",
+          "ru": "Проглотить одну дозу или нанести её на кожу существа. Получившее её существо восстанавливает хиты, перестаёт быть отравленным и излечивается от болезни."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
         "save": null,
-        "range": {
-          "kind": "touch",
-          "normal": null,
-          "max": null
-        },
+        "range": null,
         "damageParts": [
           {
             "dice": "2d8",
@@ -119,7 +114,7 @@
   "quotes": [
     {
       "value": "1d4+1",
-      "quote": "1d4 + 1 doses"
+      "quote": "contains 1d4 + 1 doses"
     },
     {
       "value": "1",
@@ -127,16 +122,23 @@
     },
     {
       "value": "2d8",
-      "quote": "2d8 + 2 hit points"
+      "quote": "regains 2d8 + 2 hit points"
     },
     {
       "value": "2",
-      "quote": "2d8 + 2 hit points"
+      "quote": "regains 2d8 + 2 hit points"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "ceases to be poisoned, and is cured of any disease",
+      "reason": "The action removes a condition and cures disease, which the action schema cannot represent.",
+      "kind": "condition"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

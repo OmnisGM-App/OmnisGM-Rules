@@ -3,15 +3,251 @@
   "basedOn": "9b991beee8f09a28",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "lightning-strike",
+          "name": "Lightning Strike",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "9d6",
+              "type": "Lightning"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "thunderclap",
+          "name": "Thunderclap",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "2d6",
+              "type": "Thunder"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "thunder-and-lightning",
+          "name": "Thunder and Lightning",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Use Lightning Strike and Thunderclap at the same time without expending their individual uses.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "2d6",
+            "type": "Lightning"
+          },
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "lightning-strike",
+          "name": "Удар молнией",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "dex",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "9d6",
+              "type": "Lightning"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "thunderclap",
+          "name": "Раскат грома",
+          "actionType": "action",
+          "roll": "save",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          },
+          "damageParts": [
+            {
+              "dice": "2d6",
+              "type": "Thunder"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "thunder-and-lightning",
+          "name": "Гром и молния",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Одновременно используйте Удар молнией и Раскат грома, не расходуя их отдельные использования.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "own": true
+          },
+          "op": "addPart",
+          "value": 0,
+          "part": {
+            "dice": "2d6",
+            "type": "Lightning"
+          },
+          "when": "optional"
+        }
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    }
   },
   "answer": {
     "actions": [
@@ -33,7 +269,7 @@
         },
         "range": {
           "kind": "self",
-          "normal": null,
+          "normal": 120,
           "max": null
         },
         "damageParts": [
@@ -64,7 +300,7 @@
         },
         "range": {
           "kind": "self",
-          "normal": null,
+          "normal": 60,
           "max": null
         },
         "damageParts": [
@@ -84,8 +320,8 @@
           "ru": "Гром и молния"
         },
         "summary": {
-          "en": "Use Lightning Strike and Thunderclap simultaneously without expending their daily uses.",
-          "ru": "Одновременно используйте Удар молнией и Раскат грома, не расходуя их ежедневные использования."
+          "en": "Use Lightning Strike and Thunderclap at the same time without expending their individual uses.",
+          "ru": "Одновременно используйте Удар молнией и Раскат грома, не расходуя их отдельные использования."
         },
         "actionType": "action",
         "roll": "none",
@@ -179,13 +415,27 @@
         }
       }
     ],
-    "uses": null,
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "all"
+      },
+      "maxDice": null,
+      "manual": null
+    },
     "status": null
   },
   "quotes": [
     {
       "value": "2",
-      "quote": "+2 bonus"
+      "quote": "a +2 bonus to attack and damage rolls made with it"
+    },
+    {
+      "value": "1",
+      "quote": "When one of these properties is used, it can't be used again until the next dawn"
     },
     {
       "value": "0",
@@ -197,23 +447,51 @@
     },
     {
       "value": "17",
-      "quote": "DC 17 Dexterity saving throw"
+      "quote": "a DC 17 Dexterity saving throw"
+    },
+    {
+      "value": "120",
+      "quote": "120 feet long"
     },
     {
       "value": "9d6",
       "quote": "9d6 lightning damage"
     },
     {
-      "value": "1",
-      "quote": "When one of these properties is used, it can't be used again until the next dawn."
+      "value": "60",
+      "quote": "within 60 feet of you"
     }
   ],
-  "blocked": [
-    "review [OmnisGM-Rules#605]: the actions have a cost of 1 but the sheet has no uses pool; each property has its own once-per-dawn limit, which one pool does not express."
+  "gaps": [
+    {
+      "quote": "When one of these properties is used, it can't be used again until the next dawn.",
+      "reason": "Each property has its own separate daily use.",
+      "kind": "count"
+    },
+    {
+      "quote": "When you hit with a melee attack using the staff",
+      "reason": "The Lightning damage applies only to melee attacks; item-specific roll tags cannot also express melee.",
+      "kind": "other"
+    },
+    {
+      "quote": "The target you hit must succeed on a DC 17 Constitution saving throw or become stunned until the end of your next turn.",
+      "reason": "A condition applied to a target on a hit is a rider.",
+      "kind": "rider"
+    },
+    {
+      "quote": "On a failed save, a creature takes 2d6 thunder damage and becomes deafened for 1 minute.",
+      "reason": "The failed save applies a condition to other creatures.",
+      "kind": "condition"
+    },
+    {
+      "quote": "use the Lightning Strike and Thunderclap properties at the same time",
+      "reason": "The combined action has two distinct saves and damage areas.",
+      "kind": "other"
+    }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

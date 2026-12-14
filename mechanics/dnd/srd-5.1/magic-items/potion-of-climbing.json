@@ -3,8 +3,8 @@
   "basedOn": "d7e921450bc20b74",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,24 +14,22 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink",
+          "name": "Drink Potion",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Drink the potion to gain its climbing benefits for 1 hour.",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      },
       "status": {
         "name": "Potion of Climbing",
         "effects": [
-          {
-            "target": "speed.climb",
-            "op": "setBase",
-            "value": 0,
-            "terms": [
-              {
-                "stat": "speed"
-              }
-            ]
-          },
           {
             "roll": {
               "kind": "stat",
@@ -50,24 +48,22 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить",
+          "name": "Выпить зелье",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Выпейте зелье, чтобы получить его преимущества для лазания на 1 час.",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      },
       "status": {
         "name": "Зелье лазания",
         "effects": [
-          {
-            "target": "speed.climb",
-            "op": "setBase",
-            "value": 0,
-            "terms": [
-              {
-                "stat": "speed"
-              }
-            ]
-          },
           {
             "roll": {
               "kind": "stat",
@@ -88,43 +84,41 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink",
-          "ru": "Выпить"
+          "en": "Drink Potion",
+          "ru": "Выпить зелье"
         },
-        "summary": null,
+        "summary": {
+          "en": "Drink the potion to gain its climbing benefits for 1 hour.",
+          "ru": "Выпейте зелье, чтобы получить его преимущества для лазания на 1 час."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
         "save": null,
         "range": null,
         "damageParts": [],
-        "cost": null,
+        "cost": 1,
         "costMax": null
       }
     ],
     "effects": [],
-    "uses": null,
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
     "status": {
       "name": {
         "en": "Potion of Climbing",
         "ru": "Зелье лазания"
       },
       "effects": [
-        {
-          "target": "speed.climb",
-          "roll": null,
-          "defence": null,
-          "op": "setBase",
-          "value": 0,
-          "dice": null,
-          "stat": "speed",
-          "when": null,
-          "types": null,
-          "defaultType": null,
-          "incomingCrit": null,
-          "cap": null,
-          "part": null
-        },
         {
           "target": null,
           "roll": {
@@ -159,10 +153,22 @@
       "nested": null
     }
   },
-  "quotes": [],
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "for 1 hour"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "a climbing speed equal to your walking speed",
+      "reason": "A speed set equal to another speed cannot be represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

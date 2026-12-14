@@ -3,8 +3,8 @@
   "basedOn": "7d0b71955dfccb85",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,12 +14,19 @@
       "actions": [
         {
           "key": "cast-spell",
-          "name": "Cast Spell",
+          "name": "Cast the Spell",
           "actionType": "action",
           "roll": "none",
-          "summary": "Read the scroll and cast its spell."
+          "summary": "Read the scroll and cast its spell if it is on your class's spell list.",
+          "cost": {
+            "amount": 1
+          }
         }
-      ]
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
     },
     "ru": {
       "actions": [
@@ -28,9 +35,16 @@
           "name": "Наложить заклинание",
           "actionType": "action",
           "roll": "none",
-          "summary": "Прочитать свиток и наложить его заклинание."
+          "summary": "Прочитайте свиток и наложите его заклинание, если оно есть в списке заклинаний вашего класса.",
+          "cost": {
+            "amount": 1
+          }
         }
-      ]
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0
+      }
     }
   },
   "answer": {
@@ -38,12 +52,12 @@
       {
         "key": "cast-spell",
         "name": {
-          "en": "Cast Spell",
+          "en": "Cast the Spell",
           "ru": "Наложить заклинание"
         },
         "summary": {
-          "en": "Read the scroll and cast its spell.",
-          "ru": "Прочитать свиток и наложить его заклинание."
+          "en": "Read the scroll and cast its spell if it is on your class's spell list.",
+          "ru": "Прочитайте свиток и наложите его заклинание, если оно есть в списке заклинаний вашего класса."
         },
         "actionType": "action",
         "roll": "none",
@@ -51,18 +65,55 @@
         "save": null,
         "range": null,
         "damageParts": [],
-        "cost": null,
+        "cost": 1,
         "costMax": null
       }
     ],
     "effects": [],
-    "uses": null,
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
     "status": null
   },
-  "quotes": [],
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once the spell is cast, the words on the scroll fade, and the scroll itself crumbles to dust."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you can use an action to read the scroll and cast its spell",
+      "reason": "The spell carried by the scroll is unspecified.",
+      "kind": "spell"
+    },
+    {
+      "quote": "you must make an ability check using your spellcasting ability to determine whether you cast it successfully. The DC equals 10+the spell's level.",
+      "reason": "The conditional ability check and its variable DC cannot be represented by the action.",
+      "kind": "other"
+    },
+    {
+      "quote": "The level of the spell on the scroll determines the spell's saving throw DC and attack bonus",
+      "reason": "The save DC and attack bonus depend on the spell's level.",
+      "kind": "other"
+    },
+    {
+      "quote": "the copier must succeed on an Intelligence (Arcana) check with a DC equal to 10+the spell's level.",
+      "reason": "The copying check has a variable DC.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

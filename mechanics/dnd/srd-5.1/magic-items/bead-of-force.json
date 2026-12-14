@@ -3,8 +3,8 @@
   "basedOn": "96b4cf56cad1e201",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "throw-bead",
-          "name": "Throw the bead",
+          "key": "throw",
+          "name": "Throw the Bead",
           "actionType": "action",
           "roll": "save",
-          "ability": "dex",
+          "summary": "Throw the bead; it explodes and encloses the area in a sphere of force.",
           "save": {
             "ability": "dex",
             "dc": 15,
@@ -39,11 +39,11 @@
     "ru": {
       "actions": [
         {
-          "key": "throw-bead",
+          "key": "throw",
           "name": "Бросить бусину",
           "actionType": "action",
           "roll": "save",
-          "ability": "dex",
+          "summary": "Бросьте бусину; она взрывается и заключает область в сферу силы.",
           "save": {
             "ability": "dex",
             "dc": 15,
@@ -63,8 +63,76 @@
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "throw",
+        "name": {
+          "en": "Throw the Bead",
+          "ru": "Бросить бусину"
+        },
+        "summary": {
+          "en": "Throw the bead; it explodes and encloses the area in a sphere of force.",
+          "ru": "Бросьте бусину; она взрывается и заключает область в сферу силы."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "5d4",
+            "bonus": null,
+            "type": "Force"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "60",
+      "quote": "throw the bead up to 60 feet"
+    },
+    {
+      "value": "15",
+      "quote": "DC 15 Dexterity saving throw"
+    },
+    {
+      "value": "5d4",
+      "quote": "5d4 force damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Any creature that failed the save and is completely within the area is trapped inside this sphere.",
+      "reason": "The sphere traps qualifying creatures after a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "An enclosed creature can use its action to push against the sphere's wall, moving the sphere up to half the creature's walking speed.",
+      "reason": "An enclosed creature can move the sphere using its own speed.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

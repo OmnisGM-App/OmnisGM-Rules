@@ -3,8 +3,8 @@
   "basedOn": "b697931acf2fa661",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -276,12 +276,24 @@
     },
     {
       "value": "2d10",
-      "quote": "an extra 2d10 radiant damage"
+      "quote": "extra 2d10 radiant damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You and all creatures friendly to you in the aura have advantage on saving throws against spells and other magical effects.",
+      "reason": "The benefit to other creatures is not an effect on the holder.",
+      "kind": "other"
+    },
+    {
+      "quote": "If you have 17 or more levels in the paladin class, the radius of the aura increases to 30 feet.",
+      "reason": "The level-dependent aura radius applies to other creatures.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

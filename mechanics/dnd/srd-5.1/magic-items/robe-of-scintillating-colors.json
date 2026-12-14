@@ -3,8 +3,8 @@
   "basedOn": "b3c553e012f75731",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "dazzling-hues",
-          "name": "Dazzling Hues",
+          "key": "activate",
+          "name": "Activate",
           "actionType": "action",
           "roll": "save",
+          "summary": "Display dazzling hues; visible creatures in the bright light must save or be stunned.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -57,10 +58,11 @@
     "ru": {
       "actions": [
         {
-          "key": "dazzling-hues",
-          "name": "Ослепительные оттенки",
+          "key": "activate",
+          "name": "Активировать",
           "actionType": "action",
           "roll": "save",
+          "summary": "Создать узор ослепительных оттенков; видящие вас существа в ярком свете должны совершить спасбросок, иначе они будут ошеломлены.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -102,12 +104,15 @@
   "answer": {
     "actions": [
       {
-        "key": "dazzling-hues",
+        "key": "activate",
         "name": {
-          "en": "Dazzling Hues",
-          "ru": "Ослепительные оттенки"
+          "en": "Activate",
+          "ru": "Активировать"
         },
-        "summary": null,
+        "summary": {
+          "en": "Display dazzling hues; visible creatures in the bright light must save or be stunned.",
+          "ru": "Создать узор ослепительных оттенков; видящие вас существа в ярком свете должны совершить спасбросок, иначе они будут ошеломлены."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -180,11 +185,11 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "3 charges"
+      "quote": "This robe has 3 charges"
     },
     {
       "value": "1d3",
-      "quote": "1d3 expended charges daily at dawn"
+      "quote": "it regains 1d3 expended charges daily at dawn"
     },
     {
       "value": "1",
@@ -199,9 +204,21 @@
       "quote": "DC 15 Wisdom saving throw"
     }
   ],
+  "gaps": [
+    {
+      "quote": "any creature in the bright light that can see you when the robe's power is activated must succeed on a DC 15 Wisdom saving throw or become stunned until the effect ends",
+      "reason": "The stunned condition applies to other creatures on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "until the end of your next turn",
+      "reason": "The status ends at the end of the wearer's own next turn.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

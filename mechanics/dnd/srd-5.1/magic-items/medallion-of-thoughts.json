@@ -3,8 +3,8 @@
   "basedOn": "1a5770b426e2f247",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,6 +17,7 @@
           "name": "Detect Thoughts",
           "actionType": "action",
           "roll": "none",
+          "summary": "Expend 1 charge to cast detect thoughts (save DC 13).",
           "cost": {
             "amount": 1
           }
@@ -39,6 +40,7 @@
           "name": "Обнаружение мыслей",
           "actionType": "action",
           "roll": "none",
+          "summary": "Потратьте 1 заряд, чтобы сотворить обнаружение мыслей (СЛ спасброска 13).",
           "cost": {
             "amount": 1
           }
@@ -63,7 +65,10 @@
           "en": "Detect Thoughts",
           "ru": "Обнаружение мыслей"
         },
-        "summary": null,
+        "summary": {
+          "en": "Expend 1 charge to cast detect thoughts (save DC 13).",
+          "ru": "Потратьте 1 заряд, чтобы сотворить обнаружение мыслей (СЛ спасброска 13)."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -102,9 +107,16 @@
       "quote": "regains 1d3 expended charges daily at dawn"
     }
   ],
+  "gaps": [
+    {
+      "quote": "cast the *detect thoughts* spell (save DC 13)",
+      "reason": "The item casts a spell with a printed save DC.",
+      "kind": "spell"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

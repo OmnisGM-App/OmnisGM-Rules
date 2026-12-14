@@ -3,8 +3,8 @@
   "basedOn": "922913c684a6134f",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -86,7 +86,7 @@
           "name": "Tree Form",
           "actionType": "action",
           "roll": "none",
-          "summary": "Plant the staff in fertile earth and transform it into a tree.",
+          "summary": "Plant the staff in fertile earth to transform it into a tree.",
           "cost": {
             "amount": 1
           }
@@ -232,7 +232,7 @@
           "name": "Форма дерева",
           "actionType": "action",
           "roll": "none",
-          "summary": "Воткнуть посох в плодородную землю и превратить его в дерево.",
+          "summary": "Воткните посох в плодородную землю, чтобы превратить его в дерево.",
           "cost": {
             "amount": 1
           }
@@ -440,8 +440,8 @@
           "ru": "Форма дерева"
         },
         "summary": {
-          "en": "Plant the staff in fertile earth and transform it into a tree.",
-          "ru": "Воткнуть посох в плодородную землю и превратить его в дерево."
+          "en": "Plant the staff in fertile earth to transform it into a tree.",
+          "ru": "Воткните посох в плодородную землю, чтобы превратить его в дерево."
         },
         "actionType": "action",
         "roll": "none",
@@ -544,36 +544,48 @@
   "quotes": [
     {
       "value": "2",
-      "quote": "+2 bonus"
+      "quote": "a +2 bonus to attack and damage rolls made with it"
     },
     {
       "value": "10",
-      "quote": "10 charges"
+      "quote": "The staff has 10 charges for the following properties"
     },
     {
       "value": "1d6+4",
-      "quote": "1d6 + 4 expended charges daily at dawn"
+      "quote": "regains 1d6 + 4 expended charges daily at dawn"
     },
     {
       "value": "1",
-      "quote": "animal friendship (1 charge)"
+      "quote": "*animal friendship* (1 charge)"
     },
     {
       "value": "5",
-      "quote": "awaken (5 charges)"
+      "quote": "*awaken* (5 charges)"
     },
     {
       "value": "3",
-      "quote": "speak with plants (3 charges)"
+      "quote": "*speak with plants* (3 charges)"
     },
     {
       "value": "6",
-      "quote": "wall of thorns (6 charges)"
+      "quote": "*wall of thorns* (6 charges)"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast one of the following spells from it",
+      "reason": "The staff casts the listed spells.",
+      "kind": "spell"
+    },
+    {
+      "quote": "cast the *pass without trace* spell from the staff without using any charges",
+      "reason": "The staff casts a spell without charges.",
+      "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

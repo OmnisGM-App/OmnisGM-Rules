@@ -3,8 +3,8 @@
   "basedOn": "843c1911bb901e80",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,7 +17,7 @@
           "name": "Wave of Terror",
           "actionType": "action",
           "roll": "save",
-          "summary": "Creatures of your choice in a 30-foot radius must make a DC 15 Wisdom saving throw or become frightened for 1 minute. They can repeat the save at the end of each turn.",
+          "summary": "Creatures of your choice in a 30-foot radius must succeed on a DC 15 Wisdom saving throw or become frightened of you for 1 minute. They can repeat the save at the end of each turn.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -39,6 +39,26 @@
             "dice": "1d3"
           }
         }
+      },
+      "status": {
+        "name": "Wave of Terror",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Frightened"
+          },
+          {
+            "op": "repeatSave",
+            "value": 0,
+            "repeatSave": {
+              "ability": "wis",
+              "dc": 15,
+              "at": "turnEnd",
+              "notSpell": true
+            }
+          }
+        ]
       }
     },
     "ru": {
@@ -48,7 +68,7 @@
           "name": "Волна ужаса",
           "actionType": "action",
           "roll": "save",
-          "summary": "Существа по вашему выбору в радиусе 30 футов должны совершить спасбросок Мудрости СЛ 15, иначе они испуганы на 1 минуту. Они могут повторять спасбросок в конце каждого хода.",
+          "summary": "Существа по вашему выбору в радиусе 30 футов должны преуспеть в спасброске Мудрости СЛ 15, иначе будут испуганы вами на 1 минуту. Они могут повторять спасбросок в конце каждого своего хода.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -70,6 +90,26 @@
             "dice": "1d3"
           }
         }
+      },
+      "status": {
+        "name": "Волна ужаса",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Frightened"
+          },
+          {
+            "op": "repeatSave",
+            "value": 0,
+            "repeatSave": {
+              "ability": "wis",
+              "dc": 15,
+              "at": "turnEnd",
+              "notSpell": true
+            }
+          }
+        ]
       }
     }
   },
@@ -82,8 +122,8 @@
           "ru": "Волна ужаса"
         },
         "summary": {
-          "en": "Creatures of your choice in a 30-foot radius must make a DC 15 Wisdom saving throw or become frightened for 1 minute. They can repeat the save at the end of each turn.",
-          "ru": "Существа по вашему выбору в радиусе 30 футов должны совершить спасбросок Мудрости СЛ 15, иначе они испуганы на 1 минуту. Они могут повторять спасбросок в конце каждого хода."
+          "en": "Creatures of your choice in a 30-foot radius must succeed on a DC 15 Wisdom saving throw or become frightened of you for 1 minute. They can repeat the save at the end of each turn.",
+          "ru": "Существа по вашему выбору в радиусе 30 футов должны преуспеть в спасброске Мудрости СЛ 15, иначе будут испуганы вами на 1 минуту. Они могут повторять спасбросок в конце каждого своего хода."
         },
         "actionType": "action",
         "roll": "save",
@@ -116,7 +156,24 @@
       "maxDice": null,
       "manual": null
     },
-    "status": null
+    "status": {
+      "name": {
+        "en": "Wave of Terror",
+        "ru": "Волна ужаса"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Frightened"
+      ],
+      "turnRoll": null,
+      "repeatSave": {
+        "ability": "wis",
+        "dc": 15,
+        "at": "turnEnd"
+      },
+      "nested": null
+    }
   },
   "quotes": [
     {
@@ -125,7 +182,7 @@
     },
     {
       "value": "1",
-      "quote": "1 charge"
+      "quote": "expend 1 charge"
     },
     {
       "value": "30",
@@ -140,9 +197,16 @@
       "quote": "1d3 expended charges"
     }
   ],
+  "gaps": [
+    {
+      "quote": "While it is frightened in this way, a creature must spend its turns trying to move as far away from you as it can, and it can't willingly move to a space within 30 feet of you. It also can't take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving.",
+      "reason": "The frightened creature's additional movement and action restrictions cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "f4f824e4b0c659bf",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,6 +17,7 @@
           "name": "Magic Missile",
           "actionType": "action",
           "roll": "none",
+          "summary": "Pull off a star to cast magic missile as a 5th-level spell.",
           "cost": {
             "amount": 1
           }
@@ -25,7 +26,8 @@
           "key": "enter-astral-plane",
           "name": "Enter the Astral Plane",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Enter the Astral Plane with everything you are wearing and carrying."
         }
       ],
       "effects": [
@@ -93,7 +95,7 @@
       "uses": {
         "max": 6,
         "used": 0,
-        "manual": "daily at dusk"
+        "manual": "dusk"
       }
     },
     "ru": {
@@ -103,6 +105,7 @@
           "name": "Магическая стрела",
           "actionType": "action",
           "roll": "none",
+          "summary": "Оторвать звезду и наложить магическую стрелу как заклинание 5-го уровня.",
           "cost": {
             "amount": 1
           }
@@ -111,7 +114,8 @@
           "key": "enter-astral-plane",
           "name": "Войти в Астральный План",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Войти в Астральный План вместе со всем, что вы носите и несёте."
         }
       ],
       "effects": [
@@ -179,7 +183,7 @@
       "uses": {
         "max": 6,
         "used": 0,
-        "manual": "ежедневно на закате"
+        "manual": "закате"
       }
     }
   },
@@ -191,7 +195,10 @@
           "en": "Magic Missile",
           "ru": "Магическая стрела"
         },
-        "summary": null,
+        "summary": {
+          "en": "Pull off a star to cast magic missile as a 5th-level spell.",
+          "ru": "Оторвать звезду и наложить магическую стрелу как заклинание 5-го уровня."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -207,7 +214,10 @@
           "en": "Enter the Astral Plane",
           "ru": "Войти в Астральный План"
         },
-        "summary": null,
+        "summary": {
+          "en": "Enter the Astral Plane with everything you are wearing and carrying.",
+          "ru": "Войти в Астральный План вместе со всем, что вы носите и несёте."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -320,8 +330,8 @@
       },
       "maxDice": null,
       "manual": {
-        "en": "daily at dusk",
-        "ru": "ежедневно на закате"
+        "en": "dusk",
+        "ru": "закате"
       }
     },
     "status": null
@@ -333,16 +343,29 @@
     },
     {
       "value": "6",
-      "quote": "Six stars"
+      "quote": "Six stars, located on the robe's upper front portion, are particularly large"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "use it to cast *magic missile* as a 5th-level spell",
+      "reason": "The item casts a spell at a specified level.",
+      "kind": "spell"
     },
     {
-      "value": "1d6",
-      "quote": "1d6 removed stars reappear"
+      "quote": "Daily at dusk, 1d6 removed stars reappear on the robe.",
+      "reason": "The manual recharge field cannot record the number of stars regained.",
+      "kind": "recharge"
+    },
+    {
+      "quote": "you can use an action to enter the Astral Plane along with everything you are wearing and carrying",
+      "reason": "Travel to another plane is not represented.",
+      "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

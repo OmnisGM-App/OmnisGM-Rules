@@ -3,22 +3,573 @@
   "basedOn": "ef3beeac4c7553ab",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "button-1",
+          "name": "Button 1",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Transform the rod into a flame tongue of a chosen sword type."
+        },
+        {
+          "key": "button-2",
+          "name": "Button 2",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Transform the rod into a magic battleaxe."
+        },
+        {
+          "key": "button-3",
+          "name": "Button 3",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Transform the rod into a magic spear."
+        },
+        {
+          "key": "button-4",
+          "name": "Button 4",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Transform the rod into a climbing pole."
+        },
+        {
+          "key": "button-5",
+          "name": "Button 5",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Transform the rod into a handheld battering ram."
+        },
+        {
+          "key": "button-6",
+          "name": "Button 6",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Indicate magnetic north and approximate depth or height."
+        },
+        {
+          "key": "drain-life",
+          "name": "Drain Life",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "After a melee hit with the rod, force the target to save; regain hit points equal to half the necrotic damage dealt.",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "damageParts": [
+            {
+              "dice": "4d6",
+              "type": "Necrotic"
+            }
+          ]
+        },
+        {
+          "key": "paralyze",
+          "name": "Paralyze",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "After a melee hit with the rod, force the target to save against paralysis.",
+          "save": {
+            "ability": "str",
+            "dc": 17,
+            "onSuccess": "none"
+          }
+        },
+        {
+          "key": "terrify",
+          "name": "Terrify",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Force each creature you can see within range to save against being frightened.",
+          "save": {
+            "ability": "wis",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "button-1",
+          "name": "Кнопка 1",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Превратите жезл в Пламенный язык выбранного типа меча."
+        },
+        {
+          "key": "button-2",
+          "name": "Кнопка 2",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Превратите жезл в магический боевой топор."
+        },
+        {
+          "key": "button-3",
+          "name": "Кнопка 3",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Превратите жезл в магическое копьё."
+        },
+        {
+          "key": "button-4",
+          "name": "Кнопка 4",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Превратите жезл в шест для лазания."
+        },
+        {
+          "key": "button-5",
+          "name": "Кнопка 5",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Превратите жезл в ручной таран."
+        },
+        {
+          "key": "button-6",
+          "name": "Кнопка 6",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Определите магнитный север и приблизительную глубину или высоту."
+        },
+        {
+          "key": "drain-life",
+          "name": "Высасывание жизни",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "После попадания рукопашной атакой жезлом заставьте цель совершить спасбросок; вы восстанавливаете хиты, равные половине нанесённого урона некротической энергией.",
+          "save": {
+            "ability": "con",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "damageParts": [
+            {
+              "dice": "4d6",
+              "type": "Necrotic"
+            }
+          ]
+        },
+        {
+          "key": "paralyze",
+          "name": "Паралич",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "После попадания рукопашной атакой жезлом заставьте цель совершить спасбросок против паралича.",
+          "save": {
+            "ability": "str",
+            "dc": 17,
+            "onSuccess": "none"
+          }
+        },
+        {
+          "key": "terrify",
+          "name": "Устрашение",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Заставьте каждое существо, которое вы видите в пределах дистанции, совершить спасбросок против испуга.",
+          "save": {
+            "ability": "wis",
+            "dc": 17,
+            "onSuccess": "none"
+          },
+          "range": {
+            "kind": "self"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        }
+      ]
+    }
   },
-  "blocked": [
-    "critic [selector]: status.effects[0].roll.statId — The selector includes checks.str but omits skills.Athletics, which is also a Strength check. («Strength checks made to break through doors, barricades, and other barriers»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "button-1",
+        "name": {
+          "en": "Button 1",
+          "ru": "Кнопка 1"
+        },
+        "summary": {
+          "en": "Transform the rod into a flame tongue of a chosen sword type.",
+          "ru": "Превратите жезл в Пламенный язык выбранного типа меча."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-2",
+        "name": {
+          "en": "Button 2",
+          "ru": "Кнопка 2"
+        },
+        "summary": {
+          "en": "Transform the rod into a magic battleaxe.",
+          "ru": "Превратите жезл в магический боевой топор."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-3",
+        "name": {
+          "en": "Button 3",
+          "ru": "Кнопка 3"
+        },
+        "summary": {
+          "en": "Transform the rod into a magic spear.",
+          "ru": "Превратите жезл в магическое копьё."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-4",
+        "name": {
+          "en": "Button 4",
+          "ru": "Кнопка 4"
+        },
+        "summary": {
+          "en": "Transform the rod into a climbing pole.",
+          "ru": "Превратите жезл в шест для лазания."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-5",
+        "name": {
+          "en": "Button 5",
+          "ru": "Кнопка 5"
+        },
+        "summary": {
+          "en": "Transform the rod into a handheld battering ram.",
+          "ru": "Превратите жезл в ручной таран."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "button-6",
+        "name": {
+          "en": "Button 6",
+          "ru": "Кнопка 6"
+        },
+        "summary": {
+          "en": "Indicate magnetic north and approximate depth or height.",
+          "ru": "Определите магнитный север и приблизительную глубину или высоту."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "drain-life",
+        "name": {
+          "en": "Drain Life",
+          "ru": "Высасывание жизни"
+        },
+        "summary": {
+          "en": "After a melee hit with the rod, force the target to save; regain hit points equal to half the necrotic damage dealt.",
+          "ru": "После попадания рукопашной атакой жезлом заставьте цель совершить спасбросок; вы восстанавливаете хиты, равные половине нанесённого урона некротической энергией."
+        },
+        "actionType": "other",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "none"
+        },
+        "range": null,
+        "damageParts": [
+          {
+            "dice": "4d6",
+            "bonus": null,
+            "type": "Necrotic"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "paralyze",
+        "name": {
+          "en": "Paralyze",
+          "ru": "Паралич"
+        },
+        "summary": {
+          "en": "After a melee hit with the rod, force the target to save against paralysis.",
+          "ru": "После попадания рукопашной атакой жезлом заставьте цель совершить спасбросок против паралича."
+        },
+        "actionType": "other",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "str",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "none"
+        },
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "terrify",
+        "name": {
+          "en": "Terrify",
+          "ru": "Устрашение"
+        },
+        "summary": {
+          "en": "Force each creature you can see within range to save against being frightened.",
+          "ru": "Заставьте каждое существо, которое вы видите в пределах дистанции, совершить спасбросок против испуга."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "wis",
+          "dcFrom": null,
+          "dc": 17,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "self",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 3,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 3,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "grants a +3 bonus to attack and damage rolls made with it"
+    },
+    {
+      "value": "17",
+      "quote": "DC 17 Constitution saving throw"
+    },
+    {
+      "value": "4d6",
+      "quote": "4d6 necrotic damage"
+    },
+    {
+      "value": "30",
+      "quote": "within 30 feet of you"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the rod becomes a *flame tongue*",
+      "reason": "The referenced item's properties are not stated here.",
+      "kind": "other"
+    },
+    {
+      "quote": "grants its user a +10 bonus to Strength checks made to break through doors, barricades, and other barriers",
+      "reason": "The conditional bonus applies in a separately switched rod form that cannot be represented alongside the other forms.",
+      "kind": "other"
+    },
+    {
+      "quote": "you regain a number of hit points equal to half that necrotic damage",
+      "reason": "Healing based on damage dealt cannot be represented as a fixed healing roll.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "the target is paralyzed for 1 minute. The target can repeat the saving throw at the end of each of its turns",
+      "reason": "The condition and its repeat save apply to a target after a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "a target is frightened of you for 1 minute. A frightened target can repeat the saving throw at the end of each of its turns",
+      "reason": "The condition and its repeat save apply to targets after failed saves.",
+      "kind": "condition"
+    },
+    {
+      "quote": "This property can't be used again until the next dawn.",
+      "reason": "Drain Life, Paralyze, and Terrify each have separate once-per-dawn uses; one uses field cannot track all three independently.",
+      "kind": "charges"
+    }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

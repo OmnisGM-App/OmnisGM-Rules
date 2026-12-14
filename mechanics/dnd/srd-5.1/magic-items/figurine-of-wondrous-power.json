@@ -3,8 +3,8 @@
   "basedOn": "f918559926df71cb",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,198 +13,74 @@
     "en": {
       "actions": [
         {
-          "key": "activate-figurine",
+          "key": "activate",
           "name": "Activate Figurine",
           "actionType": "action",
           "roll": "none",
+          "summary": "Speak the command word and throw the figurine to a point on the ground, transforming it into a living creature.",
           "range": {
             "kind": "distance",
             "normal": 60
           }
-        },
-        {
-          "key": "remove-goat-horn",
-          "name": "Remove a Horn",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
-          "key": "cast-animal-messenger",
-          "name": "Cast Animal Messenger",
-          "actionType": "other",
-          "roll": "none"
-        }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "test",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "effect",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "test",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ]
-        },
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "effect",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ]
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "activate-figurine",
+          "key": "activate",
           "name": "Активировать фигурку",
           "actionType": "action",
           "roll": "none",
+          "summary": "Произнести командное слово и бросить фигурку в точку на земле, превращая её в живое существо.",
           "range": {
             "kind": "distance",
             "normal": 60
           }
-        },
-        {
-          "key": "remove-goat-horn",
-          "name": "Снять рог",
-          "actionType": "action",
-          "roll": "none"
-        },
-        {
-          "key": "cast-animal-messenger",
-          "name": "Сотворить «Животного посланника»",
-          "actionType": "other",
-          "roll": "none"
-        }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "test",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "effect",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "test",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ]
-        },
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "effect",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 2
-            }
-          ]
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "activate",
+        "name": {
+          "en": "Activate Figurine",
+          "ru": "Активировать фигурку"
+        },
+        "summary": {
+          "en": "Speak the command word and throw the figurine to a point on the ground, transforming it into a living creature.",
+          "ru": "Произнести командное слово и бросить фигурку в точку на земле, превращая её в живое существо."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "60",
+      "quote": "within 60 feet of you"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

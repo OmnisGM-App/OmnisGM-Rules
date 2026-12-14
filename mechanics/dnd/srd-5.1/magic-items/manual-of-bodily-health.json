@@ -3,8 +3,8 @@
   "basedOn": "7ac13aaabe37a429",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -50,9 +50,16 @@
       "quote": "The manual then loses its magic, but regains it in a century."
     }
   ],
+  "gaps": [
+    {
+      "quote": "your Constitution score increases by 2, as does your maximum for that score",
+      "reason": "The permanent increase to the score and its maximum cannot be represented as an effect.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

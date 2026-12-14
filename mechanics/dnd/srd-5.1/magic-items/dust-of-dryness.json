@@ -3,8 +3,8 @@
   "basedOn": "5ab1244ed9538aca",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,10 +13,28 @@
     "en": {
       "actions": [
         {
-          "key": "dust-of-dryness-sprinkle",
-          "name": "Sprinkle dust",
+          "key": "sprinkle-dust",
+          "name": "Sprinkle Dust",
           "actionType": "action",
+          "roll": "none",
+          "summary": "Sprinkle a pinch over water, turning a 15-foot cube of water into a pellet.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "smash-pellet",
+          "name": "Smash Pellet",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Smash a pellet against a hard surface to release its absorbed water."
+        },
+        {
+          "key": "expose-elemental",
+          "name": "Expose Elemental to Dust",
+          "actionType": "other",
           "roll": "save",
+          "summary": "An elemental composed mostly of water exposed to a pinch must make a Constitution saving throw.",
           "save": {
             "ability": "con",
             "dc": 13,
@@ -31,12 +49,6 @@
           "cost": {
             "amount": 1
           }
-        },
-        {
-          "key": "dust-of-dryness-smash",
-          "name": "Smash pellet",
-          "actionType": "action",
-          "roll": "none"
         }
       ],
       "uses": {
@@ -51,10 +63,28 @@
     "ru": {
       "actions": [
         {
-          "key": "dust-of-dryness-sprinkle",
-          "name": "Посыпать пыль",
+          "key": "sprinkle-dust",
+          "name": "Рассыпать пыль",
           "actionType": "action",
+          "roll": "none",
+          "summary": "Рассыпьте щепотку над водой, превратив куб воды со стороной 15 футов в гранулу.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "smash-pellet",
+          "name": "Разбить гранулу",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Разбейте гранулу о твёрдую поверхность, чтобы высвободить поглощённую воду."
+        },
+        {
+          "key": "expose-elemental",
+          "name": "Подвергнуть элементаля воздействию пыли",
+          "actionType": "other",
           "roll": "save",
+          "summary": "Элементаль, состоящий в основном из воды и подвергшийся воздействию щепотки пыли, должен совершить спасбросок Телосложения.",
           "save": {
             "ability": "con",
             "dc": 13,
@@ -69,12 +99,6 @@
           "cost": {
             "amount": 1
           }
-        },
-        {
-          "key": "dust-of-dryness-smash",
-          "name": "Разбить гранулу",
-          "actionType": "action",
-          "roll": "none"
         }
       ],
       "uses": {
@@ -87,8 +111,113 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "sprinkle-dust",
+        "name": {
+          "en": "Sprinkle Dust",
+          "ru": "Рассыпать пыль"
+        },
+        "summary": {
+          "en": "Sprinkle a pinch over water, turning a 15-foot cube of water into a pellet.",
+          "ru": "Рассыпьте щепотку над водой, превратив куб воды со стороной 15 футов в гранулу."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "smash-pellet",
+        "name": {
+          "en": "Smash Pellet",
+          "ru": "Разбить гранулу"
+        },
+        "summary": {
+          "en": "Smash a pellet against a hard surface to release its absorbed water.",
+          "ru": "Разбейте гранулу о твёрдую поверхность, чтобы высвободить поглощённую воду."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "expose-elemental",
+        "name": {
+          "en": "Expose Elemental to Dust",
+          "ru": "Подвергнуть элементаля воздействию пыли"
+        },
+        "summary": {
+          "en": "An elemental composed mostly of water exposed to a pinch must make a Constitution saving throw.",
+          "ru": "Элементаль, состоящий в основном из воды и подвергшийся воздействию щепотки пыли, должен совершить спасбросок Телосложения."
+        },
+        "actionType": "other",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 13,
+          "onSuccess": "half"
+        },
+        "range": null,
+        "damageParts": [
+          {
+            "dice": "10d6",
+            "bonus": null,
+            "type": "Necrotic"
+          }
+        ],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": "1d6+4",
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d6+4",
+      "quote": "This small packet contains 1d6 + 4 pinches of dust."
+    },
+    {
+      "value": "1",
+      "quote": "one marble-sized pellet"
+    },
+    {
+      "value": "13",
+      "quote": "a DC 13 Constitution saving throw"
+    },
+    {
+      "value": "10d6",
+      "quote": "10d6 necrotic damage"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "f7f32eab2c01d835",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "move-levers",
-          "name": "Move the Apparatus's Levers",
+          "name": "Move Levers",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Move up to two levers up or down to operate the apparatus."
         }
       ]
     },
@@ -24,15 +25,101 @@
       "actions": [
         {
           "key": "move-levers",
-          "name": "Переместить рычаги аппарата",
+          "name": "Переместить рычаги",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Переместите до двух рычагов вверх или вниз, чтобы управлять аппаратом."
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "move-levers",
+        "name": {
+          "en": "Move Levers",
+          "ru": "Переместить рычаги"
+        },
+        "summary": {
+          "en": "Move up to two levers up or down to operate the apparatus.",
+          "ru": "Переместите до двух рычагов вверх или вниз, чтобы управлять аппаратом."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "a successful DC 20 Intelligence (Investigation) check",
+      "reason": "The check to find the catch cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "**Armor Class** 20\n\n**Hit Points** 200",
+      "reason": "The apparatus's own armor class and hit points are not character effects.",
+      "kind": "other"
+    },
+    {
+      "quote": "**Speed** 30 ft., swim 30 ft. (or 0 ft. for both if the legs and tail aren't extended)",
+      "reason": "The apparatus's movement speeds cannot be represented as the holder's speeds.",
+      "kind": "movement"
+    },
+    {
+      "quote": "**Damage Immunities** poison, psychic",
+      "reason": "The apparatus's own damage immunities cannot be represented as the holder's defenses.",
+      "kind": "other"
+    },
+    {
+      "quote": "The compartment holds enough air for 10 hours of breathing, divided by the number of breathing creatures inside.",
+      "reason": "The shared air supply is not a supported resource.",
+      "kind": "other"
+    },
+    {
+      "quote": "Below that, the vehicle takes 2d6 bludgeoning damage per minute from pressure.",
+      "reason": "Recurring damage to the apparatus cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "as many as two of the apparatus's levers",
+      "reason": "The number of levers operated per action cannot be represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "Each extended claw makes the following melee weapon attack: +8 to hit, reach 5 ft., one target. Hit: 7 (2d6) bludgeoning damage.",
+      "reason": "The apparatus's claw attacks have their own attack bonus and damage.",
+      "kind": "other"
+    },
+    {
+      "quote": "Hit: The target is grappled (escape DC 15).",
+      "reason": "The claw attack can grapple its target.",
+      "kind": "rider"
+    },
+    {
+      "quote": "The apparatus sinks as much as 20 feet in liquid.",
+      "reason": "Movement of the apparatus cannot be represented as the holder's speed.",
+      "kind": "movement"
+    },
+    {
+      "quote": "The apparatus rises up to 20 feet in liquid.",
+      "reason": "Movement of the apparatus cannot be represented as the holder's speed.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
