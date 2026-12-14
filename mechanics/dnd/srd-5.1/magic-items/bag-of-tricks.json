@@ -8,13 +8,152 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "throw-fuzzy-object",
+          "name": "Throw Fuzzy Object",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Pull a fuzzy object from the bag and throw it; it transforms into a creature.",
+          "range": {
+            "kind": "distance",
+            "normal": 20
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "command-creature",
+          "name": "Command Creature",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Command the creature's movement and action on its next turn, or give it general orders."
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "throw-fuzzy-object",
+          "name": "Бросить пушистый предмет",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Достаньте пушистый предмет из сумки и бросьте его; он превратится в существо.",
+          "range": {
+            "kind": "distance",
+            "normal": 20
+          },
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "command-creature",
+          "name": "Командовать существом",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Командуйте перемещением и действием существа в его следующий ход или отдайте ему общие приказы."
+        }
+      ],
+      "uses": {
+        "max": 3,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
+    }
   },
-  "blocked": [
-    "critic [unstated]: actions[0].range — The text gives the distance the object can be thrown, but does not give the action a target or an area whose creatures take damage, are healed, or roll. The range should be null. («throw it up to 20 feet»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "throw-fuzzy-object",
+        "name": {
+          "en": "Throw Fuzzy Object",
+          "ru": "Бросить пушистый предмет"
+        },
+        "summary": {
+          "en": "Pull a fuzzy object from the bag and throw it; it transforms into a creature.",
+          "ru": "Достаньте пушистый предмет из сумки и бросьте его; он превратится в существо."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 20,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "command-creature",
+        "name": {
+          "en": "Command Creature",
+          "ru": "Командовать существом"
+        },
+        "summary": {
+          "en": "Command the creature's movement and action on its next turn, or give it general orders.",
+          "ru": "Командуйте перемещением и действием существа в его следующий ход или отдайте ему общие приказы."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "all"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "20",
+      "quote": "throw it up to 20 feet"
+    },
+    {
+      "value": "1",
+      "quote": "Once three fuzzy objects have been pulled from the bag"
+    },
+    {
+      "value": "3",
+      "quote": "Once three fuzzy objects have been pulled from the bag"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you determine by rolling a d8 and consulting the table that corresponds to the bag's color",
+      "reason": "The creature is determined by a die roll and a table.",
+      "kind": "choice"
+    }
   ],
   "run": {
     "mode": "codex",

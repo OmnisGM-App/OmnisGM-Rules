@@ -8,15 +8,229 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "sprinkle-on-water",
+          "name": "Sprinkle on Water",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Sprinkle a pinch over water, turning up to a 15-foot Cube of water into a pellet.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "smash-pellet",
+          "name": "Smash Pellet",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Smash a pellet against a hard surface to release its absorbed water."
+        },
+        {
+          "key": "sprinkle-on-elemental",
+          "name": "Sprinkle on Elemental",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Sprinkle a pinch on an Elemental composed mostly of water.",
+          "save": {
+            "ability": "con",
+            "dc": 13,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          },
+          "damageParts": [
+            {
+              "dice": "10d6",
+              "type": "Necrotic"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d6",
+          "bonus": 4
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "sprinkle-on-water",
+          "name": "Посыпать на воду",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Посыпьте щепотку пыли на воду, превратив воду объёмом до 15-футового Куба в гранулу.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "smash-pellet",
+          "name": "Разбить гранулу",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Разбейте гранулу о твёрдую поверхность, чтобы высвободить поглощённую воду."
+        },
+        {
+          "key": "sprinkle-on-elemental",
+          "name": "Посыпать на Элементаля",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Посыпьте щепотку пыли на Элементаля, состоящего в основном из воды.",
+          "save": {
+            "ability": "con",
+            "dc": 13,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "distance",
+            "normal": 5
+          },
+          "damageParts": [
+            {
+              "dice": "10d6",
+              "type": "Necrotic"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d6",
+          "bonus": 4
+        }
+      }
+    }
   },
-  "blocked": [
-    "quote check: quote «1d6 + 4 pinches» does not contain «1»",
-    "quote check: «1» has no quote from the text"
+  "answer": {
+    "actions": [
+      {
+        "key": "sprinkle-on-water",
+        "name": {
+          "en": "Sprinkle on Water",
+          "ru": "Посыпать на воду"
+        },
+        "summary": {
+          "en": "Sprinkle a pinch over water, turning up to a 15-foot Cube of water into a pellet.",
+          "ru": "Посыпьте щепотку пыли на воду, превратив воду объёмом до 15-футового Куба в гранулу."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "smash-pellet",
+        "name": {
+          "en": "Smash Pellet",
+          "ru": "Разбить гранулу"
+        },
+        "summary": {
+          "en": "Smash a pellet against a hard surface to release its absorbed water.",
+          "ru": "Разбейте гранулу о твёрдую поверхность, чтобы высвободить поглощённую воду."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "sprinkle-on-elemental",
+        "name": {
+          "en": "Sprinkle on Elemental",
+          "ru": "Посыпать на Элементаля"
+        },
+        "summary": {
+          "en": "Sprinkle a pinch on an Elemental composed mostly of water.",
+          "ru": "Посыпьте щепотку пыли на Элементаля, состоящего в основном из воды."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 13,
+          "onSuccess": "half"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 5,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "10d6",
+            "bonus": null,
+            "type": "Necrotic"
+          }
+        ],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": "1d6+4",
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d6+4",
+      "quote": "1d6 + 4 pinches"
+    },
+    {
+      "value": "1",
+      "quote": "a pinch"
+    },
+    {
+      "value": "5",
+      "quote": "within 5 feet"
+    },
+    {
+      "value": "13",
+      "quote": "DC 13"
+    },
+    {
+      "value": "10d6",
+      "quote": "10d6 Necrotic damage"
+    }
   ],
+  "gaps": [],
   "run": {
     "mode": "codex",
     "at": "2026-12-14",
