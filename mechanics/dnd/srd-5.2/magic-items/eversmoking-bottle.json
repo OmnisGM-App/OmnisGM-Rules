@@ -3,7 +3,7 @@
   "basedOn": "e71a18a1c78a0405",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,22 +13,22 @@
     "en": {
       "actions": [
         {
-          "key": "open",
-          "name": "Open the bottle",
+          "key": "open-bottle",
+          "name": "Open Bottle",
           "actionType": "action",
           "roll": "none",
-          "summary": "Open the bottle to release a growing cloud of smoke."
+          "summary": "Open the bottle to release a cloud of smoke."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "open",
+          "key": "open-bottle",
           "name": "Открыть колбу",
           "actionType": "action",
           "roll": "none",
-          "summary": "Откройте колбу, чтобы выпустить растущее облако дыма."
+          "summary": "Откройте колбу, чтобы выпустить облако дыма."
         }
       ]
     }
@@ -36,14 +36,14 @@
   "answer": {
     "actions": [
       {
-        "key": "open",
+        "key": "open-bottle",
         "name": {
-          "en": "Open the bottle",
+          "en": "Open Bottle",
           "ru": "Открыть колбу"
         },
         "summary": {
-          "en": "Open the bottle to release a growing cloud of smoke.",
-          "ru": "Откройте колбу, чтобы выпустить растущее облако дыма."
+          "en": "Open the bottle to release a cloud of smoke.",
+          "ru": "Откройте колбу, чтобы выпустить облако дыма."
         },
         "actionType": "action",
         "roll": "none",
@@ -63,7 +63,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

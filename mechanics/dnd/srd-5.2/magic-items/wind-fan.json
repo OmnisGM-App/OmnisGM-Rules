@@ -3,7 +3,7 @@
   "basedOn": "d29a7b14ffacf108",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -16,7 +16,8 @@
           "key": "gust-of-wind",
           "name": "Gust of Wind",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cast Gust of Wind from the fan (save DC 13)."
         }
       ]
     },
@@ -26,7 +27,8 @@
           "key": "gust-of-wind",
           "name": "Порыв ветра",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Сотворите из веера «Порыв ветра» (СЛ спасброска 13)."
         }
       ]
     }
@@ -39,7 +41,10 @@
           "en": "Gust of Wind",
           "ru": "Порыв ветра"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Gust of Wind from the fan (save DC 13).",
+          "ru": "Сотворите из веера «Порыв ветра» (СЛ спасброска 13)."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -57,19 +62,19 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "cast *Gust of Wind* (save DC 13)",
+      "quote": "you can cast *Gust of Wind* (save DC 13) from it",
       "reason": "The item casts a spell with a specified save DC.",
       "kind": "spell"
     },
     {
-      "quote": "Each subsequent time the fan is used before the next dawn, it has a cumulative 20 percent chance of not working",
-      "reason": "The cumulative chance of failure cannot be tracked.",
+      "quote": "Each subsequent time the fan is used before the next dawn, it has a cumulative 20 percent chance of not working; if the fan fails to work, it tears into useless, nonmagical tatters.",
+      "reason": "The cumulative failure chance and destruction are not tracked.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

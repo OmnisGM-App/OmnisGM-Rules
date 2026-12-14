@@ -3,7 +3,7 @@
   "basedOn": "c77235cccb5cb46d",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,9 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink Potion",
+          "name": "Drink",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Your physical age decreases, subject to a minimum and a cumulative chance of aging on subsequent uses."
+          "roll": "none"
         }
       ]
     },
@@ -25,10 +24,9 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
+          "name": "Выпить",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Ваш физический возраст уменьшается до указанного минимума; при последующем употреблении есть накопительный шанс постареть."
+          "roll": "none"
         }
       ]
     }
@@ -38,13 +36,10 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink Potion",
-          "ru": "Выпить зелье"
+          "en": "Drink",
+          "ru": "Выпить"
         },
-        "summary": {
-          "en": "Your physical age decreases, subject to a minimum and a cumulative chance of aging on subsequent uses.",
-          "ru": "Ваш физический возраст уменьшается до указанного минимума; при последующем употреблении есть накопительный шанс постареть."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -63,18 +58,18 @@
   "gaps": [
     {
       "quote": "your physical age is reduced by 1d6 + 6 years, to a minimum of 13 years",
-      "reason": "The sheet cannot track the change to physical age.",
+      "reason": "The sheet cannot track this change to physical age.",
       "kind": "other"
     },
     {
       "quote": "there is 10 percent cumulative chance that you instead age by 1d6 + 6 years",
-      "reason": "The sheet cannot track the cumulative chance and resulting age change.",
+      "reason": "The sheet cannot track the cumulative chance or the resulting change to physical age.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

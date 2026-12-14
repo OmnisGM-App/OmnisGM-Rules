@@ -3,7 +3,7 @@
   "basedOn": "1a5762ca30fa1178",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Insect Cloud",
           "actionType": "action",
           "roll": "none",
+          "summary": "Create a swarm of harmless insects that heavily obscures the area for creatures other than you.",
           "cost": {
             "amount": 1
           }
@@ -58,6 +59,7 @@
           "name": "Облако насекомых",
           "actionType": "action",
           "roll": "none",
+          "summary": "Создать рой безвредных насекомых, сильно затемняющий область для других существ.",
           "cost": {
             "amount": 1
           }
@@ -101,7 +103,10 @@
           "en": "Insect Cloud",
           "ru": "Облако насекомых"
         },
-        "summary": null,
+        "summary": {
+          "en": "Create a swarm of harmless insects that heavily obscures the area for creatures other than you.",
+          "ru": "Создать рой безвредных насекомых, сильно затемняющий область для других существ."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -161,7 +166,7 @@
   "quotes": [
     {
       "value": "10",
-      "quote": "This staff has 10 charges"
+      "quote": "This staff has 10 charges."
     },
     {
       "value": "1",
@@ -177,24 +182,29 @@
     },
     {
       "value": "1d6+4",
-      "quote": "The staff regains 1d6 + 4 expended charges daily at dawn"
+      "quote": "1d6 + 4 expended charges daily at dawn."
     }
   ],
   "gaps": [
     {
-      "quote": "you can cast one of the spells on the following table from it",
-      "reason": "The staff casts the listed spells.",
+      "quote": "Giant Insect",
+      "reason": "The staff casts this spell.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Insect Plague",
+      "reason": "The staff casts this spell.",
       "kind": "spell"
     },
     {
       "quote": "If you expend the last charge, roll 1d20. On a 1, a swarm of insects consumes and destroys the staff, then disperses.",
-      "reason": "The last charge triggers a roll that can destroy the staff.",
+      "reason": "The last-charge roll and destruction are not tracked.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

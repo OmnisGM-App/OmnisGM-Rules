@@ -3,7 +3,7 @@
   "basedOn": "ae029f7e89dda789",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -276,19 +276,23 @@
     },
     {
       "value": "2d10",
-      "quote": "2d10 Radiant damage"
+      "quote": "an extra 2d10 Radiant damage"
+    },
+    {
+      "value": "0",
+      "quote": "Advantage on saving throws against spells and other magical effects"
     }
   ],
   "gaps": [
     {
       "quote": "You and all creatures Friendly to you in the Emanation have Advantage on saving throws against spells and other magical effects.",
-      "reason": "The sheet cannot apply the saving throw benefit to other creatures.",
+      "reason": "The benefit to other creatures is not tracked.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

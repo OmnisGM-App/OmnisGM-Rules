@@ -3,7 +3,7 @@
   "basedOn": "6904142303df1cb1",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Summon Air Elemental",
           "actionType": "action",
           "roll": "none",
+          "summary": "Summon an Air Elemental for up to 1 hour.",
           "cost": {
             "amount": 1
           }
@@ -37,6 +38,7 @@
           "name": "Призвать воздушного элементаля",
           "actionType": "action",
           "roll": "none",
+          "summary": "Призовите воздушного элементаля на срок до 1 часа.",
           "cost": {
             "amount": 1
           }
@@ -59,7 +61,10 @@
           "en": "Summon Air Elemental",
           "ru": "Призвать воздушного элементаля"
         },
-        "summary": null,
+        "summary": {
+          "en": "Summon an Air Elemental for up to 1 hour.",
+          "ru": "Призовите воздушного элементаля на срок до 1 часа."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -77,7 +82,7 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "1"
+        "dawn": "all"
       },
       "maxDice": null,
       "manual": null
@@ -87,13 +92,13 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "can't be used this way again until the next dawn"
+      "quote": "The censer can't be used this way again until the next dawn."
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

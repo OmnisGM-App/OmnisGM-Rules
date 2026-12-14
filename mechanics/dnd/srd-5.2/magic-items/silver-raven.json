@@ -3,7 +3,7 @@
   "basedOn": "f8e189920bff2fba",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "transform",
-          "name": "Transform Figurine",
+          "key": "animate-figurine",
+          "name": "Animate Figurine",
           "actionType": "action",
           "roll": "none",
-          "summary": "Throw the figurine to a point on the ground, where it becomes a raven for up to 12 hours.",
+          "summary": "Throw the figurine to a point on the ground to turn it into a raven.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -43,11 +43,11 @@
     "ru": {
       "actions": [
         {
-          "key": "transform",
-          "name": "Превращение фигурки",
+          "key": "animate-figurine",
+          "name": "Оживить фигурку",
           "actionType": "action",
           "roll": "none",
-          "summary": "Бросьте фигурку в точку на земле, где она станет вороном на срок до 12 часов.",
+          "summary": "Бросьте фигурку в точку на земле, чтобы превратить её в ворона.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -74,14 +74,14 @@
   "answer": {
     "actions": [
       {
-        "key": "transform",
+        "key": "animate-figurine",
         "name": {
-          "en": "Transform Figurine",
-          "ru": "Превращение фигурки"
+          "en": "Animate Figurine",
+          "ru": "Оживить фигурку"
         },
         "summary": {
-          "en": "Throw the figurine to a point on the ground, where it becomes a raven for up to 12 hours.",
-          "ru": "Бросьте фигурку в точку на земле, где она станет вороном на срок до 12 часов."
+          "en": "Throw the figurine to a point on the ground to turn it into a raven.",
+          "ru": "Бросьте фигурку в точку на земле, чтобы превратить её в ворона."
         },
         "actionType": "action",
         "roll": "none",
@@ -136,27 +136,27 @@
   "quotes": [
     {
       "value": "60",
-      "quote": "within 60 feet"
+      "quote": "a point on the ground within 60 feet of yourself"
     },
     {
       "value": "1",
-      "quote": "Once it has been used"
+      "quote": "Once it has been used, it can't be used again until 2 days have passed."
     },
     {
-      "value": "2 days",
-      "quote": "until 2 days have passed"
+      "value": "2",
+      "quote": "2 days"
     }
   ],
   "gaps": [
     {
       "quote": "the figurine grants you the ability to cast *Animal Messenger* on it",
-      "reason": "The item grants a spell whose effects are not specified here.",
+      "reason": "The granted spell is not represented by the action fields.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

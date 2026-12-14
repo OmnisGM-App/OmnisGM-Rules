@@ -3,7 +3,7 @@
   "basedOn": "50c0004d3f1ae635",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Ultimate End",
           "actionType": "action",
           "roll": "save",
-          "summary": "Target a creature on the ground; on a failed save it is destroyed, and on a successful save it takes Psychic damage.",
+          "summary": "Expend a charge to open a fissure beneath a creature you can see on the ground.",
           "save": {
             "ability": "dex",
             "dc": 20,
@@ -63,7 +63,7 @@
           "name": "Окончательный конец",
           "actionType": "action",
           "roll": "save",
-          "summary": "Выберите существо на земле; при провале спасброска оно уничтожается, а при успехе получает психический урон.",
+          "summary": "Израсходуйте заряд, чтобы открыть трещину под видимым существом на земле.",
           "save": {
             "ability": "dex",
             "dc": 20,
@@ -112,8 +112,8 @@
           "ru": "Окончательный конец"
         },
         "summary": {
-          "en": "Target a creature on the ground; on a failed save it is destroyed, and on a successful save it takes Psychic damage.",
-          "ru": "Выберите существо на земле; при провале спасброска оно уничтожается, а при успехе получает психический урон."
+          "en": "Expend a charge to open a fissure beneath a creature you can see on the ground.",
+          "ru": "Израсходуйте заряд, чтобы открыть трещину под видимым существом на земле."
         },
         "actionType": "action",
         "roll": "save",
@@ -199,28 +199,28 @@
   "gaps": [
     {
       "quote": "A creature that isn't a Fiend or an Undead that touches the talisman takes 8d6 Necrotic damage and takes the damage again each time it ends its turn holding or carrying the talisman.",
-      "reason": "Damage on touching or carrying the talisman depends on creature type and a recurring trigger.",
+      "reason": "Damage on touching and recurring damage while carrying the item cannot be represented as a passive effect.",
       "kind": "trigger"
     },
     {
       "quote": "If the target is a Celestial, it has Disadvantage on the save.",
-      "reason": "The target's save has disadvantage depending on its creature type.",
+      "reason": "The target's conditional disadvantage cannot be represented on the action's save.",
       "kind": "other"
     },
     {
-      "quote": "On a failed save, the target falls into the fissure and is destroyed",
-      "reason": "The target is destroyed on a failed save.",
+      "quote": "On a failed save, the target falls into the fissure and is destroyed, leaving no remains.",
+      "reason": "Destruction on a failed save is not representable.",
       "kind": "other"
     },
     {
-      "quote": "On a successful save, the target isn't cast into the fissure but takes 4d6 Psychic damage",
-      "reason": "Damage applies only on a successful save.",
+      "quote": "On a successful save, the target isn't cast into the fissure but takes 4d6 Psychic damage from the ordeal.",
+      "reason": "Damage dealt only on a successful save cannot be represented by the action's damage parts.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

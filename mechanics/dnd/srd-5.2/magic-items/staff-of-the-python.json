@@ -3,7 +3,7 @@
   "basedOn": "0eca26fca4c9637d",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "giant-constrictor-snake",
-          "name": "Giant Constrictor Snake",
+          "key": "transform-staff",
+          "name": "Transform Staff",
           "actionType": "action",
           "roll": "none",
-          "summary": "Throw the staff into an unoccupied space, where it becomes a Giant Constrictor Snake.",
+          "summary": "Throw the staff into an unoccupied space, where it becomes a Giant Constrictor Snake under your control.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -36,11 +36,11 @@
     "ru": {
       "actions": [
         {
-          "key": "giant-constrictor-snake",
-          "name": "Гигантский удав",
+          "key": "transform-staff",
+          "name": "Превращение посоха",
           "actionType": "action",
           "roll": "none",
-          "summary": "Бросьте посох в свободное пространство, где он превращается в гигантского удава.",
+          "summary": "Бросить посох в свободное пространство, где он превратится в подконтрольного гигантского удава.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -60,14 +60,14 @@
   "answer": {
     "actions": [
       {
-        "key": "giant-constrictor-snake",
+        "key": "transform-staff",
         "name": {
-          "en": "Giant Constrictor Snake",
-          "ru": "Гигантский удав"
+          "en": "Transform Staff",
+          "ru": "Превращение посоха"
         },
         "summary": {
-          "en": "Throw the staff into an unoccupied space, where it becomes a Giant Constrictor Snake.",
-          "ru": "Бросьте посох в свободное пространство, где он превращается в гигантского удава."
+          "en": "Throw the staff into an unoccupied space, where it becomes a Giant Constrictor Snake under your control.",
+          "ru": "Бросить посох в свободное пространство, где он превратится в подконтрольного гигантского удава."
         },
         "actionType": "action",
         "roll": "none",
@@ -103,17 +103,21 @@
   "quotes": [
     {
       "value": "10",
-      "quote": "an unoccupied space within 10 feet of you"
+      "quote": "within 10 feet of you"
     },
     {
       "value": "1",
       "quote": "you can't use the staff's property again for 1 hour"
+    },
+    {
+      "value": "1 hour",
+      "quote": "for 1 hour"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "06985ebfd001976a",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,237 +13,35 @@
     "en": {
       "effects": [
         {
-          "target": "checks.str",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "checks.dex",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "checks.con",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "checks.int",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "checks.wis",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "checks.cha",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Acrobatics",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Animal Handling",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Arcana",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Athletics",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Deception",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.History",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Insight",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Intimidation",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Investigation",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Medicine",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Nature",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Perception",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Performance",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Persuasion",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Religion",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Sleight of Hand",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Stealth",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Survival",
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "checks.str",
+              "checks.dex",
+              "checks.con",
+              "checks.int",
+              "checks.wis",
+              "checks.cha",
+              "skills.Acrobatics",
+              "skills.Animal Handling",
+              "skills.Arcana",
+              "skills.Athletics",
+              "skills.Deception",
+              "skills.History",
+              "skills.Insight",
+              "skills.Intimidation",
+              "skills.Investigation",
+              "skills.Medicine",
+              "skills.Nature",
+              "skills.Perception",
+              "skills.Performance",
+              "skills.Persuasion",
+              "skills.Religion",
+              "skills.Sleight of Hand",
+              "skills.Stealth",
+              "skills.Survival"
+            ]
+          },
           "op": "add",
           "value": 0,
           "terms": [
@@ -317,237 +115,35 @@
     "ru": {
       "effects": [
         {
-          "target": "checks.str",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "checks.dex",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "checks.con",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "checks.int",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "checks.wis",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "checks.cha",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Acrobatics",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Animal Handling",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Arcana",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Athletics",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Deception",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.History",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Insight",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Intimidation",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Investigation",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Medicine",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Nature",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Perception",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Performance",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Persuasion",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Religion",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Sleight of Hand",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Stealth",
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 1
-            }
-          ]
-        },
-        {
-          "target": "skills.Survival",
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "checks.str",
+              "checks.dex",
+              "checks.con",
+              "checks.int",
+              "checks.wis",
+              "checks.cha",
+              "skills.Acrobatics",
+              "skills.Animal Handling",
+              "skills.Arcana",
+              "skills.Athletics",
+              "skills.Deception",
+              "skills.History",
+              "skills.Insight",
+              "skills.Intimidation",
+              "skills.Investigation",
+              "skills.Medicine",
+              "skills.Nature",
+              "skills.Perception",
+              "skills.Performance",
+              "skills.Persuasion",
+              "skills.Religion",
+              "skills.Sleight of Hand",
+              "skills.Stealth",
+              "skills.Survival"
+            ]
+          },
           "op": "add",
           "value": 0,
           "terms": [
@@ -623,353 +219,40 @@
     "actions": [],
     "effects": [
       {
-        "target": "checks.str",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "checks.dex",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "checks.con",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "checks.int",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "checks.wis",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "checks.cha",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Acrobatics",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Animal Handling",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Arcana",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Athletics",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Deception",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.History",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Insight",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Intimidation",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Investigation",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Medicine",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Nature",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Perception",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Performance",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Persuasion",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Religion",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Sleight of Hand",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Stealth",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "skills.Survival",
-        "roll": null,
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "checks.str",
+            "checks.dex",
+            "checks.con",
+            "checks.int",
+            "checks.wis",
+            "checks.cha",
+            "skills.Acrobatics",
+            "skills.Animal Handling",
+            "skills.Arcana",
+            "skills.Athletics",
+            "skills.Deception",
+            "skills.History",
+            "skills.Insight",
+            "skills.Intimidation",
+            "skills.Investigation",
+            "skills.Medicine",
+            "skills.Nature",
+            "skills.Perception",
+            "skills.Performance",
+            "skills.Persuasion",
+            "skills.Religion",
+            "skills.Sleight of Hand",
+            "skills.Stealth",
+            "skills.Survival"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
         "defence": null,
         "op": "add",
         "value": 1,
@@ -1079,13 +362,13 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "+1 bonus to ability checks and saving throws"
+      "quote": "+1 bonus"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

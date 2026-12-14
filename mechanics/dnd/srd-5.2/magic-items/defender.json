@@ -3,7 +3,7 @@
   "basedOn": "3047dca0fd99539e",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -151,13 +151,13 @@
   "gaps": [
     {
       "quote": "you can transfer some or all of the weapon's bonus to your Armor Class",
-      "reason": "The variable transfer changes attack, damage, and AC until the start of the next turn.",
+      "reason": "The sheet cannot represent transferring a variable portion of the weapon bonus to AC until the start of the next turn.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

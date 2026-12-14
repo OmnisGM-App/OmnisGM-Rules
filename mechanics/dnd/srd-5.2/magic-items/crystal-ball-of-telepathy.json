@@ -3,7 +3,7 @@
   "basedOn": "24452b5d7072b01b",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -23,6 +23,7 @@
           "name": "Suggestion",
           "actionType": "other",
           "roll": "none",
+          "summary": "Cast through the sensor on a creature you can see within 30 feet of it.",
           "range": {
             "kind": "distance",
             "normal": 30
@@ -53,6 +54,7 @@
           "name": "Внушение",
           "actionType": "other",
           "roll": "none",
+          "summary": "Сотворите через сенсор на видимое вами существо в пределах 30 футов от него.",
           "range": {
             "kind": "distance",
             "normal": 30
@@ -95,7 +97,10 @@
           "en": "Suggestion",
           "ru": "Внушение"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast through the sensor on a creature you can see within 30 feet of it.",
+          "ru": "Сотворите через сенсор на видимое вами существо в пределах 30 футов от него."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -126,29 +131,29 @@
   },
   "quotes": [
     {
-      "value": "1",
-      "quote": "You can't cast *Suggestion* in this way again until the next dawn."
-    },
-    {
       "value": "30",
       "quote": "within 30 feet of the spell's sensor"
+    },
+    {
+      "value": "1",
+      "quote": "You can't cast *Suggestion* in this way again until the next dawn."
     }
   ],
   "gaps": [
     {
       "quote": "you can cast *Scrying* (save DC 17) with it",
-      "reason": "The item casts a spell with a specified save DC.",
+      "reason": "The item casts Scrying with a specified save DC.",
       "kind": "spell"
     },
     {
       "quote": "You can also cast *Suggestion* (save DC 17) through the sensor",
-      "reason": "The item casts a spell with a specified save DC.",
+      "reason": "The item casts Suggestion with a specified save DC.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "e9f03b24e459f203",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,9 @@
           "name": "Drink",
           "actionType": "other",
           "roll": "none",
+          "range": {
+            "kind": "self"
+          },
           "damageParts": [
             {
               "dice": "",
@@ -38,6 +41,9 @@
           "name": "Выпить",
           "actionType": "other",
           "roll": "none",
+          "range": {
+            "kind": "self"
+          },
           "damageParts": [
             {
               "dice": "",
@@ -66,7 +72,11 @@
         "roll": "none",
         "ability": null,
         "save": null,
-        "range": null,
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
         "damageParts": [
           {
             "dice": "10",
@@ -91,13 +101,13 @@
   "gaps": [
     {
       "quote": "you are under the effect of the *Bless* spell (no Concentration required)",
-      "reason": "The spell effect is not represented by the potion's action.",
+      "reason": "The potion applies a spell effect.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

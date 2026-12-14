@@ -3,7 +3,7 @@
   "basedOn": "c0540faf546df0f4",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Move the Sphere",
           "actionType": "action",
           "roll": "none",
-          "summary": "Move a Sphere of Annihilation you control at the start of your turn."
+          "summary": "While you control a Sphere of Annihilation at the start of your turn, move it 10 feet plus 10 feet per point of your Intelligence modifier."
         }
       ],
       "effects": [
@@ -41,7 +41,7 @@
           "name": "Перемещение сферы",
           "actionType": "action",
           "roll": "none",
-          "summary": "Переместите Сферу уничтожения, которую вы контролируете в начале своего хода."
+          "summary": "Если вы контролируете Сферу уничтожения в начале своего хода, переместите её на 10 футов плюс 10 футов за каждую единицу вашего модификатора Интеллекта."
         }
       ],
       "effects": [
@@ -68,8 +68,8 @@
           "ru": "Перемещение сферы"
         },
         "summary": {
-          "en": "Move a Sphere of Annihilation you control at the start of your turn.",
-          "ru": "Переместите Сферу уничтожения, которую вы контролируете в начале своего хода."
+          "en": "While you control a Sphere of Annihilation at the start of your turn, move it 10 feet plus 10 feet per point of your Intelligence modifier.",
+          "ru": "Если вы контролируете Сферу уничтожения в начале своего хода, переместите её на 10 футов плюс 10 футов за каждую единицу вашего модификатора Интеллекта."
         },
         "actionType": "action",
         "roll": "none",
@@ -112,17 +112,22 @@
     "uses": null,
     "status": null
   },
-  "quotes": [],
+  "quotes": [
+    {
+      "value": "0",
+      "quote": "10 feet"
+    }
+  ],
   "gaps": [
     {
       "quote": "move it 10 feet plus a number of additional feet equal to 10 times your Intelligence modifier",
-      "reason": "The movement distance depends on the holder's Intelligence modifier and applies to the sphere.",
+      "reason": "Movement of another object depends on the Intelligence modifier.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "c930e2bdb2850bb2",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -131,18 +131,18 @@
   "gaps": [
     {
       "quote": "you can cast one of the following spells from it: Heal (expends 1 charge) or Resurrection (expends 5 charges)",
-      "reason": "The rod casts spells.",
+      "reason": "The rod casts the listed spells.",
       "kind": "spell"
     },
     {
       "quote": "If you expend the last charge, roll 1d20. On a 1, the rod disappears in a harmless burst of radiance.",
-      "reason": "The last charge can cause the rod to disappear.",
-      "kind": "trigger"
+      "reason": "The depletion roll is not represented.",
+      "kind": "charges"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

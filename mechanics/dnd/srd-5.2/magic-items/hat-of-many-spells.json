@@ -3,7 +3,7 @@
   "basedOn": "95f6d3ff46b2dedc",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,10 @@
           "name": "Unknown Spell",
           "actionType": "other",
           "roll": "none",
-          "summary": "Expend a spell slot and attempt an Intelligence (Arcana) check to cast an unknown Wizard spell. On a failed check, roll for a random effect."
+          "summary": "Attempt to cast an unknown Wizard spell by expending a spell slot and making an Intelligence (Arcana) check.",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "uses": {
@@ -36,7 +39,10 @@
           "name": "Неизвестное заклинание",
           "actionType": "other",
           "roll": "none",
-          "summary": "Израсходуйте ячейку заклинания и совершите проверку Интеллекта (Магия), чтобы попытаться сотворить неизвестное заклинание волшебника. При провале определите случайный эффект броском."
+          "summary": "Попытайтесь сотворить неизвестное заклинание волшебника, израсходовав ячейку заклинания и совершив проверку Интеллекта (Магия).",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "uses": {
@@ -58,8 +64,8 @@
           "ru": "Неизвестное заклинание"
         },
         "summary": {
-          "en": "Expend a spell slot and attempt an Intelligence (Arcana) check to cast an unknown Wizard spell. On a failed check, roll for a random effect.",
-          "ru": "Израсходуйте ячейку заклинания и совершите проверку Интеллекта (Магия), чтобы попытаться сотворить неизвестное заклинание волшебника. При провале определите случайный эффект броском."
+          "en": "Attempt to cast an unknown Wizard spell by expending a spell slot and making an Intelligence (Arcana) check.",
+          "ru": "Попытайтесь сотворить неизвестное заклинание волшебника, израсходовав ячейку заклинания и совершив проверку Интеллекта (Магия)."
         },
         "actionType": "other",
         "roll": "none",
@@ -67,7 +73,7 @@
         "save": null,
         "range": null,
         "damageParts": [],
-        "cost": null,
+        "cost": 1,
         "costMax": null
       }
     ],
@@ -76,8 +82,8 @@
       "max": 1,
       "maxFrom": null,
       "recharge": {
-        "short": "1",
-        "long": "1",
+        "short": "all",
+        "long": "all",
         "dawn": null
       },
       "maxDice": null,
@@ -88,34 +94,49 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "you can't use this property again until you finish a Short or Long Rest"
+      "quote": "you can't use this property again until you finish a Short or Long Rest."
     }
   ],
   "gaps": [
     {
       "quote": "make an Intelligence (Arcana) check (DC 10 plus the spell's level)",
-      "reason": "The action's ability check and its variable DC cannot be represented.",
+      "reason": "The action's ability check and variable DC cannot be represented.",
       "kind": "other"
     },
     {
-      "quote": "you must expend a spell slot of the spell's level",
-      "reason": "The action spends a spell slot whose level depends on the chosen spell.",
-      "kind": "charges"
-    },
-    {
-      "quote": "you cast the spell using its normal casting time",
-      "reason": "The item casts a chosen spell.",
+      "quote": "you can try to cast a level 1+ spell you don't know",
+      "reason": "The item allows a choice of spell to cast.",
       "kind": "spell"
     },
     {
+      "quote": "Once you decide on the spell, you must expend a spell slot of the spell's level.",
+      "reason": "The spell-slot expenditure is separate from the property's use.",
+      "kind": "charges"
+    },
+    {
       "quote": "On a failed check, you fail to cast the spell and a random effect occurs instead, determined by rolling on the following table.",
-      "reason": "The random table and its outcomes, including spells and conditions, cannot be represented as a single status.",
+      "reason": "The random table and its outcomes cannot be represented as a single action.",
       "kind": "choice"
+    },
+    {
+      "quote": "You have the Stunned condition until the end of your next turn",
+      "reason": "This condition is a random table outcome.",
+      "kind": "condition"
+    },
+    {
+      "quote": "You suffer a bout of \"magic sickness\" and have the Poisoned condition for 1 hour.",
+      "reason": "This condition is a random table outcome.",
+      "kind": "condition"
+    },
+    {
+      "quote": "You have the Petrified condition until the end of your next turn.",
+      "reason": "This condition is a random table outcome.",
+      "kind": "condition"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

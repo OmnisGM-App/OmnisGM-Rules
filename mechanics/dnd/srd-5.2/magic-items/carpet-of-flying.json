@@ -3,7 +3,7 @@
   "basedOn": "7e819171aaad4493",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -16,7 +16,8 @@
           "key": "fly",
           "name": "Make the Carpet Fly",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Use the command word to make the carpet hover and fly."
         }
       ]
     },
@@ -26,7 +27,8 @@
           "key": "fly",
           "name": "Заставить ковёр летать",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Произнесите командное слово, чтобы заставить ковёр парить и летать."
         }
       ]
     }
@@ -39,7 +41,10 @@
           "en": "Make the Carpet Fly",
           "ru": "Заставить ковёр летать"
         },
-        "summary": null,
+        "summary": {
+          "en": "Use the command word to make the carpet hover and fly.",
+          "ru": "Произнесите командное слово, чтобы заставить ковёр парить и летать."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -63,13 +68,13 @@
     },
     {
       "quote": "A carpet can carry up to twice the weight shown on the table, but its Fly Speed is halved if it carries more than its normal capacity.",
-      "reason": "The carpet's carrying capacity and conditional speed are not holder statistics.",
+      "reason": "The carpet's carrying capacity and conditional fly speed belong to the carpet.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

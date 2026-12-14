@@ -3,7 +3,7 @@
   "basedOn": "3c2701e1b9fd1924",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,22 +13,22 @@
     "en": {
       "actions": [
         {
-          "key": "break-gem",
+          "key": "break",
           "name": "Break the Gem",
           "actionType": "action",
           "roll": "none",
-          "summary": "Break the gem to summon an elemental; the gem ceases to be magical."
+          "summary": "Break the gem to summon an elemental and expend its magic."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "break-gem",
+          "key": "break",
           "name": "Разбить самоцвет",
           "actionType": "action",
           "roll": "none",
-          "summary": "Разбейте самоцвет, чтобы призвать элементаля; самоцвет перестаёт быть магическим."
+          "summary": "Разбейте самоцвет, чтобы призвать элементаля и исчерпать его магию."
         }
       ]
     }
@@ -36,14 +36,14 @@
   "answer": {
     "actions": [
       {
-        "key": "break-gem",
+        "key": "break",
         "name": {
           "en": "Break the Gem",
           "ru": "Разбить самоцвет"
         },
         "summary": {
-          "en": "Break the gem to summon an elemental; the gem ceases to be magical.",
-          "ru": "Разбейте самоцвет, чтобы призвать элементаля; самоцвет перестаёт быть магическим."
+          "en": "Break the gem to summon an elemental and expend its magic.",
+          "ru": "Разбейте самоцвет, чтобы призвать элементаля и исчерпать его магию."
         },
         "actionType": "action",
         "roll": "none",
@@ -63,7 +63,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

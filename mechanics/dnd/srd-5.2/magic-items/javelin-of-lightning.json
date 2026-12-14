@@ -3,7 +3,7 @@
   "basedOn": "bf9833bdd5b255aa",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Lightning Bolt",
           "actionType": "action",
           "roll": "save",
+          "summary": "Throw the weapon as a bolt of lightning instead of making a ranged attack roll.",
           "save": {
             "ability": "dex",
             "dc": 13,
@@ -68,6 +69,7 @@
           "name": "Удар молнии",
           "actionType": "action",
           "roll": "save",
+          "summary": "Бросьте оружие как молнию вместо совершения дальнобойной атаки.",
           "save": {
             "ability": "dex",
             "dc": 13,
@@ -121,7 +123,10 @@
           "en": "Lightning Bolt",
           "ru": "Удар молнии"
         },
-        "summary": null,
+        "summary": {
+          "en": "Throw the weapon as a bolt of lightning instead of making a ranged attack roll.",
+          "ru": "Бросьте оружие как молнию вместо совершения дальнобойной атаки."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -181,7 +186,7 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "all"
+        "dawn": "1"
       },
       "maxDice": null,
       "manual": null
@@ -189,10 +194,6 @@
     "status": null
   },
   "quotes": [
-    {
-      "value": "0",
-      "quote": "instead of Piercing damage"
-    },
     {
       "value": "120",
       "quote": "no farther than 120 feet"
@@ -213,7 +214,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

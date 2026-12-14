@@ -3,7 +3,7 @@
   "basedOn": "7416cbaa2e5dd4d7",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -16,19 +16,22 @@
           "key": "splash",
           "name": "Splash",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Produce 1 gallon of water."
         },
         {
           "key": "fountain",
           "name": "Fountain",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Produce 5 gallons of water."
         },
         {
           "key": "geyser",
           "name": "Geyser",
           "actionType": "action",
           "roll": "save",
+          "summary": "Produce a line of water that can affect one creature or object.",
           "save": {
             "ability": "str",
             "dc": 13,
@@ -52,19 +55,22 @@
           "key": "splash",
           "name": "Всплеск",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Произвести 1 галлон воды."
         },
         {
           "key": "fountain",
           "name": "Фонтан",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Произвести 5 галлонов воды."
         },
         {
           "key": "geyser",
           "name": "Гейзер",
           "actionType": "action",
           "roll": "save",
+          "summary": "Создать линию воды, которая может воздействовать на одно существо или один объект.",
           "save": {
             "ability": "str",
             "dc": 13,
@@ -91,7 +97,10 @@
           "en": "Splash",
           "ru": "Всплеск"
         },
-        "summary": null,
+        "summary": {
+          "en": "Produce 1 gallon of water.",
+          "ru": "Произвести 1 галлон воды."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -107,7 +116,10 @@
           "en": "Fountain",
           "ru": "Фонтан"
         },
-        "summary": null,
+        "summary": {
+          "en": "Produce 5 gallons of water.",
+          "ru": "Произвести 5 галлонов воды."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -123,7 +135,10 @@
           "en": "Geyser",
           "ru": "Гейзер"
         },
-        "summary": null,
+        "summary": {
+          "en": "Produce a line of water that can affect one creature or object.",
+          "ru": "Создать линию воды, которая может воздействовать на одно существо или один объект."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -165,19 +180,19 @@
   ],
   "gaps": [
     {
-      "quote": "have the Prone condition",
-      "reason": "The condition applies to the target on a failed save.",
-      "kind": "condition"
+      "quote": "One creature of your choice in the Line",
+      "reason": "The line affects one chosen creature.",
+      "kind": "count"
     },
     {
-      "quote": "One creature of your choice in the Line",
-      "reason": "Only one creature is affected.",
-      "kind": "count"
+      "quote": "have the Prone condition",
+      "reason": "The condition applies to a target that fails its save.",
+      "kind": "condition"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

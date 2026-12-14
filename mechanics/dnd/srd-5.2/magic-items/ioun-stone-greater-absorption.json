@@ -3,7 +3,7 @@
   "basedOn": "d3161ed3afc811d8",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -86,13 +86,13 @@
   "gaps": [
     {
       "quote": "cancel a spell of level 8 or lower",
-      "reason": "The spell-level limit and variable number of spell levels spent from the stone's budget cannot be represented on the action.",
+      "reason": "The maximum spell level and the number of levels spent from the stone's budget cannot be represented on the action.",
       "kind": "charges"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

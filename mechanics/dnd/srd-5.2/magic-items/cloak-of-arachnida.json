@@ -3,7 +3,7 @@
   "basedOn": "ee18d3756e312052",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "cast-web",
+          "key": "web",
           "name": "Web",
           "actionType": "other",
           "roll": "none",
+          "summary": "Cast Web; its web fills twice its normal area.",
           "cost": {
             "amount": 1
           }
@@ -53,10 +54,11 @@
     "ru": {
       "actions": [
         {
-          "key": "cast-web",
+          "key": "web",
           "name": "Паутина",
           "actionType": "other",
           "roll": "none",
+          "summary": "Сотворите Паутину; созданная паутина заполняет вдвое большую область, чем обычно.",
           "cost": {
             "amount": 1
           }
@@ -94,12 +96,15 @@
   "answer": {
     "actions": [
       {
-        "key": "cast-web",
+        "key": "web",
         "name": {
           "en": "Web",
           "ru": "Паутина"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Web; its web fills twice its normal area.",
+          "ru": "Сотворите Паутину; созданная паутина заполняет вдвое большую область, чем обычно."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -152,7 +157,7 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "1"
+        "dawn": "all"
       },
       "maxDice": null,
       "manual": null
@@ -163,23 +168,27 @@
     {
       "value": "1",
       "quote": "Once used, this property can't be used again until the next dawn."
+    },
+    {
+      "value": "0",
+      "quote": "You have a Climb Speed equal to your Speed"
     }
   ],
   "gaps": [
     {
       "quote": "You can't be caught in webs of any sort",
-      "reason": "Immunity to being caught in webs cannot be represented.",
+      "reason": "Immunity to being caught in webs has no effect address.",
       "kind": "immunity"
     },
     {
-      "quote": "You can cast *Web* (save DC 13). The web created by the spell fills twice its normal area.",
-      "reason": "The item casts a spell with a specified save DC and modified area.",
+      "quote": "You can cast *Web* (save DC 13).",
+      "reason": "The item casts Web with a specified save DC.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "6fed0c432c61b28f",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "apply",
-          "name": "Apply Sovereign Glue",
+          "key": "apply-glue",
+          "name": "Apply Glue",
           "actionType": "action",
           "roll": "none",
-          "summary": "Apply one ounce of glue to a surface; it sets in 1 minute.",
+          "summary": "Apply one ounce of glue to a surface.",
           "cost": {
             "amount": 1
           }
@@ -35,11 +35,11 @@
     "ru": {
       "actions": [
         {
-          "key": "apply",
-          "name": "Нанести суверенный клей",
+          "key": "apply-glue",
+          "name": "Нанести клей",
           "actionType": "action",
           "roll": "none",
-          "summary": "Нанесите одну унцию клея на поверхность; он застывает за 1 минуту.",
+          "summary": "Нанести одну унцию клея на поверхность.",
           "cost": {
             "amount": 1
           }
@@ -58,14 +58,14 @@
   "answer": {
     "actions": [
       {
-        "key": "apply",
+        "key": "apply-glue",
         "name": {
-          "en": "Apply Sovereign Glue",
-          "ru": "Нанести суверенный клей"
+          "en": "Apply Glue",
+          "ru": "Нанести клей"
         },
         "summary": {
-          "en": "Apply one ounce of glue to a surface; it sets in 1 minute.",
-          "ru": "Нанесите одну унцию клея на поверхность; он застывает за 1 минуту."
+          "en": "Apply one ounce of glue to a surface.",
+          "ru": "Нанести одну унцию клея на поверхность."
         },
         "actionType": "action",
         "roll": "none",
@@ -94,17 +94,17 @@
   "quotes": [
     {
       "value": "1d6+1",
-      "quote": "contains 1d6 + 1 ounces"
+      "quote": "1d6 + 1 ounces"
     },
     {
       "value": "1",
-      "quote": "1-foot"
+      "quote": "One ounce"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

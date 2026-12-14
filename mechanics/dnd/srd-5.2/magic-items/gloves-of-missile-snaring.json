@@ -3,7 +3,7 @@
   "basedOn": "fd675c6b854ad6d5",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,22 +13,22 @@
     "en": {
       "actions": [
         {
-          "key": "reduce-damage",
-          "name": "Reduce Damage",
+          "key": "snare-missile",
+          "name": "Snare Missile",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "When hit by a Ranged or Thrown weapon attack, use a free hand to reduce its damage by 1d10 plus your Dexterity modifier. If the damage is reduced to 0, you can catch sufficiently small ammunition or the weapon."
+          "summary": "Reduce damage from a ranged or thrown weapon attack by 1d10 plus your Dexterity modifier if you have a free hand."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "reduce-damage",
-          "name": "Снизить урон",
+          "key": "snare-missile",
+          "name": "Похищение снаряда",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Когда по вам попадает атака дальнобойным или метательным оружием, свободной рукой снизьте урон на 1d10 плюс модификатор Ловкости. Если урон снижен до 0, вы можете поймать достаточно маленький боеприпас или оружие."
+          "summary": "Снизьте урон от атаки дальнобойным или метательным оружием на 1d10 плюс модификатор Ловкости, если у вас есть свободная рука."
         }
       ]
     }
@@ -36,14 +36,14 @@
   "answer": {
     "actions": [
       {
-        "key": "reduce-damage",
+        "key": "snare-missile",
         "name": {
-          "en": "Reduce Damage",
-          "ru": "Снизить урон"
+          "en": "Snare Missile",
+          "ru": "Похищение снаряда"
         },
         "summary": {
-          "en": "When hit by a Ranged or Thrown weapon attack, use a free hand to reduce its damage by 1d10 plus your Dexterity modifier. If the damage is reduced to 0, you can catch sufficiently small ammunition or the weapon.",
-          "ru": "Когда по вам попадает атака дальнобойным или метательным оружием, свободной рукой снизьте урон на 1d10 плюс модификатор Ловкости. Если урон снижен до 0, вы можете поймать достаточно маленький боеприпас или оружие."
+          "en": "Reduce damage from a ranged or thrown weapon attack by 1d10 plus your Dexterity modifier if you have a free hand.",
+          "ru": "Снизьте урон от атаки дальнобойным или метательным оружием на 1d10 плюс модификатор Ловкости, если у вас есть свободная рука."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -63,13 +63,13 @@
   "gaps": [
     {
       "quote": "reduce the damage by 1d10 plus your Dexterity modifier",
-      "reason": "The action cannot represent this damage reduction.",
-      "kind": "other"
+      "reason": "The reaction reduces incoming damage by a die plus an ability modifier, which the action cannot represent.",
+      "kind": "damage-roll"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

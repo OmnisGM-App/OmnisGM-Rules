@@ -3,7 +3,7 @@
   "basedOn": "7c9da61257417bc9",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "reduce-movement",
-          "name": "Reduce Movement",
+          "name": "Reduce Forced Movement",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Reduce forced movement along the ground by up to 10 feet."
+          "summary": "Reduce movement against your will along the ground by up to 10 feet."
         }
       ],
       "effects": [
@@ -37,10 +37,10 @@
       "actions": [
         {
           "key": "reduce-movement",
-          "name": "Сократить перемещение",
+          "name": "Сократить принудительное перемещение",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Сократите вынужденное перемещение по земле на величину до 10 футов."
+          "summary": "Сократить принудительное перемещение по земле на величину до 10 футов."
         }
       ],
       "effects": [
@@ -62,12 +62,12 @@
       {
         "key": "reduce-movement",
         "name": {
-          "en": "Reduce Movement",
-          "ru": "Сократить перемещение"
+          "en": "Reduce Forced Movement",
+          "ru": "Сократить принудительное перемещение"
         },
         "summary": {
-          "en": "Reduce forced movement along the ground by up to 10 feet.",
-          "ru": "Сократите вынужденное перемещение по земле на величину до 10 футов."
+          "en": "Reduce movement against your will along the ground by up to 10 feet.",
+          "ru": "Сократить принудительное перемещение по земле на величину до 10 футов."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -112,13 +112,13 @@
   "gaps": [
     {
       "quote": "reduce the distance you are moved by up to 10 feet",
-      "reason": "Reducing forced movement is not represented by an effect.",
+      "reason": "The reduction to forced movement is not tracked.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

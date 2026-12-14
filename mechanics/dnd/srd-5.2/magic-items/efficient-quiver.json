@@ -3,7 +3,7 @@
   "basedOn": "85e026ff02c5e026",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -23,28 +23,28 @@
   "gaps": [
     {
       "quote": "The shortest compartment can hold up to 60 Arrows, Bolts, or similar objects.",
-      "reason": "The compartment's capacity is not tracked.",
+      "reason": "The sheet cannot track the compartment's capacity.",
       "kind": "count"
     },
     {
       "quote": "The midsize compartment holds up to 18 Javelins or similar objects.",
-      "reason": "The compartment's capacity is not tracked.",
+      "reason": "The sheet cannot track the compartment's capacity.",
       "kind": "count"
     },
     {
-      "quote": "The longest compartment holds up to 6 long objects, such as bows, Quarterstaffs, or Spears.",
-      "reason": "The compartment's capacity is not tracked.",
+      "quote": "The longest compartment holds up to 6 long objects",
+      "reason": "The sheet cannot track the compartment's capacity.",
       "kind": "count"
     },
     {
       "quote": "never weighing more than 2 pounds",
-      "reason": "The quiver's maximum weight is not represented.",
+      "reason": "The sheet cannot track the quiver's maximum weight.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

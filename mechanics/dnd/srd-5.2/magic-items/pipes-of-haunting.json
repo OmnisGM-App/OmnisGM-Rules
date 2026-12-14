@@ -3,7 +3,7 @@
   "basedOn": "948d7eab58341ff1",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Play the Pipes",
           "actionType": "action",
           "roll": "save",
-          "summary": "Chosen creatures within 30 feet must succeed on a DC 15 Wisdom saving throw or have the Frightened condition for 1 minute.",
+          "summary": "Creatures of your choice within 30 feet must succeed on a Wisdom saving throw or be Frightened for 1 minute.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -39,26 +39,6 @@
             "dice": "1d3"
           }
         }
-      },
-      "status": {
-        "name": "Frightened",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Frightened"
-          },
-          {
-            "op": "repeatSave",
-            "value": 0,
-            "repeatSave": {
-              "ability": "wis",
-              "dc": 15,
-              "at": "turnEnd",
-              "notSpell": true
-            }
-          }
-        ]
       }
     },
     "ru": {
@@ -68,7 +48,7 @@
           "name": "Сыграть на флейте",
           "actionType": "action",
           "roll": "save",
-          "summary": "Существа по вашему выбору в пределах 30 футов должны преуспеть в спасброске Мудрости со СЛ 15 или получить состояние «Испуганный» на 1 минуту.",
+          "summary": "Существа по вашему выбору в пределах 30 футов должны преуспеть в спасброске Мудрости или получить состояние «Испуганный» на 1 минуту.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -90,26 +70,6 @@
             "dice": "1d3"
           }
         }
-      },
-      "status": {
-        "name": "Испуганный",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Frightened"
-          },
-          {
-            "op": "repeatSave",
-            "value": 0,
-            "repeatSave": {
-              "ability": "wis",
-              "dc": 15,
-              "at": "turnEnd",
-              "notSpell": true
-            }
-          }
-        ]
       }
     }
   },
@@ -122,8 +82,8 @@
           "ru": "Сыграть на флейте"
         },
         "summary": {
-          "en": "Chosen creatures within 30 feet must succeed on a DC 15 Wisdom saving throw or have the Frightened condition for 1 minute.",
-          "ru": "Существа по вашему выбору в пределах 30 футов должны преуспеть в спасброске Мудрости со СЛ 15 или получить состояние «Испуганный» на 1 минуту."
+          "en": "Creatures of your choice within 30 feet must succeed on a Wisdom saving throw or be Frightened for 1 minute.",
+          "ru": "Существа по вашему выбору в пределах 30 футов должны преуспеть в спасброске Мудрости или получить состояние «Испуганный» на 1 минуту."
         },
         "actionType": "action",
         "roll": "save",
@@ -136,7 +96,7 @@
         },
         "range": {
           "kind": "self",
-          "normal": 30,
+          "normal": null,
           "max": null
         },
         "damageParts": [],
@@ -156,24 +116,7 @@
       "maxDice": null,
       "manual": null
     },
-    "status": {
-      "name": {
-        "en": "Frightened",
-        "ru": "Испуганный"
-      },
-      "effects": [],
-      "clearsOn": null,
-      "conditions": [
-        "Frightened"
-      ],
-      "turnRoll": null,
-      "repeatSave": {
-        "ability": "wis",
-        "dc": 15,
-        "at": "turnEnd"
-      },
-      "nested": null
-    }
+    "status": null
   },
   "quotes": [
     {
@@ -189,24 +132,30 @@
       "quote": "expend 1 charge"
     },
     {
-      "value": "30",
-      "quote": "within 30 feet"
-    },
-    {
       "value": "15",
       "quote": "DC 15 Wisdom saving throw"
     }
   ],
   "gaps": [
     {
+      "quote": "Each creature of your choice within 30 feet of you must succeed on a DC 15 Wisdom saving throw or have the Frightened condition for 1 minute.",
+      "reason": "The Frightened condition applies to creatures that fail the save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "A creature that fails the save repeats it at the end of each of its turns, ending the effect on itself on a success.",
+      "reason": "The target's repeated saving throw cannot be tracked without a target status.",
+      "kind": "trigger"
+    },
+    {
       "quote": "A creature that succeeds on its save is immune to the effect of these pipes for 24 hours.",
-      "reason": "Immunity to this item's effect cannot be tracked.",
+      "reason": "Immunity to this item's effect cannot be represented.",
       "kind": "immunity"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

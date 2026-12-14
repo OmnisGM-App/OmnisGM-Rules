@@ -3,7 +3,7 @@
   "basedOn": "b7371353ee325a8c",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Entangle",
           "actionType": "action",
           "roll": "save",
+          "summary": "Command the rope to entangle a creature.",
           "save": {
             "ability": "dex",
             "dc": 15,
@@ -36,6 +37,7 @@
           "name": "Опутать",
           "actionType": "action",
           "roll": "save",
+          "summary": "Прикажите верёвке опутать существо.",
           "save": {
             "ability": "dex",
             "dc": 15,
@@ -57,7 +59,10 @@
           "en": "Entangle",
           "ru": "Опутать"
         },
-        "summary": null,
+        "summary": {
+          "en": "Command the rope to entangle a creature.",
+          "ru": "Прикажите верёвке опутать существо."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -99,18 +104,18 @@
     },
     {
       "quote": "A target Restrained by the rope can take an action to make its choice of a DC 15 Strength (Athletics) or Dexterity (Acrobatics) check.",
-      "reason": "The target can make a choice of checks to escape.",
+      "reason": "The target can escape with a choice of ability checks.",
       "kind": "other"
     },
     {
       "quote": "The rope has AC 20, HP 20, and Immunity to Poison and Psychic damage. It regains 1 Hit Point every 5 minutes as long as it has at least 1 Hit Point.",
-      "reason": "The rope's own defenses, hit points, and regeneration are not character statistics.",
+      "reason": "The rope's own statistics and healing are not character effects.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
