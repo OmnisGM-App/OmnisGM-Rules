@@ -52,8 +52,11 @@ def hash_rules_text(record: dict) -> str:
 
 
 def file_errors(item: dict, ver: str, resource: str) -> list[str]:
-    """What the schema cannot see: the contract group of the file's resource and a real `run.at` date."""
-    errors = []
+    """What `inline` reads, whatever the schema check: the served keys and both sheets; the contract group of the file's resource and a real `run.at` date."""
+    errors = [f"no {key}" for key in (*INLINE_KEYS, "sheet") if key not in item]
+    sheet = item.get("sheet")
+    if isinstance(sheet, dict):
+        errors += [f"sheet: no {lang}" for lang in ("en", "ru") if lang not in sheet]
     want = codex_groups().get(ver, {}).get(resource)
     contract, run = item.get("contract"), item.get("run")
     got = contract.get("group") if isinstance(contract, dict) else None
