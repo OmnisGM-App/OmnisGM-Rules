@@ -3,7 +3,7 @@
   "basedOn": "75f0ec5773fb46ae",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -114,39 +114,49 @@
   },
   "quotes": [
     {
-      "value": "1",
-      "quote": "You can cast it once without a spell slot"
+      "value": "0",
+      "quote": "You have Advantage on saving throws"
     },
     {
-      "value": "all",
-      "quote": "regain the ability to cast it in that way when you finish a Long Rest"
+      "value": "1",
+      "quote": "You can cast it once without a spell slot"
     }
   ],
   "gaps": [
     {
-      "quote": "Choose a lineage from the Elven Lineages table",
-      "reason": "The lineage determines the granted sense, speed and spells.",
+      "quote": "Choose a lineage from the Elven Lineages table.",
+      "reason": "Lineage determines spells and other benefits.",
+      "kind": "choice"
+    },
+    {
+      "quote": "The range of your Darkvision increases to 120 feet.",
+      "reason": "The increased range depends on the chosen lineage.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Your Speed increases to 35 feet.",
+      "reason": "The speed increase depends on the chosen lineage.",
       "kind": "choice"
     },
     {
       "quote": "You can cast it once without a spell slot",
-      "reason": "Each higher-level lineage spell has its own free casting; the shared uses field cannot represent separate pools.",
-      "kind": "charges"
+      "reason": "Each higher-level lineage spell has its own free casting, and the spells depend on lineage.",
+      "kind": "spell"
     },
     {
       "quote": "magic can't put you to sleep",
-      "reason": "Immunity to magical sleep has no matching defence address.",
+      "reason": "The sheet cannot represent immunity to magical sleep.",
       "kind": "immunity"
     },
     {
       "quote": "You can finish a Long Rest in 4 hours",
-      "reason": "The shortened Long Rest duration has no field.",
+      "reason": "The shortened Long Rest is not represented.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

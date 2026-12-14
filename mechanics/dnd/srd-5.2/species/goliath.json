@@ -3,7 +3,7 @@
   "basedOn": "eb516ad9516949dc",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Cloud's Jaunt",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Teleport up to 30 feet.",
+          "summary": "Teleport to an unoccupied space you can see.",
           "range": {
             "kind": "distance",
             "normal": 30
@@ -31,7 +31,7 @@
           "name": "Stone's Endurance",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Reduce incoming damage by 1d12 plus your Constitution modifier.",
+          "summary": "Reduce damage by 1d12 plus your Constitution modifier.",
           "cost": {
             "amount": 1
           }
@@ -41,7 +41,7 @@
           "name": "Storm's Thunder",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Deal Thunder damage to a creature that damages you.",
+          "summary": "Deal Thunder damage to a nearby creature that damages you.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -61,7 +61,10 @@
           "name": "Large Form",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Become Large for 10 minutes."
+          "summary": "At level 5, become Large for 10 minutes.",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "effects": [
@@ -171,7 +174,7 @@
           "name": "Прыжок облака",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Телепортируйтесь на расстояние до 30 футов.",
+          "summary": "Телепортируйтесь в свободное пространство, которое видите.",
           "range": {
             "kind": "distance",
             "normal": 30
@@ -185,7 +188,7 @@
           "name": "Стойкость камня",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Уменьшите получаемый урон на 1d12 плюс модификатор Телосложения.",
+          "summary": "Уменьшите урон на 1d12 плюс модификатор Телосложения.",
           "cost": {
             "amount": 1
           }
@@ -195,7 +198,7 @@
           "name": "Гром бури",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Нанесите урон громом существу, причинившему вам урон.",
+          "summary": "Нанесите урон звуком находящемуся поблизости существу, которое нанесло вам урон.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -215,7 +218,10 @@
           "name": "Большая форма",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Станьте Большим на 10 минут."
+          "summary": "Начиная с 5-го уровня, станьте Большим на 10 минут.",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "effects": [
@@ -328,8 +334,8 @@
           "ru": "Прыжок облака"
         },
         "summary": {
-          "en": "Teleport up to 30 feet.",
-          "ru": "Телепортируйтесь на расстояние до 30 футов."
+          "en": "Teleport to an unoccupied space you can see.",
+          "ru": "Телепортируйтесь в свободное пространство, которое видите."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -351,8 +357,8 @@
           "ru": "Стойкость камня"
         },
         "summary": {
-          "en": "Reduce incoming damage by 1d12 plus your Constitution modifier.",
-          "ru": "Уменьшите получаемый урон на 1d12 плюс модификатор Телосложения."
+          "en": "Reduce damage by 1d12 plus your Constitution modifier.",
+          "ru": "Уменьшите урон на 1d12 плюс модификатор Телосложения."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -370,8 +376,8 @@
           "ru": "Гром бури"
         },
         "summary": {
-          "en": "Deal Thunder damage to a creature that damages you.",
-          "ru": "Нанесите урон громом существу, причинившему вам урон."
+          "en": "Deal Thunder damage to a nearby creature that damages you.",
+          "ru": "Нанесите урон звуком находящемуся поблизости существу, которое нанесло вам урон."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -399,8 +405,8 @@
           "ru": "Большая форма"
         },
         "summary": {
-          "en": "Become Large for 10 minutes.",
-          "ru": "Станьте Большим на 10 минут."
+          "en": "At level 5, become Large for 10 minutes.",
+          "ru": "Начиная с 5-го уровня, станьте Большим на 10 минут."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -408,7 +414,7 @@
         "save": null,
         "range": null,
         "damageParts": [],
-        "cost": null,
+        "cost": 1,
         "costMax": null
       }
     ],
@@ -601,6 +607,14 @@
       "quote": "Choose one of the following benefits"
     },
     {
+      "value": "60",
+      "quote": "a creature within 60 feet of you"
+    },
+    {
+      "value": "1d8",
+      "quote": "deal 1d8 Thunder damage"
+    },
+    {
       "value": "1d10",
       "quote": "deal 1d10 Fire damage"
     },
@@ -609,30 +623,18 @@
       "quote": "deal 1d6 Cold damage"
     },
     {
-      "value": "1d8",
-      "quote": "deal 1d8 Thunder damage"
-    },
-    {
-      "value": "60",
-      "quote": "a creature within 60 feet of you"
+      "value": "0",
+      "quote": "you have Advantage on Strength checks"
     },
     {
       "value": "10",
       "quote": "your Speed increases by 10 feet"
-    },
-    {
-      "value": "PB",
-      "quote": "a number of times equal to your Proficiency Bonus"
-    },
-    {
-      "value": "all",
-      "quote": "regain all expended uses when you finish a Long Rest"
     }
   ],
   "gaps": [
     {
       "quote": "Choose one of the following benefits",
-      "reason": "Only one Giant Ancestry benefit is selected.",
+      "reason": "Only one Giant Ancestry benefit is available.",
       "kind": "choice"
     },
     {
@@ -642,33 +644,38 @@
     },
     {
       "quote": "reduce its Speed by 10 feet until the start of your next turn",
-      "reason": "The target's temporary Speed reduction is not tracked.",
+      "reason": "The speed reduction applies to another creature.",
       "kind": "movement"
     },
     {
-      "quote": "When you hit a Large or smaller creature with an attack roll and deal damage to it, you can give that target the Prone condition.",
-      "reason": "The condition is a rider on a hit.",
+      "quote": "you can give that target the Prone condition",
+      "reason": "The condition is a rider on the hit.",
       "kind": "rider"
     },
     {
-      "quote": "roll 1d12. Add your Constitution modifier to the number rolled and reduce the damage by that total",
-      "reason": "The damage reduction roll and modifier are not tracked.",
+      "quote": "roll 1d12. Add your Constitution modifier to the number rolled and reduce the damage by that total.",
+      "reason": "Damage reduction based on a die and ability modifier is not represented.",
       "kind": "other"
     },
     {
-      "quote": "Once you use this trait, you can't use it again until you finish a Long Rest",
-      "reason": "Large Form has a separate once-per-Long-Rest use.",
-      "kind": "charges"
+      "quote": "Once you use this trait, you can't use it again until you finish a Long Rest.",
+      "reason": "Large Form has a separate once-per-Long-Rest use from Giant Ancestry.",
+      "kind": "count"
     },
     {
-      "quote": "you count as one size larger when determining your carrying capacity",
-      "reason": "The carrying capacity adjustment has no field.",
+      "quote": "you can change your size to Large",
+      "reason": "The temporary size change is not represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "You also count as one size larger when determining your carrying capacity.",
+      "reason": "The carrying capacity adjustment is not represented.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

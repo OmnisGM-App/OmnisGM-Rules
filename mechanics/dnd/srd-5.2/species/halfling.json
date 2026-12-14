@@ -3,7 +3,7 @@
   "basedOn": "d5debbdf2e915cc3",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -94,13 +94,18 @@
   "gaps": [
     {
       "quote": "When you roll a 1 on the d20 of a D20 Test, you can reroll the die, and you must use the new roll.",
-      "reason": "The sheet cannot represent rerolling a D20 Test.",
+      "reason": "The sheet cannot represent this conditional D20 Test reroll.",
+      "kind": "other"
+    },
+    {
+      "quote": "You can take the Hide action even when you are obscured only by a creature that is at least one size larger than you.",
+      "reason": "The sheet cannot represent this condition for taking the Hide action.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
