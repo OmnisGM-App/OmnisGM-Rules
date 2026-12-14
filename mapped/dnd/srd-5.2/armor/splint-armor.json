@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "098b04eff5e85465",
+    "ru": "b7ae39ada3da45d7"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "armor",
+    "data": {
+      "armor": {
+        "base": 17,
+        "category": "heavy"
+      },
+      "cost": {
+        "amount": 200,
+        "currency": "gp"
+      },
+      "effects": [
+        {
+          "op": "disadvantage",
+          "roll": {
+            "kind": "stat",
+            "statId": "skills.Stealth"
+          },
+          "value": 0
+        }
+      ],
+      "strengthReq": 15,
+      "type": "armor",
+      "weight": 60
+    },
+    "mechanics": true,
+    "subcategory": "heavy"
+  },
+  "ru": {
+    "category": "armor",
+    "data": {
+      "armor": {
+        "base": 17,
+        "category": "heavy"
+      },
+      "cost": {
+        "amount": 200,
+        "currency": "gp"
+      },
+      "effects": [
+        {
+          "op": "disadvantage",
+          "roll": {
+            "kind": "stat",
+            "statId": "skills.Stealth"
+          },
+          "value": 0
+        }
+      ],
+      "strengthReq": 15,
+      "type": "armor",
+      "weight": 60
+    },
+    "mechanics": true,
+    "subcategory": "heavy"
+  }
+}

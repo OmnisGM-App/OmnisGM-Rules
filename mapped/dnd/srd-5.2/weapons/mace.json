@@ -1,0 +1,113 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "eef8f748fc5fa42f",
+    "ru": "7867ca81cb4c42d4"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "attack",
+          "name": "Mace",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 5,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "mastery": "Sap",
+        "masteryId": "sap",
+        "properties": [],
+        "propertyIds": [],
+        "type": "melee"
+      },
+      "weight": 4
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "attack",
+          "name": "Булава",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 5,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "mastery": "Оглушение",
+        "masteryId": "sap",
+        "properties": [],
+        "propertyIds": [],
+        "type": "melee"
+      },
+      "weight": 4
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "8f0ad877a61fb254",
+    "ru": "66e5382bc2f2d9d9"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 20,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Antitoxin"
+        ],
+        "utilize": "Detect poisoned drink (DC 15), or identify alcohol (DC 10)"
+      },
+      "type": "gear",
+      "weight": 9
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 20,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Противоядие"
+        ],
+        "utilize": "Обнаружить отравленный напиток (СЛ 15) или определить алкоголь (СЛ 10)"
+      },
+      "type": "gear",
+      "weight": 9
+    },
+    "subcategory": "Tools"
+  }
+}

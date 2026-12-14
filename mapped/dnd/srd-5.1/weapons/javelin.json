@@ -1,0 +1,177 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "1d4a123c55363722",
+    "ru": "386d9946ceddb3fe"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Javelin",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "thrown",
+          "name": "Javelin (thrown)",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 120,
+            "normal": 30
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 5,
+        "currency": "sp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "properties": [
+          "Thrown (Range 30/120)"
+        ],
+        "propertyIds": [
+          "thrown"
+        ],
+        "type": "melee"
+      },
+      "weight": 2
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Копьё метательное",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "thrown",
+          "name": "Копьё метательное (метание)",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 120,
+            "normal": 30
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 5,
+        "currency": "sp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "properties": [
+          "Метательное (дистанция 30/120)"
+        ],
+        "propertyIds": [
+          "thrown"
+        ],
+        "type": "melee"
+      },
+      "weight": 2
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  }
+}

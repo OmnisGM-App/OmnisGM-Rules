@@ -1,0 +1,181 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "10adcf2ccd36c981",
+    "ru": "7e655c42ce6c3af9"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "attack",
+          "name": "Handaxe",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "thrown",
+          "name": "Handaxe (thrown)",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 60,
+            "normal": 20
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 5,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "properties": [
+          "Light",
+          "Thrown (Range 20/60)"
+        ],
+        "propertyIds": [
+          "light",
+          "thrown"
+        ],
+        "type": "melee"
+      },
+      "weight": 2
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "attack",
+          "name": "Ручной топорик",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "thrown",
+          "name": "Ручной топорик (метание)",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 60,
+            "normal": 20
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 5,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "properties": [
+          "Лёгкое",
+          "метательное (дистанция 20/60)"
+        ],
+        "propertyIds": [
+          "light",
+          "thrown"
+        ],
+        "type": "melee"
+      },
+      "weight": 2
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  }
+}

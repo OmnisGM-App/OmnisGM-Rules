@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "072e775a0c1730f7",
+    "ru": "97594dc2112ed2be"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 5,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Antitoxin",
+          "Candle",
+          "Healer's Kit",
+          "*Potion of Healing*"
+        ],
+        "utilize": "Identify a plant (DC 10)"
+      },
+      "type": "gear",
+      "weight": 3
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 5,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Противоядие",
+          "свеча",
+          "набор целителя",
+          "*зелье лечения*"
+        ],
+        "utilize": "Определить растение (СЛ 10)"
+      },
+      "type": "gear",
+      "weight": 3
+    },
+    "subcategory": "Tools"
+  }
+}

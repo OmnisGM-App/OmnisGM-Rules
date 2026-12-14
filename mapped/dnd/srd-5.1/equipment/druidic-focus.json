@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "0a6a2c0568c3aee0",
+    "ru": "e8e90d4d2df4c7f9"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "type": "gear"
+    },
+    "subcategory": "Adventuring Gear"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "type": "gear"
+    },
+    "subcategory": "Adventuring Gear"
+  }
+}

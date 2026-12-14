@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "f2fc9bb7970e2dbd",
+    "ru": "b4b1d4dc66198387"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "cha",
+        "craft": [
+          "Costume"
+        ],
+        "utilize": "Apply makeup (DC 10)"
+      },
+      "type": "gear",
+      "weight": 3
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "cha",
+        "craft": [
+          "Костюм"
+        ],
+        "utilize": "Нанести макияж (СЛ 10)"
+      },
+      "type": "gear",
+      "weight": 3
+    },
+    "subcategory": "Tools"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a6d66d77b86a3cc0",
+    "ru": "42cfd3a79fcfdaf5"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 5,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [
+          "Climber's Kit"
+        ],
+        "utilize": "Modify footwear to give Advantage on the wearer's next Dexterity (Acrobatics) check (DC 10)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 5,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [
+          "Набор для лазания"
+        ],
+        "utilize": "Модифицировать обувь, чтобы дать преимущество на следующую проверку Ловкости (Акробатика) носящего (СЛ 10)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  }
+}

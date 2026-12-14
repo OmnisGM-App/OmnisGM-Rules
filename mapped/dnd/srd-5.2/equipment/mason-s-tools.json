@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "91e6deb6a89fe908",
+    "ru": "eba74e797d5866d0"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "str",
+        "craft": [
+          "Block and Tackle"
+        ],
+        "utilize": "Chisel a symbol or hole in stone (DC 10)"
+      },
+      "type": "gear",
+      "weight": 8
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "str",
+        "craft": [
+          "Блок и полиспаст"
+        ],
+        "utilize": "Выдолбить символ или отверстие в камне (СЛ 10)"
+      },
+      "type": "gear",
+      "weight": 8
+    },
+    "subcategory": "Tools"
+  }
+}

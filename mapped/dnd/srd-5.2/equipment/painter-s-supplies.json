@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "cc82dd2a585acadd",
+    "ru": "fe39e063083ade3e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "wis",
+        "craft": [
+          "Druidic Focus",
+          "Holy Symbol"
+        ],
+        "utilize": "Paint a recognizable image of something you've seen (DC 10)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "wis",
+        "craft": [
+          "Друидический фокус",
+          "священный символ"
+        ],
+        "utilize": "Нарисовать узнаваемое изображение того, что вы видели (СЛ 10)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  }
+}

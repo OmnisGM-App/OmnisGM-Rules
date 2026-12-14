@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a39a4c10357d28dd",
+    "ru": "262ca389d4c33adb"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "armor",
+    "data": {
+      "armor": {
+        "base": 11,
+        "category": "light"
+      },
+      "armorDex": {},
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "type": "armor",
+      "weight": 10
+    },
+    "mechanics": true,
+    "subcategory": "light"
+  },
+  "ru": {
+    "category": "armor",
+    "data": {
+      "armor": {
+        "base": 11,
+        "category": "light"
+      },
+      "armorDex": {},
+      "cost": {
+        "amount": 10,
+        "currency": "gp"
+      },
+      "type": "armor",
+      "weight": 10
+    },
+    "mechanics": true,
+    "subcategory": "light"
+  }
+}

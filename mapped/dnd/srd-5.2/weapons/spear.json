@@ -1,0 +1,241 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4d5da27dfc8f2f0a",
+    "ru": "148d20066daec4d4"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Spear",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 8
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "two-handed",
+          "name": "Spear (two-handed)",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "thrown",
+          "name": "Spear (thrown)",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 60,
+            "normal": 20
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "mastery": "Sap",
+        "masteryId": "sap",
+        "properties": [
+          "Thrown (Range 20/60)",
+          "Versatile (1d8)"
+        ],
+        "propertyIds": [
+          "thrown",
+          "versatile"
+        ],
+        "type": "melee"
+      },
+      "weight": 3
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Копьё",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 8
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "two-handed",
+          "name": "Копьё (двумя руками)",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 6
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "thrown",
+          "name": "Копьё (метание)",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 60,
+            "normal": 20
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "simple",
+        "mastery": "Оглушение",
+        "masteryId": "sap",
+        "properties": [
+          "Метательное (дистанция 20/60)",
+          "универсальное (1d8)"
+        ],
+        "propertyIds": [
+          "thrown",
+          "versatile"
+        ],
+        "type": "melee"
+      },
+      "weight": 3
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  }
+}

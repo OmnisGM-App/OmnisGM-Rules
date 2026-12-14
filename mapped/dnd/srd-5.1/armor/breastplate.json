@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "5f6a996f0d8e3fed",
+    "ru": "57e654ebcc8456ab"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "armor",
+    "data": {
+      "armor": {
+        "base": 14,
+        "category": "medium"
+      },
+      "armorDex": {
+        "max": 2
+      },
+      "cost": {
+        "amount": 400,
+        "currency": "gp"
+      },
+      "type": "armor",
+      "weight": 20
+    },
+    "mechanics": true,
+    "subcategory": "medium"
+  },
+  "ru": {
+    "category": "armor",
+    "data": {
+      "armor": {
+        "base": 14,
+        "category": "medium"
+      },
+      "armorDex": {
+        "max": 2
+      },
+      "cost": {
+        "amount": 400,
+        "currency": "gp"
+      },
+      "type": "armor",
+      "weight": 20
+    },
+    "mechanics": true,
+    "subcategory": "medium"
+  }
+}

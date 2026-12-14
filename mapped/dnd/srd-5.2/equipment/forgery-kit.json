@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4bf4359bbe1f468d",
+    "ru": "6d393da9c1740eb2"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 15,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [],
+        "utilize": "Mimic 10 or fewer words of someone else's handwriting (DC 15), or duplicate a wax seal (DC 20)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 15,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [],
+        "utilize": "Имитировать 10 или менее слов почерка другого человека (СЛ 15) или скопировать восковую печать (СЛ 20)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d9f63ce995fa6cd0",
+    "ru": "905bf5ecee4dad3a"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "key": "attack",
+          "name": "Net",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 15,
+            "normal": 5
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "properties": [
+          "Special",
+          "Thrown (Range 5/15)"
+        ],
+        "propertyIds": [
+          "special",
+          "thrown"
+        ],
+        "type": "ranged"
+      },
+      "weight": 3
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "key": "attack",
+          "name": "Сеть",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 15,
+            "normal": 5
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "properties": [
+          "Особое",
+          "метательное (дистанция 5/15)"
+        ],
+        "propertyIds": [
+          "special",
+          "thrown"
+        ],
+        "type": "ranged"
+      },
+      "weight": 3
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "517ee958798027ff",
+    "ru": "e051b3481e9a5237"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "group": "gaming-set",
+      "tool": {
+        "ability": "wis",
+        "craft": [],
+        "utilize": "Discern whether someone is cheating (DC 10), or win the game (DC 20)"
+      },
+      "type": "gear"
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "group": "gaming-set",
+      "tool": {
+        "ability": "wis",
+        "craft": [],
+        "utilize": "Определить, жульничает ли кто-то (СЛ 10), или выиграть игру (СЛ 20)"
+      },
+      "type": "gear"
+    },
+    "subcategory": "Tools"
+  }
+}

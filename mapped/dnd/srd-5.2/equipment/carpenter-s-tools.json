@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "1074981d6b99d052",
+    "ru": "d89db6848241ba36"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 8,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "str",
+        "craft": [
+          "Club",
+          "Greatclub",
+          "Quarterstaff",
+          "Barrel",
+          "Chest",
+          "Ladder",
+          "Pole",
+          "Portable Ram",
+          "Torch"
+        ],
+        "utilize": "Seal or pry open a door or container (DC 20)"
+      },
+      "type": "gear",
+      "weight": 6
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 8,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "str",
+        "craft": [
+          "Дубинка",
+          "палица",
+          "боевой посох",
+          "бочка",
+          "сундук",
+          "лестница",
+          "шест",
+          "переносной таран",
+          "факел"
+        ],
+        "utilize": "Запечатать или вскрыть дверь или контейнер (СЛ 20)"
+      },
+      "type": "gear",
+      "weight": 6
+    },
+    "subcategory": "Tools"
+  }
+}

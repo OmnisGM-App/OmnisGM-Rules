@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2293551c1e4a2586",
+    "ru": "b334a18217916060"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 5,
+        "currency": "sp"
+      },
+      "group": "gaming-set",
+      "type": "gear"
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 5,
+        "currency": "sp"
+      },
+      "group": "gaming-set",
+      "type": "gear"
+    },
+    "subcategory": "Tools"
+  }
+}

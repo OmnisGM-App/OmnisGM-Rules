@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "73eac36b76e34261",
+    "ru": "60301afb24fb2e46"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {},
+    "subcategory": "weapon-property"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {},
+    "subcategory": "weapon-property"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "7f7dd1c050e889e7",
+    "ru": "4411eef410eab04b"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 2,
+        "currency": "gp"
+      },
+      "group": "musical-instrument",
+      "tool": {
+        "ability": "cha",
+        "craft": [],
+        "utilize": "Play a known tune (DC 10), or improvise a song (DC 15)"
+      },
+      "type": "gear",
+      "weight": 1
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 2,
+        "currency": "gp"
+      },
+      "group": "musical-instrument",
+      "tool": {
+        "ability": "cha",
+        "craft": [],
+        "utilize": "Сыграть знакомую мелодию (СЛ 10) или импровизировать песню (СЛ 15)"
+      },
+      "type": "gear",
+      "weight": 1
+    },
+    "subcategory": "Tools"
+  }
+}

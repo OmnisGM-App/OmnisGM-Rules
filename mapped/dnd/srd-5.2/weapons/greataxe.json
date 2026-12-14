@@ -1,0 +1,125 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "bbfcce7bd8bc5927",
+    "ru": "0a20be7e3ec58a8e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d12",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 12
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "attack",
+          "name": "Greataxe",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 30,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "mastery": "Cleave",
+        "masteryId": "cleave",
+        "properties": [
+          "Heavy",
+          "Two-Handed"
+        ],
+        "propertyIds": [
+          "heavy",
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 7
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d12",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 12
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "attack",
+          "name": "Секира",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 30,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "mastery": "Рассечение",
+        "masteryId": "cleave",
+        "properties": [
+          "Тяжёлое",
+          "двуручное"
+        ],
+        "propertyIds": [
+          "heavy",
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 7
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "1e85aad0eed859c8",
+    "ru": "bc39a60da1640831"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Acid",
+          "Alchemist's Fire",
+          "Component Pouch",
+          "Oil",
+          "Paper",
+          "Perfume"
+        ],
+        "utilize": "Identify a substance (DC 15), or start a fire (DC 15)"
+      },
+      "type": "gear",
+      "weight": 8
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Кислота",
+          "алхимический огонь",
+          "мешочек с компонентами",
+          "масло",
+          "бумага",
+          "духи"
+        ],
+        "utilize": "Определить вещество (СЛ 15) или разжечь огонь (СЛ 15)"
+      },
+      "type": "gear",
+      "weight": 8
+    },
+    "subcategory": "Tools"
+  }
+}

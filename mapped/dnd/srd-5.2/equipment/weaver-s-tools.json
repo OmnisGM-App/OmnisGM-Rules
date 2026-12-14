@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "33d3d666c953ef93",
+    "ru": "f802c6210da20bb8"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [
+          "Padded Armor",
+          "Basket",
+          "Bedroll",
+          "Blanket",
+          "Fine Clothes",
+          "Net",
+          "Robe",
+          "Rope",
+          "Sack",
+          "String",
+          "Tent",
+          "Traveler's Clothes"
+        ],
+        "utilize": "Mend a tear in clothing (DC 10), or sew a Tiny design (DC 10)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 1,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "dex",
+        "craft": [
+          "Стёганый доспех",
+          "корзина",
+          "спальник",
+          "одеяло",
+          "изысканная одежда",
+          "сеть",
+          "ряса",
+          "верёвка",
+          "мешок",
+          "бечёвка",
+          "палатка",
+          "дорожная одежда"
+        ],
+        "utilize": "Зашить разрыв на одежде (СЛ 10) или пришить Крошечный узор (СЛ 10)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  }
+}

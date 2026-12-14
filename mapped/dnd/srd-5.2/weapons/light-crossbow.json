@@ -1,0 +1,145 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "938f798357747460",
+    "ru": "5f23f63f5b5f95a3"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 8
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Light Crossbow",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 320,
+            "normal": 80
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "bolt"
+      },
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "bolt"
+        },
+        "category": "simple",
+        "mastery": "Slow",
+        "masteryId": "slow",
+        "properties": [
+          "Ammunition (Range 80/320; Bolt)",
+          "Loading",
+          "Two-Handed"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "loading",
+          "two-handed"
+        ],
+        "type": "ranged"
+      },
+      "weight": 5
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 8
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Лёгкий арбалет",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 320,
+            "normal": 80
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "болт"
+      },
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "bolt"
+        },
+        "category": "simple",
+        "mastery": "Замедление",
+        "masteryId": "slow",
+        "properties": [
+          "Боеприпас (дистанция 80/320; болт)",
+          "перезарядка",
+          "двуручное"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "loading",
+          "two-handed"
+        ],
+        "type": "ranged"
+      },
+      "weight": 5
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  }
+}

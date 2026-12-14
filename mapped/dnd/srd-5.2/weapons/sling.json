@@ -1,0 +1,135 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d97c5974ccd51b79",
+    "ru": "391b26b93a324e67"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 4
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "attack",
+          "name": "Sling",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 120,
+            "normal": 30
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "sling-bullet"
+      },
+      "cost": {
+        "amount": 1,
+        "currency": "sp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "sling-bullet"
+        },
+        "category": "simple",
+        "mastery": "Slow",
+        "masteryId": "slow",
+        "properties": [
+          "Ammunition (Range 30/120; Bullet)"
+        ],
+        "propertyIds": [
+          "ammunition"
+        ],
+        "type": "ranged"
+      }
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d4",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 4
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "attack",
+          "name": "Праща",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 120,
+            "normal": 30
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "снаряд-для-пращи"
+      },
+      "cost": {
+        "amount": 1,
+        "currency": "sp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "sling-bullet"
+        },
+        "category": "simple",
+        "mastery": "Замедление",
+        "masteryId": "slow",
+        "properties": [
+          "Боеприпас (дистанция 30/120; снаряд)"
+        ],
+        "propertyIds": [
+          "ammunition"
+        ],
+        "type": "ranged"
+      }
+    },
+    "mechanics": true,
+    "subcategory": "simple"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "5a6063502f72dfc7",
+    "ru": "e02a3a28ba313c4c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 20,
+        "currency": "gp"
+      },
+      "group": "artisan-s-tools",
+      "type": "gear",
+      "weight": 8
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 20,
+        "currency": "gp"
+      },
+      "group": "artisan-s-tools",
+      "type": "gear",
+      "weight": 8
+    },
+    "subcategory": "Tools"
+  }
+}

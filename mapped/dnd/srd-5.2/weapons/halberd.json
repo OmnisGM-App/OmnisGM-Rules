@@ -1,0 +1,129 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a3d408fa7bda9241",
+    "ru": "f6643c569b286a00"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d10",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 10
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "attack",
+          "name": "Halberd",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 20,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "mastery": "Cleave",
+        "masteryId": "cleave",
+        "properties": [
+          "Heavy",
+          "Reach",
+          "Two-Handed"
+        ],
+        "propertyIds": [
+          "heavy",
+          "reach",
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 6
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d10",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 10
+                  }
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Slashing"
+            }
+          ],
+          "key": "attack",
+          "name": "Алебарда",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        }
+      ],
+      "cost": {
+        "amount": 20,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "category": "martial",
+        "mastery": "Рассечение",
+        "masteryId": "cleave",
+        "properties": [
+          "Тяжёлое",
+          "досягаемость",
+          "двуручное"
+        ],
+        "propertyIds": [
+          "heavy",
+          "reach",
+          "two-handed"
+        ],
+        "type": "melee"
+      },
+      "weight": 6
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}

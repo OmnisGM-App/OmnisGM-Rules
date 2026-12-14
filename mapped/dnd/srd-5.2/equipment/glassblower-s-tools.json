@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4bc9ecc6f0dd4acc",
+    "ru": "5288b80c8c995a3e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 30,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Glass Bottle",
+          "Magnifying Glass",
+          "Spyglass",
+          "Vial"
+        ],
+        "utilize": "Discern what a glass object held in the past 24 hours (DC 15)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 30,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "int",
+        "craft": [
+          "Стеклянная бутылка",
+          "увеличительное стекло",
+          "подзорная труба",
+          "флакон"
+        ],
+        "utilize": "Определить, что содержал стеклянный предмет в последние 24 часа (СЛ 15)"
+      },
+      "type": "gear",
+      "weight": 5
+    },
+    "subcategory": "Tools"
+  }
+}

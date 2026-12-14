@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4d3b8e2329319621",
+    "ru": "aa5d6564594fe02a"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "wis",
+        "craft": [],
+        "utilize": "Plot a course (DC 10), or determine position by stargazing (DC 15)"
+      },
+      "type": "gear",
+      "weight": 2
+    },
+    "subcategory": "Tools"
+  },
+  "ru": {
+    "category": "item",
+    "data": {
+      "cost": {
+        "amount": 25,
+        "currency": "gp"
+      },
+      "tool": {
+        "ability": "wis",
+        "craft": [],
+        "utilize": "Проложить курс (СЛ 10) или определить местоположение по звёздам (СЛ 15)"
+      },
+      "type": "gear",
+      "weight": 2
+    },
+    "subcategory": "Tools"
+  }
+}

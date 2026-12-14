@@ -1,0 +1,145 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ce19c2cf1bf4f3d0",
+    "ru": "6fd84c8b998708e5"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 8
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Longbow",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 600,
+            "normal": 150
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "arrow"
+      },
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "arrow"
+        },
+        "category": "martial",
+        "mastery": "Slow",
+        "masteryId": "slow",
+        "properties": [
+          "Ammunition (Range 150/600; Arrow)",
+          "Heavy",
+          "Two-Handed"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "heavy",
+          "two-handed"
+        ],
+        "type": "ranged"
+      },
+      "weight": 2
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  },
+  "ru": {
+    "category": "weapon",
+    "data": {
+      "actions": [
+        {
+          "ability": "dex",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "1d8",
+              "terms": [
+                {
+                  "dice": {
+                    "count": 1,
+                    "die": 8
+                  }
+                },
+                {
+                  "stat": "abilities.dex.mod"
+                }
+              ],
+              "type": "Piercing"
+            }
+          ],
+          "key": "attack",
+          "name": "Длинный лук",
+          "proficiency": 1,
+          "range": {
+            "kind": "distance",
+            "max": 600,
+            "normal": 150
+          },
+          "roll": "attack"
+        }
+      ],
+      "ammo": {
+        "tag": "стрела"
+      },
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      },
+      "type": "weapon",
+      "weapon": {
+        "ammunition": {
+          "type": "arrow"
+        },
+        "category": "martial",
+        "mastery": "Замедление",
+        "masteryId": "slow",
+        "properties": [
+          "Боеприпас (дистанция 150/600; стрела)",
+          "тяжёлое",
+          "двуручное"
+        ],
+        "propertyIds": [
+          "ammunition",
+          "heavy",
+          "two-handed"
+        ],
+        "type": "ranged"
+      },
+      "weight": 2
+    },
+    "mechanics": true,
+    "subcategory": "martial"
+  }
+}
