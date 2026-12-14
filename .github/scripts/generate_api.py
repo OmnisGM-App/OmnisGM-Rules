@@ -1520,28 +1520,6 @@ def main():
         )
         file_count += 1
 
-    # Mechanics files (Table#2042): a resource of a Codex group without files is written as [].
-    if mechanics_tree:
-        for (ver, resource), items in sorted(mechanics_tree.items()):
-            res_dir = system_dir / ver / "mechanics" / resource
-            write_json(res_dir / "all.json", items)
-            slugs = [e["slug"] for e in items]
-            write_json(res_dir / "meta.json", {"resource": resource, "total": len(slugs), "slugs": slugs})
-            write_index_html(res_dir / "index.html", f"{resource} — mechanics — {VERSION_NAMES.get(ver, ver)}",
-                             [{"href": "all.json", "label": "all.json", "badge": f"{len(slugs)} items"}],
-                             [{"href": "../../../../", "label": "api"}, {"href": "../../../", "label": SYSTEM},
-                              {"href": "../../", "label": VERSION_NAMES.get(ver, ver)},
-                              {"href": "../", "label": "mechanics"}, {"href": None, "label": resource}],
-                             schema=MECHANICS_SCHEMA)
-            file_count += 3
-        for ver in sorted({key[0] for key in mechanics_tree}):
-            resources = sorted(r for v, r in mechanics_tree if v == ver)
-            write_index_html(system_dir / ver / "mechanics" / "index.html", f"mechanics — {VERSION_NAMES.get(ver, ver)}",
-                             [{"href": f"{r}/", "label": r, "badge": str(len(mechanics_tree[(ver, r)]))} for r in resources],
-                             [{"href": "../../../", "label": "api"}, {"href": "../../", "label": SYSTEM},
-                              {"href": "../", "label": VERSION_NAMES.get(ver, ver)}, {"href": None, "label": "mechanics"}])
-            file_count += 1
-
     # --- Hierarchical meta.json + index.html files ---
 
     base_url = "."  # relative links
@@ -1602,8 +1580,6 @@ def main():
         links = [{"href": "system.json", "label": "system.json"}]
         for lang in sorted(langs):
             links.append({"href": f"{lang}/", "label": lang})
-        if any(v == ver for v, _ in mechanics_tree):
-            links.append({"href": "mechanics/", "label": "mechanics"})
 
         bc = [
             {"href": "../../", "label": "api"},
