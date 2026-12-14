@@ -184,13 +184,13 @@ with tempfile.TemporaryDirectory() as tmp:
 
         dazzled = VALID["srd-5.2/conditions/dazzled.json"]
         eq("inline: a record carries its file's sheet in its own language, en",
-           record("en", "conditions", "blinded")["mechanics"], inline(dazzled, "en"))
+           record("en", "conditions", "blinded").get("mechanics"), inline(dazzled, "en"))
         eq("inline: a record carries its file's sheet in its own language, ru",
-           record("ru", "conditions", "blinded")["mechanics"], inline(dazzled, "ru"))
+           record("ru", "conditions", "blinded").get("mechanics"), inline(dazzled, "ru"))
         eq("inline: the gaps of a file come along",
-           record("en", "spells", "fireball")["mechanics"], inline(VALID["srd-5.2/spells/flare-ward.json"], "en", "gaps"))
+           record("en", "spells", "fireball").get("mechanics"), inline(VALID["srd-5.2/spells/flare-ward.json"], "en", "gaps"))
         eq("inline: a blocked file serves its status and reasons",
-           record("en", "feats", "alert")["mechanics"], inline(VALID["srd-5.2/feats/quick-wits.json"], "en", "blocked"))
+           record("en", "feats", "alert").get("mechanics"), inline(VALID["srd-5.2/feats/quick-wits.json"], "en", "blocked"))
         eq("inline: a record without a file has no mechanics key", "mechanics" in record("en", "spells", "light"), False)
         eq("inline: a record of a resource without Codex files has none", "mechanics" in record("en", "weapons", "longsword"), False)
         index = (out / "srd52/index.html").read_text(encoding="utf-8")
