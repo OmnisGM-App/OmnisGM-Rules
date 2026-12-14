@@ -121,7 +121,7 @@ jobs:
       - name: Unit — class option lists JSON API
         run: python3 .github/scripts/test_option_lists.py
 
-      # Record references (Table#2568): every {resource, slug} resolves to a served record and repeats its old field.
+      # Record references (Table#2568): a {resource, slug} resolves to a served record and repeats its old field.
       - name: Unit — record references JSON API
         run: python3 .github/scripts/test_refs.py
 
