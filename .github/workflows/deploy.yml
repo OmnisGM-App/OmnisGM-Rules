@@ -70,6 +70,7 @@ jobs:
 
       # firebase deploy запускает predeploy: astro build (с VITE_FIREBASE_* из секретов) + gen API
       - name: Build & deploy
+        id: deploy
         run: npx --yes firebase-tools@latest deploy --only hosting --project omnisgm-rules --non-interactive
         env:
           GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/sa.json
@@ -313,3 +314,16 @@ jobs:
         with:
           path: web/.indexnow/manifest.json
           key: indexnow-manifest-${{ github.sha }}
+
+      # The Table compendium import reads this API (Table#2568): each deploy starts it on both
+      # stands, each from its own branch, instead of waiting for the night.
+      - name: Start the Table compendium import
+        if: always() && steps.deploy.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ secrets.TABLE_DISPATCH_TOKEN }}
+        run: |
+          set -euo pipefail
+          [ -n "${GH_TOKEN:-}" ] || { echo "::error::TABLE_DISPATCH_TOKEN is not set"; exit 1; }
+          gh workflow run compendium-import.yml --repo OmnisGM-App/OmnisGM-Table --ref dev -f target=staging
+          gh workflow run compendium-import.yml --repo OmnisGM-App/OmnisGM-Table --ref master -f target=production
+          echo "Table compendium import started on both stands."
