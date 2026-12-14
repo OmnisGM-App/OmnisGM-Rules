@@ -98,8 +98,7 @@ for bad, why in (({"$text": "traits/0"}, "without a leading slash"), ({"$text": 
     eq(f"schema: a $text {why}", bool(errors(MAPPED_SCHEMA, {**ok, "en": {**part(), "data": {"x": [{"y": bad}]}}})), True)
 served = mapped.inline(mapper_file(deps={"equipment/arrows": {"en": H1, "ru": H2}}), "ru")
 eq("inline: envelope and the RU part", served,
-   {"basedOn": {"en": H1, "ru": H2}, "deps": {"equipment/arrows": {"en": H1, "ru": H2}}, "mapper": {"version": 1},
-    **part("оружие", mechanics=True)})
+   {"basedOn": {"en": H1, "ru": H2}, "deps": {"equipment/arrows": {"en": H1, "ru": H2}}, "mapper": {"version": 1}, **part("оружие", mechanics=True)})
 eq("inline schema: the served key passes", errors(INLINE_MAPPED_SCHEMA, served), [])
 eq("inline schema: a served key with format fails", bool(errors(INLINE_MAPPED_SCHEMA, {**served, "format": 1})), True)
 
