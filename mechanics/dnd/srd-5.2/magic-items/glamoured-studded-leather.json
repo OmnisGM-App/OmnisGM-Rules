@@ -3,7 +3,7 @@
   "basedOn": "50f497f514e626cf",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Change Appearance",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Cause the armor to assume the appearance of clothing or another kind of armor."
+          "summary": "Make the armor look like clothing or another kind of armor until this property is used again or the armor is doffed."
         }
       ],
       "effects": [
@@ -37,10 +37,10 @@
       "actions": [
         {
           "key": "change-appearance",
-          "name": "Изменить облик",
+          "name": "Изменение облика",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Заставить доспех принять вид одежды или другого доспеха."
+          "summary": "Доспех принимает вид одежды или другого доспеха, пока это свойство не используется снова или доспех не снят."
         }
       ],
       "effects": [
@@ -63,11 +63,11 @@
         "key": "change-appearance",
         "name": {
           "en": "Change Appearance",
-          "ru": "Изменить облик"
+          "ru": "Изменение облика"
         },
         "summary": {
-          "en": "Cause the armor to assume the appearance of clothing or another kind of armor.",
-          "ru": "Заставить доспех принять вид одежды или другого доспеха."
+          "en": "Make the armor look like clothing or another kind of armor until this property is used again or the armor is doffed.",
+          "ru": "Доспех принимает вид одежды или другого доспеха, пока это свойство не используется снова или доспех не снят."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -102,13 +102,13 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "+1 bonus to Armor Class"
+      "quote": "+1"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

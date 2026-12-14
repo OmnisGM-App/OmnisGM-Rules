@@ -3,7 +3,7 @@
   "basedOn": "01bd70144f2a6a61",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -28,7 +28,7 @@
           "name": "Выпить",
           "actionType": "other",
           "roll": "none",
-          "summary": "Дышите под водой в течение 24 часов."
+          "summary": "Вы можете дышать под водой в течение 24 часов."
         }
       ]
     }
@@ -43,7 +43,7 @@
         },
         "summary": {
           "en": "Breathe underwater for 24 hours.",
-          "ru": "Дышите под водой в течение 24 часов."
+          "ru": "Вы можете дышать под водой в течение 24 часов."
         },
         "actionType": "other",
         "roll": "none",
@@ -60,16 +60,10 @@
     "status": null
   },
   "quotes": [],
-  "gaps": [
-    {
-      "quote": "You can breathe underwater for 24 hours after drinking this potion.",
-      "reason": "The schema has no field for underwater breathing.",
-      "kind": "other"
-    }
-  ],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

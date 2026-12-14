@@ -3,7 +3,7 @@
   "basedOn": "c116046ab9a1382b",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,6 @@
           "name": "Polymorph",
           "actionType": "other",
           "roll": "none",
-          "summary": "Cast Polymorph (save DC 15).",
           "cost": {
             "amount": 1
           }
@@ -41,7 +40,6 @@
           "name": "Превращение",
           "actionType": "other",
           "roll": "none",
-          "summary": "Сотворите «Превращение» (СЛ спасброска 15).",
           "cost": {
             "amount": 1
           }
@@ -67,10 +65,7 @@
           "en": "Polymorph",
           "ru": "Превращение"
         },
-        "summary": {
-          "en": "Cast Polymorph (save DC 15).",
-          "ru": "Сотворите «Превращение» (СЛ спасброска 15)."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -105,29 +100,25 @@
       "quote": "expend 1 charge"
     },
     {
-      "value": "15",
-      "quote": "save DC 15"
-    },
-    {
       "value": "1d6+1",
-      "quote": "regains 1d6 + 1 expended charges daily at dawn."
+      "quote": "The wand regains 1d6 + 1 expended charges daily at dawn."
     }
   ],
   "gaps": [
     {
       "quote": "cast *Polymorph* (save DC 15) from it",
-      "reason": "The item casts a spell with a stated save DC.",
+      "reason": "The item casts a spell with a specified save DC.",
       "kind": "spell"
     },
     {
       "quote": "If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
-      "reason": "The last charge triggers a destruction roll.",
-      "kind": "trigger"
+      "reason": "The destruction roll is not represented.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

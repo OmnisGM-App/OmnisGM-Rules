@@ -3,7 +3,7 @@
   "basedOn": "46a174114f6978e9",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -23,18 +23,18 @@
   "gaps": [
     {
       "quote": "the ring reduces the damage you take by 2d8",
-      "reason": "The sheet cannot represent this reduction to incoming Cold damage.",
-      "kind": "other"
+      "reason": "The sheet cannot represent reduction of incoming Cold damage by a die roll.",
+      "kind": "damage-roll"
     },
     {
-      "quote": "you and everything you wear and carry are unharmed by temperatures of 0 degrees Fahrenheit or lower",
-      "reason": "Protection against environmental temperatures is not represented.",
+      "quote": "unharmed by temperatures of 0 degrees Fahrenheit or lower",
+      "reason": "Protection from a specified temperature is not a supported defence.",
       "kind": "immunity"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

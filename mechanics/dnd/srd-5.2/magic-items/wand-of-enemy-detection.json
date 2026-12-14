@@ -3,7 +3,7 @@
   "basedOn": "6ee6fc23b32c0bac",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,11 @@
           "name": "Detect Enemies",
           "actionType": "action",
           "roll": "none",
-          "summary": "Know the direction of the nearest hostile creature within 60 feet for 1 minute.",
+          "summary": "For 1 minute, know the direction of the nearest Hostile creature within 60 feet. The effect ends if you stop holding the wand.",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
           "cost": {
             "amount": 1
           }
@@ -41,7 +45,11 @@
           "name": "Обнаружение врагов",
           "actionType": "action",
           "roll": "none",
-          "summary": "В течение 1 минуты вы знаете направление к ближайшему враждебному существу в пределах 60 футов.",
+          "summary": "В течение 1 минуты вы знаете направление к ближайшему враждебному существу в пределах 60 футов. Эффект заканчивается, если вы перестаёте держать палочку.",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          },
           "cost": {
             "amount": 1
           }
@@ -68,14 +76,18 @@
           "ru": "Обнаружение врагов"
         },
         "summary": {
-          "en": "Know the direction of the nearest hostile creature within 60 feet for 1 minute.",
-          "ru": "В течение 1 минуты вы знаете направление к ближайшему враждебному существу в пределах 60 футов."
+          "en": "For 1 minute, know the direction of the nearest Hostile creature within 60 feet. The effect ends if you stop holding the wand.",
+          "ru": "В течение 1 минуты вы знаете направление к ближайшему враждебному существу в пределах 60 футов. Эффект заканчивается, если вы перестаёте держать палочку."
         },
         "actionType": "action",
         "roll": "none",
         "ability": null,
         "save": null,
-        "range": null,
+        "range": {
+          "kind": "distance",
+          "normal": 60,
+          "max": null
+        },
         "damageParts": [],
         "cost": 1,
         "costMax": null
@@ -98,11 +110,15 @@
   "quotes": [
     {
       "value": "7",
-      "quote": "This wand has 7 charges."
+      "quote": "7 charges"
     },
     {
       "value": "1",
-      "quote": "expend 1 charge"
+      "quote": "1 charge"
+    },
+    {
+      "value": "60",
+      "quote": "60 feet"
     },
     {
       "value": "1d6+1",
@@ -111,19 +127,19 @@
   ],
   "gaps": [
     {
-      "quote": "you know the direction of the nearest creature Hostile to you within 60 feet, but not its distance from you",
-      "reason": "The conditional detection sense has no sheet address.",
+      "quote": "you know the direction of the nearest creature Hostile to you within 60 feet",
+      "reason": "The sheet has no field for detecting the direction of a hostile creature.",
       "kind": "sense"
     },
     {
-      "quote": "If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
-      "reason": "The destruction roll is not tracked.",
+      "quote": "roll 1d20. On a 1, the wand crumbles into ashes and is destroyed",
+      "reason": "The sheet cannot track the destruction roll when the last charge is spent.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

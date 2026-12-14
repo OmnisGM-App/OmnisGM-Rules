@@ -3,7 +3,7 @@
   "basedOn": "db149412768563bf",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -202,18 +202,18 @@
   "gaps": [
     {
       "quote": "your Hit Point maximum increases by 1 for each level you have attained",
-      "reason": "The increase depends on character level.",
+      "reason": "The increase depends on character level, which has no sheet number for this effect.",
       "kind": "other"
     },
     {
       "quote": "Whenever another creature damages you while the weapon is in your possession, you must succeed on a DC 15 Wisdom saving throw or go berserk.",
-      "reason": "The damage-triggered saving throw and berserk state cannot be tracked as a passive effect.",
+      "reason": "The damage-triggered saving throw and berserk state cannot be represented as a passive effect.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

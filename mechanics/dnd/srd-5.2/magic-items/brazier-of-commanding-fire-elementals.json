@@ -3,7 +3,7 @@
   "basedOn": "4ec34a73ef9665b0",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Summon Fire Elemental",
           "actionType": "action",
           "roll": "none",
+          "summary": "Summon a Fire Elemental while within 5 feet of the brazier.",
           "cost": {
             "amount": 1
           }
@@ -37,6 +38,7 @@
           "name": "Призвать огненного элементаля",
           "actionType": "action",
           "roll": "none",
+          "summary": "Призовите огненного элементаля, находясь в пределах 5 футов от жаровни.",
           "cost": {
             "amount": 1
           }
@@ -59,7 +61,10 @@
           "en": "Summon Fire Elemental",
           "ru": "Призвать огненного элементаля"
         },
-        "summary": null,
+        "summary": {
+          "en": "Summon a Fire Elemental while within 5 feet of the brazier.",
+          "ru": "Призовите огненного элементаля, находясь в пределах 5 футов от жаровни."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -87,13 +92,13 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "The brazier can't be used this way again until the next dawn."
+      "quote": "can't be used this way again until the next dawn"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

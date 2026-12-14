@@ -3,7 +3,7 @@
   "basedOn": "67306a6b3220c3a2",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "cast-telekinesis",
-          "name": "Cast Telekinesis",
+          "key": "telekinesis",
+          "name": "Telekinesis",
           "actionType": "other",
           "roll": "none"
         }
@@ -23,8 +23,8 @@
     "ru": {
       "actions": [
         {
-          "key": "cast-telekinesis",
-          "name": "Сотворить «Телекинез»",
+          "key": "telekinesis",
+          "name": "Телекинез",
           "actionType": "other",
           "roll": "none"
         }
@@ -34,10 +34,10 @@
   "answer": {
     "actions": [
       {
-        "key": "cast-telekinesis",
+        "key": "telekinesis",
         "name": {
-          "en": "Cast Telekinesis",
-          "ru": "Сотворить «Телекинез»"
+          "en": "Telekinesis",
+          "ru": "Телекинез"
         },
         "summary": null,
         "actionType": "other",
@@ -58,13 +58,13 @@
   "gaps": [
     {
       "quote": "you can cast *Telekinesis* from it",
-      "reason": "The ring casts Telekinesis.",
+      "reason": "The ring casts a spell.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

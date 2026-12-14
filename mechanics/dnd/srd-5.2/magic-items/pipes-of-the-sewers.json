@@ -3,7 +3,7 @@
   "basedOn": "4b218d1af4b2deb7",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,14 +17,14 @@
           "name": "Play the Pipes",
           "actionType": "action",
           "roll": "none",
-          "summary": "Play the pipes to sway nearby swarms of rats."
+          "summary": "Play the pipes as a Magic action; nearby uncontrolled swarms of rats can be swayed by the music."
         },
         {
           "key": "call-swarms",
           "name": "Call Swarms",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "While playing, expend charges to call one swarm of rats per charge, if enough rats are nearby.",
+          "summary": "While playing the pipes, expend charges to call one Swarm of Rats per charge if enough rats are nearby.",
           "cost": {
             "min": 1,
             "max": 3
@@ -48,14 +48,14 @@
           "name": "Играть на свирели",
           "actionType": "action",
           "roll": "none",
-          "summary": "Играть на свирели, чтобы подчинить находящиеся поблизости рои крыс."
+          "summary": "Играйте на свирели действием «Магия»; музыка может повлиять на находящиеся поблизости неподконтрольные рои крыс."
         },
         {
           "key": "call-swarms",
           "name": "Призвать рои",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Во время игры израсходуйте заряды, чтобы призвать по одному рою крыс за заряд, если поблизости достаточно крыс.",
+          "summary": "Играя на свирели, расходуйте заряды, чтобы призвать по одному Рою крыс за заряд, если поблизости достаточно крыс.",
           "cost": {
             "min": 1,
             "max": 3
@@ -82,8 +82,8 @@
           "ru": "Играть на свирели"
         },
         "summary": {
-          "en": "Play the pipes to sway nearby swarms of rats.",
-          "ru": "Играть на свирели, чтобы подчинить находящиеся поблизости рои крыс."
+          "en": "Play the pipes as a Magic action; nearby uncontrolled swarms of rats can be swayed by the music.",
+          "ru": "Играйте на свирели действием «Магия»; музыка может повлиять на находящиеся поблизости неподконтрольные рои крыс."
         },
         "actionType": "action",
         "roll": "none",
@@ -101,8 +101,8 @@
           "ru": "Призвать рои"
         },
         "summary": {
-          "en": "While playing, expend charges to call one swarm of rats per charge, if enough rats are nearby.",
-          "ru": "Во время игры израсходуйте заряды, чтобы призвать по одному рою крыс за заряд, если поблизости достаточно крыс."
+          "en": "While playing the pipes, expend charges to call one Swarm of Rats per charge if enough rats are nearby.",
+          "ru": "Играя на свирели, расходуйте заряды, чтобы призвать по одному Рою крыс за заряд, если поблизости достаточно крыс."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -145,13 +145,18 @@
   "gaps": [
     {
       "quote": "Whenever a **Swarm of Rats** that isn't under another creature's control comes within 30 feet of you while you are playing the pipes, the swarm makes a DC 15 Wisdom saving throw.",
-      "reason": "The save is triggered when an eligible swarm comes within range while the pipes are playing.",
+      "reason": "The saving throw is triggered when a swarm approaches while the pipes are playing.",
       "kind": "trigger"
+    },
+    {
+      "quote": "On a successful save, the swarm behaves as it normally would and can't be swayed by the pipes' music for the next 24 hours.",
+      "reason": "Immunity to this item's effect cannot be represented.",
+      "kind": "immunity"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

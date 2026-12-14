@@ -3,7 +3,7 @@
   "basedOn": "fdbb6b6c9952e683",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -23,7 +23,7 @@
         },
         {
           "key": "fireball",
-          "name": "Fireball (level 5 version)",
+          "name": "Fireball (level 5)",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -59,7 +59,7 @@
         },
         {
           "key": "lightning-bolt",
-          "name": "Lightning Bolt (level 5 version)",
+          "name": "Lightning Bolt (level 5)",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -98,6 +98,7 @@
           "name": "Retributive Strike",
           "actionType": "action",
           "roll": "save",
+          "summary": "Break the staff to release an explosion; its damage depends on the charges remaining.",
           "save": {
             "ability": "dex",
             "dc": 17,
@@ -255,7 +256,7 @@
         },
         {
           "key": "fireball",
-          "name": "Огненный шар (версия 5-го уровня)",
+          "name": "Огненный шар (5-й уровень)",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -291,7 +292,7 @@
         },
         {
           "key": "lightning-bolt",
-          "name": "Молния (версия 5-го уровня)",
+          "name": "Молния (5-й уровень)",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -330,6 +331,7 @@
           "name": "Возмездный удар",
           "actionType": "action",
           "roll": "save",
+          "summary": "Переломите посох, чтобы вызвать взрыв; его урон зависит от оставшихся зарядов.",
           "save": {
             "ability": "dex",
             "dc": 17,
@@ -496,8 +498,8 @@
       {
         "key": "fireball",
         "name": {
-          "en": "Fireball (level 5 version)",
-          "ru": "Огненный шар (версия 5-го уровня)"
+          "en": "Fireball (level 5)",
+          "ru": "Огненный шар (5-й уровень)"
         },
         "summary": null,
         "actionType": "other",
@@ -560,8 +562,8 @@
       {
         "key": "lightning-bolt",
         "name": {
-          "en": "Lightning Bolt (level 5 version)",
-          "ru": "Молния (версия 5-го уровня)"
+          "en": "Lightning Bolt (level 5)",
+          "ru": "Молния (5-й уровень)"
         },
         "summary": null,
         "actionType": "other",
@@ -627,7 +629,10 @@
           "en": "Retributive Strike",
           "ru": "Возмездный удар"
         },
-        "summary": null,
+        "summary": {
+          "en": "Break the staff to release an explosion; its damage depends on the charges remaining.",
+          "ru": "Переломите посох, чтобы вызвать взрыв; его урон зависит от оставшихся зарядов."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -847,7 +852,7 @@
     },
     {
       "value": "2",
-      "quote": "+2 bonus"
+      "quote": "a +2 bonus to attack rolls and damage rolls made with it"
     },
     {
       "value": "5",
@@ -862,48 +867,48 @@
       "quote": "| Magic Missile                    | 1           |"
     },
     {
-      "value": "2d8+4",
-      "quote": "The staff regains 2d8 + 4 expended charges daily at dawn"
-    },
-    {
       "value": "17",
       "quote": "DC 17 Dexterity saving throw"
     },
     {
       "value": "30",
       "quote": "30-foot Emanation"
+    },
+    {
+      "value": "2d8+4",
+      "quote": "The staff regains 2d8 + 4 expended charges daily at dawn."
     }
   ],
   "gaps": [
     {
-      "quote": "you can cast one of the spells on the following table from it",
+      "quote": "you can cast one of the spells on the following table from it, using your spell save DC",
       "reason": "The staff casts the listed spells.",
       "kind": "spell"
     },
     {
       "quote": "If you expend the last charge, roll 1d20. On a 1, the staff retains its +2 bonus to attack rolls and damage rolls but loses all other properties. On a 20, the staff regains 1d8 + 2 charges.",
-      "reason": "The last charge triggers a roll with alternate outcomes and conditional recharge.",
+      "reason": "The conditional loss of properties and charge recovery are not tracked.",
       "kind": "trigger"
     },
     {
       "quote": "You have a 50 percent chance to instantly travel to a random plane of existence, avoiding the explosion.",
-      "reason": "The chance and planar travel are not represented.",
+      "reason": "The chance of planar travel is not tracked.",
       "kind": "movement"
     },
     {
       "quote": "you take Force damage equal to 16 times the number of charges in the staff",
-      "reason": "Damage depends on the number of remaining charges.",
+      "reason": "Damage based on the remaining charges is not represented.",
       "kind": "damage-roll"
     },
     {
       "quote": "a creature takes Force damage equal to 4 times the number of charges in the staff",
-      "reason": "Damage depends on the number of remaining charges.",
+      "reason": "Damage based on the remaining charges is not represented.",
       "kind": "damage-roll"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

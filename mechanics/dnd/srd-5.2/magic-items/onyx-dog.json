@@ -3,7 +3,7 @@
   "basedOn": "8107d61e5eeceef4",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "throw-figurine",
-          "name": "Throw Figurine",
+          "key": "animate-figurine",
+          "name": "Animate Figurine",
           "actionType": "action",
           "roll": "none",
-          "summary": "Throw the figurine to a point on the ground, where it becomes a Mastiff for up to 6 hours.",
+          "summary": "Throw the figurine to a point on the ground, where it becomes a mastiff for up to 6 hours.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -36,11 +36,11 @@
     "ru": {
       "actions": [
         {
-          "key": "throw-figurine",
-          "name": "Бросить фигурку",
+          "key": "animate-figurine",
+          "name": "Оживить фигурку",
           "actionType": "action",
           "roll": "none",
-          "summary": "Бросьте фигурку в точку на земле, где она превращается в мастифа на срок до 6 часов.",
+          "summary": "Бросьте фигурку в точку на земле, где она станет мастифом на срок до 6 часов.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -60,14 +60,14 @@
   "answer": {
     "actions": [
       {
-        "key": "throw-figurine",
+        "key": "animate-figurine",
         "name": {
-          "en": "Throw Figurine",
-          "ru": "Бросить фигурку"
+          "en": "Animate Figurine",
+          "ru": "Оживить фигурку"
         },
         "summary": {
-          "en": "Throw the figurine to a point on the ground, where it becomes a Mastiff for up to 6 hours.",
-          "ru": "Бросьте фигурку в точку на земле, где она превращается в мастифа на срок до 6 часов."
+          "en": "Throw the figurine to a point on the ground, where it becomes a mastiff for up to 6 hours.",
+          "ru": "Бросьте фигурку в точку на земле, где она станет мастифом на срок до 6 часов."
         },
         "actionType": "action",
         "roll": "none",
@@ -103,7 +103,7 @@
   "quotes": [
     {
       "value": "60",
-      "quote": "within 60 feet"
+      "quote": "within 60 feet of yourself"
     },
     {
       "value": "1",
@@ -111,13 +111,13 @@
     },
     {
       "value": "7 days",
-      "quote": "7 days"
+      "quote": "7 days have passed"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

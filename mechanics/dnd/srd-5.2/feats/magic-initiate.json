@@ -3,7 +3,7 @@
   "basedOn": "03eb246dc02f1783",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Level 1 Spell",
           "actionType": "other",
           "roll": "none",
-          "summary": "Cast the chosen spell without a spell slot.",
+          "summary": "Cast the chosen spell once without a spell slot per Long Rest.",
           "cost": {
             "amount": 1
           }
@@ -29,7 +29,8 @@
         "recharge": {
           "long": "all"
         }
-      }
+      },
+      "summary": "Learn two cantrips and prepare a level 1 spell from a chosen spell list."
     },
     "ru": {
       "actions": [
@@ -38,7 +39,7 @@
           "name": "Заклинание 1-го уровня",
           "actionType": "other",
           "roll": "none",
-          "summary": "Сотворите выбранное заклинание без ячейки заклинания.",
+          "summary": "Сотворите выбранное заклинание один раз без ячейки заклинания за долгий отдых.",
           "cost": {
             "amount": 1
           }
@@ -50,7 +51,8 @@
         "recharge": {
           "long": "all"
         }
-      }
+      },
+      "summary": "Изучите два заговора и подготовьте заклинание 1-го уровня из выбранного списка заклинаний."
     }
   },
   "answer": {
@@ -62,8 +64,8 @@
           "ru": "Заклинание 1-го уровня"
         },
         "summary": {
-          "en": "Cast the chosen spell without a spell slot.",
-          "ru": "Сотворите выбранное заклинание без ячейки заклинания."
+          "en": "Cast the chosen spell once without a spell slot per Long Rest.",
+          "ru": "Сотворите выбранное заклинание один раз без ячейки заклинания за долгий отдых."
         },
         "actionType": "other",
         "roll": "none",
@@ -81,39 +83,46 @@
       "maxFrom": null,
       "recharge": {
         "short": null,
-        "long": "1",
+        "long": "all",
         "dawn": null
       }
     },
     "status": null,
-    "summary": null
+    "summary": {
+      "en": "Learn two cantrips and prepare a level 1 spell from a chosen spell list.",
+      "ru": "Изучите два заговора и подготовьте заклинание 1-го уровня из выбранного списка заклинаний."
+    }
   },
   "quotes": [
     {
       "value": "1",
-      "quote": "You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest."
+      "quote": "You can cast it once without a spell slot"
+    },
+    {
+      "value": "Long Rest",
+      "quote": "when you finish a Long Rest"
     }
   ],
   "gaps": [
     {
       "quote": "You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list.",
-      "reason": "The selected spell list and cantrips cannot be represented.",
-      "kind": "choice"
+      "reason": "The chosen cantrips and spell list are not represented.",
+      "kind": "spell"
     },
     {
       "quote": "Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat's spells (choose when you select this feat).",
-      "reason": "The chosen spellcasting ability cannot be represented.",
+      "reason": "The choice of spellcasting ability is not represented.",
       "kind": "choice"
     },
     {
       "quote": "Choose a level 1 spell from the same list you selected for this feat's cantrips.",
-      "reason": "The chosen spell and its casting details cannot be represented.",
+      "reason": "The chosen prepared spell and its casting are not represented.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

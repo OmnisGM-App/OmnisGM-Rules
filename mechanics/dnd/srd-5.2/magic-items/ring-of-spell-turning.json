@@ -3,7 +3,7 @@
   "basedOn": "7a065c6f0f32a673",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -42,7 +42,7 @@
       "actions": [
         {
           "key": "deflect-spell",
-          "name": "Отражение заклинания",
+          "name": "Отразить заклинание",
           "actionType": "reaction",
           "roll": "none"
         }
@@ -73,7 +73,7 @@
         "key": "deflect-spell",
         "name": {
           "en": "Deflect Spell",
-          "ru": "Отражение заклинания"
+          "ru": "Отразить заклинание"
         },
         "summary": null,
         "actionType": "reaction",
@@ -126,18 +126,18 @@
   "gaps": [
     {
       "quote": "If you succeed on the save for a spell of level 7 or lower, the spell has no effect on you.",
-      "reason": "Conditional immunity to a spell after a successful save cannot be represented.",
+      "reason": "The conditional negation of a spell cannot be represented.",
       "kind": "immunity"
     },
     {
       "quote": "the caster must make a saving throw against the spell using their own spell save DC",
-      "reason": "The reflected spell's save depends on the caster's spell and DC.",
+      "reason": "The reflected spell's saving throw depends on the original spell and caster.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

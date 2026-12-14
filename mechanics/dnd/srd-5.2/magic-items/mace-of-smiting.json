@@ -3,7 +3,7 @@
   "basedOn": "e42f6f8089fec270",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -293,32 +293,28 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "a +1 bonus"
+      "quote": "+1 bonus"
     },
     {
       "value": "7",
-      "quote": "an extra 7 Bludgeoning damage"
-    },
-    {
-      "value": "0",
-      "quote": "When you roll a 20 on an attack roll made with this weapon"
+      "quote": "extra 7 Bludgeoning damage"
     }
   ],
   "gaps": [
     {
       "quote": "The bonus increases to +3 when you use the weapon to attack a Construct.",
-      "reason": "The larger conditional weapon bonus cannot be represented as the printed base bonus.",
+      "reason": "The increased weapon bonus against Constructs cannot be represented as a base bonus and a printed difference.",
       "kind": "other"
     },
     {
       "quote": "If a Construct has 25 Hit Points or fewer after taking this damage, it is destroyed.",
-      "reason": "Destruction triggered by the attack roll showing 20 cannot be represented.",
+      "reason": "Destruction triggered by a roll of 20 cannot be represented.",
       "kind": "crit"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

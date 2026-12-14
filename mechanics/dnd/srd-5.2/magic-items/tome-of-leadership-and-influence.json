@@ -3,7 +3,7 @@
   "basedOn": "9d7e78b2b77db123",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -53,13 +53,18 @@
   "gaps": [
     {
       "quote": "your Charisma increases by 2, to a maximum of 30",
-      "reason": "The score increase is permanent rather than an ongoing item effect.",
+      "reason": "A permanent score increase made once is not a passive effect.",
+      "kind": "other"
+    },
+    {
+      "quote": "spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines",
+      "reason": "The required study time is not tracked by the sheet.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

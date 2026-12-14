@@ -3,7 +3,7 @@
   "basedOn": "db54cf7c2525ea8c",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -30,7 +30,14 @@
             "amount": 1
           }
         }
-      ]
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
     },
     "ru": {
       "actions": [
@@ -52,7 +59,14 @@
             "amount": 1
           }
         }
-      ]
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
+      }
     }
   },
   "answer": {
@@ -91,35 +105,45 @@
       }
     ],
     "effects": [],
-    "uses": null,
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "all"
+      },
+      "maxDice": null,
+      "manual": null
+    },
     "status": null
   },
   "quotes": [
     {
       "value": "1",
-      "quote": "Once either spell is cast from the helm"
+      "quote": "Once either spell is cast from the helm, that spell can't be cast from it again until the next dawn."
     }
   ],
   "gaps": [
     {
       "quote": "you have telepathy with a range of 30 feet",
-      "reason": "Telepathy has no sheet address.",
+      "reason": "Telepathy has no sense address.",
       "kind": "sense"
     },
     {
-      "quote": "you can cast *Detect Thoughts* or *Suggestion* (save DC 13) from the helm",
-      "reason": "The item casts spells.",
+      "quote": "you can cast Detect Thoughts or Suggestion (save DC 13) from the helm",
+      "reason": "The spells and their save DC are not represented by the action fields.",
       "kind": "spell"
     },
     {
       "quote": "Once either spell is cast from the helm, that spell can't be cast from it again until the next dawn.",
-      "reason": "Each spell has its own daily use; the carrier cannot represent separate pools.",
+      "reason": "Each spell has its own separate use; a single uses pool cannot track both independently.",
       "kind": "charges"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

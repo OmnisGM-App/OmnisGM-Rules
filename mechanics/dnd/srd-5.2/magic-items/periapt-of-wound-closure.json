@@ -3,7 +3,7 @@
   "basedOn": "87a6e6cafe96e6d7",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -83,19 +83,19 @@
   "quotes": [
     {
       "value": "10",
-      "quote": "to a 10"
+      "quote": "change a roll of 9 or lower to a 10"
     }
   ],
   "gaps": [
     {
       "quote": "Whenever you roll a Hit Point Die to regain Hit Points, double the number of Hit Points it restores.",
-      "reason": "The sheet cannot represent doubling healing from Hit Point Dice.",
+      "reason": "The sheet cannot represent doubling the healing restored by a Hit Point Die.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

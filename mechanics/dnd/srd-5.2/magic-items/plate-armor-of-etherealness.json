@@ -3,7 +3,7 @@
   "basedOn": "5cea7c0a82fb0677",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Etherealness",
           "actionType": "action",
           "roll": "none",
-          "summary": "Speak the command word to gain the effect of the Etherealness spell.",
+          "summary": "Use a command word to gain the effect of the Etherealness spell.",
           "cost": {
             "amount": 1
           }
@@ -62,7 +62,7 @@
           "ru": "Эфирность"
         },
         "summary": {
-          "en": "Speak the command word to gain the effect of the Etherealness spell.",
+          "en": "Use a command word to gain the effect of the Etherealness spell.",
           "ru": "Произнесите командное слово, чтобы получить эффект заклинания «Эфирность»."
         },
         "actionType": "action",
@@ -82,7 +82,7 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "1"
+        "dawn": "all"
       },
       "maxDice": null,
       "manual": null
@@ -98,13 +98,13 @@
   "gaps": [
     {
       "quote": "gain the effect of the *Etherealness* spell",
-      "reason": "The spell's effect is not represented in the item action.",
+      "reason": "The item grants a spell effect.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

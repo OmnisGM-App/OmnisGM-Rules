@@ -3,7 +3,7 @@
   "basedOn": "df9530bca1ef21bf",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -23,13 +23,13 @@
   "gaps": [
     {
       "quote": "its Speed is increased by 30 feet",
-      "reason": "The speed increase applies to another creature.",
+      "reason": "The speed increase applies to the creature wearing the horseshoes, which may be another creature.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

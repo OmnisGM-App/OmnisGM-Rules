@@ -3,7 +3,7 @@
   "basedOn": "a651e6e55d5051b1",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Ram Attack",
           "actionType": "action",
           "roll": "attack",
-          "summary": "Make a ranged spell attack against a creature. On a hit, damage and push increase with charges spent.",
+          "summary": "Make a ranged spell attack; on a hit, each charge deals 2d10 Force damage and pushes the target 5 feet away.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -38,7 +38,7 @@
           "name": "Break Object",
           "actionType": "action",
           "roll": "none",
-          "summary": "The ring makes a Strength check to break a nonmagical object.",
+          "summary": "Attempt to break a nonmagical object with a Strength check; the ring gains +5 per charge spent.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -47,25 +47,6 @@
             "min": 1,
             "max": 3
           }
-        }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "test",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 7
-            }
-          ]
         }
       ],
       "uses": {
@@ -85,7 +66,7 @@
           "name": "Атака тарана",
           "actionType": "action",
           "roll": "attack",
-          "summary": "Совершите дальнобойную атаку заклинанием по существу. При попадании урон и отталкивание увеличиваются с числом потраченных зарядов.",
+          "summary": "Совершите дальнобойную атаку заклинанием; при попадании каждый заряд наносит 2d10 урона Силовым полем и отталкивает цель на 5 футов.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -106,7 +87,7 @@
           "name": "Сломать объект",
           "actionType": "action",
           "roll": "none",
-          "summary": "Кольцо совершает проверку Силы, чтобы сломать немагический объект.",
+          "summary": "Попытайтесь сломать немагический объект проверкой Силы; кольцо получает бонус +5 за каждый израсходованный заряд.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -115,25 +96,6 @@
             "min": 1,
             "max": 3
           }
-        }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "action",
-            "tags": [
-              "attack"
-            ],
-            "slot": "test",
-            "own": true
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": 7
-            }
-          ]
         }
       ],
       "uses": {
@@ -156,8 +118,8 @@
           "ru": "Атака тарана"
         },
         "summary": {
-          "en": "Make a ranged spell attack against a creature. On a hit, damage and push increase with charges spent.",
-          "ru": "Совершите дальнобойную атаку заклинанием по существу. При попадании урон и отталкивание увеличиваются с числом потраченных зарядов."
+          "en": "Make a ranged spell attack; on a hit, each charge deals 2d10 Force damage and pushes the target 5 feet away.",
+          "ru": "Совершите дальнобойную атаку заклинанием; при попадании каждый заряд наносит 2d10 урона Силовым полем и отталкивает цель на 5 футов."
         },
         "actionType": "action",
         "roll": "attack",
@@ -185,8 +147,8 @@
           "ru": "Сломать объект"
         },
         "summary": {
-          "en": "The ring makes a Strength check to break a nonmagical object.",
-          "ru": "Кольцо совершает проверку Силы, чтобы сломать немагический объект."
+          "en": "Attempt to break a nonmagical object with a Strength check; the ring gains +5 per charge spent.",
+          "ru": "Попытайтесь сломать немагический объект проверкой Силы; кольцо получает бонус +5 за каждый израсходованный заряд."
         },
         "actionType": "action",
         "roll": "none",
@@ -202,32 +164,7 @@
         "costMax": 3
       }
     ],
-    "effects": [
-      {
-        "target": null,
-        "roll": {
-          "kind": "action",
-          "tags": [
-            "attack"
-          ],
-          "statId": null,
-          "incoming": false,
-          "slot": "test",
-          "own": true
-        },
-        "defence": null,
-        "op": "add",
-        "value": 7,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      }
-    ],
+    "effects": [],
     "uses": {
       "max": 3,
       "maxFrom": null,
@@ -259,29 +196,30 @@
       "quote": "within 60 feet of yourself"
     },
     {
-      "value": "7",
-      "quote": "a +7 bonus"
-    },
-    {
       "value": "2d10",
       "quote": "2d10 Force damage"
     }
   ],
   "gaps": [
     {
-      "quote": "for each charge you spend, the target takes 2d10 Force damage and is pushed 5 feet away from you",
-      "reason": "Damage and push distance scale with charges spent.",
-      "kind": "movement"
+      "quote": "makes its attack roll with a +7 bonus",
+      "reason": "The attack uses the ring's fixed attack bonus, which the action cannot specify.",
+      "kind": "other"
     },
     {
-      "quote": "The ring makes a Strength check with a +5 bonus for each charge you spend.",
-      "reason": "The action calls for a Strength check whose bonus scales with charges spent.",
+      "quote": "for each charge you spend, the target takes 2d10 Force damage and is pushed 5 feet away from you",
+      "reason": "Damage scales with charges spent, and the hit pushes the target.",
+      "kind": "rider"
+    },
+    {
+      "quote": "The ring makes a Strength check with a +5 bonus for each charge you spend",
+      "reason": "The action's Strength check and its charge-dependent bonus cannot be represented.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "e77bcd7579b092a7",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Apply Oil",
           "actionType": "other",
           "roll": "none",
-          "summary": "Apply the oil to a creature over 10 minutes, granting it the effect of Etherealness for 1 hour."
+          "summary": "Apply the oil to a creature and its worn and carried equipment over 10 minutes, granting the effect of Etherealness for 1 hour."
         }
       ]
     },
@@ -28,7 +28,7 @@
           "name": "Нанести масло",
           "actionType": "other",
           "roll": "none",
-          "summary": "Нанесите масло на существо за 10 минут; оно получает эффект заклинания «Эфирность» на 1 час."
+          "summary": "Нанесите масло на существо и его носимое и переносимое снаряжение за 10 минут, даруя эффект заклинания «Эфирность» на 1 час."
         }
       ]
     }
@@ -42,8 +42,8 @@
           "ru": "Нанести масло"
         },
         "summary": {
-          "en": "Apply the oil to a creature over 10 minutes, granting it the effect of Etherealness for 1 hour.",
-          "ru": "Нанесите масло на существо за 10 минут; оно получает эффект заклинания «Эфирность» на 1 час."
+          "en": "Apply the oil to a creature and its worn and carried equipment over 10 minutes, granting the effect of Etherealness for 1 hour.",
+          "ru": "Нанесите масло на существо и его носимое и переносимое снаряжение за 10 минут, даруя эффект заклинания «Эфирность» на 1 час."
         },
         "actionType": "other",
         "roll": "none",
@@ -62,24 +62,19 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "One vial of this oil can cover one Medium or smaller creature",
-      "reason": "The number and size of creatures covered are not tracked.",
+      "quote": "one additional vial is required for each size category above Medium",
+      "reason": "The number of vials required varies with the creature's size.",
       "kind": "count"
     },
     {
-      "quote": "one additional vial is required for each size category above Medium",
-      "reason": "The additional consumption depends on the creature's size.",
-      "kind": "charges"
-    },
-    {
-      "quote": "The affected creature then gains the effect of the *Etherealness* spell for 1 hour.",
-      "reason": "The oil grants a spell effect.",
+      "quote": "The affected creature then gains the effect of the Etherealness spell for 1 hour",
+      "reason": "The oil grants a spell's effect.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

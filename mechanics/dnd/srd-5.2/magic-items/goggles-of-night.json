@@ -3,7 +3,7 @@
   "basedOn": "35b545e5434f6177",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -64,19 +64,19 @@
   "quotes": [
     {
       "value": "60",
-      "quote": "Darkvision out to 60 feet"
+      "quote": "60 feet"
     }
   ],
   "gaps": [
     {
       "quote": "If you already have Darkvision, wearing the goggles increases its range by 60 feet.",
-      "reason": "The increase applies only if the wearer already has Darkvision.",
+      "reason": "The increase applies only if the wearer already has Darkvision; the sheet cannot express that condition on a sense range.",
       "kind": "sense"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

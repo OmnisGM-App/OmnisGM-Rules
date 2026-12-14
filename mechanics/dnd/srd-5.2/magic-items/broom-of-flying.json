@@ -3,7 +3,7 @@
   "basedOn": "68d04a539a5f26cc",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,21 +14,30 @@
       "actions": [
         {
           "key": "hover",
-          "name": "Hover",
+          "name": "Make the Broom Hover",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Make the broom hover beneath you while you ride it."
         },
         {
           "key": "send",
           "name": "Send the Broom",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Send the broom alone to a familiar named destination within 1 mile.",
+          "range": {
+            "kind": "distance"
+          }
         },
         {
           "key": "recall",
           "name": "Recall the Broom",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Call the broom back if it is within 1 mile.",
+          "range": {
+            "kind": "distance"
+          }
         }
       ]
     },
@@ -36,21 +45,30 @@
       "actions": [
         {
           "key": "hover",
-          "name": "Парение",
+          "name": "Заставить метлу парить",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Заставьте метлу парить под вами, пока вы едете на ней верхом."
         },
         {
           "key": "send",
           "name": "Отправить метлу",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Отправьте метлу в одиночку к названному знакомому месту в пределах 1 мили.",
+          "range": {
+            "kind": "distance"
+          }
         },
         {
           "key": "recall",
           "name": "Вернуть метлу",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Верните метлу, если она находится в пределах 1 мили.",
+          "range": {
+            "kind": "distance"
+          }
         }
       ]
     }
@@ -60,10 +78,13 @@
       {
         "key": "hover",
         "name": {
-          "en": "Hover",
-          "ru": "Парение"
+          "en": "Make the Broom Hover",
+          "ru": "Заставить метлу парить"
         },
-        "summary": null,
+        "summary": {
+          "en": "Make the broom hover beneath you while you ride it.",
+          "ru": "Заставьте метлу парить под вами, пока вы едете на ней верхом."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -79,12 +100,19 @@
           "en": "Send the Broom",
           "ru": "Отправить метлу"
         },
-        "summary": null,
+        "summary": {
+          "en": "Send the broom alone to a familiar named destination within 1 mile.",
+          "ru": "Отправьте метлу в одиночку к названному знакомому месту в пределах 1 мили."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
         "save": null,
-        "range": null,
+        "range": {
+          "kind": "distance",
+          "normal": null,
+          "max": null
+        },
         "damageParts": [],
         "cost": null,
         "costMax": null
@@ -95,12 +123,19 @@
           "en": "Recall the Broom",
           "ru": "Вернуть метлу"
         },
-        "summary": null,
+        "summary": {
+          "en": "Call the broom back if it is within 1 mile.",
+          "ru": "Верните метлу, если она находится в пределах 1 мили."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
         "save": null,
-        "range": null,
+        "range": {
+          "kind": "distance",
+          "normal": null,
+          "max": null
+        },
         "damageParts": [],
         "cost": null,
         "costMax": null
@@ -114,18 +149,18 @@
   "gaps": [
     {
       "quote": "It has a Fly Speed of 50 feet. It can carry up to 400 pounds, but its Fly Speed becomes 30 feet while carrying over 200 pounds.",
-      "reason": "The broom's speed and carrying capacity are not the holder's statistics.",
+      "reason": "The fly speed and carrying capacity belong to the broom.",
       "kind": "movement"
     },
     {
-      "quote": "within 1 mile of you",
-      "reason": "The distance is stated in miles rather than the feet used by the range field.",
-      "kind": "other"
+      "quote": "within 1 mile",
+      "reason": "The stated distance is in miles; the range field uses feet, and the converted number is not printed in the text.",
+      "kind": "reach"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

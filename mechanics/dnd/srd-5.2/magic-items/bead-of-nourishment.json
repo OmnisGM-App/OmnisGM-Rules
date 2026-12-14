@@ -3,7 +3,7 @@
   "basedOn": "4d707dafee9aa338",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "consume",
-          "name": "Consume",
+          "name": "Consume the Bead",
           "actionType": "other",
           "roll": "none",
-          "summary": "Let the bead dissolve on your tongue to gain nourishment."
+          "summary": "The bead dissolves on your tongue and provides nourishment."
         }
       ]
     },
@@ -25,10 +25,10 @@
       "actions": [
         {
           "key": "consume",
-          "name": "Съесть",
+          "name": "Съесть бусину",
           "actionType": "other",
           "roll": "none",
-          "summary": "Позвольте бусине раствориться у вас на языке, чтобы получить питание."
+          "summary": "Бусина растворяется на языке и даёт питание."
         }
       ]
     }
@@ -38,12 +38,12 @@
       {
         "key": "consume",
         "name": {
-          "en": "Consume",
-          "ru": "Съесть"
+          "en": "Consume the Bead",
+          "ru": "Съесть бусину"
         },
         "summary": {
-          "en": "Let the bead dissolve on your tongue to gain nourishment.",
-          "ru": "Позвольте бусине раствориться у вас на языке, чтобы получить питание."
+          "en": "The bead dissolves on your tongue and provides nourishment.",
+          "ru": "Бусина растворяется на языке и даёт питание."
         },
         "actionType": "other",
         "roll": "none",
@@ -63,7 +63,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

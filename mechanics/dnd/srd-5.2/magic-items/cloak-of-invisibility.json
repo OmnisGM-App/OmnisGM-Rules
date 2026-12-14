@@ -3,7 +3,7 @@
   "basedOn": "4bf98838f2379fae",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "raise-hood",
-          "name": "Raise Hood",
+          "key": "invisibility",
+          "name": "Invisibility",
           "actionType": "action",
           "roll": "none",
-          "summary": "Expend 1 charge to gain the Invisible condition for 1 hour.",
+          "summary": "Pull the hood over your head to become Invisible for 1 hour.",
           "cost": {
             "amount": 1
           }
@@ -46,11 +46,11 @@
     "ru": {
       "actions": [
         {
-          "key": "raise-hood",
-          "name": "Накинуть капюшон",
+          "key": "invisibility",
+          "name": "Невидимость",
           "actionType": "action",
           "roll": "none",
-          "summary": "Израсходуйте 1 заряд, чтобы получить состояние «Невидимый» на 1 час.",
+          "summary": "Накиньте капюшон на голову, чтобы получить состояние «Невидимый» на 1 час.",
           "cost": {
             "amount": 1
           }
@@ -80,14 +80,14 @@
   "answer": {
     "actions": [
       {
-        "key": "raise-hood",
+        "key": "invisibility",
         "name": {
-          "en": "Raise Hood",
-          "ru": "Накинуть капюшон"
+          "en": "Invisibility",
+          "ru": "Невидимость"
         },
         "summary": {
-          "en": "Expend 1 charge to gain the Invisible condition for 1 hour.",
-          "ru": "Израсходуйте 1 заряд, чтобы получить состояние «Невидимый» на 1 час."
+          "en": "Pull the hood over your head to become Invisible for 1 hour.",
+          "ru": "Накиньте капюшон на голову, чтобы получить состояние «Невидимый» на 1 час."
         },
         "actionType": "action",
         "roll": "none",
@@ -129,7 +129,7 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "This cloak has 3 charges"
+      "quote": "has 3 charges"
     },
     {
       "value": "1d3",
@@ -143,7 +143,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

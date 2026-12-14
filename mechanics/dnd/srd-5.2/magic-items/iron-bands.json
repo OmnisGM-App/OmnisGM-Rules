@@ -3,7 +3,7 @@
   "basedOn": "803e7dbc6584a224",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,7 +13,7 @@
     "en": {
       "actions": [
         {
-          "key": "throw-bands",
+          "key": "throw",
           "name": "Throw the Bands",
           "actionType": "action",
           "roll": "attack",
@@ -39,11 +39,11 @@
     "ru": {
       "actions": [
         {
-          "key": "throw-bands",
+          "key": "throw",
           "name": "Бросить оковы",
           "actionType": "action",
           "roll": "attack",
-          "summary": "Бросьте сферу в видимое Огромное или меньшее существо. При попадании оно Опутано до освобождения.",
+          "summary": "Бросьте сферу в видимое Огромное или меньшее существо. При попадании оно становится Опутанным до освобождения.",
           "ability": "dex",
           "range": {
             "kind": "distance",
@@ -66,14 +66,14 @@
   "answer": {
     "actions": [
       {
-        "key": "throw-bands",
+        "key": "throw",
         "name": {
           "en": "Throw the Bands",
           "ru": "Бросить оковы"
         },
         "summary": {
           "en": "Throw the sphere at a visible Huge or smaller creature. On a hit, it is Restrained until released.",
-          "ru": "Бросьте сферу в видимое Огромное или меньшее существо. При попадании оно Опутано до освобождения."
+          "ru": "Бросьте сферу в видимое Огромное или меньшее существо. При попадании оно становится Опутанным до освобождения."
         },
         "actionType": "action",
         "roll": "attack",
@@ -96,7 +96,7 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "1"
+        "dawn": "all"
       },
       "maxDice": null,
       "manual": null
@@ -110,29 +110,29 @@
     },
     {
       "value": "1",
-      "quote": "Once the bands are used"
+      "quote": "Once the bands are used, they can't be used again until the next dawn."
     }
   ],
   "gaps": [
     {
       "quote": "On a hit, the target has the Restrained condition until you take a Bonus Action to issue a command that releases it.",
-      "reason": "The Restrained condition is applied to the target on a hit.",
+      "reason": "The condition is applied to the target on a hit.",
       "kind": "rider"
     },
     {
       "quote": "A creature that can touch the bands, including the one Restrained, can take an action to make a DC 20 Strength (Athletics) check to break the iron bands.",
-      "reason": "The sheet cannot track another creature's check to break the bands.",
+      "reason": "The check to break the bands cannot be represented.",
       "kind": "other"
     },
     {
       "quote": "On a failed check, any further attempts made by that creature automatically fail until 24 hours have elapsed.",
-      "reason": "The sheet cannot track this restriction on another creature's attempts.",
+      "reason": "The sheet cannot track this restriction on another creature's checks.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

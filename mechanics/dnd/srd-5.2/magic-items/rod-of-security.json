@@ -3,7 +3,7 @@
   "basedOn": "c5413a278abd2e2c",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Activate",
           "actionType": "action",
           "roll": "none",
+          "summary": "Transport yourself and willing creatures you can see to a demiplane.",
           "cost": {
             "amount": 1
           }
@@ -35,6 +36,7 @@
           "name": "Активировать",
           "actionType": "action",
           "roll": "none",
+          "summary": "Перенесите себя и согласных существ, которых видите, в полуплан.",
           "cost": {
             "amount": 1
           }
@@ -55,7 +57,10 @@
           "en": "Activate",
           "ru": "Активировать"
         },
-        "summary": null,
+        "summary": {
+          "en": "Transport yourself and willing creatures you can see to a demiplane.",
+          "ru": "Перенесите себя и согласных существ, которых видите, в полуплан."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -89,35 +94,35 @@
       "quote": "Once used, this property can't be used again until 10 days have passed."
     },
     {
-      "value": "10 days",
-      "quote": "until 10 days have passed"
+      "value": "10",
+      "quote": "10 days"
     }
   ],
   "gaps": [
     {
       "quote": "you and up to 199 other willing creatures you can see",
-      "reason": "The number of creatures transported is limited.",
+      "reason": "The sheet does not track the number of creatures transported.",
       "kind": "count"
     },
     {
       "quote": "instantly transports you and up to 199 other willing creatures you can see to a demiplane",
-      "reason": "The action transports creatures to a demiplane.",
+      "reason": "The sheet does not track this transport.",
       "kind": "movement"
     },
     {
       "quote": "For each hour spent in the demiplane, a visitor regains Hit Points as if it had spent 1 Hit Point Die.",
-      "reason": "The recurring healing depends on a visitor's Hit Point Die.",
+      "reason": "Recurring healing based on a visitor's Hit Point Die cannot be represented.",
       "kind": "trigger"
     },
     {
       "quote": "Visitors can remain there for up to 200 days divided by the number of creatures present (round down).",
-      "reason": "The duration depends on the number of creatures present.",
+      "reason": "The duration depends on the number of visitors.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

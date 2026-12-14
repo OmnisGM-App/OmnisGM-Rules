@@ -3,22 +3,114 @@
   "basedOn": "79fbec28b05f93ce",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "adrenaline-rush",
+          "name": "Adrenaline Rush",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Dash and gain Temporary Hit Points equal to your Proficiency Bonus.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": "PB",
+        "used": 0,
+        "recharge": {
+          "short": "all",
+          "long": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "adrenaline-rush",
+          "name": "Выброс адреналина",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Совершите Рывок и получите временные хиты в количестве, равном бонусу мастерства.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": "PB",
+        "used": 0,
+        "recharge": {
+          "short": "all",
+          "long": "all"
+        }
+      }
+    }
   },
-  "blocked": [
-    "critic [when]: actions[1].cost — The cost draws from the shared Adrenaline Rush pool, which recharges on a Short or Long Rest, rather than Relentless Endurance's separate once-per-Long-Rest use. («Once you use this trait, you can't do so again until you finish a Long Rest.»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "adrenaline-rush",
+        "name": {
+          "en": "Adrenaline Rush",
+          "ru": "Выброс адреналина"
+        },
+        "summary": {
+          "en": "Dash and gain Temporary Hit Points equal to your Proficiency Bonus.",
+          "ru": "Совершите Рывок и получите временные хиты в количестве, равном бонусу мастерства."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": "PB",
+      "recharge": {
+        "short": "all",
+        "long": "all",
+        "dawn": null
+      }
+    },
+    "status": null,
+    "summary": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "1 Hit Point"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you gain a number of Temporary Hit Points equal to your Proficiency Bonus",
+      "reason": "The action cannot represent Temporary Hit Points equal to Proficiency Bonus.",
+      "kind": "other"
+    },
+    {
+      "quote": "When you are reduced to 0 Hit Points but not killed outright, you can drop to 1 Hit Point instead. Once you use this trait, you can't do so again until you finish a Long Rest.",
+      "reason": "The separate once-per-Long-Rest survival benefit cannot share the Adrenaline Rush resource.",
+      "kind": "other"
+    }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "eeb7e2f3c525a393",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink Potion",
+          "name": "Drink",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Gain the reduce effect of Enlarge/Reduce for 1d4 hours."
         }
       ]
     },
@@ -24,9 +25,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
+          "name": "Выпить",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Вы получаете эффект «уменьшение» заклинания «Увеличение/уменьшение» на 1d4 часа."
         }
       ]
     }
@@ -36,10 +38,13 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink Potion",
-          "ru": "Выпить зелье"
+          "en": "Drink",
+          "ru": "Выпить"
         },
-        "summary": null,
+        "summary": {
+          "en": "Gain the reduce effect of Enlarge/Reduce for 1d4 hours.",
+          "ru": "Вы получаете эффект «уменьшение» заклинания «Увеличение/уменьшение» на 1d4 часа."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -57,14 +62,14 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "you gain the \"reduce\" effect of the *Enlarge/Reduce* spell for 1d4 hours",
-      "reason": "The potion applies a spell effect.",
+      "quote": "you gain the \"reduce\" effect of the *Enlarge/Reduce* spell",
+      "reason": "The spell effect is not represented by the item action.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

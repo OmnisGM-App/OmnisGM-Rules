@@ -3,7 +3,7 @@
   "basedOn": "aa9c4b56bda621a5",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -258,8 +258,8 @@
           "against": "Fire",
           "except": null
         },
-        "op": "add",
-        "value": 0,
+        "op": "set",
+        "value": 1,
         "dice": null,
         "stat": null,
         "when": null,
@@ -318,42 +318,41 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "using one of the helm's gems of the specified type"
+      "quote": "using one of the helm's gems"
     },
     {
       "value": "1d6",
-      "quote": "the target takes an extra 1d6 Fire damage"
+      "quote": "an extra 1d6 Fire damage"
+    },
+    {
+      "value": "0",
+      "quote": "an extra 1d6 Fire damage"
     }
   ],
   "gaps": [
     {
       "quote": "1d10 diamonds, 2d10 rubies, 3d10 fire opals, and 4d10 opals",
-      "reason": "The helm has separate randomly determined stocks of gems.",
+      "reason": "The helm has separate randomly determined stocks of four gem types.",
       "kind": "charges"
     },
     {
       "quote": "Any Undead that starts its turn in that area takes 1d6 Radiant damage.",
-      "reason": "Recurring damage affects other creatures.",
+      "reason": "Recurring damage to other creatures is not tracked.",
       "kind": "trigger"
     },
     {
-      "quote": "As long as the helm has at least one fire opal",
-      "reason": "The flame property depends on a remaining gem.",
-      "kind": "charges"
+      "quote": "The flames last until you take a Bonus Action to extinguish them or until you drop or stow the weapon.",
+      "reason": "The status ending when the weapon is dropped or stowed is not tracked.",
+      "kind": "trigger"
     },
     {
-      "quote": "As long as the helm has at least one ruby",
-      "reason": "The resistance depends on a remaining gem.",
-      "kind": "charges"
-    },
-    {
-      "quote": "You can cast one of the following spells (save DC 18), using one of the helm's gems of the specified type as a component: *Daylight* (opal), *Fireball* (fire opal), *Prismatic Spray* (diamond), or *Wall of Fire* (ruby).",
-      "reason": "The helm casts spells using separate gem stocks.",
+      "quote": "You can cast one of the following spells (save DC 18), using one of the helm's gems of the specified type as a component",
+      "reason": "The spells and their separate gem costs are not tracked.",
       "kind": "spell"
     },
     {
       "quote": "Roll 1d20 if you are wearing the helm and take Fire damage as a result of failing a saving throw against a spell.",
-      "reason": "The conditional roll and its consequences are not tracked.",
+      "reason": "The triggered roll and destruction are not tracked.",
       "kind": "trigger"
     },
     {
@@ -364,7 +363,7 @@
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

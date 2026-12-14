@@ -3,7 +3,7 @@
   "basedOn": "690b12c3bc3e0afe",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -95,24 +95,24 @@
   "quotes": [
     {
       "value": "2",
-      "quote": "+2 bonus to damage rolls made with such weapons"
+      "quote": "+2 bonus to damage rolls"
     }
   ],
   "gaps": [
     {
       "quote": "you have proficiency with the Longbow and Shortbow",
-      "reason": "The schema has no field for weapon proficiency.",
+      "reason": "Weapon proficiencies cannot be represented as effects.",
       "kind": "other"
     },
     {
       "quote": "damage rolls made with such weapons",
-      "reason": "The bonus applies only to Longbows and Shortbows; the roll tags cannot specify those weapons.",
+      "reason": "The roll filter cannot restrict the bonus to Longbows and Shortbows.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

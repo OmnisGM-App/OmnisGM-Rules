@@ -3,7 +3,7 @@
   "basedOn": "9ece618292224ad4",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -70,13 +70,13 @@
   "gaps": [
     {
       "quote": "You are considered trained with this armor even if you lack training with Medium or Heavy armor.",
-      "reason": "Training with this armor is not represented by the schema.",
+      "reason": "Training with this specific armor cannot be represented.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

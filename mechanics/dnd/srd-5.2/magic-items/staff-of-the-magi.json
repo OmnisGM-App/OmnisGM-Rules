@@ -3,7 +3,7 @@
   "basedOn": "b2946498a9f5ec9b",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Spell Absorption",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Absorb a spell that targets only you, canceling it and gaining charges equal to its level."
+          "summary": "Absorb a spell targeting only you, canceling it and gaining charges equal to its level."
         },
         {
           "key": "arcane-lock",
@@ -177,6 +177,7 @@
           "name": "Retributive Strike",
           "actionType": "action",
           "roll": "save",
+          "summary": "Break the staff, destroying it and releasing an explosion whose damage depends on its remaining charges.",
           "save": {
             "ability": "dex",
             "dc": 17,
@@ -274,7 +275,7 @@
           "name": "Поглощение заклинаний",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Поглотите заклинание, нацеленное только на вас, отменив его и получив заряды в количестве, равном его уровню."
+          "summary": "Поглотить заклинание, нацеленное только на вас, отменив его и получив число зарядов, равное его уровню."
         },
         {
           "key": "arcane-lock",
@@ -434,6 +435,7 @@
           "name": "Возмездный удар",
           "actionType": "action",
           "roll": "save",
+          "summary": "Сломать и уничтожить посох, вызвав взрыв, урон которого зависит от оставшихся зарядов.",
           "save": {
             "ability": "dex",
             "dc": 17,
@@ -534,8 +536,8 @@
           "ru": "Поглощение заклинаний"
         },
         "summary": {
-          "en": "Absorb a spell that targets only you, canceling it and gaining charges equal to its level.",
-          "ru": "Поглотите заклинание, нацеленное только на вас, отменив его и получив заряды в количестве, равном его уровню."
+          "en": "Absorb a spell targeting only you, canceling it and gaining charges equal to its level.",
+          "ru": "Поглотить заклинание, нацеленное только на вас, отменив его и получив число зарядов, равное его уровню."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -856,7 +858,10 @@
           "en": "Retributive Strike",
           "ru": "Возмездный удар"
         },
-        "summary": null,
+        "summary": {
+          "en": "Break the staff, destroying it and releasing an explosion whose damage depends on its remaining charges.",
+          "ru": "Сломать и уничтожить посох, вызвав взрыв, урон которого зависит от оставшихся зарядов."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -1026,7 +1031,7 @@
     },
     {
       "value": "4d6+2",
-      "quote": "The staff regains 4d6 + 2 expended charges daily at dawn"
+      "quote": "4d6 + 2 expended charges daily at dawn."
     },
     {
       "value": "17",
@@ -1040,12 +1045,12 @@
   "gaps": [
     {
       "quote": "the staff absorbs the magic of the spell, canceling its effect and gaining a number of charges equal to the absorbed spell's level",
-      "reason": "The absorbed spell determines the charges regained.",
+      "reason": "Charge recovery based on the absorbed spell's level is not tracked.",
       "kind": "charges"
     },
     {
       "quote": "if doing so brings the staff's total number of charges above 50, the staff explodes as if you activated its Retributive Strike",
-      "reason": "The sheet cannot trigger the explosion when absorption exceeds capacity.",
+      "reason": "The conditional explosion is not tracked.",
       "kind": "trigger"
     },
     {
@@ -1055,28 +1060,28 @@
     },
     {
       "quote": "If you expend the last charge, roll 1d20. On a 20, the staff regains 1d12 + 1 charges.",
-      "reason": "The last charge triggers a roll for an additional recharge.",
-      "kind": "trigger"
+      "reason": "The conditional last-charge recovery roll is not tracked.",
+      "kind": "charges"
     },
     {
       "quote": "You have a 50 percent chance to instantly travel to a random plane of existence, avoiding the explosion.",
-      "reason": "The chance and planar travel are not represented.",
+      "reason": "The chance and planar travel are not tracked.",
       "kind": "movement"
     },
     {
       "quote": "you take Force damage equal to 16 times the number of charges in the staff",
-      "reason": "Damage depends on the number of remaining charges.",
+      "reason": "Damage based on remaining charges is not representable.",
       "kind": "damage-roll"
     },
     {
       "quote": "a creature takes Force damage equal to 6 times the number of charges in the staff",
-      "reason": "Damage depends on the number of remaining charges.",
+      "reason": "Damage based on remaining charges is not representable.",
       "kind": "damage-roll"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

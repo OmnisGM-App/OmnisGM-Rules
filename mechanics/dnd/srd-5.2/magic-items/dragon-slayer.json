@@ -3,7 +3,7 @@
   "basedOn": "af9341d168232ce5",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -213,17 +213,17 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "+1 bonus"
+      "quote": "+1 bonus to attack rolls and damage rolls"
     },
     {
       "value": "3d6",
-      "quote": "3d6 damage"
+      "quote": "an extra 3d6 damage"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

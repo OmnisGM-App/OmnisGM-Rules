@@ -3,7 +3,7 @@
   "basedOn": "1f79222f51bed41f",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Drink",
           "actionType": "other",
           "roll": "none",
-          "summary": "Remove Exhaustion and end the Poisoned condition; maximize healing from Hit Point Dice for 24 hours."
+          "summary": "Remove Exhaustion levels and end the Poisoned condition; for 24 hours, regain the maximum Hit Points from Hit Point Dice spent."
         }
       ]
     },
@@ -28,7 +28,7 @@
           "name": "Выпить",
           "actionType": "other",
           "roll": "none",
-          "summary": "Снимите Истощение и состояние «Отравленный»; в течение 24 часов восстанавливайте максимум хитов за Кости Хитов."
+          "summary": "Снимает уровни Истощения и состояние «Отравленный»; в течение 24 часов вы восстанавливаете максимальное число хитов за потраченные Кости Хитов."
         }
       ]
     }
@@ -42,8 +42,8 @@
           "ru": "Выпить"
         },
         "summary": {
-          "en": "Remove Exhaustion and end the Poisoned condition; maximize healing from Hit Point Dice for 24 hours.",
-          "ru": "Снимите Истощение и состояние «Отравленный»; в течение 24 часов восстанавливайте максимум хитов за Кости Хитов."
+          "en": "Remove Exhaustion levels and end the Poisoned condition; for 24 hours, regain the maximum Hit Points from Hit Point Dice spent.",
+          "ru": "Снимает уровни Истощения и состояние «Отравленный»; в течение 24 часов вы восстанавливаете максимальное число хитов за потраченные Кости Хитов."
         },
         "actionType": "other",
         "roll": "none",
@@ -63,18 +63,18 @@
   "gaps": [
     {
       "quote": "it removes any Exhaustion levels you have and ends the Poisoned condition on you",
-      "reason": "The schema cannot represent removing Exhaustion levels or ending a condition.",
+      "reason": "Removing Exhaustion and ending a condition are not represented by the action fields.",
       "kind": "condition"
     },
     {
       "quote": "you regain the maximum number of Hit Points for any Hit Point Die you spend",
-      "reason": "The schema cannot maximize healing from spent Hit Point Dice.",
+      "reason": "The sheet cannot represent maximizing Hit Point Dice spent.",
       "kind": "damage-roll"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

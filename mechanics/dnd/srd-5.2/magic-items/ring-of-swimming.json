@@ -3,7 +3,7 @@
   "basedOn": "91f03c5d95e39232",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -64,13 +64,13 @@
   "quotes": [
     {
       "value": "40",
-      "quote": "a Swim Speed of 40 feet"
+      "quote": "Swim Speed of 40 feet"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

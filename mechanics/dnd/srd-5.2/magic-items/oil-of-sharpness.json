@@ -3,7 +3,7 @@
   "basedOn": "eb56556ac3a4c2f9",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Apply Oil",
           "actionType": "other",
           "roll": "none",
-          "summary": "Apply the oil to an eligible weapon or ammunition over 1 minute."
+          "summary": "Apply the oil to a nonmagical melee weapon or ammunition that deals Slashing or Piercing damage."
         }
       ]
     },
@@ -28,7 +28,7 @@
           "name": "Нанести масло",
           "actionType": "other",
           "roll": "none",
-          "summary": "Нанесите масло на подходящее оружие или боеприпасы за 1 минуту."
+          "summary": "Нанесите масло на немагическое оружие ближнего боя или боеприпасы, наносящие Рубящий или Колющий урон."
         }
       ]
     }
@@ -42,8 +42,8 @@
           "ru": "Нанести масло"
         },
         "summary": {
-          "en": "Apply the oil to an eligible weapon or ammunition over 1 minute.",
-          "ru": "Нанесите масло на подходящее оружие или боеприпасы за 1 минуту."
+          "en": "Apply the oil to a nonmagical melee weapon or ammunition that deals Slashing or Piercing damage.",
+          "ru": "Нанесите масло на немагическое оружие ближнего боя или боеприпасы, наносящие Рубящий или Колющий урон."
         },
         "actionType": "other",
         "roll": "none",
@@ -62,19 +62,19 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "one Melee weapon or twenty pieces of ammunition",
-      "reason": "The number of objects coated is not tracked.",
-      "kind": "count"
+      "quote": "turning the coated weapon into a *+3 Weapon* or the coated ammunition into *+3 Ammunition*",
+      "reason": "The oil changes a separate weapon or ammunition rather than granting the holder an effect.",
+      "kind": "other"
     },
     {
-      "quote": "turning the coated weapon into a *+3 Weapon* or the coated ammunition into *+3 Ammunition*",
-      "reason": "The oil permanently transforms other items.",
-      "kind": "other"
+      "quote": "one Melee weapon or twenty pieces of ammunition",
+      "reason": "The number of objects that can be coated depends on the choice.",
+      "kind": "count"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

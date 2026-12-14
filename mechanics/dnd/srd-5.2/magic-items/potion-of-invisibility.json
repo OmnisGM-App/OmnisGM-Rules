@@ -3,7 +3,7 @@
   "basedOn": "d67442ba57b7bce9",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,12 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink Potion",
+          "name": "Drink",
           "actionType": "other",
           "roll": "none",
-          "summary": "Become Invisible for 1 hour. The effect ends early if you make an attack roll, deal damage, or cast a spell."
+          "range": {
+            "kind": "self"
+          }
         }
       ],
       "status": {
@@ -36,10 +38,12 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
+          "name": "Выпить",
           "actionType": "other",
           "roll": "none",
-          "summary": "Вы получаете состояние «Невидимый» на 1 час. Эффект заканчивается раньше, если вы совершаете бросок атаки, наносите урон или сотворяете заклинание."
+          "range": {
+            "kind": "self"
+          }
         }
       ],
       "status": {
@@ -60,18 +64,19 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink Potion",
-          "ru": "Выпить зелье"
+          "en": "Drink",
+          "ru": "Выпить"
         },
-        "summary": {
-          "en": "Become Invisible for 1 hour. The effect ends early if you make an attack roll, deal damage, or cast a spell.",
-          "ru": "Вы получаете состояние «Невидимый» на 1 час. Эффект заканчивается раньше, если вы совершаете бросок атаки, наносите урон или сотворяете заклинание."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
         "save": null,
-        "range": null,
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
         "damageParts": [],
         "cost": null,
         "costMax": null
@@ -99,14 +104,14 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "The effect ends early if you make an attack roll, deal damage, or cast a spell.",
-      "reason": "The status cannot track ending when the bearer deals damage or casts a spell.",
+      "quote": "deal damage, or cast a spell",
+      "reason": "These additional events end the invisibility but cannot be represented as status endings.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

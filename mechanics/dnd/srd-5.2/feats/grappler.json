@@ -3,7 +3,7 @@
   "basedOn": "37815184b36bc915",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -23,7 +23,8 @@
           "value": 0,
           "when": "optional"
         }
-      ]
+      ],
+      "summary": "Combine a strike and grapple, attack grappled creatures with Advantage, and move them more easily."
     },
     "ru": {
       "effects": [
@@ -38,7 +39,8 @@
           "value": 0,
           "when": "optional"
         }
-      ]
+      ],
+      "summary": "Совмещайте удар и захват, атакуйте схваченных существ с преимуществом и легче перемещайте их."
     }
   },
   "answer": {
@@ -73,24 +75,27 @@
     ],
     "uses": null,
     "status": null,
-    "summary": null
+    "summary": {
+      "en": "Combine a strike and grapple, attack grappled creatures with Advantage, and move them more easily.",
+      "ru": "Совмещайте удар и захват, атакуйте схваченных существ с преимуществом и легче перемещайте их."
+    }
   },
   "quotes": [],
   "gaps": [
     {
-      "quote": "When you hit a creature with an Unarmed Strike as part of the Attack action on your turn, you can use both the Damage and the Grapple option. You can use this benefit only once per turn.",
-      "reason": "The additional Grapple option on a hit and its once-per-turn limit cannot be tracked.",
+      "quote": "When you hit a creature with an Unarmed Strike as part of the Attack action on your turn, you can use both the Damage and the Grapple option.",
+      "reason": "The additional grapple is a rider on the Attack action.",
       "kind": "rider"
     },
     {
       "quote": "You don't have to spend extra movement to move a creature Grappled by you if the creature is your size or smaller.",
-      "reason": "The conditional movement benefit for moving a grappled creature cannot be represented.",
+      "reason": "Conditional movement cost for moving a grappled creature is not represented.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

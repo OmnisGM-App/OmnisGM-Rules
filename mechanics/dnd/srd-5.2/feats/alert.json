@@ -3,7 +3,7 @@
   "basedOn": "581a7e348c4768ac",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -38,7 +38,7 @@
           ]
         }
       ],
-      "summary": "Добавляйте бонус мастерства к инициативе; меняйтесь инициативой с согласным союзником."
+      "summary": "Добавьте бонус мастерства к инициативе; поменяйтесь инициативой с согласным союзником."
     }
   },
   "answer": {
@@ -64,14 +64,20 @@
     "status": null,
     "summary": {
       "en": "Add your Proficiency Bonus to Initiative; swap Initiative with a willing ally.",
-      "ru": "Добавляйте бонус мастерства к инициативе; меняйтесь инициативой с согласным союзником."
+      "ru": "Добавьте бонус мастерства к инициативе; поменяйтесь инициативой с согласным союзником."
     }
   },
   "quotes": [],
-  "gaps": [],
+  "gaps": [
+    {
+      "quote": "you can swap your Initiative with the Initiative of one willing ally in the same combat",
+      "reason": "The sheet cannot represent swapping Initiative with an ally.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

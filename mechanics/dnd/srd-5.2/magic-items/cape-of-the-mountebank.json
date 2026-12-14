@@ -3,7 +3,7 @@
   "basedOn": "027bffa7dd233352",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Dimension Door",
           "actionType": "action",
           "roll": "none",
+          "summary": "Cast Dimension Door using the cape.",
           "cost": {
             "amount": 1
           }
@@ -37,6 +38,7 @@
           "name": "Дверь измерений",
           "actionType": "action",
           "roll": "none",
+          "summary": "Сотворите плащом Дверь измерений.",
           "cost": {
             "amount": 1
           }
@@ -59,7 +61,10 @@
           "en": "Dimension Door",
           "ru": "Дверь измерений"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Dimension Door using the cape.",
+          "ru": "Сотворите плащом Дверь измерений."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -99,7 +104,7 @@
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

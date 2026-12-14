@@ -3,7 +3,7 @@
   "basedOn": "bec8d6ece7ec1959",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -28,7 +28,7 @@
           "name": "Рентгеновское зрение",
           "actionType": "action",
           "roll": "none",
-          "summary": "Получите рентгеновское зрение на 1 минуту."
+          "summary": "Получить рентгеновское зрение на 1 минуту."
         }
       ]
     }
@@ -43,7 +43,7 @@
         },
         "summary": {
           "en": "Gain X-ray vision for 1 minute.",
-          "ru": "Получите рентгеновское зрение на 1 минуту."
+          "ru": "Получить рентгеновское зрение на 1 минуту."
         },
         "actionType": "action",
         "roll": "none",
@@ -67,19 +67,14 @@
       "kind": "sense"
     },
     {
-      "quote": "The vision can penetrate 1 foot of stone, 1 inch of common metal, or up to 3 feet of wood or dirt.",
-      "reason": "The penetration limits of X-ray vision cannot be represented.",
-      "kind": "sense"
-    },
-    {
       "quote": "Whenever you use the ring again before taking a Long Rest, you must succeed on a DC 15 Constitution saving throw or gain 1 Exhaustion level.",
-      "reason": "The conditional saving throw and Exhaustion level cannot be represented.",
-      "kind": "trigger"
+      "reason": "The conditional saving throw and Exhaustion level cannot be tracked.",
+      "kind": "condition"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
