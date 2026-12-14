@@ -3,21 +3,80 @@
   "basedOn": "7d24ca67effdfbdf",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "attackType": "save",
+      "saveAbility": "int",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "6d6",
+          "type": "Psychic"
+        }
+      ]
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "int",
+      "saveOnSuccess": "none",
+      "damageParts": [
+        {
+          "dice": "6d6",
+          "type": "Psychic"
+        }
+      ]
+    }
   },
-  "blocked": [
-    "critic [omitted]: save.dc — The fixed save DC of 15 is stated and can be represented in the schema, but it is omitted. («make a DC 15 Intelligence saving throw»)"
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "int",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "6d6",
+        "bonus": null,
+        "type": "Psychic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "6d6",
+      "quote": "6d6 psychic damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "make a DC 15 Intelligence saving throw",
+      "reason": "The spell's fixed saving throw DC cannot be recorded in this schema.",
+      "kind": "other"
+    },
+    {
+      "quote": "On a failure, you take 6d6 psychic damage and are insane until you finish a long rest.",
+      "reason": "The insanity effect follows a failed save and is not a supported condition.",
+      "kind": "condition"
+    },
+    {
+      "quote": "While insane, you can't take actions, can't understand what other creatures say, can't read, and speak only in gibberish.",
+      "reason": "The effects of insanity cannot be represented as a status.",
+      "kind": "other"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

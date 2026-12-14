@@ -3,8 +3,8 @@
   "basedOn": "0ee41ff1d53820c1",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -18,24 +18,7 @@
           "type": "Lightning"
         }
       ],
-      "scalesWithLevel": true,
-      "status": {
-        "name": "Shocking Grasp",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "spell"
-              ]
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          }
-        ]
-      }
+      "scalesWithLevel": true
     },
     "ru": {
       "attackType": "attack",
@@ -45,28 +28,48 @@
           "type": "Lightning"
         }
       ],
-      "scalesWithLevel": true,
-      "status": {
-        "name": "Шоковый захват",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "spell"
-              ]
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          }
-        ]
-      }
+      "scalesWithLevel": true
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Lightning",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": true,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d8",
+      "quote": "1d8 lightning damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You have advantage on the attack roll if the target is wearing armor made of metal.",
+      "reason": "Conditional advantage on this spell's attack roll is not an ongoing status.",
+      "kind": "other"
+    },
+    {
+      "quote": "it can't take reactions until the start of its next turn",
+      "reason": "The restriction follows a hit and cannot be represented as a status effect.",
+      "kind": "rider"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "5e4a86ab53321adb",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,32 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "up to eight willing creatures of your choice",
+      "reason": "The number of targets is not represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "Creatures with Intelligence scores of 2 or less aren't affected by this spell.",
+      "reason": "The target eligibility limit is not represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

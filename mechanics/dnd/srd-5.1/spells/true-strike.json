@@ -3,8 +3,8 @@
   "basedOn": "a04c9c089a255020",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -47,8 +47,65 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "True Strike",
+        "ru": "Верный удар"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "advantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On your next turn, you gain advantage on your first attack roll against the target",
+      "reason": "The timing and restriction to the chosen target require manual tracking.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

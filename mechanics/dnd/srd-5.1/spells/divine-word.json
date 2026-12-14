@@ -3,8 +3,8 @@
   "basedOn": "b018c60488a468a4",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,42 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "cha",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "50 hit points or fewer: deafened for 1 minute",
+      "reason": "A condition imposed on a failed save cannot be carried by status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "40 hit points or fewer: deafened and blinded for 10 minutes",
+      "reason": "Conditions imposed on a failed save cannot be carried by status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "30 hit points or fewer: blinded, deafened, and stunned for 1 hour",
+      "reason": "Conditions imposed on a failed save cannot be carried by status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "20 hit points or fewer: killed instantly",
+      "reason": "The hit-point-dependent instant death cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

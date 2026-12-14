@@ -3,8 +3,8 @@
   "basedOn": "5087af7b7bbe69f4",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,37 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "if your steed has an Intelligence of 5 or less, its Intelligence becomes 6",
+      "reason": "The score change applies to another creature.",
+      "kind": "other"
+    },
+    {
+      "quote": "You can't have more than one steed bonded by this spell at a time.",
+      "reason": "The bonded steed limit cannot be tracked.",
+      "kind": "count"
+    },
+    {
+      "quote": "While mounted on your steed, you can make any spell you cast that targets only you also target your steed.",
+      "reason": "The additional spell target cannot be tracked.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

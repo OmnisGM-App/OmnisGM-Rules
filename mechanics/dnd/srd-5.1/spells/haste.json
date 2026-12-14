@@ -3,8 +3,8 @@
   "basedOn": "483b2bf6bf478ba3",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -85,8 +85,107 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Haste",
+        "ru": "Ускорение"
+      },
+      "effects": [
+        {
+          "target": "speed",
+          "roll": null,
+          "defence": null,
+          "op": "multiply",
+          "value": 2,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "ac",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 2,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": {
+            "kind": "stat",
+            "tags": null,
+            "statId": [
+              "saves.dex"
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "advantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "2",
+      "quote": "speed is doubled"
+    },
+    {
+      "value": "2",
+      "quote": "+2 bonus to AC"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "it gains an additional action on each of its turns. That action can be used only to take the Attack (one weapon attack only), Dash, Disengage, Hide, or Use an Object action.",
+      "reason": "The additional restricted action cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "When the spell ends, the target can't move or take actions until after its next turn",
+      "reason": "The lethargy after the spell ends cannot be represented as an ongoing effect.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "76ee8d30ed88be19",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -39,8 +39,7 @@
               ]
             },
             "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
+            "value": 0
           },
           {
             "roll": {
@@ -73,11 +72,9 @@
               ]
             },
             "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
+            "value": 0
           }
-        ],
-        "clearsOn": "turnStart"
+        ]
       }
     },
     "ru": {
@@ -109,8 +106,7 @@
               ]
             },
             "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
+            "value": 0
           },
           {
             "roll": {
@@ -143,16 +139,151 @@
               ]
             },
             "op": "disadvantage",
-            "value": 0,
-            "when": "optional"
+            "value": 0
           }
-        ],
-        "clearsOn": "turnStart"
+        ]
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "2d8",
+        "bonus": null,
+        "type": "Fire",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Fire",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Heat Metal",
+        "ru": "Раскалённый металл"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "disadvantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": {
+            "kind": "stat",
+            "tags": null,
+            "statId": [
+              "checks.str",
+              "checks.dex",
+              "checks.con",
+              "checks.int",
+              "checks.wis",
+              "checks.cha",
+              "skills.Acrobatics",
+              "skills.Animal Handling",
+              "skills.Arcana",
+              "skills.Athletics",
+              "skills.Deception",
+              "skills.History",
+              "skills.Insight",
+              "skills.Intimidation",
+              "skills.Investigation",
+              "skills.Medicine",
+              "skills.Nature",
+              "skills.Perception",
+              "skills.Performance",
+              "skills.Persuasion",
+              "skills.Religion",
+              "skills.Sleight of Hand",
+              "skills.Stealth",
+              "skills.Survival"
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "disadvantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "2d8",
+      "quote": "2d8 fire damage"
+    },
+    {
+      "value": "1d8",
+      "quote": "damage increases by 1d8"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Until the spell ends, you can use a bonus action on each of your subsequent turns to cause this damage again.",
+      "reason": "Repeated damage activated by the caster cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "the creature must succeed on a Constitution saving throw or drop the object if it can",
+      "reason": "Dropping the object on a failed save cannot be represented.",
+      "kind": "rider"
+    },
+    {
+      "quote": "If it doesn't drop the object, it has disadvantage on attack rolls and ability checks until the start of your next turn.",
+      "reason": "The conditional application and ending on the caster's turn cannot be tracked automatically.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

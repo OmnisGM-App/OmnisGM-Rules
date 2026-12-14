@@ -3,8 +3,8 @@
   "basedOn": "5521e839d61c3b8f",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "If it fails, the target is either blinded or deafened (your choice) for the duration.",
+      "reason": "The condition is imposed by a failed save, and the caster chooses which condition.",
+      "kind": "condition"
+    },
+    {
+      "quote": "At the end of each of its turns, the target can make a Constitution saving throw. On a success, the spell ends.",
+      "reason": "The target can repeat the save against the spell save DC.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "you can target one additional creature for each slot level above 2nd",
+      "reason": "The number of targets increases with the slot level.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

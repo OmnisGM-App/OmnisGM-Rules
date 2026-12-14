@@ -3,8 +3,8 @@
   "basedOn": "36c4ea2ed1067d24",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "fall prone, becoming incapacitated and unable to stand up for the duration",
+      "reason": "Conditions imposed by a failed saving throw are not represented as a status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "A creature with an Intelligence score of 4 or less isn't affected",
+      "reason": "The target's Intelligence restriction is not tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "At the end of each of its turns, and each time it takes damage, the target can make another Wisdom saving throw. The target has advantage on the saving throw if it's triggered by damage.",
+      "reason": "The repeated saving throw and its conditional advantage are not tracked.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

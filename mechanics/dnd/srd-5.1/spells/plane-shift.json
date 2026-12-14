@@ -3,8 +3,8 @@
   "basedOn": "ad06d865266c55de",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,8 +17,32 @@
       "attackType": "attack"
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": "cha",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "You and up to eight willing creatures who link hands in a circle are transported to a different plane of existence.",
+      "reason": "The number of creatures and their planar transport cannot be tracked.",
+      "kind": "movement"
+    },
+    {
+      "quote": "If the creature fails this save, it is transported to a random location on the plane of existence you specify.",
+      "reason": "Transport to another plane cannot be tracked.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

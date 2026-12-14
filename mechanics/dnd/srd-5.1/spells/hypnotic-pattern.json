@@ -3,8 +3,8 @@
   "basedOn": "13bb0283d060ecf6",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,48 +13,35 @@
     "en": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Hypnotic Pattern",
-        "effects": [
-          {
-            "target": "speed",
-            "op": "set",
-            "value": 0,
-            "terms": [
-              {
-                "const": 0
-              }
-            ]
-          }
-        ],
-        "clearsOn": "damage"
-      }
+      "saveOnSuccess": "none"
     },
     "ru": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Гипнотический узор",
-        "effects": [
-          {
-            "target": "speed",
-            "op": "set",
-            "value": 0,
-            "terms": [
-              {
-                "const": 0
-              }
-            ]
-          }
-        ],
-        "clearsOn": "damage"
-      }
+      "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On a failed save, the creature becomes charmed for the duration. While charmed by this spell, the creature is incapacitated and has a speed of 0.",
+      "reason": "Charmed, Incapacitated, and the speed reduction follow a failed save and cannot be represented as a status.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

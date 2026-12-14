@@ -3,8 +3,8 @@
   "basedOn": "8a615fc9da8b1468",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -15,10 +15,6 @@
       "damageParts": [
         {
           "dice": "4d4",
-          "type": "Acid"
-        },
-        {
-          "dice": "2d4",
           "type": "Acid"
         }
       ],
@@ -37,10 +33,6 @@
         {
           "dice": "4d4",
           "type": "Acid"
-        },
-        {
-          "dice": "2d4",
-          "type": "Acid"
         }
       ],
       "higherLevels": {
@@ -53,8 +45,62 @@
       }
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "4d4",
+        "bonus": null,
+        "type": "Acid",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d4",
+        "bonus": null,
+        "type": "Acid",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "4d4",
+      "quote": "4d4 acid damage"
+    },
+    {
+      "value": "1d4",
+      "quote": "increases by 1d4"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "2d4 acid damage at the end of its next turn",
+      "reason": "Delayed damage applies on a hit and cannot be represented as a status.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "the damage (both initial and later) increases by 1d4 for each slot level above 2nd",
+      "reason": "The increase to the delayed damage cannot be represented alongside its trigger.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "On a miss, the arrow splashes the target with acid for half as much of the initial damage",
+      "reason": "Damage on a missed attack cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

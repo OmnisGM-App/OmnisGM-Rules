@@ -3,8 +3,8 @@
   "basedOn": "60a18deee1667480",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -12,33 +12,68 @@
   "sheet": {
     "en": {
       "status": {
-        "name": "Blinded",
+        "name": "Color Spray",
         "effects": [
           {
             "op": "giveCondition",
             "value": 0,
             "condition": "Blinded"
           }
-        ],
-        "clearsOn": "turnEnd"
+        ]
       }
     },
     "ru": {
       "status": {
-        "name": "Ослеплённый",
+        "name": "Цветные брызги",
         "effects": [
           {
             "op": "giveCondition",
             "value": 0,
             "condition": "Blinded"
           }
-        ],
-        "clearsOn": "turnEnd"
+        ]
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Color Spray",
+        "ru": "Цветные брызги"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Blinded"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Roll 6d10; the total is how many hit points of creatures this spell can effect.",
+      "reason": "The hit point pool determining affected creatures cannot be represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "roll an additional 2d10 for each slot level above 1st",
+      "reason": "The increase to the hit point pool cannot be represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

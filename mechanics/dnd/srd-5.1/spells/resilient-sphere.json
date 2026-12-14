@@ -3,8 +3,8 @@
   "basedOn": "8275ceb6e61847b3",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The sphere is immune to all damage",
+      "reason": "The immunity applies to the sphere rather than the creature.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "a creature or object inside can't be damaged by attacks or effects originating from outside",
+      "reason": "The protection applies only to effects originating outside the sphere.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "An enclosed creature can use its action to push against the sphere's walls and thus roll the sphere at up to half the creature's speed.",
+      "reason": "Movement of the sphere depends on the enclosed creature's speed.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }
