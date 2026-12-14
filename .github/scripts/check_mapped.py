@@ -22,6 +22,10 @@ from schemas import MAPPED_SCHEMA  # noqa: E402
 GAME = "dnd"
 
 
+class ApiError(Exception):
+    """A file of the API dir that cannot be read; not a fault of the mapper tree."""
+
+
 class Api:
     """Records of the generated API by (version, language, resource), read once."""
 
@@ -33,8 +37,11 @@ class Api:
         key = (ver, lang, resource)
         if key not in self.cache:
             path = self.root / GAME / ver / lang / resource / "all.json"
-            self.cache[key] = ({r["slug"]: r for r in json.loads(path.read_text(encoding="utf-8"))}
-                               if path.is_file() else None)
+            try:
+                self.cache[key] = ({r["slug"]: r for r in json.loads(path.read_text(encoding="utf-8"))}
+                                   if path.is_file() else None)
+            except ValueError as err:
+                raise ApiError(f"{path}: not JSON ({err})") from err
         return self.cache[key]
 
 
@@ -108,6 +115,9 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         summary, findings, missing = check(args.root, Api(args.api))
+    except ApiError as err:
+        print(f"❌ {err}")
+        return 1
     except ValueError as err:
         print(f"❌ mapper tree: {err}")
         return 1

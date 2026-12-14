@@ -122,6 +122,10 @@ eq("file_errors: a file without mapper and with a list as ru",
 groups = mapped.mapped_groups()
 eq("groups: srd51 is what Table imports from it", sorted(groups["srd51"]),
    ["ammunition", "armor", "conditions", "equipment", "magic-items", "spells", "weapon-properties", "weapons"])
+eq("groups: srd52 is the 18 resources of the plan", groups["srd52"],
+   {**{r: r for r in ("actions", "areas-of-effect", "armor", "backgrounds", "conditions", "equipment", "feats",
+                      "magic-items", "masteries", "mounts", "rules-terms", "services", "species", "spells",
+                      "vehicles", "weapon-properties", "weapons")}, "ammunition": "equipment"})
 eq("groups: ammunition lands on equipment", (groups["srd52"]["ammunition"], groups["srd51"]["ammunition"]), ("equipment", "equipment"))
 eq("file_resource: an ammunition bundle", mapped.file_resource(groups["srd52"], "equipment", {"group": "ammunition"}), "ammunition")
 eq("file_resource: other equipment", mapped.file_resource(groups["srd52"], "equipment", {"group": "arcane-focus"}), "equipment")
@@ -156,6 +160,10 @@ with tempfile.TemporaryDirectory() as tmp:
         ("srd51 resource without mapper files", {"srd-5.1/species/a.json": mapper_file()}, "srd51 has no mapper for «species»"),
         ("resource without mapper files", {"srd-5.2/classes/a.json": mapper_file()}, "has no mapper for «classes»"),
         ("file with slug", {"srd-5.2/weapons/a.json": {**mapper_file(), "slug": "a"}}, "a mapper file is an object without «slug»"),
+        ("NaN in data", {"srd-5.2/weapons/a.json": json.dumps(mapper_file()).replace('"weight": 1.5', '"weight": NaN', 1)},
+         "NaN is not a JSON value"),
+        ("Infinity in data", {"srd-5.2/weapons/a.json": json.dumps(mapper_file()).replace('"weight": 1.5', '"weight": -Infinity', 1)},
+         "-Infinity is not a JSON value"),
     ):
         try:
             mapped.load_tree(tree(tmp / name.replace(" ", "-"), files), "dnd", config.SOURCES)

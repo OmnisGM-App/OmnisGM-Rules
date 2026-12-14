@@ -114,6 +114,11 @@ def file_errors(item: dict, ver: str, resource: str) -> list[str]:
     return errors
 
 
+def _no_constant(name: str):
+    """`NaN` and `Infinity` are not JSON: a file holding one would publish an `all.json` that `JSON.parse` refuses."""
+    raise ValueError(f"{name} is not a JSON value")
+
+
 def read_tree(root: Path, game: str, sources: list[dict], allowed: list[tuple[str, str]], kind: str) -> dict[tuple[str, str], list[dict]]:
     """(version, resource) → items (the file plus `slug`) for every allowed pair; an absent tree gives empty lists.
 
@@ -136,7 +141,7 @@ def read_tree(root: Path, game: str, sources: list[dict], allowed: list[tuple[st
                 if entry.suffix != ".json" or not entry.is_file():
                     raise ValueError(f"{entry}: not a .json file")
                 try:
-                    data = json.loads(entry.read_text(encoding="utf-8"))
+                    data = json.loads(entry.read_text(encoding="utf-8"), parse_constant=_no_constant)
                 except ValueError as exc:
                     raise ValueError(f"{entry}: {exc}") from exc
                 if not _SLUG.fullmatch(entry.stem):

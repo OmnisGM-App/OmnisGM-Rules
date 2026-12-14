@@ -148,6 +148,15 @@ eq("an API dir without a resource the tree needs: exit 1", code, 1)
 eq("an API dir without a resource the tree needs: named", lines, ["❌ dnd/srd52/ru/weapons/all.json: not in the API dir (run generate_api.py into it first)"])
 code, lines = run({"classes/a.json": SWORD_FILE})
 eq("a broken tree: exit 1", (code, lines[0].startswith("❌ mapper tree:")), (1, True))
+with tempfile.TemporaryDirectory() as tmp:
+    tmp = Path(tmp)
+    api = api_dir(tmp)
+    (api / "dnd" / "srd52" / "en" / "weapons" / "all.json").write_text("[", encoding="utf-8")
+    out = io.StringIO()
+    with redirect_stdout(out):
+        code = check_mapped.main(["--api", str(api), "--root", str(tree(tmp, {"weapons/sword.json": SWORD_FILE}))])
+    eq("a broken API file: named by its path, not as a mapper tree fault, exit 1",
+       (code, out.getvalue().startswith(f"❌ {api}/dnd/srd52/en/weapons/all.json: not JSON")), (1, True))
 code, lines = run({"weapons/sword.json": file_of(SWORD, SWORD_RU)}, {**API, ("srd52", "en", "weapons"): [{**SWORD, "n": 2**60}, AXE]})
 eq("a record the hash cannot read: a finding, not a crash",
    (code, [line.endswith("beyond the integers a JS number holds exactly") for line in findings(lines)]), (0, [True]))
