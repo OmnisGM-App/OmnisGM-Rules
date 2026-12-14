@@ -3,7 +3,7 @@
   "basedOn": "0232731dbfb5cdcd",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -11,33 +11,59 @@
   "status": "done",
   "sheet": {
     "en": {
+      "uses": {
+        "max": 1,
+        "used": 0
+      },
       "summary": "Turn a missed attack into a hit once per turn."
     },
     "ru": {
-      "summary": "Превращайте промах в попадание один раз за ход."
+      "uses": {
+        "max": 1,
+        "used": 0
+      },
+      "summary": "Превратите промах броском атаки в попадание один раз за ход."
     }
   },
   "answer": {
     "actions": [],
     "effects": [],
-    "uses": null,
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      }
+    },
     "status": null,
     "summary": {
       "en": "Turn a missed attack into a hit once per turn.",
-      "ru": "Превращайте промах в попадание один раз за ход."
+      "ru": "Превратите промах броском атаки в попадание один раз за ход."
     }
   },
-  "quotes": [],
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once you use this benefit"
+    }
+  ],
   "gaps": [
     {
-      "quote": "When you miss with an attack roll, you can hit instead. Once you use this benefit, you can't use it again until the start of your next turn.",
-      "reason": "Turning a miss into a hit and its per-turn limit cannot be represented.",
+      "quote": "When you miss with an attack roll, you can hit instead.",
+      "reason": "The sheet cannot change a miss into a hit.",
       "kind": "other"
+    },
+    {
+      "quote": "you can't use it again until the start of your next turn",
+      "reason": "Recharge at the start of the next turn is not supported.",
+      "kind": "recharge"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

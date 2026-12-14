@@ -3,7 +3,7 @@
   "basedOn": "79015cbf2bd65689",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -54,7 +54,7 @@
           ]
         }
       ],
-      "summary": "+2 к броскам атаки дальнобойным оружием."
+      "summary": "Бонус +2 к броскам атаки дальнобойным оружием."
     }
   },
   "answer": {
@@ -91,19 +91,19 @@
     "status": null,
     "summary": {
       "en": "+2 to attack rolls with Ranged weapons.",
-      "ru": "+2 к броскам атаки дальнобойным оружием."
+      "ru": "Бонус +2 к броскам атаки дальнобойным оружием."
     }
   },
   "quotes": [
     {
       "value": "2",
-      "quote": "+2 bonus"
+      "quote": "+2"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

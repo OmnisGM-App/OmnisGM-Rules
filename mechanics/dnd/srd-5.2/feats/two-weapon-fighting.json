@@ -3,7 +3,7 @@
   "basedOn": "512f75ed238369b1",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -11,10 +11,10 @@
   "status": "done",
   "sheet": {
     "en": {
-      "summary": "Add your ability modifier to the damage of an extra attack made using a Light weapon, if it isn't already added."
+      "summary": "Add your ability modifier to the damage of an extra attack from a Light weapon if it isn't already added."
     },
     "ru": {
-      "summary": "Добавьте модификатор характеристики к урону дополнительной атаки лёгким оружием, если он ещё не добавлен."
+      "summary": "Добавляйте модификатор характеристики к урону дополнительной атаки лёгким оружием, если он ещё не добавлен."
     }
   },
   "answer": {
@@ -23,21 +23,21 @@
     "uses": null,
     "status": null,
     "summary": {
-      "en": "Add your ability modifier to the damage of an extra attack made using a Light weapon, if it isn't already added.",
-      "ru": "Добавьте модификатор характеристики к урону дополнительной атаки лёгким оружием, если он ещё не добавлен."
+      "en": "Add your ability modifier to the damage of an extra attack from a Light weapon if it isn't already added.",
+      "ru": "Добавляйте модификатор характеристики к урону дополнительной атаки лёгким оружием, если он ещё не добавлен."
     }
   },
   "quotes": [],
   "gaps": [
     {
       "quote": "you can add your ability modifier to the damage of that attack if you aren't already adding it to the damage",
-      "reason": "The conditional ability modifier to damage cannot be represented.",
+      "reason": "The applicable ability modifier depends on the attack and cannot be specified as a fixed sheet stat.",
       "kind": "ability-mod"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
