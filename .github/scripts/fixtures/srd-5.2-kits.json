@@ -1,0 +1,4816 @@
+{
+ "en": {
+  "records": {
+   "classes": [
+    {
+     "slug": "barbarian",
+     "starting_equipment": "Choose A or B: (A) Greataxe, 4 Handaxes, Explorer's Pack, and 15 GP; or (B) 75 GP"
+    },
+    {
+     "slug": "bard",
+     "starting_equipment": "Choose A or B: (A) Leather Armor, 2 Daggers, Musical Instrument of your choice, Entertainer's Pack, and 19 GP; or (B) 90 GP"
+    },
+    {
+     "slug": "cleric",
+     "starting_equipment": "Choose A or B: (A) Chain Shirt, Shield, Mace, Holy Symbol, Priest's Pack, and 7 GP; or (B) 110 GP"
+    },
+    {
+     "slug": "druid",
+     "starting_equipment": "Choose A or B: (A) Leather Armor, Shield, Sickle, Druidic Focus (Quarterstaff), Explorer's Pack, Herbalism Kit, and 9 GP; or (B) 50 GP"
+    },
+    {
+     "slug": "fighter",
+     "starting_equipment": "Choose A, B, or C: (A) Chain Mail, Greatsword, Flail, 8 Javelins, Dungeoneer's Pack, and 4 GP; (B) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Dungeoneer's Pack, and 11 GP; or (C) 155 GP"
+    },
+    {
+     "slug": "monk",
+     "starting_equipment": "Choose A or B: (A) Spear, 5 Daggers, Artisan's Tools or Musical Instrument chosen for the tool proficiency above, Explorer's Pack, and 11 GP; or (B) 50 GP"
+    },
+    {
+     "slug": "paladin",
+     "starting_equipment": "Choose A or B: (A) Chain Mail, Shield, Longsword, 6 Javelins, Holy Symbol, Priest's Pack, and 9 GP; or (B) 150 GP"
+    },
+    {
+     "slug": "ranger",
+     "starting_equipment": "Choose A or B: (A) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Druidic Focus (sprig of mistletoe), Explorer's Pack, and 7 GP; or (B) 150 GP"
+    },
+    {
+     "slug": "rogue",
+     "starting_equipment": "Choose A or B: (A) Leather Armor, 2 Daggers, Shortsword, Shortbow, 20 Arrows, Quiver, Thieves' Tools, Burglar's Pack, and 8 GP; or (B) 100 GP"
+    },
+    {
+     "slug": "sorcerer",
+     "starting_equipment": "Choose A or B: (A) Spear, 2 Daggers, Arcane Focus (crystal), Dungeoneer's Pack, and 28 GP; or (B) 50 GP"
+    },
+    {
+     "slug": "warlock",
+     "starting_equipment": "Choose A or B: (A) Leather Armor, Sickle, 2 Daggers, Arcane Focus (orb), Book (occult lore), Scholar's Pack, and 15 GP; or (B) 100 GP"
+    },
+    {
+     "slug": "wizard",
+     "starting_equipment": "Choose A or B: (A) 2 Daggers, Arcane Focus (Quarterstaff), Robe, Spellbook, Scholar's Pack, and 5 GP; or (B) 55 GP"
+    }
+   ],
+   "backgrounds": [
+    {
+     "slug": "acolyte",
+     "description_md": "**Ability Scores:** Intelligence, Wisdom, Charisma\n\n**Feat:** Magic Initiate (Cleric) (see \"Feats\")\n\n**Skill Proficiencies:** Insight and Religion\n\n**Tool Proficiency:** Calligrapher's Supplies\n\n**Equipment:** *Choose A or B:* (A) Calligrapher's Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP"
+    },
+    {
+     "slug": "criminal",
+     "description_md": "**Ability Scores:** Dexterity, Constitution, Intelligence\n\n**Feat:** Alert (see \"Feats\")\n\n**Skill Proficiencies:** Sleight of Hand and Stealth\n\n**Tool Proficiency:** Thieves' Tools\n\n**Equipment:** *Choose A or B:* (A) 2 Daggers, Thieves' Tools, Crowbar, 2 Pouches, Traveler's Clothes, 16 GP; or (B) 50 GP"
+    },
+    {
+     "slug": "sage",
+     "description_md": "**Ability Scores:** Constitution, Intelligence, Wisdom\n\n**Feat:** Magic Initiate (Wizard) (see \"Feats\")\n\n**Skill Proficiencies:** Arcana and History\n\n**Tool Proficiency:** Calligrapher's Supplies\n\n**Equipment:** *Choose A or B:* (A) Quarterstaff, Calligrapher's Supplies, Book (history), Parchment (8 sheets), Robe, 8 GP; or (B) 50 GP"
+    },
+    {
+     "slug": "soldier",
+     "description_md": "**Ability Scores:** Strength, Dexterity, Constitution\n\n**Feat:** Savage Attacker (see \"Feats\")\n\n**Skill Proficiencies:** Athletics and Intimidation\n\n**Tool Proficiency:** *Choose one kind of Gaming Set* (see \"Equipment\")\n\n**Equipment:** *Choose A or B:* (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Healer's Kit, Quiver, Traveler's Clothes, 14 GP; or (B) 50 GP"
+    }
+   ],
+   "weapons": [
+    {
+     "slug": "battleaxe",
+     "name": "Battleaxe"
+    },
+    {
+     "slug": "blowgun",
+     "name": "Blowgun"
+    },
+    {
+     "slug": "club",
+     "name": "Club"
+    },
+    {
+     "slug": "dagger",
+     "name": "Dagger"
+    },
+    {
+     "slug": "dart",
+     "name": "Dart"
+    },
+    {
+     "slug": "flail",
+     "name": "Flail"
+    },
+    {
+     "slug": "glaive",
+     "name": "Glaive"
+    },
+    {
+     "slug": "greataxe",
+     "name": "Greataxe"
+    },
+    {
+     "slug": "greatclub",
+     "name": "Greatclub"
+    },
+    {
+     "slug": "greatsword",
+     "name": "Greatsword"
+    },
+    {
+     "slug": "halberd",
+     "name": "Halberd"
+    },
+    {
+     "slug": "hand-crossbow",
+     "name": "Hand Crossbow"
+    },
+    {
+     "slug": "handaxe",
+     "name": "Handaxe"
+    },
+    {
+     "slug": "heavy-crossbow",
+     "name": "Heavy Crossbow"
+    },
+    {
+     "slug": "javelin",
+     "name": "Javelin"
+    },
+    {
+     "slug": "lance",
+     "name": "Lance"
+    },
+    {
+     "slug": "light-crossbow",
+     "name": "Light Crossbow"
+    },
+    {
+     "slug": "light-hammer",
+     "name": "Light Hammer"
+    },
+    {
+     "slug": "longbow",
+     "name": "Longbow"
+    },
+    {
+     "slug": "longsword",
+     "name": "Longsword"
+    },
+    {
+     "slug": "mace",
+     "name": "Mace"
+    },
+    {
+     "slug": "maul",
+     "name": "Maul"
+    },
+    {
+     "slug": "morningstar",
+     "name": "Morningstar"
+    },
+    {
+     "slug": "musket",
+     "name": "Musket"
+    },
+    {
+     "slug": "pike",
+     "name": "Pike"
+    },
+    {
+     "slug": "pistol",
+     "name": "Pistol"
+    },
+    {
+     "slug": "quarterstaff",
+     "name": "Quarterstaff"
+    },
+    {
+     "slug": "rapier",
+     "name": "Rapier"
+    },
+    {
+     "slug": "scimitar",
+     "name": "Scimitar"
+    },
+    {
+     "slug": "shortbow",
+     "name": "Shortbow"
+    },
+    {
+     "slug": "shortsword",
+     "name": "Shortsword"
+    },
+    {
+     "slug": "sickle",
+     "name": "Sickle"
+    },
+    {
+     "slug": "sling",
+     "name": "Sling"
+    },
+    {
+     "slug": "spear",
+     "name": "Spear"
+    },
+    {
+     "slug": "trident",
+     "name": "Trident"
+    },
+    {
+     "slug": "war-pick",
+     "name": "War Pick"
+    },
+    {
+     "slug": "warhammer",
+     "name": "Warhammer"
+    },
+    {
+     "slug": "whip",
+     "name": "Whip"
+    }
+   ],
+   "armor": [
+    {
+     "slug": "breastplate",
+     "name": "Breastplate"
+    },
+    {
+     "slug": "chain-mail",
+     "name": "Chain Mail"
+    },
+    {
+     "slug": "chain-shirt",
+     "name": "Chain Shirt"
+    },
+    {
+     "slug": "half-plate-armor",
+     "name": "Half Plate Armor"
+    },
+    {
+     "slug": "hide-armor",
+     "name": "Hide Armor"
+    },
+    {
+     "slug": "leather-armor",
+     "name": "Leather Armor"
+    },
+    {
+     "slug": "padded-armor",
+     "name": "Padded Armor"
+    },
+    {
+     "slug": "plate-armor",
+     "name": "Plate Armor"
+    },
+    {
+     "slug": "ring-mail",
+     "name": "Ring Mail"
+    },
+    {
+     "slug": "scale-mail",
+     "name": "Scale Mail"
+    },
+    {
+     "slug": "shield",
+     "name": "Shield"
+    },
+    {
+     "slug": "splint-armor",
+     "name": "Splint Armor"
+    },
+    {
+     "slug": "studded-leather-armor",
+     "name": "Studded Leather Armor"
+    }
+   ],
+   "equipment": [
+    {
+     "slug": "acid",
+     "name": "Acid",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "alchemist-s-fire",
+     "name": "Alchemist's Fire",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "alchemist-s-supplies",
+     "name": "Alchemist's Supplies",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "amulet",
+     "name": "Amulet",
+     "group": "holy-symbol",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "antitoxin",
+     "name": "Antitoxin",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "arrows",
+     "name": "Arrows",
+     "group": "ammunition",
+     "tool_type": null,
+     "quantity": 20
+    },
+    {
+     "slug": "backpack",
+     "name": "Backpack",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "bagpipes",
+     "name": "Bagpipes",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "ball-bearings",
+     "name": "Ball Bearings",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "barrel",
+     "name": "Barrel",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "basket",
+     "name": "Basket",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "bedroll",
+     "name": "Bedroll",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "bell",
+     "name": "Bell",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "blanket",
+     "name": "Blanket",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "block-and-tackle",
+     "name": "Block and Tackle",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "bolts",
+     "name": "Bolts",
+     "group": "ammunition",
+     "tool_type": null,
+     "quantity": 20
+    },
+    {
+     "slug": "book",
+     "name": "Book",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "bottle-glass",
+     "name": "Bottle, Glass",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "brewer-s-supplies",
+     "name": "Brewer's Supplies",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "bucket",
+     "name": "Bucket",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "bullets-firearm",
+     "name": "Bullets, Firearm",
+     "group": "ammunition",
+     "tool_type": null,
+     "quantity": 10
+    },
+    {
+     "slug": "bullets-sling",
+     "name": "Bullets, Sling",
+     "group": "ammunition",
+     "tool_type": null,
+     "quantity": 20
+    },
+    {
+     "slug": "burglar-s-pack",
+     "name": "Burglar's Pack",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "calligrapher-s-supplies",
+     "name": "Calligrapher's Supplies",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "caltrops",
+     "name": "Caltrops",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "candle",
+     "name": "Candle",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "carpenter-s-tools",
+     "name": "Carpenter's Tools",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "cartographer-s-tools",
+     "name": "Cartographer's Tools",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "case-crossbow-bolt",
+     "name": "Case, Crossbow Bolt",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "case-map-or-scroll",
+     "name": "Case, Map or Scroll",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "chain",
+     "name": "Chain",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "chest",
+     "name": "Chest",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "climber-s-kit",
+     "name": "Climber's Kit",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "clothes-fine",
+     "name": "Clothes, Fine",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "clothes-traveler-s",
+     "name": "Clothes, Traveler's",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "cobbler-s-tools",
+     "name": "Cobbler's Tools",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "component-pouch",
+     "name": "Component Pouch",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "cook-s-utensils",
+     "name": "Cook's Utensils",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "costume",
+     "name": "Costume",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "crowbar",
+     "name": "Crowbar",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "crystal",
+     "name": "Crystal",
+     "group": "arcane-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "dice",
+     "name": "Dice",
+     "group": "gaming-set",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "diplomat-s-pack",
+     "name": "Diplomat's Pack",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "disguise-kit",
+     "name": "Disguise Kit",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "dragonchess",
+     "name": "Dragonchess",
+     "group": "gaming-set",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "drum",
+     "name": "Drum",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "dulcimer",
+     "name": "Dulcimer",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "dungeoneer-s-pack",
+     "name": "Dungeoneer's Pack",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "emblem",
+     "name": "Emblem",
+     "group": "holy-symbol",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "entertainer-s-pack",
+     "name": "Entertainer's Pack",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "explorer-s-pack",
+     "name": "Explorer's Pack",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "flask",
+     "name": "Flask",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "flute",
+     "name": "Flute",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "forgery-kit",
+     "name": "Forgery Kit",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "glassblower-s-tools",
+     "name": "Glassblower's Tools",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "grappling-hook",
+     "name": "Grappling Hook",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "healer-s-kit",
+     "name": "Healer's Kit",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "herbalism-kit",
+     "name": "Herbalism Kit",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "holy-water",
+     "name": "Holy Water",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "horn",
+     "name": "Horn",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "hunting-trap",
+     "name": "Hunting Trap",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "ink",
+     "name": "Ink",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "ink-pen",
+     "name": "Ink Pen",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "jeweler-s-tools",
+     "name": "Jeweler's Tools",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "jug",
+     "name": "Jug",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "ladder",
+     "name": "Ladder",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "lamp",
+     "name": "Lamp",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "lantern-bullseye",
+     "name": "Lantern, Bullseye",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "lantern-hooded",
+     "name": "Lantern, Hooded",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "leatherworker-s-tools",
+     "name": "Leatherworker's Tools",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "lock",
+     "name": "Lock",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "lute",
+     "name": "Lute",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "lyre",
+     "name": "Lyre",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "magnifying-glass",
+     "name": "Magnifying Glass",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "manacles",
+     "name": "Manacles",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "map",
+     "name": "Map",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "mason-s-tools",
+     "name": "Mason's Tools",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "mirror",
+     "name": "Mirror",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "navigator-s-tools",
+     "name": "Navigator's Tools",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "needles",
+     "name": "Needles",
+     "group": "ammunition",
+     "tool_type": null,
+     "quantity": 50
+    },
+    {
+     "slug": "net",
+     "name": "Net",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "oil",
+     "name": "Oil",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "orb",
+     "name": "Orb",
+     "group": "arcane-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "painter-s-supplies",
+     "name": "Painter's Supplies",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "pan-flute",
+     "name": "Pan Flute",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "paper",
+     "name": "Paper",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "parchment",
+     "name": "Parchment",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "perfume",
+     "name": "Perfume",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "playing-cards",
+     "name": "Playing Cards",
+     "group": "gaming-set",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "poison-basic",
+     "name": "Poison, Basic",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "poisoner-s-kit",
+     "name": "Poisoner's Kit",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "pole",
+     "name": "Pole",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "pot-iron",
+     "name": "Pot, Iron",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "potion-of-healing",
+     "name": "Potion of Healing",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "potter-s-tools",
+     "name": "Potter's Tools",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "pouch",
+     "name": "Pouch",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "priest-s-pack",
+     "name": "Priest's Pack",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "quiver",
+     "name": "Quiver",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "ram-portable",
+     "name": "Ram, Portable",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "rations",
+     "name": "Rations",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "reliquary",
+     "name": "Reliquary",
+     "group": "holy-symbol",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "robe",
+     "name": "Robe",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "rod",
+     "name": "Rod",
+     "group": "arcane-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "rope",
+     "name": "Rope",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "sack",
+     "name": "Sack",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "scholar-s-pack",
+     "name": "Scholar's Pack",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "shawm",
+     "name": "Shawm",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "shovel",
+     "name": "Shovel",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "signal-whistle",
+     "name": "Signal Whistle",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "smith-s-tools",
+     "name": "Smith's Tools",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "spell-scroll",
+     "name": "Spell Scroll",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "spikes-iron",
+     "name": "Spikes, Iron",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "sprig-of-mistletoe",
+     "name": "Sprig of Mistletoe",
+     "group": "druidic-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "spyglass",
+     "name": "Spyglass",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "staff",
+     "name": "Staff",
+     "group": "arcane-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "string",
+     "name": "String",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "tent",
+     "name": "Tent",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "thieves-tools",
+     "name": "Thieves' Tools",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "three-dragon-ante",
+     "name": "Three-Dragon Ante",
+     "group": "gaming-set",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "tinderbox",
+     "name": "Tinderbox",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "tinker-s-tools",
+     "name": "Tinker's Tools",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "torch",
+     "name": "Torch",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "vial",
+     "name": "Vial",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "viol",
+     "name": "Viol",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "wand",
+     "name": "Wand",
+     "group": "arcane-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "waterskin",
+     "name": "Waterskin",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "weaver-s-tools",
+     "name": "Weaver's Tools",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "woodcarver-s-tools",
+     "name": "Woodcarver's Tools",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "wooden-staff",
+     "name": "Wooden Staff",
+     "group": "druidic-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "yew-wand",
+     "name": "Yew Wand",
+     "group": "druidic-focus",
+     "tool_type": null,
+     "quantity": null
+    }
+   ]
+  },
+  "kits": {
+   "classes/barbarian": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "greataxe",
+       "name": "Greataxe",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "handaxe",
+       "name": "Handaxe",
+       "count": 4
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "explorer-s-pack",
+       "name": "Explorer's Pack",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 15
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 75
+     }
+    }
+   ],
+   "classes/bard": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "leather-armor",
+       "name": "Leather Armor",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Dagger",
+       "count": 2
+      },
+      {
+       "kind": "choice",
+       "name": "Musical Instrument of your choice",
+       "count": 1,
+       "options": [
+        {
+         "resource": "equipment",
+         "slug": "bagpipes",
+         "name": "Bagpipes"
+        },
+        {
+         "resource": "equipment",
+         "slug": "drum",
+         "name": "Drum"
+        },
+        {
+         "resource": "equipment",
+         "slug": "dulcimer",
+         "name": "Dulcimer"
+        },
+        {
+         "resource": "equipment",
+         "slug": "flute",
+         "name": "Flute"
+        },
+        {
+         "resource": "equipment",
+         "slug": "horn",
+         "name": "Horn"
+        },
+        {
+         "resource": "equipment",
+         "slug": "lute",
+         "name": "Lute"
+        },
+        {
+         "resource": "equipment",
+         "slug": "lyre",
+         "name": "Lyre"
+        },
+        {
+         "resource": "equipment",
+         "slug": "pan-flute",
+         "name": "Pan Flute"
+        },
+        {
+         "resource": "equipment",
+         "slug": "shawm",
+         "name": "Shawm"
+        },
+        {
+         "resource": "equipment",
+         "slug": "viol",
+         "name": "Viol"
+        }
+       ]
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "entertainer-s-pack",
+       "name": "Entertainer's Pack",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 19
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 90
+     }
+    }
+   ],
+   "classes/cleric": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "chain-shirt",
+       "name": "Chain Shirt",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "shield",
+       "name": "Shield",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "mace",
+       "name": "Mace",
+       "count": 1
+      },
+      {
+       "kind": "choice",
+       "name": "Holy Symbol",
+       "count": 1,
+       "options": [
+        {
+         "resource": "equipment",
+         "slug": "amulet",
+         "name": "Amulet"
+        },
+        {
+         "resource": "equipment",
+         "slug": "emblem",
+         "name": "Emblem"
+        },
+        {
+         "resource": "equipment",
+         "slug": "reliquary",
+         "name": "Reliquary"
+        }
+       ]
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "priest-s-pack",
+       "name": "Priest's Pack",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 7
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 110
+     }
+    }
+   ],
+   "classes/druid": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "leather-armor",
+       "name": "Leather Armor",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "shield",
+       "name": "Shield",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "sickle",
+       "name": "Sickle",
+       "count": 1
+      },
+      {
+       "kind": "named",
+       "name": "Druidic Focus (Quarterstaff)",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "explorer-s-pack",
+       "name": "Explorer's Pack",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "herbalism-kit",
+       "name": "Herbalism Kit",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 9
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ],
+   "classes/fighter": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "chain-mail",
+       "name": "Chain Mail",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "greatsword",
+       "name": "Greatsword",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "flail",
+       "name": "Flail",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "javelin",
+       "name": "Javelin",
+       "count": 8
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "dungeoneer-s-pack",
+       "name": "Dungeoneer's Pack",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 4
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "studded-leather-armor",
+       "name": "Studded Leather Armor",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "scimitar",
+       "name": "Scimitar",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "shortsword",
+       "name": "Shortsword",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "longbow",
+       "name": "Longbow",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "ammunition",
+       "slug": "arrows",
+       "name": "Arrows",
+       "count": 20
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "quiver",
+       "name": "Quiver",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "dungeoneer-s-pack",
+       "name": "Dungeoneer's Pack",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 11
+     }
+    },
+    {
+     "key": "C",
+     "letter": "C",
+     "items": [],
+     "coins": {
+      "gp": 155
+     }
+    }
+   ],
+   "classes/monk": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "spear",
+       "name": "Spear",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Dagger",
+       "count": 5
+      },
+      {
+       "kind": "choice",
+       "name": "Artisan's Tools or Musical Instrument chosen for the tool proficiency above",
+       "count": 1,
+       "options": [
+        {
+         "resource": "equipment",
+         "slug": "alchemist-s-supplies",
+         "name": "Alchemist's Supplies"
+        },
+        {
+         "resource": "equipment",
+         "slug": "brewer-s-supplies",
+         "name": "Brewer's Supplies"
+        },
+        {
+         "resource": "equipment",
+         "slug": "calligrapher-s-supplies",
+         "name": "Calligrapher's Supplies"
+        },
+        {
+         "resource": "equipment",
+         "slug": "carpenter-s-tools",
+         "name": "Carpenter's Tools"
+        },
+        {
+         "resource": "equipment",
+         "slug": "cartographer-s-tools",
+         "name": "Cartographer's Tools"
+        },
+        {
+         "resource": "equipment",
+         "slug": "cobbler-s-tools",
+         "name": "Cobbler's Tools"
+        },
+        {
+         "resource": "equipment",
+         "slug": "cook-s-utensils",
+         "name": "Cook's Utensils"
+        },
+        {
+         "resource": "equipment",
+         "slug": "glassblower-s-tools",
+         "name": "Glassblower's Tools"
+        },
+        {
+         "resource": "equipment",
+         "slug": "jeweler-s-tools",
+         "name": "Jeweler's Tools"
+        },
+        {
+         "resource": "equipment",
+         "slug": "leatherworker-s-tools",
+         "name": "Leatherworker's Tools"
+        },
+        {
+         "resource": "equipment",
+         "slug": "mason-s-tools",
+         "name": "Mason's Tools"
+        },
+        {
+         "resource": "equipment",
+         "slug": "painter-s-supplies",
+         "name": "Painter's Supplies"
+        },
+        {
+         "resource": "equipment",
+         "slug": "potter-s-tools",
+         "name": "Potter's Tools"
+        },
+        {
+         "resource": "equipment",
+         "slug": "smith-s-tools",
+         "name": "Smith's Tools"
+        },
+        {
+         "resource": "equipment",
+         "slug": "tinker-s-tools",
+         "name": "Tinker's Tools"
+        },
+        {
+         "resource": "equipment",
+         "slug": "weaver-s-tools",
+         "name": "Weaver's Tools"
+        },
+        {
+         "resource": "equipment",
+         "slug": "woodcarver-s-tools",
+         "name": "Woodcarver's Tools"
+        },
+        {
+         "resource": "equipment",
+         "slug": "bagpipes",
+         "name": "Bagpipes"
+        },
+        {
+         "resource": "equipment",
+         "slug": "drum",
+         "name": "Drum"
+        },
+        {
+         "resource": "equipment",
+         "slug": "dulcimer",
+         "name": "Dulcimer"
+        },
+        {
+         "resource": "equipment",
+         "slug": "flute",
+         "name": "Flute"
+        },
+        {
+         "resource": "equipment",
+         "slug": "horn",
+         "name": "Horn"
+        },
+        {
+         "resource": "equipment",
+         "slug": "lute",
+         "name": "Lute"
+        },
+        {
+         "resource": "equipment",
+         "slug": "lyre",
+         "name": "Lyre"
+        },
+        {
+         "resource": "equipment",
+         "slug": "pan-flute",
+         "name": "Pan Flute"
+        },
+        {
+         "resource": "equipment",
+         "slug": "shawm",
+         "name": "Shawm"
+        },
+        {
+         "resource": "equipment",
+         "slug": "viol",
+         "name": "Viol"
+        }
+       ],
+       "tool": true
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "explorer-s-pack",
+       "name": "Explorer's Pack",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 11
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ],
+   "classes/paladin": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "chain-mail",
+       "name": "Chain Mail",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "shield",
+       "name": "Shield",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "longsword",
+       "name": "Longsword",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "javelin",
+       "name": "Javelin",
+       "count": 6
+      },
+      {
+       "kind": "choice",
+       "name": "Holy Symbol",
+       "count": 1,
+       "options": [
+        {
+         "resource": "equipment",
+         "slug": "amulet",
+         "name": "Amulet"
+        },
+        {
+         "resource": "equipment",
+         "slug": "emblem",
+         "name": "Emblem"
+        },
+        {
+         "resource": "equipment",
+         "slug": "reliquary",
+         "name": "Reliquary"
+        }
+       ]
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "priest-s-pack",
+       "name": "Priest's Pack",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 9
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 150
+     }
+    }
+   ],
+   "classes/ranger": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "studded-leather-armor",
+       "name": "Studded Leather Armor",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "scimitar",
+       "name": "Scimitar",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "shortsword",
+       "name": "Shortsword",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "longbow",
+       "name": "Longbow",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "ammunition",
+       "slug": "arrows",
+       "name": "Arrows",
+       "count": 20
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "quiver",
+       "name": "Quiver",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "sprig-of-mistletoe",
+       "name": "Sprig of Mistletoe",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "explorer-s-pack",
+       "name": "Explorer's Pack",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 7
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 150
+     }
+    }
+   ],
+   "classes/rogue": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "leather-armor",
+       "name": "Leather Armor",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Dagger",
+       "count": 2
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "shortsword",
+       "name": "Shortsword",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "shortbow",
+       "name": "Shortbow",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "ammunition",
+       "slug": "arrows",
+       "name": "Arrows",
+       "count": 20
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "quiver",
+       "name": "Quiver",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "thieves-tools",
+       "name": "Thieves' Tools",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "burglar-s-pack",
+       "name": "Burglar's Pack",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 8
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 100
+     }
+    }
+   ],
+   "classes/sorcerer": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "spear",
+       "name": "Spear",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Dagger",
+       "count": 2
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "crystal",
+       "name": "Crystal",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "dungeoneer-s-pack",
+       "name": "Dungeoneer's Pack",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 28
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ],
+   "classes/warlock": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "leather-armor",
+       "name": "Leather Armor",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "sickle",
+       "name": "Sickle",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Dagger",
+       "count": 2
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "orb",
+       "name": "Orb",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "book",
+       "name": "Book",
+       "count": 1,
+       "detail": "occult lore"
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "scholar-s-pack",
+       "name": "Scholar's Pack",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 15
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 100
+     }
+    }
+   ],
+   "classes/wizard": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Dagger",
+       "count": 2
+      },
+      {
+       "kind": "named",
+       "name": "Arcane Focus (Quarterstaff)",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "robe",
+       "name": "Robe",
+       "count": 1
+      },
+      {
+       "kind": "named",
+       "name": "Spellbook",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "scholar-s-pack",
+       "name": "Scholar's Pack",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 5
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 55
+     }
+    }
+   ],
+   "backgrounds/acolyte": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "calligrapher-s-supplies",
+       "name": "Calligrapher's Supplies",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "book",
+       "name": "Book",
+       "count": 1,
+       "detail": "prayers"
+      },
+      {
+       "kind": "choice",
+       "name": "Holy Symbol",
+       "count": 1,
+       "options": [
+        {
+         "resource": "equipment",
+         "slug": "amulet",
+         "name": "Amulet"
+        },
+        {
+         "resource": "equipment",
+         "slug": "emblem",
+         "name": "Emblem"
+        },
+        {
+         "resource": "equipment",
+         "slug": "reliquary",
+         "name": "Reliquary"
+        }
+       ]
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "parchment",
+       "name": "Parchment",
+       "count": 10
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "robe",
+       "name": "Robe",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 8
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ],
+   "backgrounds/criminal": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Dagger",
+       "count": 2
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "thieves-tools",
+       "name": "Thieves' Tools",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "crowbar",
+       "name": "Crowbar",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "pouch",
+       "name": "Pouch",
+       "count": 2
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "clothes-traveler-s",
+       "name": "Clothes, Traveler's",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 16
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ],
+   "backgrounds/sage": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "quarterstaff",
+       "name": "Quarterstaff",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "calligrapher-s-supplies",
+       "name": "Calligrapher's Supplies",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "book",
+       "name": "Book",
+       "count": 1,
+       "detail": "history"
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "parchment",
+       "name": "Parchment",
+       "count": 8
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "robe",
+       "name": "Robe",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 8
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ],
+   "backgrounds/soldier": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "spear",
+       "name": "Spear",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "shortbow",
+       "name": "Shortbow",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "ammunition",
+       "slug": "arrows",
+       "name": "Arrows",
+       "count": 20
+      },
+      {
+       "kind": "choice",
+       "name": "Gaming Set (same as above)",
+       "count": 1,
+       "options": [
+        {
+         "resource": "equipment",
+         "slug": "dice",
+         "name": "Dice"
+        },
+        {
+         "resource": "equipment",
+         "slug": "dragonchess",
+         "name": "Dragonchess"
+        },
+        {
+         "resource": "equipment",
+         "slug": "playing-cards",
+         "name": "Playing Cards"
+        },
+        {
+         "resource": "equipment",
+         "slug": "three-dragon-ante",
+         "name": "Three-Dragon Ante"
+        }
+       ],
+       "tool": true
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "healer-s-kit",
+       "name": "Healer's Kit",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "quiver",
+       "name": "Quiver",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "clothes-traveler-s",
+       "name": "Clothes, Traveler's",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 14
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ]
+  }
+ },
+ "ru": {
+  "records": {
+   "classes": [
+    {
+     "slug": "barbarian",
+     "starting_equipment": "Выберите А или Б: (А) Секира, 4 ручных топора, набор путешественника и 15 зм; или (Б) 75 зм"
+    },
+    {
+     "slug": "bard",
+     "starting_equipment": "Выберите А или Б: (А) Кожаные доспехи, 2 кинжала, музыкальный инструмент по вашему выбору, набор артиста и 19 зм; или (Б) 90 зм"
+    },
+    {
+     "slug": "cleric",
+     "starting_equipment": "Выберите А или Б: (А) Кольчужная рубаха, щит, булава, священный символ, набор священника и 7 зм; или (Б) 110 зм"
+    },
+    {
+     "slug": "druid",
+     "starting_equipment": "Выберите А или Б: (А) Кожаные доспехи, щит, серп, друидический фокус (посох), набор путешественника, набор травника и 9 зм; или (Б) 50 зм"
+    },
+    {
+     "slug": "fighter",
+     "starting_equipment": "Выберите А, Б или В: (А) Кольчуга, двуручный меч, цеп, 8 дротиков, набор исследователя подземелий и 4 зм; (Б) Проклёпанный кожаный доспех, скимитар, короткий меч, длинный лук, 20 стрел, колчан, набор исследователя подземелий и 11 зм; или (В) 155 зм"
+    },
+    {
+     "slug": "monk",
+     "starting_equipment": "Выберите А или Б: (А) Копьё, 5 кинжалов, инструменты ремесленника или музыкальный инструмент, выбранные выше, набор путешественника и 11 зм; или (Б) 50 зм"
+    },
+    {
+     "slug": "paladin",
+     "starting_equipment": "Выберите А или Б: (А) Кольчуга, щит, длинный меч, 6 дротиков, священный символ, набор священника и 9 зм; или (Б) 150 зм"
+    },
+    {
+     "slug": "ranger",
+     "starting_equipment": "Выберите А или Б: (А) Проклёпанный кожаный доспех, скимитар, короткий меч, длинный лук, 20 стрел, колчан, друидический фокус (веточка омелы), набор путешественника и 7 зм; или (Б) 150 зм"
+    },
+    {
+     "slug": "rogue",
+     "starting_equipment": "Выберите А или Б: (А) Кожаные доспехи, 2 кинжала, короткий меч, короткий лук, 20 стрел, колчан, воровские инструменты, набор взломщика и 8 зм; или (Б) 100 зм"
+    },
+    {
+     "slug": "sorcerer",
+     "starting_equipment": "Выберите А или Б: (А) Копьё, 2 кинжала, магический фокус (кристалл), набор исследователя подземелий и 28 зм; или (Б) 50 зм"
+    },
+    {
+     "slug": "warlock",
+     "starting_equipment": "Выберите А или Б: (А) Кожаные доспехи, серп, 2 кинжала, магический фокус (сфера), книга (оккультные знания), набор учёного и 15 зм; или (Б) 100 зм"
+    },
+    {
+     "slug": "wizard",
+     "starting_equipment": "Выберите А или Б: (А) 2 кинжала, магический фокус (посох), мантия, книга заклинаний, набор учёного и 5 зм; или (Б) 55 зм"
+    }
+   ],
+   "backgrounds": [
+    {
+     "slug": "acolyte",
+     "description_md": "**Характеристики:** Интеллект, Мудрость, Харизма\n\n**Черта:** Посвящённый в магию (Жрец) (см. «Черты»)\n\n**Владение навыками:** Проницательность и Религия\n\n**Владение инструментами:** Каллиграфические принадлежности\n\n**Снаряжение:** *Выберите A или B:* (A) Каллиграфические принадлежности, книга (молитвы), священный символ, пергамент (10 листов), ряса, 8 зм; или (B) 50 зм"
+    },
+    {
+     "slug": "criminal",
+     "description_md": "**Характеристики:** Ловкость, Телосложение, Интеллект\n\n**Черта:** Бдительность (см. «Черты»)\n\n**Владение навыками:** Ловкость рук и Скрытность\n\n**Владение инструментами:** Воровские инструменты\n\n**Снаряжение:** *Выберите A или B:* (A) 2 кинжала, воровские инструменты, ломик, 2 кошеля, дорожная одежда, 16 зм; или (B) 50 зм"
+    },
+    {
+     "slug": "sage",
+     "description_md": "**Характеристики:** Телосложение, Интеллект, Мудрость\n\n**Черта:** Посвящённый в магию (Волшебник) (см. «Черты»)\n\n**Владение навыками:** Магия и История\n\n**Владение инструментами:** Каллиграфические принадлежности\n\n**Снаряжение:** *Выберите A или B:* (A) Боевой посох, каллиграфические принадлежности, книга (история), пергамент (8 листов), ряса, 8 зм; или (B) 50 зм"
+    },
+    {
+     "slug": "soldier",
+     "description_md": "**Характеристики:** Сила, Ловкость, Телосложение\n\n**Черта:** Дикий боец (см. «Черты»)\n\n**Владение навыками:** Атлетика и Запугивание\n\n**Владение инструментами:** *Выберите один игровой набор* (см. «Снаряжение»)\n\n**Снаряжение:** *Выберите A или B:* (A) Копьё, короткий лук, 20 стрел, игровой набор (тот же, что выше), набор целителя, колчан, дорожная одежда, 14 зм; или (B) 50 зм"
+    }
+   ],
+   "weapons": [
+    {
+     "slug": "battleaxe",
+     "name": "Боевой топор"
+    },
+    {
+     "slug": "blowgun",
+     "name": "Духовая трубка"
+    },
+    {
+     "slug": "club",
+     "name": "Дубинка"
+    },
+    {
+     "slug": "dagger",
+     "name": "Кинжал"
+    },
+    {
+     "slug": "dart",
+     "name": "Дротик"
+    },
+    {
+     "slug": "flail",
+     "name": "Цеп"
+    },
+    {
+     "slug": "glaive",
+     "name": "Глефа"
+    },
+    {
+     "slug": "greataxe",
+     "name": "Секира"
+    },
+    {
+     "slug": "greatclub",
+     "name": "Палица"
+    },
+    {
+     "slug": "greatsword",
+     "name": "Двуручный меч"
+    },
+    {
+     "slug": "halberd",
+     "name": "Алебарда"
+    },
+    {
+     "slug": "hand-crossbow",
+     "name": "Ручной арбалет"
+    },
+    {
+     "slug": "handaxe",
+     "name": "Ручной топор"
+    },
+    {
+     "slug": "heavy-crossbow",
+     "name": "Тяжёлый арбалет"
+    },
+    {
+     "slug": "javelin",
+     "name": "Метательное копьё"
+    },
+    {
+     "slug": "lance",
+     "name": "Копьё для турнира"
+    },
+    {
+     "slug": "light-crossbow",
+     "name": "Лёгкий арбалет"
+    },
+    {
+     "slug": "light-hammer",
+     "name": "Лёгкий молот"
+    },
+    {
+     "slug": "longbow",
+     "name": "Длинный лук"
+    },
+    {
+     "slug": "longsword",
+     "name": "Длинный меч"
+    },
+    {
+     "slug": "mace",
+     "name": "Булава"
+    },
+    {
+     "slug": "maul",
+     "name": "Молот"
+    },
+    {
+     "slug": "morningstar",
+     "name": "Моргенштерн"
+    },
+    {
+     "slug": "musket",
+     "name": "Мушкет"
+    },
+    {
+     "slug": "pike",
+     "name": "Пика"
+    },
+    {
+     "slug": "pistol",
+     "name": "Пистолет"
+    },
+    {
+     "slug": "quarterstaff",
+     "name": "Боевой посох"
+    },
+    {
+     "slug": "rapier",
+     "name": "Рапира"
+    },
+    {
+     "slug": "scimitar",
+     "name": "Скимитар"
+    },
+    {
+     "slug": "shortbow",
+     "name": "Короткий лук"
+    },
+    {
+     "slug": "shortsword",
+     "name": "Короткий меч"
+    },
+    {
+     "slug": "sickle",
+     "name": "Серп"
+    },
+    {
+     "slug": "sling",
+     "name": "Праща"
+    },
+    {
+     "slug": "spear",
+     "name": "Копьё"
+    },
+    {
+     "slug": "trident",
+     "name": "Трезубец"
+    },
+    {
+     "slug": "war-pick",
+     "name": "Боевая кирка"
+    },
+    {
+     "slug": "warhammer",
+     "name": "Боевой молот"
+    },
+    {
+     "slug": "whip",
+     "name": "Кнут"
+    }
+   ],
+   "armor": [
+    {
+     "slug": "breastplate",
+     "name": "Кираса"
+    },
+    {
+     "slug": "chain-mail",
+     "name": "Кольчуга"
+    },
+    {
+     "slug": "chain-shirt",
+     "name": "Кольчужная рубаха"
+    },
+    {
+     "slug": "half-plate-armor",
+     "name": "Полулаты"
+    },
+    {
+     "slug": "hide-armor",
+     "name": "Шкурный доспех"
+    },
+    {
+     "slug": "leather-armor",
+     "name": "Кожаный доспех"
+    },
+    {
+     "slug": "padded-armor",
+     "name": "Стёганый доспех"
+    },
+    {
+     "slug": "plate-armor",
+     "name": "Латы"
+    },
+    {
+     "slug": "ring-mail",
+     "name": "Колечный доспех"
+    },
+    {
+     "slug": "scale-mail",
+     "name": "Чешуйчатый доспех"
+    },
+    {
+     "slug": "shield",
+     "name": "Щит"
+    },
+    {
+     "slug": "splint-armor",
+     "name": "Наборный доспех"
+    },
+    {
+     "slug": "studded-leather-armor",
+     "name": "Проклёпанный кожаный доспех"
+    }
+   ],
+   "equipment": [
+    {
+     "slug": "acid",
+     "name": "Кислота",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "alchemist-s-fire",
+     "name": "Алхимический огонь",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "alchemist-s-supplies",
+     "name": "Алхимические принадлежности",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "amulet",
+     "name": "Амулет",
+     "group": "holy-symbol",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "antitoxin",
+     "name": "Противоядие",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "arrows",
+     "name": "Стрелы",
+     "group": "ammunition",
+     "tool_type": null,
+     "quantity": 20
+    },
+    {
+     "slug": "backpack",
+     "name": "Рюкзак",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "bagpipes",
+     "name": "Волынка",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "ball-bearings",
+     "name": "Металлические шарики",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "barrel",
+     "name": "Бочка",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "basket",
+     "name": "Корзина",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "bedroll",
+     "name": "Спальник",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "bell",
+     "name": "Колокольчик",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "blanket",
+     "name": "Одеяло",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "block-and-tackle",
+     "name": "Блок и полиспаст",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "bolts",
+     "name": "Болты",
+     "group": "ammunition",
+     "tool_type": null,
+     "quantity": 20
+    },
+    {
+     "slug": "book",
+     "name": "Книга",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "bottle-glass",
+     "name": "Бутылка стеклянная",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "brewer-s-supplies",
+     "name": "Пивоваренные принадлежности",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "bucket",
+     "name": "Ведро",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "bullets-firearm",
+     "name": "Пули огнестрельные",
+     "group": "ammunition",
+     "tool_type": null,
+     "quantity": 10
+    },
+    {
+     "slug": "bullets-sling",
+     "name": "Снаряды для пращи",
+     "group": "ammunition",
+     "tool_type": null,
+     "quantity": 20
+    },
+    {
+     "slug": "burglar-s-pack",
+     "name": "Набор взломщика",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "calligrapher-s-supplies",
+     "name": "Каллиграфические принадлежности",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "caltrops",
+     "name": "Шипы",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "candle",
+     "name": "Свеча",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "carpenter-s-tools",
+     "name": "Плотницкие инструменты",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "cartographer-s-tools",
+     "name": "Картографические инструменты",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "case-crossbow-bolt",
+     "name": "Футляр для арбалетных болтов",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "case-map-or-scroll",
+     "name": "Футляр для карты или свитка",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "chain",
+     "name": "Цепь",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "chest",
+     "name": "Сундук",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "climber-s-kit",
+     "name": "Набор для лазания",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "clothes-fine",
+     "name": "Одежда, изысканная",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "clothes-traveler-s",
+     "name": "Одежда, дорожная",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "cobbler-s-tools",
+     "name": "Сапожные инструменты",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "component-pouch",
+     "name": "Мешочек с компонентами",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "cook-s-utensils",
+     "name": "Кухонная утварь",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "costume",
+     "name": "Костюм",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "crowbar",
+     "name": "Ломик",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "crystal",
+     "name": "Кристалл",
+     "group": "arcane-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "dice",
+     "name": "Кости",
+     "group": "gaming-set",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "diplomat-s-pack",
+     "name": "Набор дипломата",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "disguise-kit",
+     "name": "Набор для грима",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "dragonchess",
+     "name": "Драконьи шахматы",
+     "group": "gaming-set",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "drum",
+     "name": "Барабан",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "dulcimer",
+     "name": "Цимбалы",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "dungeoneer-s-pack",
+     "name": "Набор исследователя подземелий",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "emblem",
+     "name": "Эмблема",
+     "group": "holy-symbol",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "entertainer-s-pack",
+     "name": "Набор артиста",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "explorer-s-pack",
+     "name": "Набор путешественника",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "flask",
+     "name": "Фляга",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "flute",
+     "name": "Флейта",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "forgery-kit",
+     "name": "Набор для подделок",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "glassblower-s-tools",
+     "name": "Стеклодувные инструменты",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "grappling-hook",
+     "name": "Крюк-кошка",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "healer-s-kit",
+     "name": "Набор целителя",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "herbalism-kit",
+     "name": "Набор травника",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "holy-water",
+     "name": "Святая вода",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "horn",
+     "name": "Рожок",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "hunting-trap",
+     "name": "Охотничий капкан",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "ink",
+     "name": "Чернила",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "ink-pen",
+     "name": "Чернильная ручка",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "jeweler-s-tools",
+     "name": "Ювелирные инструменты",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "jug",
+     "name": "Кувшин",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "ladder",
+     "name": "Лестница",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "lamp",
+     "name": "Лампа",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "lantern-bullseye",
+     "name": "Фонарь, бычий",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "lantern-hooded",
+     "name": "Фонарь, закрытый",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "leatherworker-s-tools",
+     "name": "Кожевенные инструменты",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "lock",
+     "name": "Замок",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "lute",
+     "name": "Лютня",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "lyre",
+     "name": "Лира",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "magnifying-glass",
+     "name": "Увеличительное стекло",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "manacles",
+     "name": "Кандалы",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "map",
+     "name": "Карта",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "mason-s-tools",
+     "name": "Каменщицкие инструменты",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "mirror",
+     "name": "Зеркало",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "navigator-s-tools",
+     "name": "Навигационные инструменты",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "needles",
+     "name": "Иглы",
+     "group": "ammunition",
+     "tool_type": null,
+     "quantity": 50
+    },
+    {
+     "slug": "net",
+     "name": "Сеть",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "oil",
+     "name": "Масло",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "orb",
+     "name": "Сфера",
+     "group": "arcane-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "painter-s-supplies",
+     "name": "Принадлежности художника",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "pan-flute",
+     "name": "Свирель",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "paper",
+     "name": "Бумага",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "parchment",
+     "name": "Пергамент",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "perfume",
+     "name": "Духи",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "playing-cards",
+     "name": "Игральные карты",
+     "group": "gaming-set",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "poison-basic",
+     "name": "Яд, простой",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "poisoner-s-kit",
+     "name": "Набор отравителя",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "pole",
+     "name": "Шест",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "pot-iron",
+     "name": "Котелок, железный",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "potion-of-healing",
+     "name": "Зелье лечения",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "potter-s-tools",
+     "name": "Гончарные инструменты",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "pouch",
+     "name": "Кошель",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "priest-s-pack",
+     "name": "Набор жреца",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "quiver",
+     "name": "Колчан",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "ram-portable",
+     "name": "Таран, переносной",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "rations",
+     "name": "Рационы",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "reliquary",
+     "name": "Реликварий",
+     "group": "holy-symbol",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "robe",
+     "name": "Ряса",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "rod",
+     "name": "Скипетр",
+     "group": "arcane-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "rope",
+     "name": "Верёвка",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "sack",
+     "name": "Мешок",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "scholar-s-pack",
+     "name": "Набор учёного",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "shawm",
+     "name": "Шалмей",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "shovel",
+     "name": "Лопата",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "signal-whistle",
+     "name": "Сигнальный свисток",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "smith-s-tools",
+     "name": "Кузнечные инструменты",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "spell-scroll",
+     "name": "Свиток заклинания",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "spikes-iron",
+     "name": "Шипы, железные",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "sprig-of-mistletoe",
+     "name": "Веточка омелы",
+     "group": "druidic-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "spyglass",
+     "name": "Подзорная труба",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "staff",
+     "name": "Посох",
+     "group": "arcane-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "string",
+     "name": "Бечёвка",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "tent",
+     "name": "Палатка",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "thieves-tools",
+     "name": "Воровские инструменты",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "three-dragon-ante",
+     "name": "Трёхдраконовое анте",
+     "group": "gaming-set",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "tinderbox",
+     "name": "Трутница",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "tinker-s-tools",
+     "name": "Инструменты жестянщика",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "torch",
+     "name": "Факел",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "vial",
+     "name": "Флакон",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "viol",
+     "name": "Виола",
+     "group": "musical-instrument",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "wand",
+     "name": "Жезл",
+     "group": "arcane-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "waterskin",
+     "name": "Бурдюк",
+     "group": null,
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "weaver-s-tools",
+     "name": "Ткацкие инструменты",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "woodcarver-s-tools",
+     "name": "Инструменты резчика по дереву",
+     "group": null,
+     "tool_type": "artisan-tools",
+     "quantity": null
+    },
+    {
+     "slug": "wooden-staff",
+     "name": "Деревянный посох",
+     "group": "druidic-focus",
+     "tool_type": null,
+     "quantity": null
+    },
+    {
+     "slug": "yew-wand",
+     "name": "Тисовый жезл",
+     "group": "druidic-focus",
+     "tool_type": null,
+     "quantity": null
+    }
+   ]
+  },
+  "kits": {
+   "classes/barbarian": [
+    {
+     "key": "A",
+     "letter": "А",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "greataxe",
+       "name": "Секира",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "handaxe",
+       "name": "Ручной топор",
+       "count": 4
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "explorer-s-pack",
+       "name": "Набор путешественника",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 15
+     }
+    },
+    {
+     "key": "B",
+     "letter": "Б",
+     "items": [],
+     "coins": {
+      "gp": 75
+     }
+    }
+   ],
+   "classes/bard": [
+    {
+     "key": "A",
+     "letter": "А",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "leather-armor",
+       "name": "Кожаный доспех",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Кинжал",
+       "count": 2
+      },
+      {
+       "kind": "choice",
+       "name": "Музыкальный инструмент по вашему выбору",
+       "count": 1,
+       "options": [
+        {
+         "resource": "equipment",
+         "slug": "bagpipes",
+         "name": "Волынка"
+        },
+        {
+         "resource": "equipment",
+         "slug": "drum",
+         "name": "Барабан"
+        },
+        {
+         "resource": "equipment",
+         "slug": "dulcimer",
+         "name": "Цимбалы"
+        },
+        {
+         "resource": "equipment",
+         "slug": "flute",
+         "name": "Флейта"
+        },
+        {
+         "resource": "equipment",
+         "slug": "horn",
+         "name": "Рожок"
+        },
+        {
+         "resource": "equipment",
+         "slug": "lute",
+         "name": "Лютня"
+        },
+        {
+         "resource": "equipment",
+         "slug": "lyre",
+         "name": "Лира"
+        },
+        {
+         "resource": "equipment",
+         "slug": "pan-flute",
+         "name": "Свирель"
+        },
+        {
+         "resource": "equipment",
+         "slug": "shawm",
+         "name": "Шалмей"
+        },
+        {
+         "resource": "equipment",
+         "slug": "viol",
+         "name": "Виола"
+        }
+       ]
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "entertainer-s-pack",
+       "name": "Набор артиста",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 19
+     }
+    },
+    {
+     "key": "B",
+     "letter": "Б",
+     "items": [],
+     "coins": {
+      "gp": 90
+     }
+    }
+   ],
+   "classes/cleric": [
+    {
+     "key": "A",
+     "letter": "А",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "chain-shirt",
+       "name": "Кольчужная рубаха",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "shield",
+       "name": "Щит",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "mace",
+       "name": "Булава",
+       "count": 1
+      },
+      {
+       "kind": "choice",
+       "name": "Священный символ",
+       "count": 1,
+       "options": [
+        {
+         "resource": "equipment",
+         "slug": "amulet",
+         "name": "Амулет"
+        },
+        {
+         "resource": "equipment",
+         "slug": "emblem",
+         "name": "Эмблема"
+        },
+        {
+         "resource": "equipment",
+         "slug": "reliquary",
+         "name": "Реликварий"
+        }
+       ]
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "priest-s-pack",
+       "name": "Набор жреца",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 7
+     }
+    },
+    {
+     "key": "B",
+     "letter": "Б",
+     "items": [],
+     "coins": {
+      "gp": 110
+     }
+    }
+   ],
+   "classes/druid": [
+    {
+     "key": "A",
+     "letter": "А",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "leather-armor",
+       "name": "Кожаный доспех",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "shield",
+       "name": "Щит",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "sickle",
+       "name": "Серп",
+       "count": 1
+      },
+      {
+       "kind": "named",
+       "name": "Друидический фокус (посох)",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "explorer-s-pack",
+       "name": "Набор путешественника",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "herbalism-kit",
+       "name": "Набор травника",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 9
+     }
+    },
+    {
+     "key": "B",
+     "letter": "Б",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ],
+   "classes/fighter": [
+    {
+     "key": "A",
+     "letter": "А",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "chain-mail",
+       "name": "Кольчуга",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "greatsword",
+       "name": "Двуручный меч",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "flail",
+       "name": "Цеп",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "javelin",
+       "name": "Метательное копьё",
+       "count": 8
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "dungeoneer-s-pack",
+       "name": "Набор исследователя подземелий",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 4
+     }
+    },
+    {
+     "key": "B",
+     "letter": "Б",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "studded-leather-armor",
+       "name": "Проклёпанный кожаный доспех",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "scimitar",
+       "name": "Скимитар",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "shortsword",
+       "name": "Короткий меч",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "longbow",
+       "name": "Длинный лук",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "ammunition",
+       "slug": "arrows",
+       "name": "Стрелы",
+       "count": 20
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "quiver",
+       "name": "Колчан",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "dungeoneer-s-pack",
+       "name": "Набор исследователя подземелий",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 11
+     }
+    },
+    {
+     "key": "C",
+     "letter": "В",
+     "items": [],
+     "coins": {
+      "gp": 155
+     }
+    }
+   ],
+   "classes/monk": [
+    {
+     "key": "A",
+     "letter": "А",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "spear",
+       "name": "Копьё",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Кинжал",
+       "count": 5
+      },
+      {
+       "kind": "choice",
+       "name": "Инструменты ремесленника или музыкальный инструмент, выбранные выше",
+       "count": 1,
+       "options": [
+        {
+         "resource": "equipment",
+         "slug": "alchemist-s-supplies",
+         "name": "Алхимические принадлежности"
+        },
+        {
+         "resource": "equipment",
+         "slug": "brewer-s-supplies",
+         "name": "Пивоваренные принадлежности"
+        },
+        {
+         "resource": "equipment",
+         "slug": "calligrapher-s-supplies",
+         "name": "Каллиграфические принадлежности"
+        },
+        {
+         "resource": "equipment",
+         "slug": "carpenter-s-tools",
+         "name": "Плотницкие инструменты"
+        },
+        {
+         "resource": "equipment",
+         "slug": "cartographer-s-tools",
+         "name": "Картографические инструменты"
+        },
+        {
+         "resource": "equipment",
+         "slug": "cobbler-s-tools",
+         "name": "Сапожные инструменты"
+        },
+        {
+         "resource": "equipment",
+         "slug": "cook-s-utensils",
+         "name": "Кухонная утварь"
+        },
+        {
+         "resource": "equipment",
+         "slug": "glassblower-s-tools",
+         "name": "Стеклодувные инструменты"
+        },
+        {
+         "resource": "equipment",
+         "slug": "jeweler-s-tools",
+         "name": "Ювелирные инструменты"
+        },
+        {
+         "resource": "equipment",
+         "slug": "leatherworker-s-tools",
+         "name": "Кожевенные инструменты"
+        },
+        {
+         "resource": "equipment",
+         "slug": "mason-s-tools",
+         "name": "Каменщицкие инструменты"
+        },
+        {
+         "resource": "equipment",
+         "slug": "painter-s-supplies",
+         "name": "Принадлежности художника"
+        },
+        {
+         "resource": "equipment",
+         "slug": "potter-s-tools",
+         "name": "Гончарные инструменты"
+        },
+        {
+         "resource": "equipment",
+         "slug": "smith-s-tools",
+         "name": "Кузнечные инструменты"
+        },
+        {
+         "resource": "equipment",
+         "slug": "tinker-s-tools",
+         "name": "Инструменты жестянщика"
+        },
+        {
+         "resource": "equipment",
+         "slug": "weaver-s-tools",
+         "name": "Ткацкие инструменты"
+        },
+        {
+         "resource": "equipment",
+         "slug": "woodcarver-s-tools",
+         "name": "Инструменты резчика по дереву"
+        },
+        {
+         "resource": "equipment",
+         "slug": "bagpipes",
+         "name": "Волынка"
+        },
+        {
+         "resource": "equipment",
+         "slug": "drum",
+         "name": "Барабан"
+        },
+        {
+         "resource": "equipment",
+         "slug": "dulcimer",
+         "name": "Цимбалы"
+        },
+        {
+         "resource": "equipment",
+         "slug": "flute",
+         "name": "Флейта"
+        },
+        {
+         "resource": "equipment",
+         "slug": "horn",
+         "name": "Рожок"
+        },
+        {
+         "resource": "equipment",
+         "slug": "lute",
+         "name": "Лютня"
+        },
+        {
+         "resource": "equipment",
+         "slug": "lyre",
+         "name": "Лира"
+        },
+        {
+         "resource": "equipment",
+         "slug": "pan-flute",
+         "name": "Свирель"
+        },
+        {
+         "resource": "equipment",
+         "slug": "shawm",
+         "name": "Шалмей"
+        },
+        {
+         "resource": "equipment",
+         "slug": "viol",
+         "name": "Виола"
+        }
+       ],
+       "tool": true
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "explorer-s-pack",
+       "name": "Набор путешественника",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 11
+     }
+    },
+    {
+     "key": "B",
+     "letter": "Б",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ],
+   "classes/paladin": [
+    {
+     "key": "A",
+     "letter": "А",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "chain-mail",
+       "name": "Кольчуга",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "shield",
+       "name": "Щит",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "longsword",
+       "name": "Длинный меч",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "javelin",
+       "name": "Метательное копьё",
+       "count": 6
+      },
+      {
+       "kind": "choice",
+       "name": "Священный символ",
+       "count": 1,
+       "options": [
+        {
+         "resource": "equipment",
+         "slug": "amulet",
+         "name": "Амулет"
+        },
+        {
+         "resource": "equipment",
+         "slug": "emblem",
+         "name": "Эмблема"
+        },
+        {
+         "resource": "equipment",
+         "slug": "reliquary",
+         "name": "Реликварий"
+        }
+       ]
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "priest-s-pack",
+       "name": "Набор жреца",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 9
+     }
+    },
+    {
+     "key": "B",
+     "letter": "Б",
+     "items": [],
+     "coins": {
+      "gp": 150
+     }
+    }
+   ],
+   "classes/ranger": [
+    {
+     "key": "A",
+     "letter": "А",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "studded-leather-armor",
+       "name": "Проклёпанный кожаный доспех",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "scimitar",
+       "name": "Скимитар",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "shortsword",
+       "name": "Короткий меч",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "longbow",
+       "name": "Длинный лук",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "ammunition",
+       "slug": "arrows",
+       "name": "Стрелы",
+       "count": 20
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "quiver",
+       "name": "Колчан",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "sprig-of-mistletoe",
+       "name": "Веточка омелы",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "explorer-s-pack",
+       "name": "Набор путешественника",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 7
+     }
+    },
+    {
+     "key": "B",
+     "letter": "Б",
+     "items": [],
+     "coins": {
+      "gp": 150
+     }
+    }
+   ],
+   "classes/rogue": [
+    {
+     "key": "A",
+     "letter": "А",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "leather-armor",
+       "name": "Кожаный доспех",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Кинжал",
+       "count": 2
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "shortsword",
+       "name": "Короткий меч",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "shortbow",
+       "name": "Короткий лук",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "ammunition",
+       "slug": "arrows",
+       "name": "Стрелы",
+       "count": 20
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "quiver",
+       "name": "Колчан",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "thieves-tools",
+       "name": "Воровские инструменты",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "burglar-s-pack",
+       "name": "Набор взломщика",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 8
+     }
+    },
+    {
+     "key": "B",
+     "letter": "Б",
+     "items": [],
+     "coins": {
+      "gp": 100
+     }
+    }
+   ],
+   "classes/sorcerer": [
+    {
+     "key": "A",
+     "letter": "А",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "spear",
+       "name": "Копьё",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Кинжал",
+       "count": 2
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "crystal",
+       "name": "Кристалл",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "dungeoneer-s-pack",
+       "name": "Набор исследователя подземелий",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 28
+     }
+    },
+    {
+     "key": "B",
+     "letter": "Б",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ],
+   "classes/warlock": [
+    {
+     "key": "A",
+     "letter": "А",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "armor",
+       "slug": "leather-armor",
+       "name": "Кожаный доспех",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "sickle",
+       "name": "Серп",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Кинжал",
+       "count": 2
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "orb",
+       "name": "Сфера",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "book",
+       "name": "Книга",
+       "count": 1,
+       "detail": "оккультные знания"
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "scholar-s-pack",
+       "name": "Набор учёного",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 15
+     }
+    },
+    {
+     "key": "B",
+     "letter": "Б",
+     "items": [],
+     "coins": {
+      "gp": 100
+     }
+    }
+   ],
+   "classes/wizard": [
+    {
+     "key": "A",
+     "letter": "А",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Кинжал",
+       "count": 2
+      },
+      {
+       "kind": "named",
+       "name": "Магический фокус (посох)",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "robe",
+       "name": "Ряса",
+       "count": 1
+      },
+      {
+       "kind": "named",
+       "name": "Книга заклинаний",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "scholar-s-pack",
+       "name": "Набор учёного",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 5
+     }
+    },
+    {
+     "key": "B",
+     "letter": "Б",
+     "items": [],
+     "coins": {
+      "gp": 55
+     }
+    }
+   ],
+   "backgrounds/acolyte": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "calligrapher-s-supplies",
+       "name": "Каллиграфические принадлежности",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "book",
+       "name": "Книга",
+       "count": 1,
+       "detail": "молитвы"
+      },
+      {
+       "kind": "choice",
+       "name": "Священный символ",
+       "count": 1,
+       "options": [
+        {
+         "resource": "equipment",
+         "slug": "amulet",
+         "name": "Амулет"
+        },
+        {
+         "resource": "equipment",
+         "slug": "emblem",
+         "name": "Эмблема"
+        },
+        {
+         "resource": "equipment",
+         "slug": "reliquary",
+         "name": "Реликварий"
+        }
+       ]
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "parchment",
+       "name": "Пергамент",
+       "count": 10
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "robe",
+       "name": "Ряса",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 8
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ],
+   "backgrounds/criminal": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "dagger",
+       "name": "Кинжал",
+       "count": 2
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "thieves-tools",
+       "name": "Воровские инструменты",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "crowbar",
+       "name": "Ломик",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "pouch",
+       "name": "Кошель",
+       "count": 2
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "clothes-traveler-s",
+       "name": "Одежда, дорожная",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 16
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ],
+   "backgrounds/sage": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "quarterstaff",
+       "name": "Боевой посох",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "calligrapher-s-supplies",
+       "name": "Каллиграфические принадлежности",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "book",
+       "name": "Книга",
+       "count": 1,
+       "detail": "история"
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "parchment",
+       "name": "Пергамент",
+       "count": 8
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "robe",
+       "name": "Ряса",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 8
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ],
+   "backgrounds/soldier": [
+    {
+     "key": "A",
+     "letter": "A",
+     "items": [
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "spear",
+       "name": "Копьё",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "weapons",
+       "slug": "shortbow",
+       "name": "Короткий лук",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "ammunition",
+       "slug": "arrows",
+       "name": "Стрелы",
+       "count": 20
+      },
+      {
+       "kind": "choice",
+       "name": "Игровой набор (тот же, что выше)",
+       "count": 1,
+       "options": [
+        {
+         "resource": "equipment",
+         "slug": "dice",
+         "name": "Кости"
+        },
+        {
+         "resource": "equipment",
+         "slug": "dragonchess",
+         "name": "Драконьи шахматы"
+        },
+        {
+         "resource": "equipment",
+         "slug": "playing-cards",
+         "name": "Игральные карты"
+        },
+        {
+         "resource": "equipment",
+         "slug": "three-dragon-ante",
+         "name": "Трёхдраконовое анте"
+        }
+       ],
+       "tool": true
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "healer-s-kit",
+       "name": "Набор целителя",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "quiver",
+       "name": "Колчан",
+       "count": 1
+      },
+      {
+       "kind": "item",
+       "resource": "equipment",
+       "slug": "clothes-traveler-s",
+       "name": "Одежда, дорожная",
+       "count": 1
+      }
+     ],
+     "coins": {
+      "gp": 14
+     }
+    },
+    {
+     "key": "B",
+     "letter": "B",
+     "items": [],
+     "coins": {
+      "gp": 50
+     }
+    }
+   ]
+  }
+ }
+}

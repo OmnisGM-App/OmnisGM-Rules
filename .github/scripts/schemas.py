@@ -813,6 +813,40 @@ _SPELLCASTING = {
     "additionalProperties": False,
 }
 
+# Starting-equipment kits (`kits.py`, Table#2568): option key from the EN line, letter of the record's own line, names in its language.
+_KIT_RESOURCE = {"type": "string", "enum": ["weapons", "armor", "equipment", "ammunition"]}
+_KIT_COUNT = {"type": "integer", "minimum": 1}
+_KITS = {"type": "array", "minItems": 1, "items": {
+    "type": "object",
+    "properties": {
+        "key": {"type": "string", "minLength": 1, "maxLength": 1},
+        "letter": {"type": "string", "minLength": 1, "maxLength": 1},
+        "items": {"type": "array", "items": {"oneOf": [
+            {"type": "object", "additionalProperties": False,
+             "properties": {"kind": {"const": "item"}, "resource": _KIT_RESOURCE, "slug": {"type": "string", "minLength": 1},
+                            "name": {"type": "string", "minLength": 1}, "count": _KIT_COUNT,
+                            "detail": {"type": "string", "minLength": 1}},
+             "required": ["kind", "resource", "slug", "name", "count"]},
+            {"type": "object", "additionalProperties": False,
+             "properties": {"kind": {"const": "choice"}, "name": {"type": "string", "minLength": 1}, "count": _KIT_COUNT,
+                            "options": {"type": "array", "minItems": 1, "items": {
+                                "type": "object", "additionalProperties": False,
+                                "properties": {"resource": _KIT_RESOURCE, "slug": {"type": "string", "minLength": 1},
+                                               "name": {"type": "string", "minLength": 1}},
+                                "required": ["resource", "slug", "name"]}},
+                            "tool": {"const": True}},
+             "required": ["kind", "name", "count", "options"]},
+            {"type": "object", "additionalProperties": False,
+             "properties": {"kind": {"const": "named"}, "name": {"type": "string", "minLength": 1}, "count": _KIT_COUNT},
+             "required": ["kind", "name", "count"]},
+        ]}},
+        "coins": {"type": "object", "additionalProperties": False,
+                  "properties": {c: _KIT_COUNT for c in ("gp", "sp", "cp", "ep", "pp")}},
+    },
+    "required": ["key", "letter", "items", "coins"],
+    "additionalProperties": False,
+}}
+
 CLASS_SCHEMA = {
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "Class",
@@ -859,6 +893,7 @@ CLASS_SCHEMA = {
             "additionalProperties": False,
         },
         "starting_equipment": {"type": "string"},
+        "kits": _KITS,
         # values — по ключу колонки из columns; spell_slots — 9 кругов (0 — нет ячеек), null у
         # классов без колонок кругов (у колдуна ячейки — колонки spell-slots / slot-level).
         "progression": {
@@ -1198,11 +1233,12 @@ BACKGROUND_SCHEMA = {
             "additionalProperties": False,
         },
         "equipment_md": {"type": "string", "minLength": 1},
+        "kits": _KITS,
         "choices": _CHOICES,
         "image": {"type": "string", "format": "uri"},
     },
     "required": ["slug", "name", "name_en", "description_md", "ability_scores", "feat", "skills", "tool",
-                 "equipment_md", "choices"],
+                 "equipment_md", "kits", "choices"],
     "additionalProperties": False,
 }
 

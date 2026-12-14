@@ -177,7 +177,9 @@ eq("схема: поле 5.2 у предыстории 5.1 не проходит
 eq("схема: предыстория 5.1 без умения не проходит", validator.is_valid({k: v for k, v in acolyte.items() if k != "feature"}), False)
 done = copy.deepcopy(pristine)
 build_backgrounds(done)
-eq("схема: предыстории 5.2 проходят как раньше", [validator.is_valid({**b, "choices": []}) for b in done[("srd52", "en", "backgrounds")]], [True] * 4)
+coins_only = [{"key": "A", "letter": "A", "items": [], "coins": {"gp": 50}}]
+eq("схема: предыстории 5.2 проходят как раньше",
+   [validator.is_valid({**b, "choices": [], "kits": coins_only}) for b in done[("srd52", "en", "backgrounds")]], [True] * 4)
 eq("5.1: третий навык роняет разбор", raises_51("en", "Insight, Religion", "Insight, Religion, Stealth"), "Acolyte: two known skills expected in 'I")
 eq("5.1: неизвестный навык роняет разбор", raises_51("en", "Insight, Religion", "Insight, Lore"), "Acolyte: two known skills expected in 'I")
 eq("5.1: языки не «N на выбор» роняют разбор", raises_51("en", "Two of your choice", "Elvish"), "Acolyte: languages 'Elvish' are not «N o")
