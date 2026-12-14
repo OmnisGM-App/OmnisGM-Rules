@@ -10,6 +10,7 @@ SCRIPTS = Path(__file__).resolve().parent
 ROOT = SCRIPTS.parents[1]
 sys.path.insert(0, str(SCRIPTS))
 from option_lists import build_option_lists  # noqa: E402
+from generate_api import served_option_lists  # noqa: E402
 
 failures = []
 
@@ -62,9 +63,20 @@ eq("a list missing in ru is reported", build_option_lists(uneven, set())[1],
    ["srd52/ru: list «cunning-strike» has no records in this language"])
 eq("no class-options: no lists", build_option_lists({("srd51", "en", "spells"): []}, set()), ({}, []))
 
+for key in ("feats", "metamagic"):
+    clash = data({("srd52", "en", "class-options"): [option("x", "wizard", key)],
+                  ("srd52", "ru", "class-options"): [option("x", "wizard", key)]})
+    try:
+        served_option_lists(clash)
+        exited = None
+    except SystemExit as stop:
+        exited = stop.code
+    eq(f"build: a list named «{key}» fails the build" if key == "feats" else "build: a clean list set does not exit",
+       exited, 1 if key == "feats" else None)
 
-def build(*flags):
-    out = Path(tempfile.mkdtemp())
+
+def build(tmp, *flags):
+    out = Path(tmp) / (flags[0].lstrip("-") if flags else "api")
     run = subprocess.run([sys.executable, str(SCRIPTS / "generate_api.py"), "--src-root", str(ROOT / "src/dnd"),
                           "--output-dir", str(out), *flags], capture_output=True, text=True)
     if run.returncode:
@@ -77,37 +89,38 @@ def read(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-api = build()
-served = sorted((d.parent.parent.name, d.parent.name) for d in api.glob("*/*/class-options"))
-eq("live: class-options is served in en and ru of srd52", served, [("srd52", "en"), ("srd52", "ru")])
-for ver, lang in served:
-    where = f"live {ver}/{lang}"
-    base = api / ver / lang
-    options = read(base / "class-options/all.json")
-    keys = sorted({o["feature"]["key"] for o in options})
-    homes: dict[str, list[str]] = {}
-    for d in sorted(p for p in base.iterdir() if (p / "all.json").is_file() and p.name != "class-options"):
-        for record in read(d / "all.json"):
-            if "feature" in record and "selection" in record:
-                homes.setdefault(record["slug"], []).append(d.name)
-    eq(f"{where}: every class-options record is in exactly one list, its feature key",
-       {o["slug"]: homes.get(o["slug"]) for o in options}, {o["slug"]: [o["feature"]["key"]] for o in options})
-    eq(f"{where}: every list record is a class-options record", sorted(homes), sorted(o["slug"] for o in options))
-    by_slug = {o["slug"]: o for o in options}
-    for key in [k for k in keys if (base / k / "all.json").is_file()]:
-        records = read(base / key / "all.json")
-        eq(f"{where}/{key}: records equal their class-options records", records, [by_slug[r["slug"]] for r in records])
-        eq(f"{where}/{key}: meta.json counts the list", read(base / key / "meta.json")["total"], len(records))
-        if "Class Option" not in (base / key / "index.html").read_text(encoding="utf-8"):
-            failures.append(f"{where}/{key}: index.html does not publish the class option schema")
-eq("live: srd52 serves the lists of today's SRD", sorted(p.name for p in (api / "srd52/en").iterdir() if (p / "all.json").is_file()
-                                                         and read(p / "all.json") and "selection" in read(p / "all.json")[0]),
-   ["blessed-strikes", "brutal-strike", "class-options", "cunning-strike", "defensive-tactics", "divine-order",
-    "eldritch-invocations", "elemental-fury", "fighting-style", "hunter-s-prey", "metamagic", "open-hand-technique",
-    "primal-order"])
+with tempfile.TemporaryDirectory() as tmp:
+    api = build(tmp)
+    served = sorted((d.parent.parent.name, d.parent.name) for d in api.glob("*/*/class-options"))
+    eq("live: class-options is served in en and ru of srd52", served, [("srd52", "en"), ("srd52", "ru")])
+    for ver, lang in served:
+        where = f"live {ver}/{lang}"
+        base = api / ver / lang
+        options = read(base / "class-options/all.json")
+        keys = sorted({o["feature"]["key"] for o in options})
+        homes: dict[str, list[str]] = {}
+        for d in sorted(p for p in base.iterdir() if (p / "all.json").is_file() and p.name != "class-options"):
+            for record in read(d / "all.json"):
+                if "feature" in record and "selection" in record:
+                    homes.setdefault(record["slug"], []).append(d.name)
+        eq(f"{where}: every class-options record is in exactly one list, its feature key",
+           {o["slug"]: homes.get(o["slug"]) for o in options}, {o["slug"]: [o["feature"]["key"]] for o in options})
+        eq(f"{where}: every list record is a class-options record", sorted(homes), sorted(o["slug"] for o in options))
+        by_slug = {o["slug"]: o for o in options}
+        for key in [k for k in keys if (base / k / "all.json").is_file()]:
+            records = read(base / key / "all.json")
+            eq(f"{where}/{key}: records equal their class-options records", records, [by_slug[r["slug"]] for r in records])
+            eq(f"{where}/{key}: meta.json counts the list", read(base / key / "meta.json")["total"], len(records))
+            if "Class Option" not in (base / key / "index.html").read_text(encoding="utf-8"):
+                failures.append(f"{where}/{key}: index.html does not publish the class option schema")
+    eq("live: srd52 serves the lists of today's SRD", sorted(p.name for p in (api / "srd52/en").iterdir() if (p / "all.json").is_file()
+                                                             and read(p / "all.json") and "selection" in read(p / "all.json")[0]),
+       ["blessed-strikes", "brutal-strike", "class-options", "cunning-strike", "defensive-tactics", "divine-order",
+        "eldritch-invocations", "elemental-fury", "fighting-style", "hunter-s-prey", "metamagic", "open-hand-technique",
+        "primal-order"])
 
-site = build("--no-validate", "--site-data")
-eq("site data: no list resources", sorted(p.name for p in (site / "srd52/en").iterdir() if p.name == "metamagic"), [])
+    site = build(tmp, "--no-validate", "--site-data")
+    eq("site data: no list resources", sorted(p.name for p in (site / "srd52/en").iterdir() if p.name == "metamagic"), [])
 
 if failures:
     print(f"❌ option lists: {len(failures)} failure(s)")
