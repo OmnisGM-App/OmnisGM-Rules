@@ -3,8 +3,8 @@
   "basedOn": "7cd9ead1b494788c",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -166,6 +166,10 @@
       "quote": "10 charges"
     },
     {
+      "value": "1d6+4",
+      "quote": "1d6 + 4"
+    },
+    {
       "value": "1",
       "quote": "1 charge per spell level"
     },
@@ -175,20 +179,28 @@
     },
     {
       "value": "2",
-      "quote": "lesser restoration* (2 charges)"
+      "quote": "2 charges"
     },
     {
       "value": "5",
-      "quote": "mass cure wounds* (5 charges)"
+      "quote": "5 charges"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast one of the following spells from it",
+      "reason": "The item casts spells.",
+      "kind": "spell"
     },
     {
-      "value": "1d6+4",
-      "quote": "1d6 + 4"
+      "quote": "If you expend the last charge, roll a d20. On a 1, the staff vanishes in a flash of light, lost forever.",
+      "reason": "The sheet cannot track the loss roll.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

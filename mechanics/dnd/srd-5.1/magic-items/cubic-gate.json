@@ -3,8 +3,8 @@
   "basedOn": "ce4c045fd28a481f",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,21 +13,21 @@
     "en": {
       "actions": [
         {
-          "key": "cast-gate",
-          "name": "Cast Gate",
+          "key": "gate",
+          "name": "Gate",
           "actionType": "action",
           "roll": "none",
-          "summary": "Press one side of the cube to cast the gate spell and open a portal to its keyed plane.",
+          "summary": "Press one side to cast gate, opening a portal to its keyed plane.",
           "cost": {
             "amount": 1
           }
         },
         {
-          "key": "cast-plane-shift",
-          "name": "Cast Plane Shift",
+          "key": "plane-shift",
+          "name": "Plane Shift",
           "actionType": "action",
           "roll": "none",
-          "summary": "Press one side twice to cast plane shift and transport the targets to its keyed plane.",
+          "summary": "Press one side twice to cast plane shift and transport targets to its keyed plane.",
           "cost": {
             "amount": 1
           }
@@ -46,21 +46,21 @@
     "ru": {
       "actions": [
         {
-          "key": "cast-gate",
-          "name": "Сотворить врата",
+          "key": "gate",
+          "name": "Врата",
           "actionType": "action",
           "roll": "none",
-          "summary": "Нажать одну сторону куба, чтобы сотворить заклинание «врата» и открыть портал на привязанный к ней план.",
+          "summary": "Нажмите сторону, чтобы сотворить врата на привязанный к ней план.",
           "cost": {
             "amount": 1
           }
         },
         {
-          "key": "cast-plane-shift",
-          "name": "Сотворить переход между планами",
+          "key": "plane-shift",
+          "name": "Переход между планами",
           "actionType": "action",
           "roll": "none",
-          "summary": "Нажать одну сторону дважды, чтобы сотворить переход между планами и переместить цели на привязанный к ней план.",
+          "summary": "Нажмите сторону дважды, чтобы сотворить переход между планами и переместить цели на привязанный к ней план.",
           "cost": {
             "amount": 1
           }
@@ -77,8 +77,90 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "gate",
+        "name": {
+          "en": "Gate",
+          "ru": "Врата"
+        },
+        "summary": {
+          "en": "Press one side to cast gate, opening a portal to its keyed plane.",
+          "ru": "Нажмите сторону, чтобы сотворить врата на привязанный к ней план."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "plane-shift",
+        "name": {
+          "en": "Plane Shift",
+          "ru": "Переход между планами"
+        },
+        "summary": {
+          "en": "Press one side twice to cast plane shift and transport targets to its keyed plane.",
+          "ru": "Нажмите сторону дважды, чтобы сотворить переход между планами и переместить цели на привязанный к ней план."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 3,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d3"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3",
+      "quote": "The cube has 3 charges."
+    },
+    {
+      "value": "1",
+      "quote": "Each use of the cube expends 1 charge."
+    },
+    {
+      "value": "1d3",
+      "quote": "The cube regains 1d3 expended charges daily at dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast the *gate* spell with it",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    },
+    {
+      "quote": "cast the *plane shift* spell (save DC 17) with the cube",
+      "reason": "The item casts a spell with a stated save DC.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

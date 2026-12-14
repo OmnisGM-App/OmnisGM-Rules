@@ -3,8 +3,8 @@
   "basedOn": "cc38f7c0fbd579de",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -36,7 +36,7 @@
           "name": "Активировать",
           "actionType": "action",
           "roll": "none",
-          "summary": "Перенесите себя и видимых согласных существ во внепланарный рай.",
+          "summary": "Перенесите себя и согласных существ, которых вы видите, во внепланарный рай.",
           "cost": {
             "amount": 1
           }
@@ -59,7 +59,7 @@
         },
         "summary": {
           "en": "Transport yourself and willing creatures you can see to an extraplanar paradise.",
-          "ru": "Перенесите себя и видимых согласных существ во внепланарный рай."
+          "ru": "Перенесите себя и согласных существ, которых вы видите, во внепланарный рай."
         },
         "actionType": "action",
         "roll": "none",
@@ -94,9 +94,31 @@
       "quote": "The rod can't be used again until ten days have passed."
     }
   ],
+  "gaps": [
+    {
+      "quote": "transports you and up to 199 other willing creatures you can see to a paradise that exists in an extraplanar space",
+      "reason": "The transport and return cannot be represented as movement on the sheet.",
+      "kind": "movement"
+    },
+    {
+      "quote": "up to 199 other willing creatures",
+      "reason": "The limit on other creatures is not represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "For each hour spent in the paradise, a visitor regains hit points as if it had spent 1 Hit Die.",
+      "reason": "Recurring healing based on a visitor's Hit Die is not represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Visitors can remain in the paradise for up to 200 days divided by the number of creatures present (round down).",
+      "reason": "The duration depends on the number of creatures present.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

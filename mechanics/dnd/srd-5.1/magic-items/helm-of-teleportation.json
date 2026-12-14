@@ -3,8 +3,8 @@
   "basedOn": "927c57384abfe4bd",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,6 +17,7 @@
           "name": "Teleport",
           "actionType": "action",
           "roll": "none",
+          "summary": "Expend a charge to cast teleport.",
           "cost": {
             "amount": 1
           }
@@ -39,6 +40,7 @@
           "name": "Телепорт",
           "actionType": "action",
           "roll": "none",
+          "summary": "Потратить заряд, чтобы сотворить телепорт.",
           "cost": {
             "amount": 1
           }
@@ -63,7 +65,10 @@
           "en": "Teleport",
           "ru": "Телепорт"
         },
-        "summary": null,
+        "summary": {
+          "en": "Expend a charge to cast teleport.",
+          "ru": "Потратить заряд, чтобы сотворить телепорт."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -91,7 +96,7 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "3 charges"
+      "quote": "This helm has 3 charges."
     },
     {
       "value": "1",
@@ -102,9 +107,16 @@
       "quote": "1d3 expended charges daily at dawn"
     }
   ],
+  "gaps": [
+    {
+      "quote": "cast the *teleport* spell",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

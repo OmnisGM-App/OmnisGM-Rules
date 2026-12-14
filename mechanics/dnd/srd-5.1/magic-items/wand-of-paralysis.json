@@ -3,8 +3,8 @@
   "basedOn": "24fc294fe5691d97",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,6 +17,7 @@
           "name": "Paralyzing Ray",
           "actionType": "action",
           "roll": "save",
+          "summary": "A visible creature must make a Constitution saving throw or be paralyzed for 1 minute; it can repeat the save at the end of each of its turns.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -49,6 +50,7 @@
           "name": "Парализующий луч",
           "actionType": "action",
           "roll": "save",
+          "summary": "Видимое существо должно совершить спасбросок Телосложения, иначе станет парализованным на 1 минуту; оно может повторять спасбросок в конце каждого своего хода.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -83,7 +85,10 @@
           "en": "Paralyzing Ray",
           "ru": "Парализующий луч"
         },
-        "summary": null,
+        "summary": {
+          "en": "A visible creature must make a Constitution saving throw or be paralyzed for 1 minute; it can repeat the save at the end of each of its turns.",
+          "ru": "Видимое существо должно совершить спасбросок Телосложения, иначе станет парализованным на 1 минуту; оно может повторять спасбросок в конце каждого своего хода."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -124,24 +129,41 @@
     },
     {
       "value": "1",
-      "quote": "1 of its charges"
-    },
-    {
-      "value": "15",
-      "quote": "DC 15"
+      "quote": "expend 1 of its charges"
     },
     {
       "value": "60",
-      "quote": "60 feet"
+      "quote": "within 60 feet"
+    },
+    {
+      "value": "15",
+      "quote": "DC 15 Constitution saving throw"
     },
     {
       "value": "1d6+1",
-      "quote": "1d6 + 1 expended charges"
+      "quote": "1d6 + 1 expended charges daily at dawn"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The target must succeed on a DC 15 Constitution saving throw or be paralyzed for 1 minute.",
+      "reason": "The condition applies to the target on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "At the end of each of the target's turns, it can repeat the saving throw, ending the effect on itself on a success.",
+      "reason": "The target repeats the saving throw to end the condition.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If you expend the wand's last charge, roll a d20. On a 1, the wand crumbles into ashes and is destroyed.",
+      "reason": "The sheet cannot track the destruction roll.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

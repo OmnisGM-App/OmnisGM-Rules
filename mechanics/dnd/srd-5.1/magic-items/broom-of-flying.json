@@ -3,21 +3,38 @@
   "basedOn": "3538bf9af187bd8d",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
     "en": {},
     "ru": {}
   },
-  "blocked": [
-    "critic [omitted]: status — The activated hovering/flying mode is not represented as a status with the broom's flying-speed effect. («It then hovers beneath you and can be ridden in the air. It has a flying speed of 50 feet.»)"
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "It has a flying speed of 50 feet. It can carry up to 400 pounds, but its flying speed becomes 30 feet while carrying over 200 pounds.",
+      "reason": "The broom's speed and carrying capacity belong to the broom, not the holder.",
+      "kind": "movement"
+    },
+    {
+      "quote": "You can send the broom to travel alone to a destination within 1 mile of you",
+      "reason": "The broom travels independently to a destination.",
+      "kind": "movement"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

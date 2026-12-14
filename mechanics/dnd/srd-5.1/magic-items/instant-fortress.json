@@ -3,8 +3,8 @@
   "basedOn": "354fd39043baeb2a",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,17 +13,15 @@
     "en": {
       "actions": [
         {
-          "key": "deploy",
-          "name": "Deploy Fortress",
+          "key": "activate",
+          "name": "Activate Fortress",
           "actionType": "action",
           "roll": "save",
+          "summary": "Place the cube on the ground and speak its command word. Creatures in the area make a Dexterity saving throw; unattended objects take the damage automatically.",
           "save": {
             "ability": "dex",
             "dc": 15,
             "onSuccess": "half"
-          },
-          "range": {
-            "kind": "self"
           },
           "damageParts": [
             {
@@ -36,24 +34,23 @@
           "key": "open-door",
           "name": "Open Door",
           "actionType": "bonus",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Command the fortress door to open."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "deploy",
-          "name": "Развернуть крепость",
+          "key": "activate",
+          "name": "Активировать крепость",
           "actionType": "action",
           "roll": "save",
+          "summary": "Положите куб на землю и произнесите командное слово. Существа в области совершают спасбросок Ловкости; предметы, которые никто не носит и не несёт, получают урон автоматически.",
           "save": {
             "ability": "dex",
             "dc": 15,
             "onSuccess": "half"
-          },
-          "range": {
-            "kind": "self"
           },
           "damageParts": [
             {
@@ -66,7 +63,8 @@
           "key": "open-door",
           "name": "Открыть дверь",
           "actionType": "bonus",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Прикажите двери крепости открыться."
         }
       ]
     }
@@ -74,12 +72,15 @@
   "answer": {
     "actions": [
       {
-        "key": "deploy",
+        "key": "activate",
         "name": {
-          "en": "Deploy Fortress",
-          "ru": "Развернуть крепость"
+          "en": "Activate Fortress",
+          "ru": "Активировать крепость"
         },
-        "summary": null,
+        "summary": {
+          "en": "Place the cube on the ground and speak its command word. Creatures in the area make a Dexterity saving throw; unattended objects take the damage automatically.",
+          "ru": "Положите куб на землю и произнесите командное слово. Существа в области совершают спасбросок Ловкости; предметы, которые никто не носит и не несёт, получают урон автоматически."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -89,11 +90,7 @@
           "dc": 15,
           "onSuccess": "half"
         },
-        "range": {
-          "kind": "self",
-          "normal": null,
-          "max": null
-        },
+        "range": null,
         "damageParts": [
           {
             "dice": "10d10",
@@ -110,7 +107,10 @@
           "en": "Open Door",
           "ru": "Открыть дверь"
         },
-        "summary": null,
+        "summary": {
+          "en": "Command the fortress door to open.",
+          "ru": "Прикажите двери крепости открыться."
+        },
         "actionType": "bonus",
         "roll": "none",
         "ability": null,
@@ -135,9 +135,26 @@
       "quote": "10d10 bludgeoning damage"
     }
   ],
+  "gaps": [
+    {
+      "quote": "The roof, the door, and the walls each have 100 hit points",
+      "reason": "The sheet does not track the fortress's hit points.",
+      "kind": "other"
+    },
+    {
+      "quote": "immunity to damage from nonmagical weapons excluding siege weapons, and resistance to all other damage",
+      "reason": "The sheet does not track the fortress's defences.",
+      "kind": "other"
+    },
+    {
+      "quote": "Each casting of *wish* causes the roof, the door, or one wall to regain 50 hit points.",
+      "reason": "The sheet does not track healing of the fortress.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

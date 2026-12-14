@@ -3,8 +3,8 @@
   "basedOn": "dc4aed01ddfe199d",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "play",
-          "name": "Play",
+          "name": "Play the pipes",
           "actionType": "action",
           "roll": "save",
-          "summary": "Expend a charge to play an eerie tune.",
+          "summary": "Creatures within 30 feet that hear the tune must save or become frightened.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -65,10 +65,10 @@
       "actions": [
         {
           "key": "play",
-          "name": "Играть",
+          "name": "Играть на флейте",
           "actionType": "action",
           "roll": "save",
-          "summary": "Потратить заряд, чтобы сыграть жуткую мелодию.",
+          "summary": "Существа в пределах 30 футов, слышащие мелодию, должны совершить спасбросок, иначе будут испуганы.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -118,12 +118,12 @@
       {
         "key": "play",
         "name": {
-          "en": "Play",
-          "ru": "Играть"
+          "en": "Play the pipes",
+          "ru": "Играть на флейте"
         },
         "summary": {
-          "en": "Expend a charge to play an eerie tune.",
-          "ru": "Потратить заряд, чтобы сыграть жуткую мелодию."
+          "en": "Creatures within 30 feet that hear the tune must save or become frightened.",
+          "ru": "Существа в пределах 30 футов, слышащие мелодию, должны совершить спасбросок, иначе будут испуганы."
         },
         "actionType": "action",
         "roll": "save",
@@ -186,7 +186,7 @@
     },
     {
       "value": "30",
-      "quote": "within 30 feet"
+      "quote": "within 30 feet of you"
     },
     {
       "value": "15",
@@ -197,9 +197,21 @@
       "quote": "regain 1d3 expended charges"
     }
   ],
+  "gaps": [
+    {
+      "quote": "all creatures in the area that aren't hostile toward you automatically succeed on the saving throw",
+      "reason": "The optional exemption for nonhostile creatures is not represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "A creature that succeeds on its saving throw is immune to the effect of these pipes for 24 hours",
+      "reason": "Immunity to this particular effect is not represented.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

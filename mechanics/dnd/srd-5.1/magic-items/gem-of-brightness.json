@@ -3,8 +3,8 @@
   "basedOn": "029e5899d72c02f8",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -24,7 +24,7 @@
           "name": "Brilliant Beam",
           "actionType": "action",
           "roll": "save",
-          "summary": "Fire a beam at one creature you can see; on a failed save it is blinded for 1 minute and can repeat the save at the end of each turn.",
+          "summary": "Fire a beam at a creature you can see; on a failed save, it is blinded for 1 minute.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -43,7 +43,7 @@
           "name": "Blinding Flare",
           "actionType": "action",
           "roll": "save",
-          "summary": "Creatures in the cone save as if struck by the beam.",
+          "summary": "Creatures in the cone make the same saving throw as against the beam.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -76,7 +76,7 @@
           "name": "Яркий луч",
           "actionType": "action",
           "roll": "save",
-          "summary": "Направьте луч на одно видимое существо; при провале спасброска оно ослеплено на 1 минуту и может повторять спасбросок в конце каждого своего хода.",
+          "summary": "Направьте луч на видимое существо; при провале спасброска оно ослеплено на 1 минуту.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -92,10 +92,10 @@
         },
         {
           "key": "flare",
-          "name": "Ослепляющая вспышка",
+          "name": "Ослепительная вспышка",
           "actionType": "action",
           "roll": "save",
-          "summary": "Существа в конусе совершают спасбросок, как если бы были поражены лучом.",
+          "summary": "Существа в конусе совершают тот же спасбросок, что и против луча.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -143,8 +143,8 @@
           "ru": "Яркий луч"
         },
         "summary": {
-          "en": "Fire a beam at one creature you can see; on a failed save it is blinded for 1 minute and can repeat the save at the end of each turn.",
-          "ru": "Направьте луч на одно видимое существо; при провале спасброска оно ослеплено на 1 минуту и может повторять спасбросок в конце каждого своего хода."
+          "en": "Fire a beam at a creature you can see; on a failed save, it is blinded for 1 minute.",
+          "ru": "Направьте луч на видимое существо; при провале спасброска оно ослеплено на 1 минуту."
         },
         "actionType": "action",
         "roll": "save",
@@ -168,11 +168,11 @@
         "key": "flare",
         "name": {
           "en": "Blinding Flare",
-          "ru": "Ослепляющая вспышка"
+          "ru": "Ослепительная вспышка"
         },
         "summary": {
-          "en": "Creatures in the cone save as if struck by the beam.",
-          "ru": "Существа в конусе совершают спасбросок, как если бы были поражены лучом."
+          "en": "Creatures in the cone make the same saving throw as against the beam.",
+          "ru": "Существа в конусе совершают тот же спасбросок, что и против луча."
         },
         "actionType": "action",
         "roll": "save",
@@ -210,7 +210,7 @@
   "quotes": [
     {
       "value": "50",
-      "quote": "50 charges"
+      "quote": "This prism has 50 charges"
     },
     {
       "value": "1",
@@ -221,21 +221,33 @@
       "quote": "expends 5 charges"
     },
     {
-      "value": "60",
-      "quote": "within 60 feet of you"
-    },
-    {
       "value": "15",
       "quote": "DC 15 Constitution saving throw"
+    },
+    {
+      "value": "60",
+      "quote": "within 60 feet of you"
     },
     {
       "value": "30",
       "quote": "a 30-foot cone"
     }
   ],
+  "gaps": [
+    {
+      "quote": "The creature must succeed on a DC 15 Constitution saving throw or become blinded for 1 minute.",
+      "reason": "The Blinded condition is applied to a target on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "reason": "The target's repeated saving throw cannot be represented by the holder's status.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

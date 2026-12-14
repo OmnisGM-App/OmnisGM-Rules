@@ -3,8 +3,8 @@
   "basedOn": "a29b7470f7a2f1fb",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,7 +17,7 @@
           "name": "Wish",
           "actionType": "action",
           "roll": "none",
-          "summary": "Expend 1 charge to cast wish. This property can't be used again until the next dawn; the sword loses it if it has no charges.",
+          "summary": "Expend 1 charge to cast wish. This property can't be used again until the next dawn.",
           "cost": {
             "amount": 1
           }
@@ -135,7 +135,7 @@
           "name": "Желание",
           "actionType": "action",
           "roll": "none",
-          "summary": "Потратьте 1 заряд, чтобы сотворить исполнение желаний. Это свойство нельзя использовать снова до следующего рассвета; меч теряет его, если у него нет зарядов.",
+          "summary": "Потратить 1 заряд, чтобы сотворить исполнение желаний. Это свойство нельзя использовать снова до следующего рассвета.",
           "cost": {
             "amount": 1
           }
@@ -256,8 +256,8 @@
           "ru": "Желание"
         },
         "summary": {
-          "en": "Expend 1 charge to cast wish. This property can't be used again until the next dawn; the sword loses it if it has no charges.",
-          "ru": "Потратьте 1 заряд, чтобы сотворить исполнение желаний. Это свойство нельзя использовать снова до следующего рассвета; меч теряет его, если у него нет зарядов."
+          "en": "Expend 1 charge to cast wish. This property can't be used again until the next dawn.",
+          "ru": "Потратить 1 заряд, чтобы сотворить исполнение желаний. Это свойство нельзя использовать снова до следующего рассвета."
         },
         "actionType": "action",
         "roll": "none",
@@ -425,16 +425,33 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "+1"
+      "quote": "+1 bonus to attack and damage rolls"
     },
     {
       "value": "1d4-1",
       "quote": "1d4-1 charges"
     }
   ],
+  "gaps": [
+    {
+      "quote": "reroll one attack roll, ability check, or saving throw you dislike",
+      "reason": "The sheet cannot represent this reroll.",
+      "kind": "other"
+    },
+    {
+      "quote": "This property can't be used again until the next dawn.",
+      "reason": "Luck and Wish have separate once-per-dawn limits that cannot both be represented alongside the charge stock.",
+      "kind": "recharge"
+    },
+    {
+      "quote": "cast the *wish* spell",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

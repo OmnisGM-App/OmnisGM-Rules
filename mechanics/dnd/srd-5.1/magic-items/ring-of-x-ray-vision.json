@@ -3,8 +3,8 @@
   "basedOn": "6a00e13c6faa2abd",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -16,13 +16,10 @@
           "key": "x-ray-vision",
           "name": "X-ray Vision",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Speak the command word to see into and through solid matter for 1 minute."
         }
-      ],
-      "status": {
-        "name": "X-ray Vision",
-        "effects": []
-      }
+      ]
     },
     "ru": {
       "actions": [
@@ -30,13 +27,10 @@
           "key": "x-ray-vision",
           "name": "Рентгеновское зрение",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Произнесите командное слово, чтобы видеть сквозь твёрдую материю в течение 1 минуты."
         }
-      ],
-      "status": {
-        "name": "Рентгеновское зрение",
-        "effects": []
-      }
+      ]
     }
   },
   "answer": {
@@ -47,7 +41,10 @@
           "en": "X-ray Vision",
           "ru": "Рентгеновское зрение"
         },
-        "summary": null,
+        "summary": {
+          "en": "Speak the command word to see into and through solid matter for 1 minute.",
+          "ru": "Произнесите командное слово, чтобы видеть сквозь твёрдую материю в течение 1 минуты."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -60,23 +57,24 @@
     ],
     "effects": [],
     "uses": null,
-    "status": {
-      "name": {
-        "en": "X-ray Vision",
-        "ru": "Рентгеновское зрение"
-      },
-      "effects": [],
-      "clearsOn": null,
-      "conditions": null,
-      "turnRoll": null,
-      "repeatSave": null,
-      "nested": null
-    }
+    "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "This vision has a radius of 30 feet. To you, solid objects within that radius appear transparent and don't prevent light from passing through them. The vision can penetrate 1 foot of stone, 1 inch of common metal, or up to 3 feet of wood or dirt.",
+      "reason": "Vision through solid matter has no sense address.",
+      "kind": "sense"
+    },
+    {
+      "quote": "Whenever you use the ring again before taking a long rest, you must succeed on a DC 15 Constitution saving throw or gain one level of exhaustion.",
+      "reason": "The conditional saving throw and exhaustion are not represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

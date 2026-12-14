@@ -3,8 +3,8 @@
   "basedOn": "2ee19f8a0c5be46a",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,36 +13,36 @@
     "en": {
       "actions": [
         {
-          "key": "fix-in-place",
-          "name": "Press the button",
+          "key": "fix-rod",
+          "name": "Fix the Rod",
           "actionType": "action",
           "roll": "none",
-          "summary": "Fix the rod in place."
+          "summary": "Press the button to fix the rod in place."
         },
         {
-          "key": "move-fixed-rod",
-          "name": "Move the fixed rod",
+          "key": "move-rod",
+          "name": "Move the Fixed Rod",
           "actionType": "action",
           "roll": "none",
-          "summary": "Make a DC 30 Strength check to move the fixed rod up to 10 feet."
+          "summary": "Make a Strength check to move the fixed rod."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "fix-in-place",
-          "name": "Нажать кнопку",
+          "key": "fix-rod",
+          "name": "Зафиксировать жезл",
           "actionType": "action",
           "roll": "none",
-          "summary": "Зафиксировать жезл на месте."
+          "summary": "Нажмите кнопку, чтобы зафиксировать жезл на месте."
         },
         {
-          "key": "move-fixed-rod",
+          "key": "move-rod",
           "name": "Сдвинуть зафиксированный жезл",
           "actionType": "action",
           "roll": "none",
-          "summary": "Совершить проверку Силы СЛ 30, чтобы сдвинуть зафиксированный жезл на расстояние до 10 футов."
+          "summary": "Совершите проверку Силы, чтобы сдвинуть зафиксированный жезл."
         }
       ]
     }
@@ -50,14 +50,14 @@
   "answer": {
     "actions": [
       {
-        "key": "fix-in-place",
+        "key": "fix-rod",
         "name": {
-          "en": "Press the button",
-          "ru": "Нажать кнопку"
+          "en": "Fix the Rod",
+          "ru": "Зафиксировать жезл"
         },
         "summary": {
-          "en": "Fix the rod in place.",
-          "ru": "Зафиксировать жезл на месте."
+          "en": "Press the button to fix the rod in place.",
+          "ru": "Нажмите кнопку, чтобы зафиксировать жезл на месте."
         },
         "actionType": "action",
         "roll": "none",
@@ -69,14 +69,14 @@
         "costMax": null
       },
       {
-        "key": "move-fixed-rod",
+        "key": "move-rod",
         "name": {
-          "en": "Move the fixed rod",
+          "en": "Move the Fixed Rod",
           "ru": "Сдвинуть зафиксированный жезл"
         },
         "summary": {
-          "en": "Make a DC 30 Strength check to move the fixed rod up to 10 feet.",
-          "ru": "Совершить проверку Силы СЛ 30, чтобы сдвинуть зафиксированный жезл на расстояние до 10 футов."
+          "en": "Make a Strength check to move the fixed rod.",
+          "ru": "Совершите проверку Силы, чтобы сдвинуть зафиксированный жезл."
         },
         "actionType": "action",
         "roll": "none",
@@ -93,9 +93,21 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "The rod can hold up to 8,000 pounds of weight.",
+      "reason": "The rod's weight capacity is not a character sheet number.",
+      "kind": "other"
+    },
+    {
+      "quote": "A creature can use an action to make a DC 30 Strength check, moving the fixed rod up to 10 feet on a success.",
+      "reason": "The action's ability check and resulting movement cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

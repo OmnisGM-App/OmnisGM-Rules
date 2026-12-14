@@ -3,8 +3,8 @@
   "basedOn": "88b3fd92e0de9fd0",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,7 +17,7 @@
           "name": "Coat the Blade",
           "actionType": "action",
           "roll": "none",
-          "summary": "Cause thick, black poison to coat the blade.",
+          "summary": "Coat the blade with poison until it hits a creature or 1 minute passes.",
           "cost": {
             "amount": 1
           }
@@ -61,10 +61,13 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       },
       "status": {
-        "name": "Poison coating",
+        "name": "Poisoned Blade",
         "effects": [
           {
             "roll": {
@@ -96,7 +99,7 @@
           "name": "Покрыть лезвие ядом",
           "actionType": "action",
           "roll": "none",
-          "summary": "Покрыть лезвие густым чёрным ядом.",
+          "summary": "Покройте лезвие ядом до попадания по существу или на 1 минуту.",
           "cost": {
             "amount": 1
           }
@@ -140,10 +143,13 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       },
       "status": {
-        "name": "Ядовитое покрытие",
+        "name": "Отравленное лезвие",
         "effects": [
           {
             "roll": {
@@ -169,8 +175,167 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "coat-blade",
+        "name": {
+          "en": "Coat the Blade",
+          "ru": "Покрыть лезвие ядом"
+        },
+        "summary": {
+          "en": "Coat the blade with poison until it hits a creature or 1 minute passes.",
+          "ru": "Покройте лезвие ядом до попадания по существу или на 1 минуту."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "all"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": {
+      "name": {
+        "en": "Poisoned Blade",
+        "ru": "Отравленное лезвие"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "addPart",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": {
+            "dice": "2d10",
+            "bonus": null,
+            "type": "Poison",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "onSuccess": "none"
+            },
+            "on": null
+          }
+        }
+      ],
+      "clearsOn": [
+        "hit"
+      ],
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "+1 bonus"
+    },
+    {
+      "value": "0",
+      "quote": "2d10 poison damage"
+    },
+    {
+      "value": "2d10",
+      "quote": "2d10 poison damage"
+    },
+    {
+      "value": "15",
+      "quote": "DC 15 Constitution saving throw"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "become poisoned for 1 minute",
+      "reason": "The poison applies a condition to the creature hit on a failed save.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "258b3815a6c92b1e",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -16,32 +16,36 @@
           "key": "daylight",
           "name": "Daylight",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cast daylight using an opal."
         },
         {
           "key": "fireball",
           "name": "Fireball",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cast fireball using a fire opal."
         },
         {
           "key": "prismatic-spray",
           "name": "Prismatic Spray",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cast prismatic spray using a diamond."
         },
         {
           "key": "wall-of-fire",
           "name": "Wall of Fire",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cast wall of fire using a ruby."
         },
         {
           "key": "ignite-weapon",
           "name": "Ignite Weapon",
           "actionType": "action",
           "roll": "none",
-          "summary": "Cause one weapon you are holding to burst into flames."
+          "summary": "Cause one weapon you are holding to burst into flames while the helm has a fire opal."
         }
       ],
       "effects": [
@@ -80,32 +84,36 @@
           "key": "daylight",
           "name": "Дневной свет",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Сотворить дневной свет, используя опал."
         },
         {
           "key": "fireball",
           "name": "Огненный шар",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Сотворить огненный шар, используя огненный опал."
         },
         {
           "key": "prismatic-spray",
           "name": "Радужные брызги",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Сотворить радужные брызги, используя бриллиант."
         },
         {
           "key": "wall-of-fire",
           "name": "Стена огня",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Сотворить стену огня, используя рубин."
         },
         {
           "key": "ignite-weapon",
-          "name": "Зажечь оружие",
+          "name": "Воспламенить оружие",
           "actionType": "action",
           "roll": "none",
-          "summary": "Одно оружие, которое вы держите, вспыхивает пламенем."
+          "summary": "Заставить одно оружие в вашей руке вспыхнуть пламенем, пока в шлеме есть огненный опал."
         }
       ],
       "effects": [
@@ -147,7 +155,10 @@
           "en": "Daylight",
           "ru": "Дневной свет"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast daylight using an opal.",
+          "ru": "Сотворить дневной свет, используя опал."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -163,7 +174,10 @@
           "en": "Fireball",
           "ru": "Огненный шар"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast fireball using a fire opal.",
+          "ru": "Сотворить огненный шар, используя огненный опал."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -179,7 +193,10 @@
           "en": "Prismatic Spray",
           "ru": "Радужные брызги"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast prismatic spray using a diamond.",
+          "ru": "Сотворить радужные брызги, используя бриллиант."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -195,7 +212,10 @@
           "en": "Wall of Fire",
           "ru": "Стена огня"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast wall of fire using a ruby.",
+          "ru": "Сотворить стену огня, используя рубин."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -209,11 +229,11 @@
         "key": "ignite-weapon",
         "name": {
           "en": "Ignite Weapon",
-          "ru": "Зажечь оружие"
+          "ru": "Воспламенить оружие"
         },
         "summary": {
-          "en": "Cause one weapon you are holding to burst into flames.",
-          "ru": "Одно оружие, которое вы держите, вспыхивает пламенем."
+          "en": "Cause one weapon you are holding to burst into flames while the helm has a fire opal.",
+          "ru": "Заставить одно оружие в вашей руке вспыхнуть пламенем, пока в шлеме есть огненный опал."
         },
         "actionType": "action",
         "roll": "none",
@@ -234,8 +254,8 @@
           "against": "Fire",
           "except": null
         },
-        "op": "add",
-        "value": 0,
+        "op": "set",
+        "value": 1,
         "dice": null,
         "stat": null,
         "when": null,
@@ -293,13 +313,53 @@
   },
   "quotes": [
     {
+      "value": "1",
+      "quote": "one of the helm's gems"
+    },
+    {
       "value": "1d6",
       "quote": "an extra 1d6 fire damage"
+    },
+    {
+      "value": "0",
+      "quote": "an extra 1d6 fire damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "1d10 diamonds, 2d10 rubies, 3d10 fire opals, and 4d10 opals",
+      "reason": "The helm has separate gem stocks with different uses.",
+      "kind": "charges"
+    },
+    {
+      "quote": "cast one of the following spells (save DC 18)",
+      "reason": "The spellcasting and its fixed spell save DC are not represented as spell data.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Any undead that starts its turn in that area takes 1d6 radiant damage.",
+      "reason": "Recurring damage applies to other creatures in the area.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "As long as the helm has at least one ruby, you have resistance to fire damage.",
+      "reason": "The resistance depends on a remaining ruby.",
+      "kind": "other"
+    },
+    {
+      "quote": "until you drop or stow the weapon",
+      "reason": "The status ending depends on dropping or stowing the weapon.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "On a roll of 1, the helm emits beams of light from its remaining gems. Each creature within 60 feet of the helm other than you must succeed on a DC 17 Dexterity saving throw or be struck by a beam, taking radiant damage equal to the number of gems in the helm.",
+      "reason": "The triggered saving throw and damage depend on the remaining gem count.",
+      "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

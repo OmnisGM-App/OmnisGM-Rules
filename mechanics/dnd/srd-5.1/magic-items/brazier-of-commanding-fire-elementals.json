@@ -3,8 +3,8 @@
   "basedOn": "2a5224e9824079ba",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "summon-fire-elemental",
-          "name": "Summon a Fire Elemental",
+          "name": "Summon Fire Elemental",
           "actionType": "action",
           "roll": "none",
+          "summary": "Speak the command word while a fire burns in the brazier to summon a fire elemental, as if casting conjure elemental.",
           "cost": {
             "amount": 1
           }
@@ -24,7 +25,10 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
@@ -34,6 +38,7 @@
           "name": "Призвать огненного элементаля",
           "actionType": "action",
           "roll": "none",
+          "summary": "Произнесите командное слово, пока в жаровне горит огонь, чтобы призвать огненного элементаля, как при сотворении заклинания «сотворение элементаля».",
           "cost": {
             "amount": 1
           }
@@ -41,12 +46,65 @@
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "summon-fire-elemental",
+        "name": {
+          "en": "Summon Fire Elemental",
+          "ru": "Призвать огненного элементаля"
+        },
+        "summary": {
+          "en": "Speak the command word while a fire burns in the brazier to summon a fire elemental, as if casting conjure elemental.",
+          "ru": "Произнесите командное слово, пока в жаровне горит огонь, чтобы призвать огненного элементаля, как при сотворении заклинания «сотворение элементаля»."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "The brazier can't be used this way again until the next dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "summon a fire elemental, as if you had cast the *conjure elemental* spell",
+      "reason": "The summoned creature and spell are not represented by the item action.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "7a5e6abcc437db81",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,7 +17,7 @@
           "name": "Entangle",
           "actionType": "action",
           "roll": "save",
-          "summary": "Speak the command word to entangle a creature you can see.",
+          "summary": "Speak the command word to entangle a visible creature.",
           "save": {
             "ability": "dex",
             "dc": 15,
@@ -27,6 +27,13 @@
             "kind": "distance",
             "normal": 20
           }
+        },
+        {
+          "key": "release",
+          "name": "Release",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Speak the second command word to release the creature."
         }
       ]
     },
@@ -34,7 +41,7 @@
       "actions": [
         {
           "key": "entangle",
-          "name": "Опутать",
+          "name": "Опутывание",
           "actionType": "action",
           "roll": "save",
           "summary": "Произнесите командное слово, чтобы опутать видимое существо.",
@@ -47,6 +54,13 @@
             "kind": "distance",
             "normal": 20
           }
+        },
+        {
+          "key": "release",
+          "name": "Освобождение",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Произнесите второе командное слово, чтобы освободить существо."
         }
       ]
     }
@@ -57,10 +71,10 @@
         "key": "entangle",
         "name": {
           "en": "Entangle",
-          "ru": "Опутать"
+          "ru": "Опутывание"
         },
         "summary": {
-          "en": "Speak the command word to entangle a creature you can see.",
+          "en": "Speak the command word to entangle a visible creature.",
           "ru": "Произнесите командное слово, чтобы опутать видимое существо."
         },
         "actionType": "action",
@@ -80,6 +94,25 @@
         "damageParts": [],
         "cost": null,
         "costMax": null
+      },
+      {
+        "key": "release",
+        "name": {
+          "en": "Release",
+          "ru": "Освобождение"
+        },
+        "summary": {
+          "en": "Speak the second command word to release the creature.",
+          "ru": "Произнесите второе командное слово, чтобы освободить существо."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
       }
     ],
     "effects": [],
@@ -96,9 +129,26 @@
       "quote": "within 20 feet of you"
     }
   ],
+  "gaps": [
+    {
+      "quote": "or become restrained",
+      "reason": "The condition applies to the target on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "A target restrained by the rope can use an action to make a DC 15 Strength or Dexterity check (target's choice). On a success, the creature is no longer restrained by the rope.",
+      "reason": "The target's choice of escape check cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "The rope has AC 20 and 20 hit points. It regains 1 hit point every 5 minutes as long as it has at least 1 hit point.",
+      "reason": "The rope's own statistics and regeneration cannot be represented as holder effects.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

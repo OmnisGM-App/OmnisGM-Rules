@@ -3,8 +3,8 @@
   "basedOn": "f27dcba447142e72",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "strike",
-          "name": "Strike the chime",
+          "key": "open",
+          "name": "Open",
           "actionType": "action",
           "roll": "none",
+          "summary": "Strike the chime and point it at an object that can be opened; one lock or latch opens, or the object opens if none remain.",
           "range": {
             "kind": "distance",
             "normal": 120
@@ -34,10 +35,11 @@
     "ru": {
       "actions": [
         {
-          "key": "strike",
-          "name": "Ударить по колокольчику",
+          "key": "open",
+          "name": "Открывание",
           "actionType": "action",
           "roll": "none",
+          "summary": "Ударьте по колокольчику и направьте его на объект, который можно открыть; откроется один замок или защёлка либо сам объект, если их не осталось.",
           "range": {
             "kind": "distance",
             "normal": 120
@@ -53,8 +55,64 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "open",
+        "name": {
+          "en": "Open",
+          "ru": "Открывание"
+        },
+        "summary": {
+          "en": "Strike the chime and point it at an object that can be opened; one lock or latch opens, or the object opens if none remain.",
+          "ru": "Ударьте по колокольчику и направьте его на объект, который можно открыть; откроется один замок или защёлка либо сам объект, если их не осталось."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 120,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 10,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "120",
+      "quote": "within 120 feet"
+    },
+    {
+      "value": "1",
+      "quote": "1 foot"
+    },
+    {
+      "value": "10",
+      "quote": "The chime can be used ten times"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "915439182e7556b0",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,14 +17,14 @@
           "name": "Apply Oil",
           "actionType": "other",
           "roll": "none",
-          "summary": "Cover a Medium or smaller creature and its equipment; applying the oil takes 10 minutes."
+          "summary": "Apply the oil to a creature and its equipment over 10 minutes, granting the effect of freedom of movement for 8 hours."
         },
         {
           "key": "pour-oil",
           "name": "Pour Oil",
           "actionType": "action",
           "roll": "none",
-          "summary": "Pour the oil on the ground to duplicate the effect of the grease spell."
+          "summary": "Pour the oil on the ground to duplicate grease in a 10-foot square for 8 hours."
         }
       ]
     },
@@ -35,14 +35,14 @@
           "name": "Нанести масло",
           "actionType": "other",
           "roll": "none",
-          "summary": "Покрыть существо Среднего или меньшего размера и его снаряжение; нанесение масла занимает 10 минут."
+          "summary": "Нанесите масло на существо и его снаряжение за 10 минут, дав ему эффект свободы перемещения на 8 часов."
         },
         {
           "key": "pour-oil",
           "name": "Вылить масло",
           "actionType": "action",
           "roll": "none",
-          "summary": "Вылить масло на землю, чтобы воспроизвести эффект заклинания скольжение."
+          "summary": "Вылейте масло на землю, чтобы воспроизвести эффект скольжения в квадрате 10 футов на 8 часов."
         }
       ]
     }
@@ -56,8 +56,8 @@
           "ru": "Нанести масло"
         },
         "summary": {
-          "en": "Cover a Medium or smaller creature and its equipment; applying the oil takes 10 minutes.",
-          "ru": "Покрыть существо Среднего или меньшего размера и его снаряжение; нанесение масла занимает 10 минут."
+          "en": "Apply the oil to a creature and its equipment over 10 minutes, granting the effect of freedom of movement for 8 hours.",
+          "ru": "Нанесите масло на существо и его снаряжение за 10 минут, дав ему эффект свободы перемещения на 8 часов."
         },
         "actionType": "other",
         "roll": "none",
@@ -75,8 +75,8 @@
           "ru": "Вылить масло"
         },
         "summary": {
-          "en": "Pour the oil on the ground to duplicate the effect of the grease spell.",
-          "ru": "Вылить масло на землю, чтобы воспроизвести эффект заклинания скольжение."
+          "en": "Pour the oil on the ground to duplicate grease in a 10-foot square for 8 hours.",
+          "ru": "Вылейте масло на землю, чтобы воспроизвести эффект скольжения в квадрате 10 футов на 8 часов."
         },
         "actionType": "action",
         "roll": "none",
@@ -93,9 +93,26 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "one additional vial is required for each size category above Medium",
+      "reason": "The number of vials required depends on the creature's size.",
+      "kind": "charges"
+    },
+    {
+      "quote": "gains the effect of a *freedom of movement* spell for 8 hours",
+      "reason": "The sheet does not encode the spell's effects here.",
+      "kind": "spell"
+    },
+    {
+      "quote": "duplicating the effect of the *grease* spell in that area for 8 hours",
+      "reason": "The sheet does not encode the spell's effects here.",
+      "kind": "spell"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

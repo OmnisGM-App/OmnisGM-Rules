@@ -3,8 +3,8 @@
   "basedOn": "5111653ecad8305c",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,14 +17,14 @@
           "name": "Pour Water",
           "actionType": "action",
           "roll": "none",
-          "summary": "Remove the stopper and speak a command word to pour fresh or salt water; choose Stream, Fountain, or Geyser."
+          "summary": "Speak a command word to produce a stream, fountain or geyser."
         },
         {
           "key": "aim-geyser",
           "name": "Aim the Geyser",
           "actionType": "bonus",
           "roll": "save",
-          "summary": "Aim the geyser at a creature or an unattended object within 30 feet.",
+          "summary": "Aim the geyser at a creature or an unattended object.",
           "save": {
             "ability": "str",
             "dc": 13,
@@ -47,17 +47,17 @@
       "actions": [
         {
           "key": "pour-water",
-          "name": "Лить воду",
+          "name": "Вылить воду",
           "actionType": "action",
           "roll": "none",
-          "summary": "Извлечь пробку и произнести командное слово, чтобы полилась пресная или солёная вода; выбрать «Ручей», «Фонтан» или «Гейзер»."
+          "summary": "Произнесите командное слово, чтобы создать ручей, фонтан или гейзер."
         },
         {
           "key": "aim-geyser",
           "name": "Направить гейзер",
           "actionType": "bonus",
           "roll": "save",
-          "summary": "Направить гейзер на существо или объект, который никто не несёт и не носит, в пределах 30 футов.",
+          "summary": "Направьте гейзер на существо или объект, который никто не несёт и не носит.",
           "save": {
             "ability": "str",
             "dc": 13,
@@ -77,8 +77,95 @@
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "pour-water",
+        "name": {
+          "en": "Pour Water",
+          "ru": "Вылить воду"
+        },
+        "summary": {
+          "en": "Speak a command word to produce a stream, fountain or geyser.",
+          "ru": "Произнесите командное слово, чтобы создать ручей, фонтан или гейзер."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "aim-geyser",
+        "name": {
+          "en": "Aim the Geyser",
+          "ru": "Направить гейзер"
+        },
+        "summary": {
+          "en": "Aim the geyser at a creature or an unattended object.",
+          "ru": "Направьте гейзер на существо или объект, который никто не несёт и не носит."
+        },
+        "actionType": "bonus",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "str",
+          "dcFrom": null,
+          "dc": 13,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "distance",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [
+          {
+            "dice": "1d4",
+            "bonus": null,
+            "type": "Bludgeoning"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "13",
+      "quote": "DC 13 Strength saving throw"
+    },
+    {
+      "value": "30",
+      "quote": "within 30 feet of you"
+    },
+    {
+      "value": "1d4",
+      "quote": "1d4 bludgeoning damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "fall prone",
+      "reason": "The failed save applies a condition to the target.",
+      "kind": "condition"
+    },
+    {
+      "quote": "weighs no more than 200 pounds. The object is either knocked over or pushed up to 15 feet away from you",
+      "reason": "The object's weight limit and movement are not represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

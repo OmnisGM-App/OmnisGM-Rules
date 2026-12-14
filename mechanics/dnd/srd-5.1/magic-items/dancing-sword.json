@@ -3,8 +3,8 @@
   "basedOn": "df878220df498093",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,21 +17,17 @@
           "name": "Animate the Sword",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Toss the sword into the air and command it to hover, fly, and attack a creature within 5 feet of it.",
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          }
+          "summary": "Toss the sword into the air; it hovers, flies and attacks."
         },
         {
-          "key": "move-and-attack",
-          "name": "Move and Attack",
+          "key": "direct-sword",
+          "name": "Direct the Sword",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Cause the hovering sword to fly to another spot and attack a creature within 5 feet of it.",
+          "summary": "Direct the hovering sword to another spot and optionally make it attack.",
           "range": {
             "kind": "distance",
-            "normal": 5
+            "normal": 30
           }
         }
       ]
@@ -43,28 +39,97 @@
           "name": "Оживить меч",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Подбросить меч в воздух и приказать ему парить, лететь и атаковать существо в пределах 5 футов от него.",
-          "range": {
-            "kind": "distance",
-            "normal": 5
-          }
+          "summary": "Подбросьте меч в воздух; он начинает парить, летит и атакует."
         },
         {
-          "key": "move-and-attack",
-          "name": "Переместить и атаковать",
+          "key": "direct-sword",
+          "name": "Направить меч",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Заставить парящий меч перелететь в другое место и атаковать существо в пределах 5 футов от него.",
+          "summary": "Направьте парящий меч в другое место и при желании заставьте его атаковать.",
           "range": {
             "kind": "distance",
-            "normal": 5
+            "normal": 30
           }
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "animate-sword",
+        "name": {
+          "en": "Animate the Sword",
+          "ru": "Оживить меч"
+        },
+        "summary": {
+          "en": "Toss the sword into the air; it hovers, flies and attacks.",
+          "ru": "Подбросьте меч в воздух; он начинает парить, летит и атакует."
+        },
+        "actionType": "bonus",
+        "roll": "attack",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "direct-sword",
+        "name": {
+          "en": "Direct the Sword",
+          "ru": "Направить меч"
+        },
+        "summary": {
+          "en": "Direct the hovering sword to another spot and optionally make it attack.",
+          "ru": "Направьте парящий меч в другое место и при желании заставьте его атаковать."
+        },
+        "actionType": "bonus",
+        "roll": "attack",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "30",
+      "quote": "another spot within 30 feet of you"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "flies up to 30 feet, and attacks one creature of your choice within 5 feet of it",
+      "reason": "The sword moves and attacks from its own position.",
+      "kind": "movement"
+    },
+    {
+      "quote": "After the hovering sword attacks for the fourth time, it flies up to 30 feet and tries to return to your hand",
+      "reason": "The sheet cannot track the sword's attack count and return movement.",
+      "kind": "count"
+    },
+    {
+      "quote": "you can cause the sword to attack one creature within 5 feet of it",
+      "reason": "The attack's reach is measured from the sword rather than the holder.",
+      "kind": "reach"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

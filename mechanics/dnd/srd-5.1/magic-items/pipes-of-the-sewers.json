@@ -3,8 +3,8 @@
   "basedOn": "8d0a9e47d041822c",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,17 +14,17 @@
       "actions": [
         {
           "key": "play",
-          "name": "Play",
+          "name": "Play the pipes",
           "actionType": "action",
           "roll": "none",
-          "summary": "Play the pipes."
+          "summary": "Play the pipes as an action."
         },
         {
           "key": "call-rats",
-          "name": "Call Rats",
+          "name": "Call swarms of rats",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "While playing, expend charges to call rat swarms.",
+          "summary": "While playing, expend charges to call one swarm per charge if enough rats are within half a mile.",
           "cost": {
             "min": 1,
             "max": 3
@@ -45,17 +45,17 @@
       "actions": [
         {
           "key": "play",
-          "name": "Играть",
+          "name": "Играть на свирели",
           "actionType": "action",
           "roll": "none",
-          "summary": "Играть на свирели."
+          "summary": "Играть на свирели действием."
         },
         {
           "key": "call-rats",
-          "name": "Призвать крыс",
+          "name": "Призвать рои крыс",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Во время игры потратить заряды, чтобы призвать рои крыс.",
+          "summary": "Во время игры потратьте заряды, чтобы призвать по одному рою за заряд, если в пределах полумили достаточно крыс.",
           "cost": {
             "min": 1,
             "max": 3
@@ -78,12 +78,12 @@
       {
         "key": "play",
         "name": {
-          "en": "Play",
-          "ru": "Играть"
+          "en": "Play the pipes",
+          "ru": "Играть на свирели"
         },
         "summary": {
-          "en": "Play the pipes.",
-          "ru": "Играть на свирели."
+          "en": "Play the pipes as an action.",
+          "ru": "Играть на свирели действием."
         },
         "actionType": "action",
         "roll": "none",
@@ -97,12 +97,12 @@
       {
         "key": "call-rats",
         "name": {
-          "en": "Call Rats",
-          "ru": "Призвать крыс"
+          "en": "Call swarms of rats",
+          "ru": "Призвать рои крыс"
         },
         "summary": {
-          "en": "While playing, expend charges to call rat swarms.",
-          "ru": "Во время игры потратить заряды, чтобы призвать рои крыс."
+          "en": "While playing, expend charges to call one swarm per charge if enough rats are within half a mile.",
+          "ru": "Во время игры потратьте заряды, чтобы призвать по одному рою за заряд, если в пределах полумили достаточно крыс."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -142,9 +142,26 @@
       "quote": "regain 1d3 expended charges"
     }
   ],
+  "gaps": [
+    {
+      "quote": "calling forth one swarm of rats with each expended charge",
+      "reason": "The number and properties of summoned swarms are not represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "you can make a Charisma check contested by the swarm's Wisdom check",
+      "reason": "The contested checks are not represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "can't be swayed by the pipes' music for the next 24 hours",
+      "reason": "The swarm's temporary immunity to this effect is not represented.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

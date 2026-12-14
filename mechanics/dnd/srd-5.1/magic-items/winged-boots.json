@@ -3,15 +3,51 @@
   "basedOn": "3439101c90d17313",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "effects": [
+        {
+          "target": "speed.fly",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "stat": "speed"
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0,
+        "manual": "12 hours"
+      }
+    },
+    "ru": {
+      "effects": [
+        {
+          "target": "speed.fly",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "stat": "speed"
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0,
+        "manual": "12 часов"
+      }
+    }
   },
   "answer": {
     "actions": [],
@@ -20,7 +56,7 @@
         "target": "speed.fly",
         "roll": null,
         "defence": null,
-        "op": "set",
+        "op": "setBase",
         "value": 0,
         "dice": null,
         "stat": "speed",
@@ -41,7 +77,10 @@
         "dawn": null
       },
       "maxDice": null,
-      "manual": null
+      "manual": {
+        "en": "12 hours",
+        "ru": "12 часов"
+      }
     },
     "status": null
   },
@@ -49,14 +88,32 @@
     {
       "value": "4",
       "quote": "up to 4 hours"
+    },
+    {
+      "value": "12",
+      "quote": "for every 12 hours"
     }
   ],
-  "blocked": [
-    "review [OmnisGM-Rules#605]: the 4-hour flying pool has no recovery, while the text regains 2 hours for every 12 hours unused."
+  "gaps": [
+    {
+      "quote": "each one using a minimum of 1 minute from the duration",
+      "reason": "Each flight consumes at least one minute of the flight budget.",
+      "kind": "charges"
+    },
+    {
+      "quote": "you descend at a rate of 30 feet per round until you land",
+      "reason": "The descent rate after the flight duration expires is not a sheet speed.",
+      "kind": "movement"
+    },
+    {
+      "quote": "regain 2 hours of flying capability for every 12 hours they aren't in use",
+      "reason": "The partial recharge amount and its unused-time requirement cannot be represented by the manual recharge field.",
+      "kind": "recharge"
+    }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

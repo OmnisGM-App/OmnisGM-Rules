@@ -3,8 +3,8 @@
   "basedOn": "a7b9ea9582cfa1d6",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,13 +13,13 @@
     "en": {
       "actions": [
         {
-          "key": "dust-of-disappearance-throw",
-          "name": "Throw dust",
+          "key": "throw-dust",
+          "name": "Throw Dust",
           "actionType": "action",
           "roll": "none",
+          "summary": "You and each creature and object within 10 feet become invisible for 2d4 minutes. A creature's invisibility ends if it attacks or casts a spell.",
           "range": {
-            "kind": "distance",
-            "normal": 10
+            "kind": "self"
           },
           "cost": {
             "amount": 1
@@ -29,18 +29,28 @@
       "uses": {
         "max": 1,
         "used": 0
+      },
+      "status": {
+        "name": "Invisible",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Invisible"
+          }
+        ]
       }
     },
     "ru": {
       "actions": [
         {
-          "key": "dust-of-disappearance-throw",
+          "key": "throw-dust",
           "name": "Подбросить пыль",
           "actionType": "action",
           "roll": "none",
+          "summary": "Вы и каждое существо и объект в пределах 10 футов становитесь невидимыми на 2к4 минуты. Невидимость существа оканчивается, если оно атакует или сотворяет заклинание.",
           "range": {
-            "kind": "distance",
-            "normal": 10
+            "kind": "self"
           },
           "cost": {
             "amount": 1
@@ -50,11 +60,92 @@
       "uses": {
         "max": 1,
         "used": 0
+      },
+      "status": {
+        "name": "Невидимость",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Invisible"
+          }
+        ]
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "throw-dust",
+        "name": {
+          "en": "Throw Dust",
+          "ru": "Подбросить пыль"
+        },
+        "summary": {
+          "en": "You and each creature and object within 10 feet become invisible for 2d4 minutes. A creature's invisibility ends if it attacks or casts a spell.",
+          "ru": "Вы и каждое существо и объект в пределах 10 футов становитесь невидимыми на 2к4 минуты. Невидимость существа оканчивается, если оно атакует или сотворяет заклинание."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "self",
+          "normal": 10,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": {
+      "name": {
+        "en": "Invisible",
+        "ru": "Невидимость"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Invisible"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "There is enough of it for one use."
+    },
+    {
+      "value": "10",
+      "quote": "within 10 feet of you"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "If a creature affected by the dust attacks or casts a spell, the invisibility ends for that creature.",
+      "reason": "The status cannot track both attacking and casting a spell as endings.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

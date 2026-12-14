@@ -3,8 +3,8 @@
   "basedOn": "ff4cb680f84b150e",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,15 +14,11 @@
       "actions": [
         {
           "key": "cast-stored-spell",
-          "name": "Cast Stored Spell",
+          "name": "Cast a Stored Spell",
           "actionType": "other",
           "roll": "none"
         }
-      ],
-      "uses": {
-        "max": 5,
-        "used": 0
-      }
+      ]
     },
     "ru": {
       "actions": [
@@ -32,11 +28,7 @@
           "actionType": "other",
           "roll": "none"
         }
-      ],
-      "uses": {
-        "max": 5,
-        "used": 0
-      }
+      ]
     }
   },
   "answer": {
@@ -44,7 +36,7 @@
       {
         "key": "cast-stored-spell",
         "name": {
-          "en": "Cast Stored Spell",
+          "en": "Cast a Stored Spell",
           "ru": "Наложить хранимое заклинание"
         },
         "summary": null,
@@ -59,28 +51,35 @@
       }
     ],
     "effects": [],
-    "uses": {
-      "max": 5,
-      "maxFrom": null,
-      "recharge": {
-        "short": null,
-        "long": null,
-        "dawn": null
-      },
-      "maxDice": null,
-      "manual": null
-    },
+    "uses": null,
     "status": null
   },
-  "quotes": [
+  "quotes": [],
+  "gaps": [
     {
-      "value": "5",
-      "quote": "up to 5 levels worth of spells"
+      "quote": "The ring can store up to 5 levels worth of spells at a time.",
+      "reason": "The ring tracks stored spell levels and their variable costs.",
+      "kind": "charges"
+    },
+    {
+      "quote": "When found, it contains 1d6 - 1 levels of stored spells chosen by the GM.",
+      "reason": "The initial stored spell levels are determined by a roll.",
+      "kind": "charges"
+    },
+    {
+      "quote": "Any creature can cast a spell of 1st through 5th level into the ring by touching the ring as the spell is cast.",
+      "reason": "The ring stores spells within a specified level range.",
+      "kind": "spell"
+    },
+    {
+      "quote": "While wearing this ring, you can cast any spell stored in it.",
+      "reason": "The ring casts a stored spell using the original caster's spell statistics.",
+      "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

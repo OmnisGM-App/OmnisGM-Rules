@@ -3,8 +3,8 @@
   "basedOn": "b9346692a75f6172",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -273,20 +273,32 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "+1"
-    },
-    {
-      "value": "2d6",
-      "quote": "2d6 bludgeoning damage"
+      "quote": "+1 bonus to attack and damage rolls"
     },
     {
       "value": "0",
       "quote": "20"
+    },
+    {
+      "value": "2d6",
+      "quote": "2d6 bludgeoning damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The bonus increases to +3 when you use the mace to attack a construct.",
+      "reason": "The increased conditional weapon bonus cannot be represented as a printed difference.",
+      "kind": "other"
+    },
+    {
+      "quote": "If a construct has 25 hit points or fewer after taking this damage, it is destroyed.",
+      "reason": "Destruction after a roll of 20 cannot be represented.",
+      "kind": "crit"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

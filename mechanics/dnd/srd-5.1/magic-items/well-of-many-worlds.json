@@ -3,8 +3,8 @@
   "basedOn": "ccae6f55fec8fee3",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,7 +17,7 @@
           "name": "Open Portal",
           "actionType": "action",
           "roll": "none",
-          "summary": "Unfold and place the well on a solid surface to create a two-way portal.",
+          "summary": "Unfold and place the cloth on a solid surface to create a two-way portal to another world or plane.",
           "cost": {
             "amount": 1
           }
@@ -36,7 +36,7 @@
           "name": "Открыть портал",
           "actionType": "action",
           "roll": "none",
-          "summary": "Разверните и разместите колодец на твёрдой поверхности, чтобы создать двусторонний портал.",
+          "summary": "Разверните и разместите ткань на твёрдой поверхности, чтобы создать двусторонний портал в другой мир или план.",
           "cost": {
             "amount": 1
           }
@@ -58,8 +58,8 @@
           "ru": "Открыть портал"
         },
         "summary": {
-          "en": "Unfold and place the well on a solid surface to create a two-way portal.",
-          "ru": "Разверните и разместите колодец на твёрдой поверхности, чтобы создать двусторонний портал."
+          "en": "Unfold and place the cloth on a solid surface to create a two-way portal to another world or plane.",
+          "ru": "Разверните и разместите ткань на твёрдой поверхности, чтобы создать двусторонний портал в другой мир или план."
         },
         "actionType": "action",
         "roll": "none",
@@ -98,9 +98,10 @@
       "quote": "1d8 hours"
     }
   ],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

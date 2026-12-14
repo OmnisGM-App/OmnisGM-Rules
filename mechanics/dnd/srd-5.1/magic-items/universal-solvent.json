@@ -3,8 +3,8 @@
   "basedOn": "0a95d387c4a372ce",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "pour",
-          "name": "Pour the solvent",
+          "key": "pour-solvent",
+          "name": "Pour Solvent",
           "actionType": "action",
           "roll": "none",
           "summary": "Pour the contents onto a surface within reach, dissolving up to 1 square foot of adhesive.",
@@ -27,11 +27,11 @@
     "ru": {
       "actions": [
         {
-          "key": "pour",
+          "key": "pour-solvent",
           "name": "Вылить растворитель",
           "actionType": "action",
           "roll": "none",
-          "summary": "Вылейте содержимое на поверхность в пределах досягаемости, растворив до 1 квадратного фута клея.",
+          "summary": "Вылить содержимое на поверхность в пределах досягаемости, растворив до 1 квадратного фута клея.",
           "range": {
             "kind": "touch"
           }
@@ -42,14 +42,14 @@
   "answer": {
     "actions": [
       {
-        "key": "pour",
+        "key": "pour-solvent",
         "name": {
-          "en": "Pour the solvent",
+          "en": "Pour Solvent",
           "ru": "Вылить растворитель"
         },
         "summary": {
           "en": "Pour the contents onto a surface within reach, dissolving up to 1 square foot of adhesive.",
-          "ru": "Вылейте содержимое на поверхность в пределах досягаемости, растворив до 1 квадратного фута клея."
+          "ru": "Вылить содержимое на поверхность в пределах досягаемости, растворив до 1 квадратного фута клея."
         },
         "actionType": "action",
         "roll": "none",
@@ -70,9 +70,10 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "9b90793899559364",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,14 +14,13 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink Potion",
+          "name": "Drink",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Gain a flying speed equal to your walking speed and the ability to hover for 1 hour."
+          "roll": "none"
         }
       ],
       "status": {
-        "name": "Potion of Flying",
+        "name": "Flying",
         "effects": [
           {
             "target": "speed.fly",
@@ -40,14 +39,13 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
+          "name": "Выпить",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Получаете скорость полёта, равную скорости ходьбы, и возможность парить на 1 час."
+          "roll": "none"
         }
       ],
       "status": {
-        "name": "Зелье полёта",
+        "name": "Полёт",
         "effects": [
           {
             "target": "speed.fly",
@@ -68,13 +66,10 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink Potion",
-          "ru": "Выпить зелье"
+          "en": "Drink",
+          "ru": "Выпить"
         },
-        "summary": {
-          "en": "Gain a flying speed equal to your walking speed and the ability to hover for 1 hour.",
-          "ru": "Получаете скорость полёта, равную скорости ходьбы, и возможность парить на 1 час."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -89,8 +84,8 @@
     "uses": null,
     "status": {
       "name": {
-        "en": "Potion of Flying",
-        "ru": "Зелье полёта"
+        "en": "Flying",
+        "ru": "Полёт"
       },
       "effects": [
         {
@@ -117,9 +112,10 @@
     }
   },
   "quotes": [],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

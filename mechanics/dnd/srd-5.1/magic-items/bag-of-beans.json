@@ -3,21 +3,206 @@
   "basedOn": "58d64af63dc35ebc",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "dump-beans",
+          "name": "Dump the Beans",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "Dump the beans on the ground, causing an explosion.",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "half"
+          },
+          "damageParts": [
+            {
+              "dice": "5d4",
+              "type": "Fire"
+            }
+          ]
+        },
+        {
+          "key": "plant-bean",
+          "name": "Plant a Bean",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Plant and water a bean to produce an effect after 1 minute.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "maxRoll": {
+          "dice": "3d4"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "dump-beans",
+          "name": "Высыпать бобы",
+          "actionType": "other",
+          "roll": "save",
+          "summary": "Высыпать бобы на землю, вызвав взрыв.",
+          "save": {
+            "ability": "dex",
+            "dc": 15,
+            "onSuccess": "half"
+          },
+          "damageParts": [
+            {
+              "dice": "5d4",
+              "type": "Fire"
+            }
+          ]
+        },
+        {
+          "key": "plant-bean",
+          "name": "Посадить боб",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Посадить и полить боб, чтобы через 1 минуту возник эффект.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 7,
+        "used": 0,
+        "maxRoll": {
+          "dice": "3d4"
+        }
+      }
+    }
   },
-  "blocked": [
-    "critic [omitted]: actions[1].cost — Planting a bean consumes one of the bag's limited beans, so this action should have cost 1. («If you remove a bean from the bag, plant it in dirt or sand, and then water it»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "dump-beans",
+        "name": {
+          "en": "Dump the Beans",
+          "ru": "Высыпать бобы"
+        },
+        "summary": {
+          "en": "Dump the beans on the ground, causing an explosion.",
+          "ru": "Высыпать бобы на землю, вызвав взрыв."
+        },
+        "actionType": "other",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "dex",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "half"
+        },
+        "range": null,
+        "damageParts": [
+          {
+            "dice": "5d4",
+            "bonus": null,
+            "type": "Fire"
+          }
+        ],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "plant-bean",
+        "name": {
+          "en": "Plant a Bean",
+          "ru": "Посадить боб"
+        },
+        "summary": {
+          "en": "Plant and water a bean to produce an effect after 1 minute.",
+          "ru": "Посадить и полить боб, чтобы через 1 минуту возник эффект."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": "3d4",
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3d4",
+      "quote": "3d4 dry beans"
+    },
+    {
+      "value": "15",
+      "quote": "DC 15 Dexterity saving throw"
+    },
+    {
+      "value": "5d4",
+      "quote": "5d4 fire damage"
+    },
+    {
+      "value": "1",
+      "quote": "1 minute"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "If you dump the bag's contents out on the ground",
+      "reason": "Dumping the bag expends however many beans remain.",
+      "kind": "charges"
+    },
+    {
+      "quote": "The GM can choose an effect from the following table, determine it randomly, or create an effect.",
+      "reason": "The resulting effect is selected or determined randomly.",
+      "kind": "choice"
+    },
+    {
+      "quote": "On an odd roll, the eater must succeed on a DC 15 Constitution saving throw or take 5d6 poison damage and become poisoned for 1 hour. On an even roll, the eater gains 5d6 temporary hit points for 1 hour.",
+      "reason": "The toadstool's randomly determined effects apply to a creature that eats it.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "It has 1d10 + 20 fruit, 1d8 of which act as randomly determined magic potions, while one acts as an ingested poison of the GM's choice.",
+      "reason": "The generated fruit includes randomly determined potions and a poison.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Any creature that eats an egg must make a DC 20 Constitution saving throw. On a successful save, a creature permanently increases its lowest ability score by 1, randomly choosing among equally low scores. On a failed save, the creature takes 10d6 force damage from an internal magical explosion.",
+      "reason": "Eating an egg triggers a save with permanent or damaging consequences.",
+      "kind": "trigger"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

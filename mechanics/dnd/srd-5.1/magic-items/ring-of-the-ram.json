@@ -3,8 +3,8 @@
   "basedOn": "8fe64cb68d4decc0",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "spectral-ram",
-          "name": "Spectral Ram",
+          "key": "attack",
+          "name": "Spectral Ram Attack",
           "actionType": "action",
           "roll": "attack",
+          "summary": "Attack a creature; each charge adds force damage and pushes it away.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -37,6 +38,7 @@
           "name": "Break an Object",
           "actionType": "action",
           "roll": "none",
+          "summary": "The ring makes a Strength check to break an unattended object.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -60,10 +62,11 @@
     "ru": {
       "actions": [
         {
-          "key": "spectral-ram",
-          "name": "Призрачный таран",
+          "key": "attack",
+          "name": "Атака призрачного тарана",
           "actionType": "action",
           "roll": "attack",
+          "summary": "Атакуйте существо; каждый заряд добавляет урон силовым полем и отталкивает его.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -84,6 +87,7 @@
           "name": "Сломать предмет",
           "actionType": "action",
           "roll": "none",
+          "summary": "Кольцо совершает проверку Силы, чтобы сломать предмет, который никто не носит и не несёт.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -108,12 +112,15 @@
   "answer": {
     "actions": [
       {
-        "key": "spectral-ram",
+        "key": "attack",
         "name": {
-          "en": "Spectral Ram",
-          "ru": "Призрачный таран"
+          "en": "Spectral Ram Attack",
+          "ru": "Атака призрачного тарана"
         },
-        "summary": null,
+        "summary": {
+          "en": "Attack a creature; each charge adds force damage and pushes it away.",
+          "ru": "Атакуйте существо; каждый заряд добавляет урон силовым полем и отталкивает его."
+        },
         "actionType": "action",
         "roll": "attack",
         "ability": null,
@@ -139,7 +146,10 @@
           "en": "Break an Object",
           "ru": "Сломать предмет"
         },
-        "summary": null,
+        "summary": {
+          "en": "The ring makes a Strength check to break an unattended object.",
+          "ru": "Кольцо совершает проверку Силы, чтобы сломать предмет, который никто не носит и не несёт."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -171,28 +181,50 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "3 charges"
+      "quote": "This ring has 3 charges"
     },
     {
       "value": "1d3",
-      "quote": "1d3 expended charges daily at dawn"
+      "quote": "it regains 1d3 expended charges daily at dawn"
     },
     {
       "value": "1",
-      "quote": "1 to 3 of its charges"
+      "quote": "expend 1 to 3 of its charges"
     },
     {
       "value": "60",
-      "quote": "within 60 feet"
+      "quote": "within 60 feet of you"
     },
     {
       "value": "2d10",
-      "quote": "2d10 force damage"
+      "quote": "the target takes 2d10 force damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "makes its attack roll with a +7 bonus",
+      "reason": "The ring's fixed attack bonus is not represented on the action.",
+      "kind": "other"
+    },
+    {
+      "quote": "for each charge you spend, the target takes 2d10 force damage",
+      "reason": "Damage scales with the number of charges spent.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "is pushed 5 feet away from you",
+      "reason": "The hit pushes the target.",
+      "kind": "rider"
+    },
+    {
+      "quote": "The ring makes a Strength check with a +5 bonus for each charge you spend.",
+      "reason": "The action's Strength check and its charge-dependent bonus cannot be represented.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

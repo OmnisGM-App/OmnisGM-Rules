@@ -3,221 +3,38 @@
   "basedOn": "647190f18792a770",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
     "en": {},
     "ru": {}
   },
   "answer": {
-    "actions": [
-      {
-        "key": "absorption",
-        "name": {
-          "en": "Absorption",
-          "ru": "Поглощение"
-        },
-        "summary": {
-          "en": "Cancel a spell of 4th level or lower targeting only you.",
-          "ru": "Отмените заклинание 4-го уровня или ниже, нацеленное только на вас."
-        },
-        "actionType": "reaction",
-        "roll": "none",
-        "ability": null,
-        "save": null,
-        "range": null,
-        "damageParts": [],
-        "cost": null,
-        "costMax": null
-      },
-      {
-        "key": "greater-absorption",
-        "name": {
-          "en": "Greater Absorption",
-          "ru": "Великое поглощение"
-        },
-        "summary": {
-          "en": "Cancel a spell of 8th level or lower targeting only you.",
-          "ru": "Отмените заклинание 8-го уровня или ниже, нацеленное только на вас."
-        },
-        "actionType": "reaction",
-        "roll": "none",
-        "ability": null,
-        "save": null,
-        "range": null,
-        "damageParts": [],
-        "cost": null,
-        "costMax": null
-      },
-      {
-        "key": "reserve",
-        "name": {
-          "en": "Reserve",
-          "ru": "Накопление"
-        },
-        "summary": {
-          "en": "Cast a spell stored in the stone.",
-          "ru": "Сотворите заклинание, хранящееся в камне."
-        },
-        "actionType": "other",
-        "roll": "none",
-        "ability": null,
-        "save": null,
-        "range": null,
-        "damageParts": [],
-        "cost": null,
-        "costMax": null
-      }
-    ],
-    "effects": [
-      {
-        "target": "abilities.dex.score",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 2,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": 20,
-        "part": null
-      },
-      {
-        "target": "abilities.con.score",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 2,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": 20,
-        "part": null
-      },
-      {
-        "target": "abilities.wis.score",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 2,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": 20,
-        "part": null
-      },
-      {
-        "target": "abilities.int.score",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 2,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": 20,
-        "part": null
-      },
-      {
-        "target": "abilities.cha.score",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 2,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": 20,
-        "part": null
-      },
-      {
-        "target": "pb",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "ac",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 1,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": "abilities.str.score",
-        "roll": null,
-        "defence": null,
-        "op": "add",
-        "value": 2,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": 20,
-        "part": null
-      }
-    ],
+    "actions": [],
+    "effects": [],
     "uses": null,
     "status": null
   },
-  "quotes": [
+  "quotes": [],
+  "gaps": [
     {
-      "value": "2",
-      "quote": "increases by 2"
+      "quote": "another creature must use an action to grasp or net the stone to separate it from you, either by making a successful attack roll against AC 24 or a successful DC 24 Dexterity (Acrobatics) check",
+      "reason": "The sheet does not track attempts to separate the stone from its wearer.",
+      "kind": "other"
     },
     {
-      "value": "20",
-      "quote": "to a maximum of 20"
-    },
-    {
-      "value": "1",
-      "quote": "increases by 1"
+      "quote": "A stone has AC 24, 10 hit points, and resistance to all damage.",
+      "reason": "The sheet does not track the stone's own statistics and defences.",
+      "kind": "other"
     }
-  ],
-  "blocked": [
-    "review [OmnisGM-Rules#605]: one record covers every stone type, and the answer applies all their bonuses at once."
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

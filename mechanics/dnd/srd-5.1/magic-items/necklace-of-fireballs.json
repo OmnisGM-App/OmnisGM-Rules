@@ -3,15 +3,59 @@
   "basedOn": "18f5bd9d3327943b",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "throw-beads",
+          "name": "Throw Beads",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Detach and throw one or more beads; they detonate as a fireball.",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          }
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d6",
+          "bonus": 3
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "throw-beads",
+          "name": "Метнуть бусины",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Отсоедините и метните одну или несколько бусин; они взрываются как огненный шар.",
+          "range": {
+            "kind": "distance",
+            "normal": 60
+          }
+        }
+      ],
+      "uses": {
+        "max": 6,
+        "used": 0,
+        "maxRoll": {
+          "dice": "1d6",
+          "bonus": 3
+        }
+      }
+    }
   },
   "answer": {
     "actions": [
@@ -22,8 +66,8 @@
           "ru": "Метнуть бусины"
         },
         "summary": {
-          "en": "Throw one or more beads, detonating a fireball.",
-          "ru": "Метнуть одну или несколько бусин, вызывая взрыв огненного шара."
+          "en": "Detach and throw one or more beads; they detonate as a fireball.",
+          "ru": "Отсоедините и метните одну или несколько бусин; они взрываются как огненный шар."
         },
         "actionType": "action",
         "roll": "none",
@@ -35,7 +79,7 @@
           "max": null
         },
         "damageParts": [],
-        "cost": 1,
+        "cost": null,
         "costMax": null
       }
     ],
@@ -61,18 +105,28 @@
     {
       "value": "60",
       "quote": "up to 60 feet away"
-    },
-    {
-      "value": "1",
-      "quote": "increase the level of the *fireball* by 1 for each bead beyond the first"
     }
   ],
-  "blocked": [
-    "review [OmnisGM-Rules#605]: the text lets you expend 1 or more charges (or beads) at once, and the action pins a cost of 1."
+  "gaps": [
+    {
+      "quote": "the bead detonates as a 3rd-level *fireball* spell (save DC 15)",
+      "reason": "The bead produces a fireball with a specified spell level and save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "You can hurl multiple beads, or even the whole necklace, as one action.",
+      "reason": "The number of beads spent can vary up to the remaining stock.",
+      "kind": "charges"
+    },
+    {
+      "quote": "increase the level of the *fireball* by 1 for each bead beyond the first",
+      "reason": "The spell level increases with each additional bead spent.",
+      "kind": "spell"
+    }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

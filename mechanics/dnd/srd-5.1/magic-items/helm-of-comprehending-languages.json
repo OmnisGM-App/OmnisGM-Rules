@@ -3,8 +3,8 @@
   "basedOn": "5c56afb37470f10c",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -16,7 +16,8 @@
           "key": "comprehend-languages",
           "name": "Comprehend Languages",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cast comprehend languages at will."
         }
       ]
     },
@@ -26,7 +27,8 @@
           "key": "comprehend-languages",
           "name": "Понимание языков",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Сотворить понимание языков по желанию."
         }
       ]
     }
@@ -39,7 +41,10 @@
           "en": "Comprehend Languages",
           "ru": "Понимание языков"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast comprehend languages at will.",
+          "ru": "Сотворить понимание языков по желанию."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -55,9 +60,16 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "cast the *comprehend languages* spell",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

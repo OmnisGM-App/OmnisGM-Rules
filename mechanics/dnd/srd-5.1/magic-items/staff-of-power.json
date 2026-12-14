@@ -3,15 +3,515 @@
   "basedOn": "02c6586f427ef156",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "power-strike",
+          "name": "Power Strike",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "When you hit with a melee attack using the staff, expend 1 charge to deal an extra 1d6 force damage.",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "type": "Force"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "cone-of-cold",
+          "name": "Cone of Cold",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "fireball",
+          "name": "Fireball",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "5th-level version",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "globe-of-invulnerability",
+          "name": "Globe of Invulnerability",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 6
+          }
+        },
+        {
+          "key": "hold-monster",
+          "name": "Hold Monster",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "levitate",
+          "name": "Levitate",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "lightning-bolt",
+          "name": "Lightning Bolt",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "5th-level version",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "magic-missile",
+          "name": "Magic Missile",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "ray-of-enfeeblement",
+          "name": "Ray of Enfeeblement",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "wall-of-force",
+          "name": "Wall of Force",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "retributive-strike",
+          "name": "Retributive Strike",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Break the staff, destroying it and releasing its remaining magic.",
+          "save": {
+            "ability": "dex",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.str",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.dex",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.con",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.int",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.wis",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.cha",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 20,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "2d8",
+            "bonus": 4
+          }
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "power-strike",
+          "name": "Силовой удар",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "При попадании рукопашной атакой посохом потратьте 1 заряд, чтобы нанести дополнительно 1к6 урона силовым полем.",
+          "damageParts": [
+            {
+              "dice": "1d6",
+              "type": "Force"
+            }
+          ],
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "cone-of-cold",
+          "name": "Конус холода",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "fireball",
+          "name": "Огненный шар",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Версия 5-го уровня",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "globe-of-invulnerability",
+          "name": "Сфера неуязвимости",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 6
+          }
+        },
+        {
+          "key": "hold-monster",
+          "name": "Удержание чудовища",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "levitate",
+          "name": "Левитация",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 2
+          }
+        },
+        {
+          "key": "lightning-bolt",
+          "name": "Молния",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Версия 5-го уровня",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "magic-missile",
+          "name": "Магическая стрела",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "ray-of-enfeeblement",
+          "name": "Луч ослабления",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "wall-of-force",
+          "name": "Стена силы",
+          "actionType": "action",
+          "roll": "none",
+          "cost": {
+            "amount": 5
+          }
+        },
+        {
+          "key": "retributive-strike",
+          "name": "Карающий удар",
+          "actionType": "action",
+          "roll": "save",
+          "summary": "Сломайте посох, уничтожив его и высвободив оставшуюся магию.",
+          "save": {
+            "ability": "dex",
+            "dc": 17,
+            "onSuccess": "half"
+          },
+          "range": {
+            "kind": "self"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "effect",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.str",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.dex",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.con",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.int",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.wis",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "target": "saves.cha",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        },
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "spell"
+            ],
+            "slot": "test"
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 2
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "max": 20,
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "2d8",
+            "bonus": 4
+          }
+        }
+      }
+    }
   },
   "answer": {
     "actions": [
@@ -22,8 +522,8 @@
           "ru": "Силовой удар"
         },
         "summary": {
-          "en": "When you hit with a melee attack using the staff, expend 1 charge to deal an extra 1d6 force damage to the target.",
-          "ru": "Когда вы попадаете рукопашной атакой с помощью посоха, вы можете потратить 1 заряд, чтобы нанести цели дополнительно 1к6 урона силовым полем."
+          "en": "When you hit with a melee attack using the staff, expend 1 charge to deal an extra 1d6 force damage.",
+          "ru": "При попадании рукопашной атакой посохом потратьте 1 заряд, чтобы нанести дополнительно 1к6 урона силовым полем."
         },
         "actionType": "other",
         "roll": "none",
@@ -196,7 +696,10 @@
           "en": "Retributive Strike",
           "ru": "Карающий удар"
         },
-        "summary": null,
+        "summary": {
+          "en": "Break the staff, destroying it and releasing its remaining magic.",
+          "ru": "Сломайте посох, уничтожив его и высвободив оставшуюся магию."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -394,38 +897,6 @@
         "incomingCrit": null,
         "cap": null,
         "part": null
-      },
-      {
-        "target": null,
-        "roll": {
-          "kind": "action",
-          "tags": [
-            "attack"
-          ],
-          "statId": null,
-          "incoming": false,
-          "slot": null,
-          "own": true
-        },
-        "defence": null,
-        "op": "addPart",
-        "value": 0,
-        "dice": null,
-        "stat": null,
-        "when": [
-          "optional"
-        ],
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": {
-          "dice": "1d6",
-          "bonus": null,
-          "type": "Force",
-          "save": null,
-          "on": null
-        }
       }
     ],
     "uses": {
@@ -456,7 +927,7 @@
     },
     {
       "value": "1",
-      "quote": "expend 1 charge"
+      "quote": "1 charge"
     },
     {
       "value": "1d6",
@@ -464,27 +935,51 @@
     },
     {
       "value": "5",
-      "quote": "cone of cold* (5 charges)"
+      "quote": "5 charges"
     },
     {
       "value": "6",
-      "quote": "globe of invulnerability* (6 charges)"
-    },
-    {
-      "value": "17",
-      "quote": "DC 17"
+      "quote": "6 charges"
     },
     {
       "value": "30",
       "quote": "30-foot radius"
+    },
+    {
+      "value": "17",
+      "quote": "DC 17"
     }
   ],
-  "blocked": [
-    "review [OmnisGM-Rules#605]: the extra damage costs 1 charge in the text, and the sheet adds it as a free optional part."
+  "gaps": [
+    {
+      "quote": "If you expend the last charge, roll a d20. On a 1, the staff retains its +2 bonus to attack and damage rolls but loses all other properties. On a 20, the staff regains 1d8 + 2 charges.",
+      "reason": "The sheet cannot track these last-charge outcomes.",
+      "kind": "other"
+    },
+    {
+      "quote": "cast one of the following spells from it",
+      "reason": "The item casts spells.",
+      "kind": "spell"
+    },
+    {
+      "quote": "You have a 50 percent chance to instantly travel to a random plane of existence, avoiding the explosion.",
+      "reason": "The sheet cannot track the chance or planar travel.",
+      "kind": "movement"
+    },
+    {
+      "quote": "you take force damage equal to 16 × the number of charges in the staff",
+      "reason": "Damage depends on remaining charges.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "On a failed save, a creature takes an amount of damage based on how far away it is from the point of origin",
+      "reason": "Damage depends on distance and remaining charges.",
+      "kind": "damage-roll"
+    }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

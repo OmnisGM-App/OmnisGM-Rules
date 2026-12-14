@@ -3,8 +3,8 @@
   "basedOn": "1f6a992188bd30f6",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -115,9 +115,26 @@
       "quote": "darkvision out to a range of 120 feet"
     }
   ],
+  "gaps": [
+    {
+      "quote": "The robe lets you see in all directions",
+      "reason": "Vision in all directions has no sense address.",
+      "kind": "sense"
+    },
+    {
+      "quote": "You can see invisible creatures and objects, as well as see into the Ethereal Plane, out to a range of 120 feet.",
+      "reason": "Seeing invisible creatures and objects and into the Ethereal Plane has no sense address.",
+      "kind": "sense"
+    },
+    {
+      "quote": "A *light* spell cast on the robe or a *daylight* spell cast within 5 feet of the robe causes you to be blinded for 1 minute. At the end of each of your turns, you can make a Constitution saving throw (DC 11 for *light* or DC 15 for *daylight*), ending the blindness on a success.",
+      "reason": "The blindness has different repeat-save DCs depending on the triggering spell.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

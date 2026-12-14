@@ -3,8 +3,8 @@
   "basedOn": "decb889a6a782c58",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "activate",
-          "name": "Activate Gem",
+          "name": "Activate the Gem",
           "actionType": "action",
           "roll": "none",
-          "summary": "Speak the command word and expend 1 charge to gain truesight while peering through the gem for 10 minutes.",
+          "summary": "Speak the command word and expend 1 charge to gain truesight when peering through the gem for 10 minutes.",
           "cost": {
             "amount": 1
           }
@@ -31,10 +31,6 @@
             "dice": "1d3"
           }
         }
-      },
-      "status": {
-        "name": "Truesight",
-        "effects": []
       }
     },
     "ru": {
@@ -44,7 +40,7 @@
           "name": "Активировать самоцвет",
           "actionType": "action",
           "roll": "none",
-          "summary": "Произнесите командное слово и потратьте 1 заряд, чтобы получить истинное зрение при взгляде сквозь самоцвет на 10 минут.",
+          "summary": "Произнесите командное слово и потратьте 1 заряд, чтобы в течение 10 минут обладать истинным зрением, глядя сквозь самоцвет.",
           "cost": {
             "amount": 1
           }
@@ -58,10 +54,6 @@
             "dice": "1d3"
           }
         }
-      },
-      "status": {
-        "name": "Истинное зрение",
-        "effects": []
       }
     }
   },
@@ -70,12 +62,12 @@
       {
         "key": "activate",
         "name": {
-          "en": "Activate Gem",
+          "en": "Activate the Gem",
           "ru": "Активировать самоцвет"
         },
         "summary": {
-          "en": "Speak the command word and expend 1 charge to gain truesight while peering through the gem for 10 minutes.",
-          "ru": "Произнесите командное слово и потратьте 1 заряд, чтобы получить истинное зрение при взгляде сквозь самоцвет на 10 минут."
+          "en": "Speak the command word and expend 1 charge to gain truesight when peering through the gem for 10 minutes.",
+          "ru": "Произнесите командное слово и потратьте 1 заряд, чтобы в течение 10 минут обладать истинным зрением, глядя сквозь самоцвет."
         },
         "actionType": "action",
         "roll": "none",
@@ -99,36 +91,32 @@
       "maxDice": null,
       "manual": null
     },
-    "status": {
-      "name": {
-        "en": "Truesight",
-        "ru": "Истинное зрение"
-      },
-      "effects": [],
-      "clearsOn": null,
-      "conditions": null,
-      "turnRoll": null,
-      "repeatSave": null,
-      "nested": null
-    }
+    "status": null
   },
   "quotes": [
+    {
+      "value": "3",
+      "quote": "This gem has 3 charges."
+    },
     {
       "value": "1",
       "quote": "expend 1 charge"
     },
     {
-      "value": "3",
-      "quote": "3 charges"
-    },
-    {
       "value": "1d3",
-      "quote": "1d3 expended charges"
+      "quote": "regains 1d3 expended charges"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you have truesight out to 120 feet when you peer through the gem",
+      "reason": "Truesight applies only while peering through the gem.",
+      "kind": "sense"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

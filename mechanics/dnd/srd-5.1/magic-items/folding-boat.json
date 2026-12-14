@@ -3,8 +3,8 @@
   "basedOn": "d0b53b1df907dfc0",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,14 +17,21 @@
           "name": "Unfold into a Boat",
           "actionType": "action",
           "roll": "none",
-          "summary": "Speak the command word to unfold the box into a boat."
+          "summary": "Speak the first command word to unfold the box into a boat."
         },
         {
           "key": "unfold-ship",
           "name": "Unfold into a Ship",
           "actionType": "action",
           "roll": "none",
-          "summary": "Speak the command word to unfold the box into a ship."
+          "summary": "Speak the second command word to unfold the box into a ship."
+        },
+        {
+          "key": "fold",
+          "name": "Fold into a Box",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Speak the third command word to fold the vessel into a box when no creatures are aboard."
         }
       ]
     },
@@ -35,14 +42,21 @@
           "name": "Развернуть в лодку",
           "actionType": "action",
           "roll": "none",
-          "summary": "Произнесите командное слово, чтобы развернуть коробку в лодку."
+          "summary": "Произнесите первое командное слово, чтобы развернуть коробку в лодку."
         },
         {
           "key": "unfold-ship",
           "name": "Развернуть в корабль",
           "actionType": "action",
           "roll": "none",
-          "summary": "Произнесите командное слово, чтобы развернуть коробку в корабль."
+          "summary": "Произнесите второе командное слово, чтобы развернуть коробку в корабль."
+        },
+        {
+          "key": "fold",
+          "name": "Сложить в коробку",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Произнесите третье командное слово, чтобы сложить судно в коробку, если на борту нет существ."
         }
       ]
     }
@@ -56,8 +70,8 @@
           "ru": "Развернуть в лодку"
         },
         "summary": {
-          "en": "Speak the command word to unfold the box into a boat.",
-          "ru": "Произнесите командное слово, чтобы развернуть коробку в лодку."
+          "en": "Speak the first command word to unfold the box into a boat.",
+          "ru": "Произнесите первое командное слово, чтобы развернуть коробку в лодку."
         },
         "actionType": "action",
         "roll": "none",
@@ -75,8 +89,27 @@
           "ru": "Развернуть в корабль"
         },
         "summary": {
-          "en": "Speak the command word to unfold the box into a ship.",
-          "ru": "Произнесите командное слово, чтобы развернуть коробку в корабль."
+          "en": "Speak the second command word to unfold the box into a ship.",
+          "ru": "Произнесите второе командное слово, чтобы развернуть коробку в корабль."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "fold",
+        "name": {
+          "en": "Fold into a Box",
+          "ru": "Сложить в коробку"
+        },
+        "summary": {
+          "en": "Speak the third command word to fold the vessel into a box when no creatures are aboard.",
+          "ru": "Произнесите третье командное слово, чтобы сложить судно в коробку, если на борту нет существ."
         },
         "actionType": "action",
         "roll": "none",
@@ -93,9 +126,10 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

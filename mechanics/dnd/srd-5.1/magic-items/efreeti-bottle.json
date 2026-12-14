@@ -3,8 +3,8 @@
   "basedOn": "437e7a4b1851c91f",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,32 +13,117 @@
     "en": {
       "actions": [
         {
-          "key": "remove-stopper",
-          "name": "Remove the stopper",
+          "key": "open-bottle",
+          "name": "Open the Bottle",
           "actionType": "action",
           "roll": "none",
+          "summary": "Remove the stopper to release an efreeti.",
           "range": {
-            "kind": "self"
+            "kind": "distance",
+            "normal": 30
+          },
+          "cost": {
+            "amount": 1
           }
         }
-      ]
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0
+      }
     },
     "ru": {
       "actions": [
         {
-          "key": "remove-stopper",
-          "name": "Вынуть пробку",
+          "key": "open-bottle",
+          "name": "Открыть бутылку",
           "actionType": "action",
           "roll": "none",
+          "summary": "Выньте пробку, чтобы выпустить ифрита.",
           "range": {
-            "kind": "self"
+            "kind": "distance",
+            "normal": 30
+          },
+          "cost": {
+            "amount": 1
           }
         }
-      ]
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0
+      }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "open-bottle",
+        "name": {
+          "en": "Open the Bottle",
+          "ru": "Открыть бутылку"
+        },
+        "summary": {
+          "en": "Remove the stopper to release an efreeti.",
+          "ru": "Выньте пробку, чтобы выпустить ифрита."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 4,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "30",
+      "quote": "within 30 feet of you"
+    },
+    {
+      "value": "1",
+      "quote": "The first time the bottle is opened"
+    },
+    {
+      "value": "4",
+      "quote": "If the bottle is opened a fourth time"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The first time the bottle is opened, the GM rolls to determine what happens.",
+      "reason": "The sheet cannot track the random outcome and its effects on subsequent openings.",
+      "kind": "other"
+    },
+    {
+      "quote": "The stopper can't be removed for 24 hours.",
+      "reason": "The interval applies only to one outcome and cannot be represented as a general recharge.",
+      "kind": "recharge"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
