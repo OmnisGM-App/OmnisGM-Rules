@@ -3,7 +3,7 @@
   "basedOn": "50142ddb0fc95168",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Blow the Horn",
           "actionType": "action",
           "roll": "save",
-          "summary": "Creatures in the cone take Thunder damage and may be Deafened; the horn may explode.",
+          "summary": "Each creature in a 30-foot Cone makes a DC 15 Constitution saving throw, taking 5d8 Thunder damage and becoming Deafened for 1 minute on a failure, or half damage only on a success.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -42,7 +42,7 @@
           "name": "Подуть в рог",
           "actionType": "action",
           "roll": "save",
-          "summary": "Существа в конусе получают урон громом и могут стать оглохшими; рог может взорваться.",
+          "summary": "Каждое существо в 30-футовом Конусе совершает спасбросок Телосложения со СЛ 15, получая 5d8 Громового урона и состояние «Оглохший» на 1 минуту при провале или половину урона при успехе.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -70,8 +70,8 @@
           "ru": "Подуть в рог"
         },
         "summary": {
-          "en": "Creatures in the cone take Thunder damage and may be Deafened; the horn may explode.",
-          "ru": "Существа в конусе получают урон громом и могут стать оглохшими; рог может взорваться."
+          "en": "Each creature in a 30-foot Cone makes a DC 15 Constitution saving throw, taking 5d8 Thunder damage and becoming Deafened for 1 minute on a failure, or half damage only on a success.",
+          "ru": "Каждое существо в 30-футовом Конусе совершает спасбросок Телосложения со СЛ 15, получая 5d8 Громового урона и состояние «Оглохший» на 1 минуту при провале или половину урона при успехе."
         },
         "actionType": "action",
         "roll": "save",
@@ -114,24 +114,24 @@
   ],
   "gaps": [
     {
-      "quote": "a creature takes 5d8 Thunder damage and has the Deafened condition for 1 minute",
-      "reason": "The condition applies to a target on a failed save.",
+      "quote": "has the Deafened condition for 1 minute",
+      "reason": "The condition applies to creatures that fail the save.",
       "kind": "condition"
     },
     {
       "quote": "Glass or crystal objects in the Cone that aren't being worn or carried take 10d8 Thunder damage.",
-      "reason": "The separate damage to qualifying objects cannot be represented by the creature save action.",
+      "reason": "The separate damage applies only to qualifying objects.",
       "kind": "trigger"
     },
     {
       "quote": "Each use of the horn's magic has a 20 percent chance of causing the horn to explode. The explosion deals 10d6 Force damage to the user and destroys the horn.",
-      "reason": "The random explosion and its damage to the user cannot be represented.",
+      "reason": "The chance of an explosion and its damage to the user cannot be represented on the action.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

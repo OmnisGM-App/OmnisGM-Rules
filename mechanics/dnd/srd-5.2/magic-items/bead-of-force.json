@@ -3,7 +3,7 @@
   "basedOn": "afef41c490373cc2",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "throw",
-          "name": "Throw",
+          "name": "Throw the Bead",
           "actionType": "action",
           "roll": "save",
-          "summary": "Throw the bead, causing it to explode and enclose the area in a sphere of force.",
+          "summary": "Throw the bead; it explodes and is destroyed.",
           "save": {
             "ability": "dex",
             "dc": 15,
@@ -40,10 +40,10 @@
       "actions": [
         {
           "key": "throw",
-          "name": "Бросить",
+          "name": "Бросить бусину",
           "actionType": "action",
           "roll": "save",
-          "summary": "Бросьте бусину: она взорвётся и заключит область в сферу силового поля.",
+          "summary": "Бросьте бусину; она взрывается и уничтожается.",
           "save": {
             "ability": "dex",
             "dc": 15,
@@ -68,12 +68,12 @@
       {
         "key": "throw",
         "name": {
-          "en": "Throw",
-          "ru": "Бросить"
+          "en": "Throw the Bead",
+          "ru": "Бросить бусину"
         },
         "summary": {
-          "en": "Throw the bead, causing it to explode and enclose the area in a sphere of force.",
-          "ru": "Бросьте бусину: она взорвётся и заключит область в сферу силового поля."
+          "en": "Throw the bead; it explodes and is destroyed.",
+          "ru": "Бросьте бусину; она взрывается и уничтожается."
         },
         "actionType": "action",
         "roll": "save",
@@ -107,7 +107,7 @@
   "quotes": [
     {
       "value": "60",
-      "quote": "throw the bead up to 60 feet"
+      "quote": "up to 60 feet"
     },
     {
       "value": "15",
@@ -121,23 +121,13 @@
   "gaps": [
     {
       "quote": "Any creature that failed the save and is completely within the area is trapped inside this sphere.",
-      "reason": "The sphere traps creatures that fail the save; this effect cannot be represented as a status condition.",
+      "reason": "The sphere traps qualifying creatures after a failed save.",
       "kind": "condition"
-    },
-    {
-      "quote": "Creatures that succeeded on the save or are partially within the area are pushed away from the center of the sphere until they are no longer inside it.",
-      "reason": "Movement of other creatures is not represented.",
-      "kind": "movement"
-    },
-    {
-      "quote": "An enclosed creature can take a Utilize action to push against the sphere's wall, moving the sphere up to half the creature's Speed.",
-      "reason": "Movement of the sphere by an enclosed creature is not represented.",
-      "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

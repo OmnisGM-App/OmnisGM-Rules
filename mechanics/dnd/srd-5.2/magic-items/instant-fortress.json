@@ -3,7 +3,7 @@
   "basedOn": "1472e20c07e250ac",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Create the Tower",
           "actionType": "action",
           "roll": "none",
-          "summary": "Place the statuette and speak the command word to create a tower."
+          "summary": "Place the statuette on the ground and use a command word to make it grow into a tower."
         },
         {
           "key": "open-door",
@@ -35,14 +35,14 @@
           "name": "Создать башню",
           "actionType": "action",
           "roll": "none",
-          "summary": "Поставить статуэтку и произнести командное слово, чтобы создать башню."
+          "summary": "Поставьте статуэтку на землю и произнесите командное слово, чтобы она выросла в башню."
         },
         {
           "key": "open-door",
           "name": "Открыть дверь",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Приказать двери башни открыться."
+          "summary": "Прикажите двери башни открыться."
         }
       ]
     }
@@ -56,8 +56,8 @@
           "ru": "Создать башню"
         },
         "summary": {
-          "en": "Place the statuette and speak the command word to create a tower.",
-          "ru": "Поставить статуэтку и произнести командное слово, чтобы создать башню."
+          "en": "Place the statuette on the ground and use a command word to make it grow into a tower.",
+          "ru": "Поставьте статуэтку на землю и произнесите командное слово, чтобы она выросла в башню."
         },
         "actionType": "action",
         "roll": "none",
@@ -76,7 +76,7 @@
         },
         "summary": {
           "en": "Command the tower's door to open.",
-          "ru": "Приказать двери башни открыться."
+          "ru": "Прикажите двери башни открыться."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -96,18 +96,18 @@
   "gaps": [
     {
       "quote": "The roof, the door, and the walls each have AC 20; HP 100; Immunity to Bludgeoning, Piercing, and Slashing damage except that which is dealt by siege equipment; and Resistance to all other damage.",
-      "reason": "The tower's statistics and defenses are not the bearer's.",
+      "reason": "The tower's defenses and hit points are not character effects.",
       "kind": "other"
     },
     {
       "quote": "The door opens only at your command, which you can issue as a Bonus Action. It is immune to the *Knock* spell and similar magic.",
-      "reason": "The tower door's spell immunity cannot be represented.",
+      "reason": "The door's immunity to a spell and similar magic is not represented.",
       "kind": "immunity"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "afbd174071f86450",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -38,7 +38,7 @@
           "name": "Послание",
           "actionType": "other",
           "roll": "none",
-          "summary": "Сотворите Послание, целью которого становится носитель другого камня.",
+          "summary": "Сотворите Послание, выбрав целью носителя другого камня.",
           "cost": {
             "amount": 1
           }
@@ -63,7 +63,7 @@
         },
         "summary": {
           "en": "Cast Sending targeting the bearer of the other stone.",
-          "ru": "Сотворите Послание, целью которого становится носитель другого камня."
+          "ru": "Сотворите Послание, выбрав целью носителя другого камня."
         },
         "actionType": "other",
         "roll": "none",
@@ -82,7 +82,7 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "1"
+        "dawn": "all"
       },
       "maxDice": null,
       "manual": null
@@ -92,19 +92,23 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "Once Sending is cast using either stone, the stones can't be used again until the next dawn."
+      "quote": "Once Sending is cast using either stone"
+    },
+    {
+      "value": "all",
+      "quote": "until the next dawn"
     }
   ],
   "gaps": [
     {
       "quote": "you can cast Sending from it",
-      "reason": "The item casts Sending; the spell's mechanics are not specified in the item text.",
+      "reason": "The item casts Sending.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

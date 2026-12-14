@@ -3,7 +3,7 @@
   "basedOn": "40ee67cf49a03176",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Summon Earth Elemental",
           "actionType": "action",
           "roll": "none",
+          "summary": "Summon an Earth Elemental in an unoccupied space within 30 feet.",
           "cost": {
             "amount": 1
           }
@@ -37,6 +38,7 @@
           "name": "Призвать земляного элементаля",
           "actionType": "action",
           "roll": "none",
+          "summary": "Призвать земляного элементаля в свободном пространстве в пределах 30 футов.",
           "cost": {
             "amount": 1
           }
@@ -59,7 +61,10 @@
           "en": "Summon Earth Elemental",
           "ru": "Призвать земляного элементаля"
         },
-        "summary": null,
+        "summary": {
+          "en": "Summon an Earth Elemental in an unoccupied space within 30 feet.",
+          "ru": "Призвать земляного элементаля в свободном пространстве в пределах 30 футов."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -77,7 +82,7 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "1"
+        "dawn": "all"
       },
       "maxDice": null,
       "manual": null
@@ -87,13 +92,13 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "The stone can't be used this way again until the next dawn."
+      "quote": "The stone can't be used this way again until the next dawn"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

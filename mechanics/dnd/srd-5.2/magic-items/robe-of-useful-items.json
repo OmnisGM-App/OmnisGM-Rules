@@ -3,7 +3,7 @@
   "basedOn": "22a750f02fde83c4",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,10 @@
           "name": "Detach a Patch",
           "actionType": "action",
           "roll": "none",
-          "summary": "Detach a patch to turn it into the object or creature it represents."
+          "summary": "Detach a patch, turning it into the object or creature it represents.",
+          "cost": {
+            "amount": 1
+          }
         }
       ]
     },
@@ -28,7 +31,10 @@
           "name": "Оторвать заплатку",
           "actionType": "action",
           "roll": "none",
-          "summary": "Оторвите заплатку, чтобы она стала объектом или существом, которое представляет."
+          "summary": "Оторвите заплатку, превратив её в объект или существо, которое она представляет.",
+          "cost": {
+            "amount": 1
+          }
         }
       ]
     }
@@ -42,8 +48,8 @@
           "ru": "Оторвать заплатку"
         },
         "summary": {
-          "en": "Detach a patch to turn it into the object or creature it represents.",
-          "ru": "Оторвите заплатку, чтобы она стала объектом или существом, которое представляет."
+          "en": "Detach a patch, turning it into the object or creature it represents.",
+          "ru": "Оторвите заплатку, превратив её в объект или существо, которое она представляет."
         },
         "actionType": "action",
         "roll": "none",
@@ -51,7 +57,7 @@
         "save": null,
         "range": null,
         "damageParts": [],
-        "cost": null,
+        "cost": 1,
         "costMax": null
       }
     ],
@@ -59,27 +65,37 @@
     "uses": null,
     "status": null
   },
-  "quotes": [],
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "detach one of the patches"
+    }
+  ],
   "gaps": [
     {
-      "quote": "The robe has two of each of the following patches:",
-      "reason": "The separate stocks of each kind of patch cannot be tracked as one use pool.",
-      "kind": "charges"
+      "quote": "The robe has two of each of the following patches",
+      "reason": "The individual patch inventory must be tracked.",
+      "kind": "count"
     },
     {
       "quote": "the robe has 4d4 other patches",
-      "reason": "The randomly determined additional patches and their individual contents cannot be tracked as a single use pool.",
-      "kind": "charges"
+      "reason": "The additional patches are randomly determined and tracked individually.",
+      "kind": "count"
     },
     {
-      "quote": "The GM chooses the patches or determines them randomly by rolling on the following table.",
-      "reason": "The available patch contents are chosen or determined separately.",
+      "quote": "Open pit (a 10-foot Cube), which you can place on the ground within 10 feet of yourself",
+      "reason": "The pit placement range applies only to this patch.",
+      "kind": "other"
+    },
+    {
+      "quote": "Spell Scroll containing one spell of level 1, 2, or 3 (your choice)",
+      "reason": "The scroll's spell must be chosen and tracked.",
       "kind": "choice"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

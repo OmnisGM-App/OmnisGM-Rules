@@ -3,7 +3,7 @@
   "basedOn": "df6b62c3009b7cc9",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,9 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink Potion",
+          "name": "Drink",
           "actionType": "other",
           "roll": "save",
-          "summary": "Take 4d6 Poison damage and make a DC 13 Constitution saving throw or become Poisoned for 1 hour.",
           "save": {
             "ability": "con",
             "dc": 13,
@@ -36,10 +35,9 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
+          "name": "Выпить",
           "actionType": "other",
           "roll": "save",
-          "summary": "Вы получаете 4d6 урона ядом и должны преуспеть в спасброске Телосложения со СЛ 13 или получить состояние «Отравленный» на 1 час.",
           "save": {
             "ability": "con",
             "dc": 13,
@@ -60,13 +58,10 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink Potion",
-          "ru": "Выпить зелье"
+          "en": "Drink",
+          "ru": "Выпить"
         },
-        "summary": {
-          "en": "Take 4d6 Poison damage and make a DC 13 Constitution saving throw or become Poisoned for 1 hour.",
-          "ru": "Вы получаете 4d6 урона ядом и должны преуспеть в спасброске Телосложения со СЛ 13 или получить состояние «Отравленный» на 1 час."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "save",
         "ability": null,
@@ -99,19 +94,19 @@
     },
     {
       "value": "13",
-      "quote": "DC 13"
+      "quote": "DC 13 Constitution saving throw"
     }
   ],
   "gaps": [
     {
       "quote": "must succeed on a DC 13 Constitution saving throw or have the Poisoned condition for 1 hour",
-      "reason": "The condition applies only on a failed save; the action cannot attach a conditional status.",
+      "reason": "The condition applies only on a failed save.",
       "kind": "condition"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

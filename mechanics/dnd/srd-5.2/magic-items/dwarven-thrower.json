@@ -3,7 +3,7 @@
   "basedOn": "fb1ff85e8b312cc3",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -277,23 +277,23 @@
     },
     {
       "value": "1d8",
-      "quote": "an extra 1d8 Force damage"
+      "quote": "1d8 Force damage"
     },
     {
       "value": "0",
-      "quote": "an extra 1d8 Force damage"
+      "quote": "1d8 Force damage"
     }
   ],
   "gaps": [
     {
-      "quote": "It has the Thrown property with a normal range of 20 feet and a long range of 60 feet.",
-      "reason": "The weapon's thrown range is not represented by an effect.",
+      "quote": "a normal range of 20 feet and a long range of 60 feet",
+      "reason": "The weapon's thrown ranges are not represented by effects.",
       "kind": "reach"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

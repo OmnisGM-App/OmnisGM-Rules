@@ -3,7 +3,7 @@
   "basedOn": "adbc9eb53bfab1e0",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -161,14 +161,14 @@
   ],
   "gaps": [
     {
-      "quote": "for a total of 10 minutes",
-      "reason": "The cumulative duration limit is not represented as a use count.",
+      "quote": "When you've used the boots' property for a total of 10 minutes, the magic ceases to function for you until you finish a Long Rest.",
+      "reason": "The cumulative duration of the property is a limited resource.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

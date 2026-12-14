@@ -3,22 +3,129 @@
   "basedOn": "5ba14f97842a6bab",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "cast-bead-spell",
+          "name": "Cast a Bead's Spell",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Cast the spell contained in a magic bead you are wearing.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        },
+        "maxRoll": {
+          "dice": "1d4",
+          "bonus": 2
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-bead-spell",
+          "name": "Сотворить заклинание бусины",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Сотворите заклинание, содержащееся в магической бусине носимого ожерелья.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
+      "uses": {
+        "max": 4,
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        },
+        "maxRoll": {
+          "dice": "1d4",
+          "bonus": 2
+        }
+      }
+    }
   },
-  "blocked": [
-    "critic [value]: uses.recharge.dawn — A recharge of 1 implies only one bead becomes available at dawn; each used bead becomes available again. («Once a magic bead's spell is cast, that bead can't be used again until the next dawn.»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "cast-bead-spell",
+        "name": {
+          "en": "Cast a Bead's Spell",
+          "ru": "Сотворить заклинание бусины"
+        },
+        "summary": {
+          "en": "Cast the spell contained in a magic bead you are wearing.",
+          "ru": "Сотворите заклинание, содержащееся в магической бусине носимого ожерелья."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": null,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "all"
+      },
+      "maxDice": "1d4+2",
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d4+2",
+      "quote": "This necklace has 1d4 + 2 magic beads"
+    },
+    {
+      "value": "1",
+      "quote": "To use one, you must be wearing the necklace."
+    },
+    {
+      "value": "all",
+      "quote": "Once a magic bead's spell is cast, that bead can't be used again until the next dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Each bead contains a spell that you can cast from it as a Bonus Action",
+      "reason": "The bead casts a spell; its spell depends on the bead type.",
+      "kind": "spell"
+    },
+    {
+      "quote": "that bead can't be used again until the next dawn",
+      "reason": "Each bead recharges separately.",
+      "kind": "charges"
+    }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

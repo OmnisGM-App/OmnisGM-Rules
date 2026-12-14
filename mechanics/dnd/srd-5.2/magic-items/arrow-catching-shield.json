@@ -3,7 +3,7 @@
   "basedOn": "0dd14bf5d1aa8871",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "redirect-attack",
-          "name": "Redirect Attack",
+          "key": "redirect-ranged-attack",
+          "name": "Redirect Ranged Attack",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Become the target of a ranged attack made against a target within 5 feet of you.",
+          "summary": "Become the target of a ranged attack aimed at a target within 5 feet of you.",
           "range": {
             "kind": "distance",
             "normal": 5
@@ -28,11 +28,11 @@
     "ru": {
       "actions": [
         {
-          "key": "redirect-attack",
-          "name": "Перенаправление атаки",
+          "key": "redirect-ranged-attack",
+          "name": "Перенаправление дальнобойной атаки",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Станьте целью дальнобойной атаки, совершённой по цели в пределах 5 футов от вас.",
+          "summary": "Стать целью дальнобойной атаки, направленной на цель в пределах 5 футов от вас.",
           "range": {
             "kind": "distance",
             "normal": 5
@@ -44,14 +44,14 @@
   "answer": {
     "actions": [
       {
-        "key": "redirect-attack",
+        "key": "redirect-ranged-attack",
         "name": {
-          "en": "Redirect Attack",
-          "ru": "Перенаправление атаки"
+          "en": "Redirect Ranged Attack",
+          "ru": "Перенаправление дальнобойной атаки"
         },
         "summary": {
-          "en": "Become the target of a ranged attack made against a target within 5 feet of you.",
-          "ru": "Станьте целью дальнобойной атаки, совершённой по цели в пределах 5 футов от вас."
+          "en": "Become the target of a ranged attack aimed at a target within 5 feet of you.",
+          "ru": "Стать целью дальнобойной атаки, направленной на цель в пределах 5 футов от вас."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -79,14 +79,14 @@
   ],
   "gaps": [
     {
-      "quote": "a +2 bonus to Armor Class against ranged attack rolls",
-      "reason": "A situational AC bonus against one kind of attack cannot be represented as a sheet-number effect.",
+      "quote": "You gain a +2 bonus to Armor Class against ranged attack rolls while you wield this Shield.",
+      "reason": "The AC bonus applies only against ranged attacks.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

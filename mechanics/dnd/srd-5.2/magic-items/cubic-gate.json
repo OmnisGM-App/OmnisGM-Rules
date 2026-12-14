@@ -3,7 +3,7 @@
   "basedOn": "1fcd54c04fbdefe8",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -129,7 +129,7 @@
     },
     {
       "value": "1d3",
-      "quote": "regains 1d3 expended charges daily at dawn"
+      "quote": "regains 1d3 expended charges daily at dawn."
     },
     {
       "value": "1",
@@ -150,7 +150,7 @@
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

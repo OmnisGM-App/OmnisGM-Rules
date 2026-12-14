@@ -3,7 +3,7 @@
   "basedOn": "fc4bd4421a681252",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -68,17 +68,22 @@
     "uses": null,
     "status": null
   },
-  "quotes": [],
+  "quotes": [
+    {
+      "value": "0",
+      "quote": "This property is suppressed while your Speed is 0."
+    }
+  ],
   "gaps": [
     {
       "quote": "If you take damage, the property ceases to function until the start of your next turn. This property is suppressed while your Speed is 0.",
-      "reason": "The conditions that suppress the disadvantage require tracking.",
+      "reason": "The suppression and its ending are not tracked automatically.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

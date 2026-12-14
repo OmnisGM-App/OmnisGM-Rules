@@ -3,7 +3,7 @@
   "basedOn": "1eceb23327edb403",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,70 +13,47 @@
     "en": {
       "actions": [
         {
-          "key": "place-shackles",
-          "name": "Place Shackles",
+          "key": "apply-shackles",
+          "name": "Apply Shackles",
           "actionType": "action",
           "roll": "none",
           "summary": "Place the shackles on an Incapacitated creature."
-        },
-        {
-          "key": "remove-shackles",
-          "name": "Remove Shackles",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "You or a designated creature removes the shackles."
         }
-      ]
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "30 days"
+      }
     },
     "ru": {
       "actions": [
         {
-          "key": "place-shackles",
+          "key": "apply-shackles",
           "name": "Надеть кандалы",
           "actionType": "action",
           "roll": "none",
-          "summary": "Надеть кандалы на недееспособное существо."
-        },
-        {
-          "key": "remove-shackles",
-          "name": "Снять кандалы",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Вы или указанное вами существо снимаете кандалы."
+          "summary": "Наденьте кандалы на существо с состоянием «Недееспособный»."
         }
-      ]
+      ],
+      "uses": {
+        "max": 1,
+        "used": 0,
+        "manual": "30 дней"
+      }
     }
   },
   "answer": {
     "actions": [
       {
-        "key": "place-shackles",
+        "key": "apply-shackles",
         "name": {
-          "en": "Place Shackles",
+          "en": "Apply Shackles",
           "ru": "Надеть кандалы"
         },
         "summary": {
           "en": "Place the shackles on an Incapacitated creature.",
-          "ru": "Надеть кандалы на недееспособное существо."
-        },
-        "actionType": "action",
-        "roll": "none",
-        "ability": null,
-        "save": null,
-        "range": null,
-        "damageParts": [],
-        "cost": null,
-        "costMax": null
-      },
-      {
-        "key": "remove-shackles",
-        "name": {
-          "en": "Remove Shackles",
-          "ru": "Снять кандалы"
-        },
-        "summary": {
-          "en": "You or a designated creature removes the shackles.",
-          "ru": "Вы или указанное вами существо снимаете кандалы."
+          "ru": "Наденьте кандалы на существо с состоянием «Недееспособный»."
         },
         "actionType": "action",
         "roll": "none",
@@ -89,20 +66,47 @@
       }
     ],
     "effects": [],
-    "uses": null,
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": {
+        "en": "30 days",
+        "ru": "30 дней"
+      }
+    },
     "status": null
   },
-  "quotes": [],
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once every 30 days"
+    },
+    {
+      "value": "30 days",
+      "quote": "Once every 30 days"
+    }
+  ],
   "gaps": [
     {
-      "quote": "Once every 30 days, the bound creature can make a DC 30 Strength (Athletics) check.",
-      "reason": "The bound creature's periodic escape check cannot be represented.",
+      "quote": "Once every 30 days, the bound creature can make a DC 30 Strength (Athletics) check",
+      "reason": "The bound creature's escape check and its DC cannot be represented as the holder's action.",
       "kind": "other"
+    },
+    {
+      "quote": "prevent a creature bound by them from using any method of extradimensional movement",
+      "reason": "The restriction on the bound creature's movement cannot be represented.",
+      "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "659b6d1ec8197f64",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "summon-owl",
-          "name": "Giant Owl",
+          "name": "Summon Giant Owl",
           "actionType": "action",
           "roll": "none",
-          "summary": "Throw the figurine to a point on the ground, where it becomes a Giant Owl for up to 8 hours.",
+          "summary": "Throw the figurine to a point on the ground to turn it into a Giant Owl.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -37,10 +37,10 @@
       "actions": [
         {
           "key": "summon-owl",
-          "name": "Гигантская сова",
+          "name": "Призыв гигантской совы",
           "actionType": "action",
           "roll": "none",
-          "summary": "Бросьте фигурку в точку на земле, где она станет Гигантской совой на срок до 8 часов.",
+          "summary": "Бросьте фигурку в точку на земле, чтобы превратить её в гигантскую сову.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -62,12 +62,12 @@
       {
         "key": "summon-owl",
         "name": {
-          "en": "Giant Owl",
-          "ru": "Гигантская сова"
+          "en": "Summon Giant Owl",
+          "ru": "Призыв гигантской совы"
         },
         "summary": {
-          "en": "Throw the figurine to a point on the ground, where it becomes a Giant Owl for up to 8 hours.",
-          "ru": "Бросьте фигурку в точку на земле, где она станет Гигантской совой на срок до 8 часов."
+          "en": "Throw the figurine to a point on the ground to turn it into a Giant Owl.",
+          "ru": "Бросьте фигурку в точку на земле, чтобы превратить её в гигантскую сову."
         },
         "actionType": "action",
         "roll": "none",
@@ -103,21 +103,21 @@
   "quotes": [
     {
       "value": "60",
-      "quote": "within 60 feet of yourself"
+      "quote": "within 60 feet"
     },
     {
       "value": "1",
-      "quote": "Once it has been used, it can't be used again until 2 days have passed."
+      "quote": "Once it has been used"
     },
     {
-      "value": "2 days",
-      "quote": "Once it has been used, it can't be used again until 2 days have passed."
+      "value": "2",
+      "quote": "until 2 days have passed"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

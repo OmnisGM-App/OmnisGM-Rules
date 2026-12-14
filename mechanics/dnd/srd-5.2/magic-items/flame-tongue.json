@@ -3,7 +3,7 @@
   "basedOn": "a0b6a0d5ab4def39",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "ignite",
-          "name": "Ignite Weapon",
+          "name": "Ignite",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Speak the command word to engulf the weapon's damage-dealing part in flames."
+          "summary": "Speak the command word to engulf the weapon in flames."
         }
       ],
       "status": {
@@ -44,10 +44,10 @@
       "actions": [
         {
           "key": "ignite",
-          "name": "Зажечь оружие",
+          "name": "Зажечь",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Произнесите командное слово, чтобы пламя охватило наносящую урон часть оружия."
+          "summary": "Произнесите командное слово, чтобы оружие охватило пламя."
         }
       ],
       "status": {
@@ -76,12 +76,12 @@
       {
         "key": "ignite",
         "name": {
-          "en": "Ignite Weapon",
-          "ru": "Зажечь оружие"
+          "en": "Ignite",
+          "ru": "Зажечь"
         },
         "summary": {
-          "en": "Speak the command word to engulf the weapon's damage-dealing part in flames.",
-          "ru": "Произнесите командное слово, чтобы пламя охватило наносящую урон часть оружия."
+          "en": "Speak the command word to engulf the weapon in flames.",
+          "ru": "Произнесите командное слово, чтобы оружие охватило пламя."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -111,7 +111,7 @@
             "statId": null,
             "incoming": false,
             "slot": null,
-            "own": true
+            "own": false
           },
           "defence": null,
           "op": "addPart",
@@ -142,7 +142,7 @@
   "quotes": [
     {
       "value": "0",
-      "quote": "2d6"
+      "quote": "2d6 Fire damage"
     },
     {
       "value": "2d6",
@@ -152,7 +152,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

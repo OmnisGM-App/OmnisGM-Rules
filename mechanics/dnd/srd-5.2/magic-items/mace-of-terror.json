@@ -3,7 +3,7 @@
   "basedOn": "e4fcdab7e2882cf0",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Wave of Terror",
           "actionType": "action",
           "roll": "save",
-          "summary": "Release a wave of terror; chosen creatures within 30 feet must make a DC 15 Wisdom saving throw or be Frightened.",
+          "summary": "Expend 1 charge to release a wave of terror; chosen creatures within 30 feet must make a Wisdom saving throw or become Frightened for 1 minute.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -48,7 +48,7 @@
           "name": "Волна ужаса",
           "actionType": "action",
           "roll": "save",
-          "summary": "Выпустите волну ужаса; выбранные существа в пределах 30 футов должны совершить спасбросок Мудрости СЛ 15, иначе станут Испуганными.",
+          "summary": "Израсходуйте 1 заряд, чтобы выпустить волну ужаса; выбранные существа в пределах 30 футов должны совершить спасбросок Мудрости или стать Испуганными на 1 минуту.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -82,8 +82,8 @@
           "ru": "Волна ужаса"
         },
         "summary": {
-          "en": "Release a wave of terror; chosen creatures within 30 feet must make a DC 15 Wisdom saving throw or be Frightened.",
-          "ru": "Выпустите волну ужаса; выбранные существа в пределах 30 футов должны совершить спасбросок Мудрости СЛ 15, иначе станут Испуганными."
+          "en": "Expend 1 charge to release a wave of terror; chosen creatures within 30 feet must make a Wisdom saving throw or become Frightened for 1 minute.",
+          "ru": "Израсходуйте 1 заряд, чтобы выпустить волну ужаса; выбранные существа в пределах 30 футов должны совершить спасбросок Мудрости или стать Испуганными на 1 минуту."
         },
         "actionType": "action",
         "roll": "save",
@@ -137,29 +137,24 @@
     },
     {
       "value": "15",
-      "quote": "a DC 15 Wisdom saving throw"
+      "quote": "DC 15 Wisdom saving throw"
     }
   ],
   "gaps": [
     {
       "quote": "have the Frightened condition for 1 minute",
-      "reason": "The condition is applied to other creatures after a failed save.",
+      "reason": "The condition applies to creatures that fail the save.",
       "kind": "condition"
     },
     {
       "quote": "At the end of each of its turns, a creature repeats the save, ending the effect on itself on a success.",
-      "reason": "The repeated save applies to affected creatures rather than the holder.",
+      "reason": "The repeated save applies to affected creatures rather than a status on the holder.",
       "kind": "trigger"
-    },
-    {
-      "quote": "While Frightened in this way, a creature must spend its turns trying to move as far away from you as it can, and it can't make Opportunity Attacks.",
-      "reason": "The restrictions apply to affected creatures.",
-      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "86aa8c7c24cdc587",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "throw-figurine",
-          "name": "Throw Figurine",
+          "key": "summon-nightmare",
+          "name": "Summon Nightmare",
           "actionType": "action",
           "roll": "none",
-          "summary": "Throw the figurine to a point on the ground, where it becomes a Nightmare.",
+          "summary": "Throw the figurine to a point on the ground, where it becomes a Nightmare for up to 24 hours.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -36,11 +36,11 @@
     "ru": {
       "actions": [
         {
-          "key": "throw-figurine",
-          "name": "Бросить фигурку",
+          "key": "summon-nightmare",
+          "name": "Призвать кошмара",
           "actionType": "action",
           "roll": "none",
-          "summary": "Бросьте фигурку в точку на земле, где она становится Кошмаром.",
+          "summary": "Бросьте фигурку в точку на земле, где она становится кошмаром на срок до 24 часов.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -60,14 +60,14 @@
   "answer": {
     "actions": [
       {
-        "key": "throw-figurine",
+        "key": "summon-nightmare",
         "name": {
-          "en": "Throw Figurine",
-          "ru": "Бросить фигурку"
+          "en": "Summon Nightmare",
+          "ru": "Призвать кошмара"
         },
         "summary": {
-          "en": "Throw the figurine to a point on the ground, where it becomes a Nightmare.",
-          "ru": "Бросьте фигурку в точку на земле, где она становится Кошмаром."
+          "en": "Throw the figurine to a point on the ground, where it becomes a Nightmare for up to 24 hours.",
+          "ru": "Бросьте фигурку в точку на земле, где она становится кошмаром на срок до 24 часов."
         },
         "actionType": "action",
         "roll": "none",
@@ -110,25 +110,25 @@
       "quote": "Once it has been used"
     },
     {
-      "value": "5",
-      "quote": "5 days"
+      "value": "5 days",
+      "quote": "until 5 days have passed"
     }
   ],
   "gaps": [
     {
       "quote": "The figurine has a 10 percent chance each time you use it to ignore your orders",
-      "reason": "The chance of ignoring orders cannot be tracked.",
+      "reason": "The chance of the creature ignoring orders requires a roll.",
       "kind": "other"
     },
     {
       "quote": "you and the nightmare are instantly transported to a random location on the plane of Hades",
-      "reason": "The transport cannot be represented.",
+      "reason": "The conditional planar transport cannot be represented.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

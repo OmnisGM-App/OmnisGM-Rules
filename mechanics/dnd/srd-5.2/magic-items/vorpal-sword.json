@@ -3,7 +3,7 @@
   "basedOn": "0e2ae086fd69312f",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -221,19 +221,15 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "+3 bonus"
-    },
-    {
-      "value": "0",
-      "quote": "an extra 30 Slashing damage"
+      "quote": "You gain a +3 bonus"
     },
     {
       "value": "30",
-      "quote": "extra 30 Slashing damage"
+      "quote": "an extra 30 Slashing damage"
     },
     {
       "value": "20",
-      "quote": "roll a 20 on the d20"
+      "quote": "roll a 20 on the d20 for the attack roll"
     }
   ],
   "gaps": [
@@ -243,19 +239,19 @@
       "kind": "other"
     },
     {
-      "quote": "roll a 20 on the d20 for the attack roll, you cut off one of the creature's heads. The creature dies if it can't survive without the lost head",
-      "reason": "Decapitation and death triggered by a natural 20 cannot be tracked.",
+      "quote": "you cut off one of the creature's heads. The creature dies if it can't survive without the lost head",
+      "reason": "Decapitation and death on a d20 roll of 20 are not represented.",
       "kind": "crit"
     },
     {
-      "quote": "If the creature has Legendary Resistance, it can expend one daily use of that trait to avoid losing its head, taking the extra damage instead",
-      "reason": "The target's expenditure of Legendary Resistance cannot be tracked.",
+      "quote": "it can expend one daily use of that trait to avoid losing its head, taking the extra damage instead",
+      "reason": "A target can spend a use of Legendary Resistance to change the outcome.",
       "kind": "crit"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

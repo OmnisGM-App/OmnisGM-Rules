@@ -3,7 +3,7 @@
   "basedOn": "fa5c1a243368c6d4",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Polymorph",
           "actionType": "other",
           "roll": "none",
-          "summary": "Cast Polymorph on yourself, shape-shifting into a Bat.",
+          "summary": "Cast Polymorph on yourself to become a Bat while in Dim Light or Darkness.",
           "range": {
             "kind": "self"
           },
@@ -46,7 +46,7 @@
         }
       },
       "status": {
-        "name": "Fly Speed",
+        "name": "Flight",
         "effects": [
           {
             "target": "speed.fly",
@@ -68,7 +68,7 @@
           "name": "Превращение",
           "actionType": "other",
           "roll": "none",
-          "summary": "Сотворите Превращение на себя, обратившись в Летучую мышь.",
+          "summary": "Сотворите «Превращение» на себя, чтобы обратиться в летучую мышь в Тусклом свете или Тьме.",
           "range": {
             "kind": "self"
           },
@@ -97,7 +97,7 @@
         }
       },
       "status": {
-        "name": "Скорость полёта",
+        "name": "Полёт",
         "effects": [
           {
             "target": "speed.fly",
@@ -122,8 +122,8 @@
           "ru": "Превращение"
         },
         "summary": {
-          "en": "Cast Polymorph on yourself, shape-shifting into a Bat.",
-          "ru": "Сотворите Превращение на себя, обратившись в Летучую мышь."
+          "en": "Cast Polymorph on yourself to become a Bat while in Dim Light or Darkness.",
+          "ru": "Сотворите «Превращение» на себя, чтобы обратиться в летучую мышь в Тусклом свете или Тьме."
         },
         "actionType": "other",
         "roll": "none",
@@ -171,15 +171,15 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "1"
+        "dawn": "all"
       },
       "maxDice": null,
       "manual": null
     },
     "status": {
       "name": {
-        "en": "Fly Speed",
-        "ru": "Скорость полёта"
+        "en": "Flight",
+        "ru": "Полёт"
       },
       "effects": [
         {
@@ -207,24 +207,24 @@
   },
   "quotes": [
     {
-      "value": "40",
-      "quote": "a Fly Speed of 40 feet"
-    },
-    {
       "value": "1",
       "quote": "can't be used this way again until the next dawn"
+    },
+    {
+      "value": "40",
+      "quote": "Fly Speed of 40 feet"
     }
   ],
   "gaps": [
     {
-      "quote": "you can cast *Polymorph* on yourself, shape-shifting into a **Bat**",
-      "reason": "The item casts a spell with a specified form.",
+      "quote": "you can cast *Polymorph* on yourself",
+      "reason": "The item casts a spell; its spell mechanics are not represented here.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

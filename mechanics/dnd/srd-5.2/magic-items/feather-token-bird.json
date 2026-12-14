@@ -3,7 +3,7 @@
   "basedOn": "6e1497791c87944f",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "bird",
-          "name": "Bird",
+          "key": "summon-bird",
+          "name": "Summon Bird",
           "actionType": "action",
           "roll": "none",
-          "summary": "Toss the token into the air to summon an enormous bird.",
+          "summary": "Toss the token into the air to create a bird.",
           "cost": {
             "amount": 1
           }
@@ -31,11 +31,11 @@
     "ru": {
       "actions": [
         {
-          "key": "bird",
-          "name": "Птица",
+          "key": "summon-bird",
+          "name": "Призвать птицу",
           "actionType": "action",
           "roll": "none",
-          "summary": "Подбросьте талисман в воздух, чтобы призвать огромную птицу.",
+          "summary": "Подбросьте талисман в воздух, чтобы создать птицу.",
           "cost": {
             "amount": 1
           }
@@ -50,14 +50,14 @@
   "answer": {
     "actions": [
       {
-        "key": "bird",
+        "key": "summon-bird",
         "name": {
-          "en": "Bird",
-          "ru": "Птица"
+          "en": "Summon Bird",
+          "ru": "Призвать птицу"
         },
         "summary": {
-          "en": "Toss the token into the air to summon an enormous bird.",
-          "ru": "Подбросьте талисман в воздух, чтобы призвать огромную птицу."
+          "en": "Toss the token into the air to create a bird.",
+          "ru": "Подбросьте талисман в воздух, чтобы создать птицу."
         },
         "actionType": "action",
         "roll": "none",
@@ -92,7 +92,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

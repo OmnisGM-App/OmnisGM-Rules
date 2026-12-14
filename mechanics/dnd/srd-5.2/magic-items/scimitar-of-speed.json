@@ -3,7 +3,7 @@
   "basedOn": "ebdfe7857f31bef6",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Bonus Attack",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Make one attack with the scimitar as a Bonus Action on each of your turns."
+          "summary": "Make one attack with the scimitar."
         }
       ],
       "effects": [
@@ -61,10 +61,10 @@
       "actions": [
         {
           "key": "bonus-attack",
-          "name": "Дополнительная атака",
+          "name": "Бонусная атака",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Совершите одну атаку скимитаром бонусным действием в каждый свой ход."
+          "summary": "Совершите одну атаку скимитаром."
         }
       ],
       "effects": [
@@ -111,11 +111,11 @@
         "key": "bonus-attack",
         "name": {
           "en": "Bonus Attack",
-          "ru": "Дополнительная атака"
+          "ru": "Бонусная атака"
         },
         "summary": {
-          "en": "Make one attack with the scimitar as a Bonus Action on each of your turns.",
-          "ru": "Совершите одну атаку скимитаром бонусным действием в каждый свой ход."
+          "en": "Make one attack with the scimitar.",
+          "ru": "Совершите одну атаку скимитаром."
         },
         "actionType": "bonus",
         "roll": "attack",
@@ -183,13 +183,17 @@
   "quotes": [
     {
       "value": "2",
-      "quote": "You gain a +2 bonus to attack rolls and damage rolls made with this magic weapon."
+      "quote": "+2 bonus"
+    },
+    {
+      "value": "1",
+      "quote": "one attack"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

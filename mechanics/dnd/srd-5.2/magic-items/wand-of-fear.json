@@ -3,7 +3,7 @@
   "basedOn": "ebb0bdb5037daeba",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Command",
           "actionType": "other",
           "roll": "none",
-          "summary": "Only “flee” or “grovel”.",
+          "summary": "Cast Command, using only “flee” or “grovel” (save DC 15).",
           "cost": {
             "amount": 1
           }
@@ -27,7 +27,7 @@
           "name": "Fear",
           "actionType": "other",
           "roll": "none",
-          "summary": "60-foot Cone.",
+          "summary": "Cast Fear as a 60-foot Cone (save DC 15).",
           "range": {
             "kind": "self"
           },
@@ -54,7 +54,7 @@
           "name": "Приказ",
           "actionType": "other",
           "roll": "none",
-          "summary": "Только «беги» или «падай ниц».",
+          "summary": "Сотворите «Приказ», используя только «беги» или «падай ниц» (СЛ спасброска 15).",
           "cost": {
             "amount": 1
           }
@@ -64,7 +64,7 @@
           "name": "Страх",
           "actionType": "other",
           "roll": "none",
-          "summary": "60-футовый конус.",
+          "summary": "Сотворите «Страх» в 60-футовом конусе (СЛ спасброска 15).",
           "range": {
             "kind": "self"
           },
@@ -94,8 +94,8 @@
           "ru": "Приказ"
         },
         "summary": {
-          "en": "Only “flee” or “grovel”.",
-          "ru": "Только «беги» или «падай ниц»."
+          "en": "Cast Command, using only “flee” or “grovel” (save DC 15).",
+          "ru": "Сотворите «Приказ», используя только «беги» или «падай ниц» (СЛ спасброска 15)."
         },
         "actionType": "other",
         "roll": "none",
@@ -113,8 +113,8 @@
           "ru": "Страх"
         },
         "summary": {
-          "en": "60-foot Cone.",
-          "ru": "60-футовый конус."
+          "en": "Cast Fear as a 60-foot Cone (save DC 15).",
+          "ru": "Сотворите «Страх» в 60-футовом конусе (СЛ спасброска 15)."
         },
         "actionType": "other",
         "roll": "none",
@@ -122,7 +122,7 @@
         "save": null,
         "range": {
           "kind": "self",
-          "normal": null,
+          "normal": 60,
           "max": null
         },
         "damageParts": [],
@@ -147,15 +147,19 @@
   "quotes": [
     {
       "value": "7",
-      "quote": "This wand has 7 charges."
+      "quote": "7 charges"
     },
     {
       "value": "1",
-      "quote": "Command (\"flee\" or \"grovel\" only) | 1"
+      "quote": "| Command (\"flee\" or \"grovel\" only) | 1"
     },
     {
       "value": "3",
-      "quote": "Fear (60-foot Cone)               | 3"
+      "quote": "| Fear (60-foot Cone)               | 3"
+    },
+    {
+      "value": "60",
+      "quote": "60-foot Cone"
     },
     {
       "value": "1d6+1",
@@ -164,19 +168,24 @@
   ],
   "gaps": [
     {
-      "quote": "cast one of the spells (save DC 15)",
-      "reason": "The wand casts spells with a specified save DC.",
+      "quote": "Command (\"flee\" or \"grovel\" only)",
+      "reason": "The item casts a spell with restricted command choices.",
       "kind": "spell"
     },
     {
-      "quote": "If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
-      "reason": "The destruction roll is not tracked.",
+      "quote": "Fear (60-foot Cone)",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    },
+    {
+      "quote": "roll 1d20. On a 1, the wand crumbles into ashes and is destroyed",
+      "reason": "The sheet cannot track the destruction roll when the last charge is spent.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

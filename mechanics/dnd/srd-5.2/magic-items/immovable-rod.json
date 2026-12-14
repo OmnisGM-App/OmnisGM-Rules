@@ -3,7 +3,7 @@
   "basedOn": "7b0e515c8c882fb5",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,36 +13,36 @@
     "en": {
       "actions": [
         {
-          "key": "fix-rod",
-          "name": "Fix the Rod",
+          "key": "fix-in-place",
+          "name": "Fix in Place",
           "actionType": "action",
           "roll": "none",
           "summary": "Press the button to fix the rod in place."
         },
         {
-          "key": "move-rod",
-          "name": "Move the Rod",
+          "key": "move-fixed-rod",
+          "name": "Move the Fixed Rod",
           "actionType": "action",
           "roll": "none",
-          "summary": "Attempt to move the fixed rod with a Strength (Athletics) check."
+          "summary": "Make a Strength (Athletics) check to move the fixed rod."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "fix-rod",
-          "name": "Зафиксировать жезл",
+          "key": "fix-in-place",
+          "name": "Зафиксировать на месте",
           "actionType": "action",
           "roll": "none",
-          "summary": "Нажать кнопку, чтобы зафиксировать жезл на месте."
+          "summary": "Нажмите кнопку, чтобы зафиксировать жезл на месте."
         },
         {
-          "key": "move-rod",
-          "name": "Сдвинуть жезл",
+          "key": "move-fixed-rod",
+          "name": "Сдвинуть зафиксированный жезл",
           "actionType": "action",
           "roll": "none",
-          "summary": "Попытаться сдвинуть зафиксированный жезл проверкой Силы (Атлетика)."
+          "summary": "Совершите проверку Силы (Атлетика), чтобы сдвинуть зафиксированный жезл."
         }
       ]
     }
@@ -50,14 +50,14 @@
   "answer": {
     "actions": [
       {
-        "key": "fix-rod",
+        "key": "fix-in-place",
         "name": {
-          "en": "Fix the Rod",
-          "ru": "Зафиксировать жезл"
+          "en": "Fix in Place",
+          "ru": "Зафиксировать на месте"
         },
         "summary": {
           "en": "Press the button to fix the rod in place.",
-          "ru": "Нажать кнопку, чтобы зафиксировать жезл на месте."
+          "ru": "Нажмите кнопку, чтобы зафиксировать жезл на месте."
         },
         "actionType": "action",
         "roll": "none",
@@ -69,14 +69,14 @@
         "costMax": null
       },
       {
-        "key": "move-rod",
+        "key": "move-fixed-rod",
         "name": {
-          "en": "Move the Rod",
-          "ru": "Сдвинуть жезл"
+          "en": "Move the Fixed Rod",
+          "ru": "Сдвинуть зафиксированный жезл"
         },
         "summary": {
-          "en": "Attempt to move the fixed rod with a Strength (Athletics) check.",
-          "ru": "Попытаться сдвинуть зафиксированный жезл проверкой Силы (Атлетика)."
+          "en": "Make a Strength (Athletics) check to move the fixed rod.",
+          "ru": "Совершите проверку Силы (Атлетика), чтобы сдвинуть зафиксированный жезл."
         },
         "actionType": "action",
         "roll": "none",
@@ -95,19 +95,19 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "up to 8,000 pounds of weight",
-      "reason": "The rod's weight capacity cannot be represented.",
+      "quote": "The rod can hold up to 8,000 pounds of weight.",
+      "reason": "The rod's weight capacity is not represented.",
       "kind": "other"
     },
     {
-      "quote": "A creature can take a Utilize action to make a DC 30 Strength (Athletics) check, moving the fixed rod up to 10 feet on a successful check.",
-      "reason": "The check to move the rod cannot be represented.",
+      "quote": "make a DC 30 Strength (Athletics) check, moving the fixed rod up to 10 feet on a successful check",
+      "reason": "The action's ability check and resulting movement of the rod are not represented.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

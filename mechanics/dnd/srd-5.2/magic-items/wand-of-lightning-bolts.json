@@ -3,7 +3,7 @@
   "basedOn": "579c938656a6a00b",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Lightning Bolt",
           "actionType": "other",
           "roll": "none",
+          "summary": "Cast Lightning Bolt (save DC 15), increasing its level by 1 for each charge beyond the first.",
           "cost": {
             "min": 1,
             "max": 3
@@ -41,6 +42,7 @@
           "name": "Молния",
           "actionType": "other",
           "roll": "none",
+          "summary": "Сотворите «Молнию» (СЛ спасброска 15), повышая её уровень на 1 за каждый заряд после первого.",
           "cost": {
             "min": 1,
             "max": 3
@@ -67,7 +69,10 @@
           "en": "Lightning Bolt",
           "ru": "Молния"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Lightning Bolt (save DC 15), increasing its level by 1 for each charge beyond the first.",
+          "ru": "Сотворите «Молнию» (СЛ спасброска 15), повышая её уровень на 1 за каждый заряд после первого."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -95,15 +100,15 @@
   "quotes": [
     {
       "value": "7",
-      "quote": "This wand has 7 charges."
+      "quote": "7 charges"
     },
     {
       "value": "1",
-      "quote": "For 1 charge"
+      "quote": "1 charge"
     },
     {
       "value": "3",
-      "quote": "no more than 3 charges"
+      "quote": "3 charges"
     },
     {
       "value": "1d6+1",
@@ -112,24 +117,19 @@
   ],
   "gaps": [
     {
-      "quote": "cast *Lightning Bolt* (save DC 15)",
-      "reason": "The wand casts a spell with a specified save DC.",
+      "quote": "cast *Lightning Bolt* (save DC 15) from it",
+      "reason": "The item casts a spell, with its level determined by charges spent.",
       "kind": "spell"
     },
     {
-      "quote": "For 1 charge, you cast the level 3 version of the spell. You can increase the spell's level by 1 for each additional charge you expend.",
-      "reason": "The spell level depends on charges spent.",
-      "kind": "spell"
-    },
-    {
-      "quote": "If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
-      "reason": "The destruction roll is not tracked.",
+      "quote": "roll 1d20. On a 1, the wand crumbles into ashes and is destroyed",
+      "reason": "The sheet cannot track the destruction roll when the last charge is spent.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "b08786d21a5ca06d",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -88,6 +88,10 @@
   },
   "quotes": [
     {
+      "value": "0",
+      "quote": "DC 15 Constitution saving throw"
+    },
+    {
       "value": "2d6",
       "quote": "2d6 Necrotic damage"
     }
@@ -95,13 +99,13 @@
   "gaps": [
     {
       "quote": "must succeed on a DC 15 Constitution saving throw or be unable to regain Hit Points for 1 hour. The target repeats the save at the end of each of its turns, ending the effect on itself on a success.",
-      "reason": "The hit applies a healing restriction with a repeat save that cannot be represented as a weapon effect.",
+      "reason": "The hit applies a healing restriction to the target with a repeat save.",
       "kind": "rider"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

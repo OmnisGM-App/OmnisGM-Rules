@@ -3,7 +3,7 @@
   "basedOn": "d8323a05455326ee",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "blow-horn",
+          "key": "blow",
           "name": "Blow the Horn",
           "actionType": "action",
           "roll": "none",
-          "summary": "Summon warrior spirits.",
+          "summary": "Summon 2 warrior spirits for up to 1 hour.",
           "cost": {
             "amount": 1
           }
@@ -32,11 +32,11 @@
     "ru": {
       "actions": [
         {
-          "key": "blow-horn",
+          "key": "blow",
           "name": "Подуть в рог",
           "actionType": "action",
           "roll": "none",
-          "summary": "Призвать духов воинов.",
+          "summary": "Призывает 2 духов воинов на срок до 1 часа.",
           "cost": {
             "amount": 1
           }
@@ -52,14 +52,14 @@
   "answer": {
     "actions": [
       {
-        "key": "blow-horn",
+        "key": "blow",
         "name": {
           "en": "Blow the Horn",
           "ru": "Подуть в рог"
         },
         "summary": {
-          "en": "Summon warrior spirits.",
-          "ru": "Призвать духов воинов."
+          "en": "Summon 2 warrior spirits for up to 1 hour.",
+          "ru": "Призывает 2 духов воинов на срок до 1 часа."
         },
         "actionType": "action",
         "roll": "none",
@@ -94,20 +94,20 @@
       "quote": "Once you use the horn"
     },
     {
-      "value": "7 days",
+      "value": "7",
       "quote": "7 days"
     }
   ],
   "gaps": [
     {
       "quote": "**Spirits:** 2",
-      "reason": "The number of summoned spirits cannot be represented.",
+      "reason": "The sheet cannot track the number of summoned spirits.",
       "kind": "count"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
