@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "071f34c3203818b4",
+    "ru": "69b3a88949ed1eb2"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 2,
+      "name": "Blur",
+      "range": "Self",
+      "ritual": false,
+      "school": "Illusion"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 1 минуты",
+      "level": 2,
+      "name": "Размытость",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Illusion"
+    },
+    "subcategory": "Illusion"
+  }
+}

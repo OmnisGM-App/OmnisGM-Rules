@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4296a3d0eafd3d65",
+    "ru": "6ca9326770a88ea4"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 2,
+      "materials": "powdered rhubarb leaf",
+      "name": "Acid Arrow",
+      "range": "90 feet",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "single"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 2,
+      "materials": "порошок из листа ревеня",
+      "name": "Кислотная стрела",
+      "range": "90 футов",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "single"
+    },
+    "subcategory": "Evocation"
+  }
+}

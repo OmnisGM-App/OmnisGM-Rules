@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "7e50d49ee6a30f4f",
+    "ru": "f6a9e04b0253c135"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 0,
+      "name": "Spare the Dying",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Necromancy"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 0,
+      "name": "Сопровождение умирающего",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Necromancy"
+    },
+    "subcategory": "Necromancy"
+  }
+}

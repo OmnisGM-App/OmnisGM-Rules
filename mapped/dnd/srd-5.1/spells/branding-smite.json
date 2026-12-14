@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2ad9772c5389f27a",
+    "ru": "b01951a9d1d425ec"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "paladin"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 2,
+      "name": "Branding Smite",
+      "range": "Self",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "paladin"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 1 минуту",
+      "level": 2,
+      "name": "Клеймящая кара",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  }
+}

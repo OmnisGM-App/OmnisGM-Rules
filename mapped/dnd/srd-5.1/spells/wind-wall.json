@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "fd87a00ee6847e5c",
+    "ru": "b51983cabb9bf466"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "ranger"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 3,
+      "materials": "a tiny fan and a feather of exotic origin",
+      "name": "Wind Wall",
+      "range": "120 feet",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "ranger"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 1 минуту",
+      "level": 3,
+      "materials": "крошечный веер и перо экзотического происхождения",
+      "name": "Стена ветра",
+      "range": "120 футов",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  }
+}

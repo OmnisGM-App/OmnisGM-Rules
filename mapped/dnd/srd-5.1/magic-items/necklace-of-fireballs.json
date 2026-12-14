@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "6cf865a9bce0c997",
+    "ru": "09f11513e063a81d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "spells": [
+        "fireball"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "spells": [
+        "fireball"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  }
+}

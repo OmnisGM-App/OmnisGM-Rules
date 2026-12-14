@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "201676c5b9462e4b",
+    "ru": "a6775a84d8750e3c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 4,
+      "materials": "a small piece of phosphorus",
+      "name": "Wall of Fire",
+      "range": "120 feet",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 1 минуту",
+      "level": 4,
+      "materials": "маленький кусочек фосфора",
+      "name": "Стена огня",
+      "range": "120 футов",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  }
+}

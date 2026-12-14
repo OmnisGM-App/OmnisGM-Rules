@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "5ecabb2670a1350c",
+    "ru": "13a171c3e1bd2630"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Glaive, Greatsword, Longsword, Rapier, Scimitar, or Shortsword",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "глефа, двуручный меч, длинный меч, рапира, скимитар или короткий меч",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  }
+}

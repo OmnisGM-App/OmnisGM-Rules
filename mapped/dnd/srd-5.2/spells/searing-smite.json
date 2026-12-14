@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "62a5fedea6eeb971",
+    "ru": "cf99f35ee96d2cc5"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "paladin"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": false,
+      "concentration": false,
+      "duration": "1 minute",
+      "level": 1,
+      "name": "Searing Smite",
+      "range": "Self",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "paladin"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": false,
+      "concentration": false,
+      "duration": "1 минута",
+      "level": 1,
+      "name": "Жгучая кара",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  }
+}

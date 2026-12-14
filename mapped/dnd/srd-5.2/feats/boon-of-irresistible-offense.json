@@ -1,0 +1,104 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "03cea17ffa4e9142",
+    "ru": "eabea960f2c065eb"
+  },
+  "deps": {
+    "choice-lists/abilities": {
+      "en": "15e7a75bbf788cef",
+      "ru": "8239bc75b6a5915f"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Strength",
+                "slug": "str",
+                "type": "ability"
+              },
+              {
+                "name": "Dexterity",
+                "slug": "dex",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "str",
+              "dex"
+            ]
+          },
+          "id": "ability-score",
+          "increase": [
+            {
+              "amounts": [
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 30,
+          "replace": "never"
+        }
+      ],
+      "kind": "feat",
+      "prerequisite": "Level 19+",
+      "prerequisiteLevel": 19
+    },
+    "subcategory": "epic-boon"
+  },
+  "ru": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Сила",
+                "slug": "str",
+                "type": "ability"
+              },
+              {
+                "name": "Ловкость",
+                "slug": "dex",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "str",
+              "dex"
+            ]
+          },
+          "id": "ability-score",
+          "increase": [
+            {
+              "amounts": [
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 30,
+          "replace": "never"
+        }
+      ],
+      "kind": "feat",
+      "prerequisite": "Уровень 19+",
+      "prerequisiteLevel": 19
+    },
+    "subcategory": "epic-boon"
+  }
+}

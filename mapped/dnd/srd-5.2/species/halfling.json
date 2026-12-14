@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ccc521c7c8a84023",
+    "ru": "8257a2282bc9c018"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Humanoid",
+        "size": "Small (about 2–3 feet tall)",
+        "sizes": [
+          "Small"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "key": "brave",
+            "name": "Brave"
+          },
+          {
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "halfling-nimbleness",
+            "name": "Halfling Nimbleness"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "luck",
+            "name": "Luck"
+          },
+          {
+            "description": {
+              "$text": "/traits/3/description_md"
+            },
+            "key": "naturally-stealthy",
+            "name": "Naturally Stealthy"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Гуманоид",
+        "size": "Маленький (около 2–3 футов ростом)",
+        "sizes": [
+          "Small"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "key": "brave",
+            "name": "Храбрость"
+          },
+          {
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "halfling-nimbleness",
+            "name": "Проворство полурослика"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "luck",
+            "name": "Удача"
+          },
+          {
+            "description": {
+              "$text": "/traits/3/description_md"
+            },
+            "key": "naturally-stealthy",
+            "name": "Природная скрытность"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  }
+}

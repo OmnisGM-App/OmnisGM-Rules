@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "913b2e97ee0c20e2",
+    "ru": "0f7d3d860cf262f3"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 10 minutes",
+      "level": 1,
+      "name": "Expeditious Retreat",
+      "range": "Self",
+      "ritual": false,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 10 минут",
+      "level": 1,
+      "name": "Поспешное отступление",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  }
+}

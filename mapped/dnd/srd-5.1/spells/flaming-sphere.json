@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d983849bd34a7d8a",
+    "ru": "c1f19afa1c2c7a1b"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 2,
+      "materials": "a bit of tallow, a pinch of brimstone, and a dusting of powdered iron",
+      "name": "Flaming Sphere",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 1 минуту",
+      "level": 2,
+      "materials": "кусочек жира, щепотка серы и немного железного порошка",
+      "name": "Пылающая сфера",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  }
+}

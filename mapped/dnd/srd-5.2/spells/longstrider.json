@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "3629c76850faa360",
+    "ru": "79ee314f430f22cc"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "ranger",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 hour",
+      "level": 1,
+      "materials": "a pinch of dirt",
+      "name": "Longstrider",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single-grows"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "ranger",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 час",
+      "level": 1,
+      "materials": "щепотка земли",
+      "name": "Скороход",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single-grows"
+    },
+    "subcategory": "Transmutation"
+  }
+}

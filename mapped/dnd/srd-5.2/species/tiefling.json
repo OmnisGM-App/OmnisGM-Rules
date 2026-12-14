@@ -1,0 +1,430 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "60d573f005e5ddd8",
+    "ru": "863604b14c742950"
+  },
+  "deps": {
+    "choice-lists/abilities": {
+      "en": "15e7a75bbf788cef",
+      "ru": "8239bc75b6a5915f"
+    },
+    "choice-lists/sizes": {
+      "en": "f831de5c5f017f07",
+      "ru": "8614ec49d2445231"
+    },
+    "species-lineages/tiefling-abyssal": {
+      "en": "5a343bd00dc77dfd",
+      "ru": "435c27c912f01ec0"
+    },
+    "species-lineages/tiefling-chthonic": {
+      "en": "08ef771bb427d0e3",
+      "ru": "a3115d411eb5686d"
+    },
+    "species-lineages/tiefling-infernal": {
+      "en": "bbe42d9f6815719f",
+      "ru": "89a357460e914adb"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Humanoid",
+        "lineages": [
+          {
+            "description": {
+              "$text": "/lineage_records/0/description_md"
+            },
+            "grants": {
+              "resistances": [
+                "poison"
+              ],
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "poison-spray"
+                },
+                {
+                  "level": 3,
+                  "slug": "ray-of-sickness",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                },
+                {
+                  "level": 5,
+                  "slug": "hold-person",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "tiefling-abyssal",
+            "name": "Abyssal",
+            "trait": "fiendish-legacy"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/1/description_md"
+            },
+            "grants": {
+              "resistances": [
+                "necrotic"
+              ],
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "chill-touch"
+                },
+                {
+                  "level": 3,
+                  "slug": "false-life",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                },
+                {
+                  "level": 5,
+                  "slug": "ray-of-enfeeblement",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "tiefling-chthonic",
+            "name": "Chthonic",
+            "trait": "fiendish-legacy"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/2/description_md"
+            },
+            "grants": {
+              "resistances": [
+                "fire"
+              ],
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "fire-bolt"
+                },
+                {
+                  "level": 3,
+                  "slug": "hellish-rebuke",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                },
+                {
+                  "level": 5,
+                  "slug": "darkness",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "tiefling-infernal",
+            "name": "Infernal",
+            "trait": "fiendish-legacy"
+          }
+        ],
+        "size": "Medium (about 4–7 feet tall) or Small (about 3–4 feet tall), chosen when you select this species",
+        "sizes": [
+          "Medium",
+          "Small"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "effects": [
+              {
+                "op": "setBase",
+                "target": "senses.darkvision",
+                "value": 60
+              }
+            ],
+            "key": "darkvision",
+            "name": "Darkvision"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "species": "tiefling"
+                  },
+                  "resource": "species-lineages"
+                },
+                "id": "lineage",
+                "kind": "lineage",
+                "replace": "never"
+              },
+              {
+                "count": 1,
+                "from": {
+                  "list": "abilities",
+                  "members": [
+                    {
+                      "name": "Intelligence",
+                      "slug": "int",
+                      "type": "ability"
+                    },
+                    {
+                      "name": "Wisdom",
+                      "slug": "wis",
+                      "type": "ability"
+                    },
+                    {
+                      "name": "Charisma",
+                      "slug": "cha",
+                      "type": "ability"
+                    }
+                  ],
+                  "values": [
+                    "int",
+                    "wis",
+                    "cha"
+                  ]
+                },
+                "id": "spellcasting-ability",
+                "kind": "spellcasting-ability",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "fiendish-legacy",
+            "name": "Fiendish Legacy"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "otherworldly-presence",
+            "name": "Otherworldly Presence"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Гуманоид",
+        "lineages": [
+          {
+            "description": {
+              "$text": "/lineage_records/0/description_md"
+            },
+            "grants": {
+              "resistances": [
+                "poison"
+              ],
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "poison-spray"
+                },
+                {
+                  "level": 3,
+                  "slug": "ray-of-sickness",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                },
+                {
+                  "level": 5,
+                  "slug": "hold-person",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "tiefling-abyssal",
+            "name": "Бездны",
+            "trait": "fiendish-legacy"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/1/description_md"
+            },
+            "grants": {
+              "resistances": [
+                "necrotic"
+              ],
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "chill-touch"
+                },
+                {
+                  "level": 3,
+                  "slug": "false-life",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                },
+                {
+                  "level": 5,
+                  "slug": "ray-of-enfeeblement",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "tiefling-chthonic",
+            "name": "Хтоническое",
+            "trait": "fiendish-legacy"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/2/description_md"
+            },
+            "grants": {
+              "resistances": [
+                "fire"
+              ],
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "fire-bolt"
+                },
+                {
+                  "level": 3,
+                  "slug": "hellish-rebuke",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                },
+                {
+                  "level": 5,
+                  "slug": "darkness",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "tiefling-infernal",
+            "name": "Инфернальное",
+            "trait": "fiendish-legacy"
+          }
+        ],
+        "size": "Средний (около 4–7 футов ростом) или Маленький (около 3–4 футов ростом), выбирается при выборе этого вида",
+        "sizes": [
+          "Medium",
+          "Small"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "effects": [
+              {
+                "op": "setBase",
+                "target": "senses.darkvision",
+                "value": 60
+              }
+            ],
+            "key": "darkvision",
+            "name": "Тёмное зрение"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "species": "tiefling"
+                  },
+                  "resource": "species-lineages"
+                },
+                "id": "lineage",
+                "kind": "lineage",
+                "replace": "never"
+              },
+              {
+                "count": 1,
+                "from": {
+                  "list": "abilities",
+                  "members": [
+                    {
+                      "name": "Интеллект",
+                      "slug": "int",
+                      "type": "ability"
+                    },
+                    {
+                      "name": "Мудрость",
+                      "slug": "wis",
+                      "type": "ability"
+                    },
+                    {
+                      "name": "Харизма",
+                      "slug": "cha",
+                      "type": "ability"
+                    }
+                  ],
+                  "values": [
+                    "int",
+                    "wis",
+                    "cha"
+                  ]
+                },
+                "id": "spellcasting-ability",
+                "kind": "spellcasting-ability",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "fiendish-legacy",
+            "name": "Наследие исчадий"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "otherworldly-presence",
+            "name": "Потустороннее присутствие"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  }
+}

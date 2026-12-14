@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e720addb59abdfb8",
+    "ru": "a447c215ea3605e4"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 2,
+      "materials": "a straight piece of iron",
+      "name": "Hold Person",
+      "range": "60 feet",
+      "ritual": false,
+      "saveCondition": "Paralyzed",
+      "saveRepeat": "turnEnd",
+      "school": "Enchantment",
+      "targets": "single-grows"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 1 минуты",
+      "level": 2,
+      "materials": "небольшой прямой кусок железа",
+      "name": "Удержание личности",
+      "range": "60 футов",
+      "ritual": false,
+      "saveCondition": "Paralyzed",
+      "saveRepeat": "turnEnd",
+      "school": "Enchantment",
+      "targets": "single-grows"
+    },
+    "subcategory": "Enchantment"
+  }
+}

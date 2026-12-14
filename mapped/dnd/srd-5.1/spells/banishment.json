@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "6b865886712654a6",
+    "ru": "34cb8281986d4165"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "paladin",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 4,
+      "materials": "an item distasteful to the target",
+      "name": "Banishment",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "paladin",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 1 минуту",
+      "level": 4,
+      "materials": "предмет, неприятный цели",
+      "name": "Изгнание",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  }
+}

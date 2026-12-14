@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "db4cf96aac9a8ef6",
+    "ru": "fede9ebb9ca0bbd2"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 4,
+      "name": "Dimension Door",
+      "range": "500 feet",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 4,
+      "name": "Дверь измерений",
+      "range": "500 футов",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  }
+}

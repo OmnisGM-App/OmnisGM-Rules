@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a60a8da54cdf6552",
+    "ru": "e219ab5d8a412637"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "type": "consumable"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "type": "consumable"
+    },
+    "subcategory": "Very Rare"
+  }
+}

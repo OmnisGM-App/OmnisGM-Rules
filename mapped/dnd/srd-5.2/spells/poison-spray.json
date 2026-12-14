@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2c5c466f9687137c",
+    "ru": "5ae9a3198795b5b2"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 0,
+      "name": "Poison Spray",
+      "range": "30 feet",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "single"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 0,
+      "name": "Ядовитые брызги",
+      "range": "30 футов",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "single"
+    },
+    "subcategory": "Necromancy"
+  }
+}

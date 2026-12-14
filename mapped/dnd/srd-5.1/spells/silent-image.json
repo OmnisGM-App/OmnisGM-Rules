@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c93cc425bd78cb34",
+    "ru": "5e943c8794ccdaa4"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 10 minutes",
+      "level": 1,
+      "materials": "a bit of fleece",
+      "name": "Silent Image",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Illusion"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 10 минут",
+      "level": 1,
+      "materials": "кусочек овечьей шерсти",
+      "name": "Немой образ",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Illusion"
+    },
+    "subcategory": "Illusion"
+  }
+}

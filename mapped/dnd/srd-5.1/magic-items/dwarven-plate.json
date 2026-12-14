@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "343b866d92a1a48a",
+    "ru": "7627484710759eaf"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Plate",
+      "rarity": "Very Rare",
+      "type": "armor"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "латный доспех",
+      "rarity": "Very Rare",
+      "type": "armor"
+    },
+    "subcategory": "Very Rare"
+  }
+}

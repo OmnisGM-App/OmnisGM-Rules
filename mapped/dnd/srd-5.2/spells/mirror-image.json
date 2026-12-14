@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a0e0c494925f753b",
+    "ru": "6f999b08eb3d447e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 minute",
+      "level": 2,
+      "name": "Mirror Image",
+      "range": "Self",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "multiple"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 минута",
+      "level": 2,
+      "name": "Отражения",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "multiple"
+    },
+    "subcategory": "Illusion"
+  }
+}

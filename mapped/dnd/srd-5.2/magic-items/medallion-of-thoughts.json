@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d8697311017dfb31",
+    "ru": "5a51aa0c74d64112"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Uncommon",
+      "requiresAttunement": true,
+      "spells": [
+        "detect-thoughts"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Uncommon"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Uncommon",
+      "requiresAttunement": true,
+      "spells": [
+        "detect-thoughts"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Uncommon"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "710b260192984b3f",
+    "ru": "1c3f60e50a80eb65"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "paladin"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 3,
+      "materials": "diamonds worth 300 gp, which the spell consumes",
+      "name": "Revivify",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Necromancy"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "paladin"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 3,
+      "materials": "бриллианты стоимостью 300 зм, расходуемые заклинанием",
+      "name": "Возвращение к жизни",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Necromancy"
+    },
+    "subcategory": "Necromancy"
+  }
+}

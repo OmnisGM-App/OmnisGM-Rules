@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "7d73ea3d745a5e54",
+    "ru": "1ba393f62248267a"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Any Axe or Sword",
+      "rarity": "Rare",
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "любой топор или меч",
+      "rarity": "Rare",
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  }
+}

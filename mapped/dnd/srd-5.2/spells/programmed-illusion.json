@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "de6b5d1e18f89e44",
+    "ru": "fe6a569391cee9a5"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Until dispelled",
+      "level": 6,
+      "materials": "jade dust worth 25+ GP",
+      "name": "Programmed Illusion",
+      "range": "120 feet",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "multiple"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Пока не рассеется",
+      "level": 6,
+      "materials": "нефритовая пыль стоимостью 25+ зм",
+      "name": "Запрограммированная иллюзия",
+      "range": "120 футов",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "multiple"
+    },
+    "subcategory": "Illusion"
+  }
+}

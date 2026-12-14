@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a9deb96dd477f54b",
+    "ru": "56bb6f74b6baa273"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": false,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 0,
+      "name": "Sorcerous Burst",
+      "range": "120 feet",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "single"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": false,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 0,
+      "name": "Магический взрыв",
+      "range": "120 футов",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "single"
+    },
+    "subcategory": "Evocation"
+  }
+}

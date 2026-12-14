@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4dc3ba54a7d991bf",
+    "ru": "611e185e4160e20d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 hours",
+      "durationGrows": true,
+      "level": 5,
+      "materials": "a jewel worth 1,000+ GP, which the spell consumes",
+      "name": "Planar Binding",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 часа",
+      "durationGrows": true,
+      "level": 5,
+      "materials": "драгоценный камень стоимостью 1000+ зм, который заклинание расходует",
+      "name": "Планарные узы",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  }
+}

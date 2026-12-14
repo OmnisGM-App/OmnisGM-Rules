@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "068dda761125de10",
+    "ru": "0694e0d3b47f154c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Any Sword",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "любой меч",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  }
+}

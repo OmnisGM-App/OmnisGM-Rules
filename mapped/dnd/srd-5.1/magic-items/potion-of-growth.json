@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "54c159558330f50f",
+    "ru": "3995b395819f1acb"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Uncommon",
+      "spells": [
+        "enlarge-reduce"
+      ],
+      "type": "consumable"
+    },
+    "subcategory": "Uncommon"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Uncommon",
+      "spells": [
+        "enlarge-reduce"
+      ],
+      "type": "consumable"
+    },
+    "subcategory": "Uncommon"
+  }
+}

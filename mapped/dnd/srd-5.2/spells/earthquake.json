@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "52b60dfc1e013d72",
+    "ru": "2cd4df8abfff8daf"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid",
+        "sorcerer"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 8,
+      "materials": "a fractured rock",
+      "name": "Earthquake",
+      "range": "500 feet",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "multiple"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid",
+        "sorcerer"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 8,
+      "materials": "треснувший камень",
+      "name": "Землетрясение",
+      "range": "500 футов",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "multiple"
+    },
+    "subcategory": "Transmutation"
+  }
+}

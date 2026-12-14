@@ -1,0 +1,334 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "7bee4852a8d26b57",
+    "ru": "82e27f8c02c9d15a"
+  },
+  "deps": {
+    "choice-lists/abilities": {
+      "en": "15e7a75bbf788cef",
+      "ru": "8239bc75b6a5915f"
+    },
+    "equipment/amulet": {
+      "en": "caa9d0d00ed93036",
+      "ru": "7e824f55e0bb6ef3"
+    },
+    "equipment/book": {
+      "en": "8648b87e21bfba24",
+      "ru": "f344b85c03ed62d3"
+    },
+    "equipment/calligrapher-s-supplies": {
+      "en": "0946378fe201cf65",
+      "ru": "06eb38d754dfedc6"
+    },
+    "equipment/emblem": {
+      "en": "16e5411138fac6c7",
+      "ru": "2ed07c2c285e640a"
+    },
+    "equipment/parchment": {
+      "en": "6844aab31b7e04e2",
+      "ru": "a3bfaf5f0e9e13b0"
+    },
+    "equipment/reliquary": {
+      "en": "31416442b0c6e3ea",
+      "ru": "86412e96f9a588a3"
+    },
+    "equipment/robe": {
+      "en": "adb9e97829f410f8",
+      "ru": "43af8f04a4564de3"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "background",
+    "data": {
+      "background": {
+        "abilities": [
+          "int",
+          "wis",
+          "cha"
+        ],
+        "equipment": "Choose A or B: (A) Calligrapher's Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP",
+        "feat": {
+          "name": "Magic Initiate (Cleric)",
+          "slug": "magic-initiate",
+          "variant": "cleric"
+        },
+        "kits": [
+          {
+            "coins": {
+              "gp": 8
+            },
+            "items": [
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Calligrapher's Supplies",
+                "resource": "equipment",
+                "slug": "calligrapher-s-supplies"
+              },
+              {
+                "count": 1,
+                "detail": "prayers",
+                "kind": "item",
+                "name": "Book",
+                "resource": "equipment",
+                "slug": "book"
+              },
+              {
+                "count": 1,
+                "kind": "choice",
+                "name": "Holy Symbol",
+                "options": [
+                  {
+                    "name": "Amulet",
+                    "resource": "equipment",
+                    "slug": "amulet"
+                  },
+                  {
+                    "name": "Emblem",
+                    "resource": "equipment",
+                    "slug": "emblem"
+                  },
+                  {
+                    "name": "Reliquary",
+                    "resource": "equipment",
+                    "slug": "reliquary"
+                  }
+                ]
+              },
+              {
+                "count": 10,
+                "kind": "item",
+                "name": "Parchment",
+                "resource": "equipment",
+                "slug": "parchment"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Robe",
+                "resource": "equipment",
+                "slug": "robe"
+              }
+            ],
+            "key": "A",
+            "letter": "A"
+          },
+          {
+            "coins": {
+              "gp": 50
+            },
+            "items": [],
+            "key": "B",
+            "letter": "B"
+          }
+        ],
+        "skillIds": [
+          "Insight",
+          "Religion"
+        ],
+        "skills": "Insight and Religion",
+        "tool": "Calligrapher's Supplies"
+      },
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Intelligence",
+                "slug": "int",
+                "type": "ability"
+              },
+              {
+                "name": "Wisdom",
+                "slug": "wis",
+                "type": "ability"
+              },
+              {
+                "name": "Charisma",
+                "slug": "cha",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "int",
+              "wis",
+              "cha"
+            ]
+          },
+          "id": "ability-scores",
+          "increase": [
+            {
+              "amounts": [
+                2,
+                1
+              ]
+            },
+            {
+              "amounts": [
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 20,
+          "replace": "never"
+        }
+      ],
+      "kind": "background"
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "background",
+    "data": {
+      "background": {
+        "abilities": [
+          "int",
+          "wis",
+          "cha"
+        ],
+        "equipment": "Выберите A или B: (A) Каллиграфические принадлежности, книга (молитвы), священный символ, пергамент (10 листов), ряса, 8 зм; или (B) 50 зм",
+        "feat": {
+          "name": "Посвящённый в магию (Жрец)",
+          "slug": "magic-initiate",
+          "variant": "cleric"
+        },
+        "kits": [
+          {
+            "coins": {
+              "gp": 8
+            },
+            "items": [
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Каллиграфические принадлежности",
+                "resource": "equipment",
+                "slug": "calligrapher-s-supplies"
+              },
+              {
+                "count": 1,
+                "detail": "молитвы",
+                "kind": "item",
+                "name": "Книга",
+                "resource": "equipment",
+                "slug": "book"
+              },
+              {
+                "count": 1,
+                "kind": "choice",
+                "name": "Священный символ",
+                "options": [
+                  {
+                    "name": "Амулет",
+                    "resource": "equipment",
+                    "slug": "amulet"
+                  },
+                  {
+                    "name": "Эмблема",
+                    "resource": "equipment",
+                    "slug": "emblem"
+                  },
+                  {
+                    "name": "Реликварий",
+                    "resource": "equipment",
+                    "slug": "reliquary"
+                  }
+                ]
+              },
+              {
+                "count": 10,
+                "kind": "item",
+                "name": "Пергамент",
+                "resource": "equipment",
+                "slug": "parchment"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Ряса",
+                "resource": "equipment",
+                "slug": "robe"
+              }
+            ],
+            "key": "A",
+            "letter": "A"
+          },
+          {
+            "coins": {
+              "gp": 50
+            },
+            "items": [],
+            "key": "B",
+            "letter": "B"
+          }
+        ],
+        "skillIds": [
+          "Insight",
+          "Religion"
+        ],
+        "skills": "Проницательность и Религия",
+        "tool": "Каллиграфические принадлежности"
+      },
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Интеллект",
+                "slug": "int",
+                "type": "ability"
+              },
+              {
+                "name": "Мудрость",
+                "slug": "wis",
+                "type": "ability"
+              },
+              {
+                "name": "Харизма",
+                "slug": "cha",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "int",
+              "wis",
+              "cha"
+            ]
+          },
+          "id": "ability-scores",
+          "increase": [
+            {
+              "amounts": [
+                2,
+                1
+              ]
+            },
+            {
+              "amounts": [
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 20,
+          "replace": "never"
+        }
+      ],
+      "kind": "background"
+    },
+    "subcategory": null
+  }
+}

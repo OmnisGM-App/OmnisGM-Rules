@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "97fa08453c97ddad",
+    "ru": "3b38c2adf2ac4cd0"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 0,
+      "name": "Starry Wisp",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "single"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 0,
+      "name": "Звёздный огонёк",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "single"
+    },
+    "subcategory": "Evocation"
+  }
+}

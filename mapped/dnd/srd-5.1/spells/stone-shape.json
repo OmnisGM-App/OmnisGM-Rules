@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "8114082ce3248646",
+    "ru": "20fd838ca94cb6d5"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 4,
+      "materials": "soft clay, which must be worked into roughly the desired shape of the stone object",
+      "name": "Stone Shape",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 4,
+      "materials": "мягкая глина, которой нужно придать приблизительную форму желаемого каменного предмета",
+      "name": "Изменение формы камня",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  }
+}

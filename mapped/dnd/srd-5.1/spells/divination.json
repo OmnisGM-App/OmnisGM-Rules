@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a3c934c906bc1dd6",
+    "ru": "0b653fa77ae14ae0"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 4,
+      "materials": "incense and a sacrificial offering appropriate to your religion, together worth at least 25 gp, which the spell consumes",
+      "name": "Divination",
+      "range": "Self",
+      "ritual": true,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 4,
+      "materials": "благовоние и жертвенное подношение, соответствующее вашей религии, общей стоимостью не менее 25 зм, расходуемые заклинанием",
+      "name": "Гадание",
+      "range": "На себя",
+      "ritual": true,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  }
+}

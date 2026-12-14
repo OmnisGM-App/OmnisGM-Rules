@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ced7cb5369de1c4a",
+    "ru": "df6b998a061c5e75"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 hour",
+      "level": 9,
+      "materials": "a jade circlet worth 1,500+ GP",
+      "name": "Shapechange",
+      "range": "Self",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "multiple"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 часа",
+      "level": 9,
+      "materials": "нефритовый обруч стоимостью 1500+ зм",
+      "name": "Изменение формы",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "multiple"
+    },
+    "subcategory": "Transmutation"
+  }
+}

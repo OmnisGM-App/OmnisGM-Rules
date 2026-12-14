@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "f633deec676380b2",
+    "ru": "aea6dd668aa6b8eb"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 hours",
+      "level": 6,
+      "materials": "a silver rod worth 10+ GP",
+      "name": "Guards and Wards",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 часа",
+      "level": 6,
+      "materials": "серебряный жезл стоимостью 10+ зм",
+      "name": "Стражи и обереги",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Abjuration"
+  }
+}

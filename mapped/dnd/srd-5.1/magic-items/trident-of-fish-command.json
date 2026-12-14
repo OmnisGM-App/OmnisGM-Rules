@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "20a0b70b30bb5e1e",
+    "ru": "5d541b36aa0f2a17"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Trident",
+      "rarity": "Uncommon",
+      "requiresAttunement": true,
+      "spells": [
+        "dominate-beast"
+      ],
+      "type": "weapon"
+    },
+    "subcategory": "Uncommon"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "трезубец",
+      "rarity": "Uncommon",
+      "requiresAttunement": true,
+      "spells": [
+        "dominate-beast"
+      ],
+      "type": "weapon"
+    },
+    "subcategory": "Uncommon"
+  }
+}

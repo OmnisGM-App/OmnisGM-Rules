@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "58a54c21ba9cbd5d",
+    "ru": "b1db136b3e74d507"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 3,
+      "materials": "a shaving of licorice root",
+      "name": "Haste",
+      "range": "30 feet",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 3,
+      "materials": "стружка корня солодки",
+      "name": "Ускорение",
+      "range": "30 футов",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single"
+    },
+    "subcategory": "Transmutation"
+  }
+}

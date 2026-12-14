@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b59982b6eae0321e",
+    "ru": "43a00236995f6df2"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "ranger"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 hour",
+      "level": 4,
+      "materials": "a leather strap, bound around the arm or a similar appendage",
+      "name": "Freedom of Movement",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "ranger"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 час",
+      "level": 4,
+      "materials": "кожаный ремешок, обвязанный вокруг руки или аналогичной конечности",
+      "name": "Свобода перемещения",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a2f322d08276c5b3",
+    "ru": "7043ee4fe5ef680e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "travel",
+    "data": {
+      "cost": {
+        "amount": 15,
+        "currency": "gp"
+      },
+      "weight": 200
+    },
+    "subcategory": "tack-and-drawn"
+  },
+  "ru": {
+    "category": "travel",
+    "data": {
+      "cost": {
+        "amount": 15,
+        "currency": "gp"
+      },
+      "weight": 200
+    },
+    "subcategory": "tack-and-drawn"
+  }
+}

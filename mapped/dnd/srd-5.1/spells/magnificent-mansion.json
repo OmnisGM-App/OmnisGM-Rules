@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "65411e4d68851764",
+    "ru": "484aa147c5dadfda"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 hours",
+      "level": 7,
+      "materials": "a miniature portal carved from ivory, a small piece of polished marble, and a tiny silver spoon, each item worth at least 5 gp",
+      "name": "Magnificent Mansion",
+      "range": "300 feet",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 часов",
+      "level": 7,
+      "materials": "миниатюрный портал, вырезанный из слоновой кости, маленький кусочек полированного мрамора и крошечная серебряная ложечка, каждый предмет стоимостью не менее 5 зм",
+      "name": "Великолепный особняк",
+      "range": "300 футов",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  }
+}

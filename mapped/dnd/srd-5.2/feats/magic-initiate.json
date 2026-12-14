@@ -1,0 +1,216 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b1d4386a85b50936",
+    "ru": "49b4586c0ab1034c"
+  },
+  "deps": {
+    "choice-lists/abilities": {
+      "en": "15e7a75bbf788cef",
+      "ru": "8239bc75b6a5915f"
+    },
+    "choice-lists/classes": {
+      "en": "307af040c3a0ecb2",
+      "ru": "d746569fde2e4956"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "classes",
+            "members": [
+              {
+                "name": "Cleric",
+                "slug": "cleric",
+                "type": "class"
+              },
+              {
+                "name": "Druid",
+                "slug": "druid",
+                "type": "class"
+              },
+              {
+                "name": "Wizard",
+                "slug": "wizard",
+                "type": "class"
+              }
+            ],
+            "values": [
+              "cleric",
+              "druid",
+              "wizard"
+            ]
+          },
+          "id": "spell-list",
+          "kind": "spell-list",
+          "replace": "never"
+        },
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Intelligence",
+                "slug": "int",
+                "type": "ability"
+              },
+              {
+                "name": "Wisdom",
+                "slug": "wis",
+                "type": "ability"
+              },
+              {
+                "name": "Charisma",
+                "slug": "cha",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "int",
+              "wis",
+              "cha"
+            ]
+          },
+          "id": "spellcasting-ability",
+          "kind": "spellcasting-ability",
+          "replace": "never"
+        },
+        {
+          "count": 2,
+          "from": {
+            "filter": {
+              "class": "@spell-list",
+              "level": 0
+            },
+            "resource": "spells"
+          },
+          "id": "cantrips",
+          "kind": "spell",
+          "replace": "level"
+        },
+        {
+          "count": 1,
+          "from": {
+            "filter": {
+              "class": "@spell-list",
+              "level": 1
+            },
+            "resource": "spells"
+          },
+          "id": "spell",
+          "kind": "spell",
+          "replace": "level"
+        }
+      ],
+      "kind": "feat",
+      "repeatable": true
+    },
+    "subcategory": "origin"
+  },
+  "ru": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "classes",
+            "members": [
+              {
+                "name": "Жрец",
+                "slug": "cleric",
+                "type": "class"
+              },
+              {
+                "name": "Друид",
+                "slug": "druid",
+                "type": "class"
+              },
+              {
+                "name": "Волшебник",
+                "slug": "wizard",
+                "type": "class"
+              }
+            ],
+            "values": [
+              "cleric",
+              "druid",
+              "wizard"
+            ]
+          },
+          "id": "spell-list",
+          "kind": "spell-list",
+          "replace": "never"
+        },
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Интеллект",
+                "slug": "int",
+                "type": "ability"
+              },
+              {
+                "name": "Мудрость",
+                "slug": "wis",
+                "type": "ability"
+              },
+              {
+                "name": "Харизма",
+                "slug": "cha",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "int",
+              "wis",
+              "cha"
+            ]
+          },
+          "id": "spellcasting-ability",
+          "kind": "spellcasting-ability",
+          "replace": "never"
+        },
+        {
+          "count": 2,
+          "from": {
+            "filter": {
+              "class": "@spell-list",
+              "level": 0
+            },
+            "resource": "spells"
+          },
+          "id": "cantrips",
+          "kind": "spell",
+          "replace": "level"
+        },
+        {
+          "count": 1,
+          "from": {
+            "filter": {
+              "class": "@spell-list",
+              "level": 1
+            },
+            "resource": "spells"
+          },
+          "id": "spell",
+          "kind": "spell",
+          "replace": "level"
+        }
+      ],
+      "kind": "feat",
+      "repeatable": true
+    },
+    "subcategory": "origin"
+  }
+}

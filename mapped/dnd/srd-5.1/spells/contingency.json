@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e175867007419d44",
+    "ru": "378117463d2fa9c6"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "10 minutes",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "10 days",
+      "level": 6,
+      "materials": "a statuette of yourself carved from ivory and decorated with gems worth at least 1,500 gp",
+      "name": "Contingency",
+      "range": "Self",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "10 minutes",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "10 дней",
+      "level": 6,
+      "materials": "статуэтка вас из слоновой кости, украшенная драгоценностями, стоимостью не менее 1 500 зм",
+      "name": "Предусмотрительность",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  }
+}

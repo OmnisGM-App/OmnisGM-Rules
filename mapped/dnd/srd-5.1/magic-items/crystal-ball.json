@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b0c22d4dd1f38ca8",
+    "ru": "2693d932452ec994"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarities": [
+        "Very Rare",
+        "Legendary"
+      ],
+      "requiresAttunement": true,
+      "spells": [
+        "scrying",
+        "detect-thoughts",
+        "suggestion"
+      ],
+      "type": "gear"
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarities": [
+        "Very Rare",
+        "Legendary"
+      ],
+      "requiresAttunement": true,
+      "spells": [
+        "scrying",
+        "detect-thoughts",
+        "suggestion"
+      ],
+      "type": "gear"
+    },
+    "subcategory": null
+  }
+}

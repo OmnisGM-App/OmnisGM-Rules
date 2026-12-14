@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "46fa958102320e40",
+    "ru": "8a3c8e144afec8c9"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "by a Spellcaster",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "fireball"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "заклинателем",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "fireball"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  }
+}

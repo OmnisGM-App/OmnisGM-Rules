@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ecc347ba8f62e4dc",
+    "ru": "fce880e43a59144a"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "cleric",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 3,
+      "materials": "a drop of blood, a piece of flesh, and a pinch of bone dust",
+      "name": "Animate Dead",
+      "range": "10 feet",
+      "ritual": false,
+      "school": "Necromancy"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "cleric",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 3,
+      "materials": "капля крови, кусочек плоти и щепотка костной пыли",
+      "name": "Оживление мёртвых",
+      "range": "10 футов",
+      "ritual": false,
+      "school": "Necromancy"
+    },
+    "subcategory": "Necromancy"
+  }
+}

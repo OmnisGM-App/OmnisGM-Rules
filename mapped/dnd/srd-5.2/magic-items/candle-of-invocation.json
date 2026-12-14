@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c5f239651e2326b5",
+    "ru": "b8a87fe07755d5e8"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "gate"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "gate"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  }
+}

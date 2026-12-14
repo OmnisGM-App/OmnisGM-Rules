@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "5963337039ea32db",
+    "ru": "fce5edb2de897004"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Humanoid",
+        "size": "Medium (about 4–5 feet tall)",
+        "sizes": [
+          "Medium"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "effects": [
+              {
+                "op": "setBase",
+                "target": "senses.darkvision",
+                "value": 120
+              }
+            ],
+            "key": "darkvision",
+            "name": "Darkvision"
+          },
+          {
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "dwarven-resilience",
+            "name": "Dwarven Resilience"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "dwarven-toughness",
+            "name": "Dwarven Toughness"
+          },
+          {
+            "description": {
+              "$text": "/traits/3/description_md"
+            },
+            "key": "stonecunning",
+            "name": "Stonecunning"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Гуманоид",
+        "size": "Средний (около 4–5 футов ростом)",
+        "sizes": [
+          "Medium"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "effects": [
+              {
+                "op": "setBase",
+                "target": "senses.darkvision",
+                "value": 120
+              }
+            ],
+            "key": "darkvision",
+            "name": "Тёмное зрение"
+          },
+          {
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "dwarven-resilience",
+            "name": "Дварфийская стойкость"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "dwarven-toughness",
+            "name": "Дварфийская выносливость"
+          },
+          {
+            "description": {
+              "$text": "/traits/3/description_md"
+            },
+            "key": "stonecunning",
+            "name": "Чутьё камня"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  }
+}

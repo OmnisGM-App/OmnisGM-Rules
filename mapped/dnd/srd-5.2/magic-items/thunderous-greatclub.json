@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "91767ec78bb66955",
+    "ru": "cc3bdc1bc144155b"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Greatclub",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "дубина большая",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  }
+}

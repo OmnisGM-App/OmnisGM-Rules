@@ -1,0 +1,357 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "bca5aa3728a6c606",
+    "ru": "8fea2cfbc353ab34"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "advantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.fly",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.swim",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.climb",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.burrow",
+            "value": 0
+          },
+          {
+            "op": "autoFail",
+            "target": "saves.str",
+            "value": 0
+          },
+          {
+            "op": "autoFail",
+            "target": "saves.dex",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Bludgeoning",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Piercing",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Slashing",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Acid",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Cold",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Fire",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Force",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Lightning",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Necrotic",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Poison",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Psychic",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Radiant",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Thunder",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Poisoned",
+              "kind": "immunity"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ],
+        "id": "Petrified",
+        "immunities": [
+          "Poisoned"
+        ],
+        "includes": [
+          "Incapacitated"
+        ],
+        "slug": "petrified"
+      }
+    },
+    "subcategory": "condition"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "advantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.fly",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.swim",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.climb",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.burrow",
+            "value": 0
+          },
+          {
+            "op": "autoFail",
+            "target": "saves.str",
+            "value": 0
+          },
+          {
+            "op": "autoFail",
+            "target": "saves.dex",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Bludgeoning",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Piercing",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Slashing",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Acid",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Cold",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Fire",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Force",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Lightning",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Necrotic",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Poison",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Psychic",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Radiant",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Thunder",
+              "kind": "resistance"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "against": "Poisoned",
+              "kind": "immunity"
+            },
+            "op": "add",
+            "value": 0
+          }
+        ],
+        "id": "Petrified",
+        "immunities": [
+          "Poisoned"
+        ],
+        "includes": [
+          "Incapacitated"
+        ],
+        "slug": "petrified"
+      }
+    },
+    "subcategory": "condition"
+  }
+}

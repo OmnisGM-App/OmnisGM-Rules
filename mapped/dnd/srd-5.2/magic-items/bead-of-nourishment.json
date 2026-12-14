@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2ec3c662402147fa",
+    "ru": "02ec09e95dd6aa93"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Common",
+      "type": "gear"
+    },
+    "subcategory": "Common"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Common",
+      "type": "gear"
+    },
+    "subcategory": "Common"
+  }
+}

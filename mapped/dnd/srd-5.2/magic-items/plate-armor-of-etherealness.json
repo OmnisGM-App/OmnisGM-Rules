@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ad80ee5334910ab5",
+    "ru": "34de4d0f080341fd"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Half Plate Armor or Plate Armor",
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "spells": [
+        "etherealness"
+      ],
+      "type": "armor"
+    },
+    "subcategory": "Legendary"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "полулатный доспех или латный доспех",
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "spells": [
+        "etherealness"
+      ],
+      "type": "armor"
+    },
+    "subcategory": "Legendary"
+  }
+}

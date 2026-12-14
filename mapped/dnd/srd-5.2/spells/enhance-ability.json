@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b85ba7356719476a",
+    "ru": "c9cf347fd7e13a96"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "ranger",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 hour",
+      "level": 2,
+      "materials": "fur or a feather",
+      "name": "Enhance Ability",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single-grows"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "ranger",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 часа",
+      "level": 2,
+      "materials": "мех или перо",
+      "name": "Улучшение характеристики",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single-grows"
+    },
+    "subcategory": "Transmutation"
+  }
+}

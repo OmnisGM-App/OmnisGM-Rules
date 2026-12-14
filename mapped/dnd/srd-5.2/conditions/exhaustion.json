@@ -1,0 +1,1061 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "0df62b284c0b3ca0",
+    "ru": "1779a97727166bc1"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "add",
+            "target": "checks.str",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "checks.dex",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "checks.con",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "checks.int",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "checks.wis",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "checks.cha",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "saves.str",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "saves.dex",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "saves.con",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "saves.int",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "saves.wis",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "saves.cha",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "deathSave",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Acrobatics",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Animal Handling",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Arcana",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Athletics",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Deception",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.History",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Insight",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Intimidation",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Investigation",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Medicine",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Nature",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Perception",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Performance",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Persuasion",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Religion",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Sleight of Hand",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Stealth",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Survival",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "attack.spell.str",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "attack.spell.dex",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "attack.spell.con",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "attack.spell.int",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "attack.spell.wis",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "attack.spell.cha",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "d20.penalty",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "speed",
+            "terms": [
+              {
+                "const": -5,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "setMin",
+            "target": "speed",
+            "value": 0
+          }
+        ],
+        "id": "Exhaustion",
+        "maxLevel": 6,
+        "slug": "exhaustion"
+      }
+    },
+    "subcategory": "condition"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "add",
+            "target": "checks.str",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "checks.dex",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "checks.con",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "checks.int",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "checks.wis",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "checks.cha",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "saves.str",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "saves.dex",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "saves.con",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "saves.int",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "saves.wis",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "saves.cha",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "deathSave",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Acrobatics",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Animal Handling",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Arcana",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Athletics",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Deception",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.History",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Insight",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Intimidation",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Investigation",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Medicine",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Nature",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Perception",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Performance",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Persuasion",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Religion",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Sleight of Hand",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Stealth",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "skills.Survival",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "attack.spell.str",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "attack.spell.dex",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "attack.spell.con",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "attack.spell.int",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "attack.spell.wis",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "attack.spell.cha",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "d20.penalty",
+            "terms": [
+              {
+                "const": -2,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "add",
+            "target": "speed",
+            "terms": [
+              {
+                "const": -5,
+                "times": {
+                  "var": "level"
+                }
+              }
+            ],
+            "value": 0
+          },
+          {
+            "op": "setMin",
+            "target": "speed",
+            "value": 0
+          }
+        ],
+        "id": "Exhaustion",
+        "maxLevel": 6,
+        "slug": "exhaustion"
+      }
+    },
+    "subcategory": "condition"
+  }
+}

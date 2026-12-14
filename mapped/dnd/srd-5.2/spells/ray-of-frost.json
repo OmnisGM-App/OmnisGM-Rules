@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "3045789b24a29855",
+    "ru": "68a6126c95155cef"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 0,
+      "name": "Ray of Frost",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "single"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 0,
+      "name": "Луч холода",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "single"
+    },
+    "subcategory": "Evocation"
+  }
+}

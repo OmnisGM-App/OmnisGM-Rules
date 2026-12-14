@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "8c63d205bf4d1fae",
+    "ru": "77dc16be6b831eb7"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "study",
+          "name": "Study",
+          "roll": "check",
+          "skill": "Investigation"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  },
+  "ru": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "study",
+          "name": "Изучение",
+          "roll": "check",
+          "skill": "Investigation"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  }
+}

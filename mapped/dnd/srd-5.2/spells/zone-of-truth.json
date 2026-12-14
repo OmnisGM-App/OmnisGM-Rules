@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "33ac755953b0942a",
+    "ru": "58c555b010baa043"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "paladin"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "10 minutes",
+      "level": 2,
+      "name": "Zone of Truth",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "multiple"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "paladin"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "10 минут",
+      "level": 2,
+      "name": "Зона правды",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "multiple"
+    },
+    "subcategory": "Enchantment"
+  }
+}

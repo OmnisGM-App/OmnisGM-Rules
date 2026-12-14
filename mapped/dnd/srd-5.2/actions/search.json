@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a44d2324fae247d6",
+    "ru": "49201bbfaf1e845b"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "search",
+          "name": "Search",
+          "roll": "check",
+          "skill": "Perception"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  },
+  "ru": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "search",
+          "name": "Поиск",
+          "roll": "check",
+          "skill": "Perception"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  }
+}

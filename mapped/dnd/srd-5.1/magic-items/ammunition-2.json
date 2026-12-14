@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4dd695a3e2235f66",
+    "ru": "b0eb8b608b859732"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Any Ammunition",
+      "bonus": 2,
+      "rarity": "Rare",
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "любые боеприпасы",
+      "bonus": 2,
+      "rarity": "Rare",
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  }
+}

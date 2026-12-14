@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "48c2e4553515cb7c",
+    "ru": "249083329c1194ad"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "10 minutes",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 hours",
+      "level": 6,
+      "materials": "burning incense, a small measure of brimstone and oil, a knotted string, a small amount of umber hulk blood, and a small silver rod worth at least 10 gp",
+      "name": "Guards and Wards",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "10 minutes",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 часов",
+      "level": 6,
+      "materials": "горящее благовоние, немного серы и масла, завязанная узлом верёвка, немного крови амбер-халка и маленький серебряный стержень стоимостью не менее 10 зм",
+      "name": "Стражи и обереги",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  }
+}

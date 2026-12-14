@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b477ff03cd8869dd",
+    "ru": "24a453de52716d01"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "druid",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "8 hours",
+      "level": 9,
+      "materials": "a hummingbird feather",
+      "name": "Foresight",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Divination",
+      "targets": "multiple"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "druid",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "8 часов",
+      "level": 9,
+      "materials": "перо колибри",
+      "name": "Предвидение",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Divination",
+      "targets": "multiple"
+    },
+    "subcategory": "Divination"
+  }
+}

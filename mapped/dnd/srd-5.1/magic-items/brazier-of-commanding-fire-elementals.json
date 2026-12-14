@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "746fc162ae9a1ea8",
+    "ru": "214758a1bf3374c9"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "spells": [
+        "conjure-elemental"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "spells": [
+        "conjure-elemental"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  }
+}

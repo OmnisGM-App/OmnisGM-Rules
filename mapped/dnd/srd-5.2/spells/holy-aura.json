@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "11c81a89db858f32",
+    "ru": "afad5ba8c398d273"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 8,
+      "materials": "a reliquary worth 1,000+ GP",
+      "name": "Holy Aura",
+      "range": "Self",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 8,
+      "materials": "реликварий стоимостью 1000+ зм",
+      "name": "Аура святости",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Abjuration"
+  }
+}

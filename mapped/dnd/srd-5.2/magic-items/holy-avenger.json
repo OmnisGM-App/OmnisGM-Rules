@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "197a07a07d26f82c",
+    "ru": "c64e32c0a18b39bb"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "by a Paladin",
+      "baseItem": "Any Simple or Martial",
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Legendary"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "паладином",
+      "baseItem": "любое простое или воинское",
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Legendary"
+  }
+}

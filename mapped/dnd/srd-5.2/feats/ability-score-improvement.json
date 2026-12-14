@@ -1,0 +1,150 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "3d54d6028e35e43a",
+    "ru": "c0303964ae8c39a2"
+  },
+  "deps": {
+    "choice-lists/abilities": {
+      "en": "15e7a75bbf788cef",
+      "ru": "8239bc75b6a5915f"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Strength",
+                "slug": "str",
+                "type": "ability"
+              },
+              {
+                "name": "Dexterity",
+                "slug": "dex",
+                "type": "ability"
+              },
+              {
+                "name": "Constitution",
+                "slug": "con",
+                "type": "ability"
+              },
+              {
+                "name": "Intelligence",
+                "slug": "int",
+                "type": "ability"
+              },
+              {
+                "name": "Wisdom",
+                "slug": "wis",
+                "type": "ability"
+              },
+              {
+                "name": "Charisma",
+                "slug": "cha",
+                "type": "ability"
+              }
+            ]
+          },
+          "id": "ability-score",
+          "increase": [
+            {
+              "amounts": [
+                2
+              ]
+            },
+            {
+              "amounts": [
+                1,
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 20,
+          "replace": "never"
+        }
+      ],
+      "kind": "feat",
+      "prerequisite": "Level 4+",
+      "prerequisiteLevel": 4,
+      "repeatable": true
+    },
+    "subcategory": "general"
+  },
+  "ru": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Сила",
+                "slug": "str",
+                "type": "ability"
+              },
+              {
+                "name": "Ловкость",
+                "slug": "dex",
+                "type": "ability"
+              },
+              {
+                "name": "Телосложение",
+                "slug": "con",
+                "type": "ability"
+              },
+              {
+                "name": "Интеллект",
+                "slug": "int",
+                "type": "ability"
+              },
+              {
+                "name": "Мудрость",
+                "slug": "wis",
+                "type": "ability"
+              },
+              {
+                "name": "Харизма",
+                "slug": "cha",
+                "type": "ability"
+              }
+            ]
+          },
+          "id": "ability-score",
+          "increase": [
+            {
+              "amounts": [
+                2
+              ]
+            },
+            {
+              "amounts": [
+                1,
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 20,
+          "replace": "never"
+        }
+      ],
+      "kind": "feat",
+      "prerequisite": "Уровень 4+",
+      "prerequisiteLevel": 4,
+      "repeatable": true
+    },
+    "subcategory": "general"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "743ae7f805bd50c5",
+    "ru": "1639da65be827d4e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Shield",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "armor"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "щит",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "armor"
+    },
+    "subcategory": "Very Rare"
+  }
+}

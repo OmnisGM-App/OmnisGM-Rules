@@ -1,0 +1,155 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a1d56adab18eef27",
+    "ru": "992f39f0576ae57d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "advantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0
+          },
+          {
+            "op": "critFrom",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "terms": [
+              {
+                "const": 2
+              }
+            ],
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "op": "set",
+            "target": "speed",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.fly",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.swim",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.climb",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.burrow",
+            "value": 0
+          },
+          {
+            "op": "autoFail",
+            "target": "saves.str",
+            "value": 0
+          },
+          {
+            "op": "autoFail",
+            "target": "saves.dex",
+            "value": 0
+          }
+        ],
+        "id": "Paralyzed",
+        "includes": [
+          "Incapacitated"
+        ],
+        "slug": "paralyzed"
+      }
+    },
+    "subcategory": "condition"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "advantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0
+          },
+          {
+            "op": "critFrom",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "terms": [
+              {
+                "const": 2
+              }
+            ],
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "op": "set",
+            "target": "speed",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.fly",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.swim",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.climb",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.burrow",
+            "value": 0
+          },
+          {
+            "op": "autoFail",
+            "target": "saves.str",
+            "value": 0
+          },
+          {
+            "op": "autoFail",
+            "target": "saves.dex",
+            "value": 0
+          }
+        ],
+        "id": "Paralyzed",
+        "includes": [
+          "Incapacitated"
+        ],
+        "slug": "paralyzed"
+      }
+    },
+    "subcategory": "condition"
+  }
+}

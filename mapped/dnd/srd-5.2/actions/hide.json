@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "1eafdcf70d1d19e7",
+    "ru": "c206d579722a0665"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "dcHint": 15,
+          "key": "hide",
+          "name": "Hide",
+          "roll": "check",
+          "skill": "Stealth"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  },
+  "ru": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "dcHint": 15,
+          "key": "hide",
+          "name": "Скрыться",
+          "roll": "check",
+          "skill": "Stealth"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  }
+}

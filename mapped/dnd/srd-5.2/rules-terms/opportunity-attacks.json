@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "f84eadda00a9dd35",
+    "ru": "e492c4cb4b53895d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "reaction",
+          "key": "opportunity-attacks",
+          "name": "Opportunity Attacks",
+          "roll": "none"
+        }
+      ],
+      "reference": true
+    },
+    "mechanics": true,
+    "subcategory": null
+  },
+  "ru": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "reaction",
+          "key": "opportunity-attacks",
+          "name": "Провоцированные атаки",
+          "roll": "none"
+        }
+      ],
+      "reference": true
+    },
+    "mechanics": true,
+    "subcategory": null
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "1e84ecb42deeb632",
+    "ru": "bb6439d69873ac5c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "type": "gear"
+    },
+    "subcategory": "Legendary"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "type": "gear"
+    },
+    "subcategory": "Legendary"
+  }
+}

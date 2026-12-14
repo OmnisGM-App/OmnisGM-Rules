@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "34a041e47cc3efe6",
+    "ru": "1a9610122cc267f3"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "spells": [
+        "dimension-door"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "spells": [
+        "dimension-door"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  }
+}

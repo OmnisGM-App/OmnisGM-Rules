@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "fe1e92e24f3be279",
+    "ru": "7342ae9c81b65a72"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "by a Dwarf or a Creature Attuned to a Belt of Dwarvenkind",
+      "baseItem": "Warhammer",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "дварфом или существом, настроенным на Пояс дварфов",
+      "baseItem": "боевой молот",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  }
+}

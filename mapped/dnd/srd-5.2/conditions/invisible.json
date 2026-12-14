@@ -1,0 +1,111 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "37cea56d470e0629",
+    "ru": "8c890d8b2fadf75e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "advantage",
+            "roll": {
+              "kind": "action",
+              "slot": "test",
+              "tags": [
+                "attack"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "advantage",
+            "roll": {
+              "kind": "stat",
+              "tags": [
+                "attack",
+                "spell"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "advantage",
+            "roll": {
+              "kind": "stat",
+              "statId": "initiative"
+            },
+            "value": 0
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0
+          }
+        ],
+        "id": "Invisible",
+        "slug": "invisible"
+      }
+    },
+    "subcategory": "condition"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "advantage",
+            "roll": {
+              "kind": "action",
+              "slot": "test",
+              "tags": [
+                "attack"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "advantage",
+            "roll": {
+              "kind": "stat",
+              "tags": [
+                "attack",
+                "spell"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "advantage",
+            "roll": {
+              "kind": "stat",
+              "statId": "initiative"
+            },
+            "value": 0
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0
+          }
+        ],
+        "id": "Invisible",
+        "slug": "invisible"
+      }
+    },
+    "subcategory": "condition"
+  }
+}

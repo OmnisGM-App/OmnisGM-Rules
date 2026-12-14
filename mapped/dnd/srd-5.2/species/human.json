@@ -1,0 +1,340 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "8eb93a3258e4045b",
+    "ru": "63a44a2a793a857b"
+  },
+  "deps": {
+    "choice-lists/sizes": {
+      "en": "f831de5c5f017f07",
+      "ru": "8614ec49d2445231"
+    },
+    "choice-lists/skills": {
+      "en": "80bad9a749f9cbf6",
+      "ru": "7d53c86b5db41f29"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Humanoid",
+        "size": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species",
+        "sizes": [
+          "Medium",
+          "Small"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "key": "resourceful",
+            "name": "Resourceful"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "list": "skills",
+                  "members": [
+                    {
+                      "name": "Acrobatics",
+                      "slug": "acrobatics",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Animal Handling",
+                      "slug": "animal-handling",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Arcana",
+                      "slug": "arcana",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Athletics",
+                      "slug": "athletics",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Deception",
+                      "slug": "deception",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "History",
+                      "slug": "history",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Insight",
+                      "slug": "insight",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Intimidation",
+                      "slug": "intimidation",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Investigation",
+                      "slug": "investigation",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Medicine",
+                      "slug": "medicine",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Nature",
+                      "slug": "nature",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Perception",
+                      "slug": "perception",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Performance",
+                      "slug": "performance",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Persuasion",
+                      "slug": "persuasion",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Religion",
+                      "slug": "religion",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Sleight of Hand",
+                      "slug": "sleight-of-hand",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Stealth",
+                      "slug": "stealth",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Survival",
+                      "slug": "survival",
+                      "type": "skill"
+                    }
+                  ]
+                },
+                "id": "skill",
+                "kind": "skill",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "skillful",
+            "name": "Skillful"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "category": "origin"
+                  },
+                  "resource": "feats"
+                },
+                "id": "feat",
+                "kind": "feat",
+                "replace": "never",
+                "suggest": {
+                  "slug": "skilled"
+                }
+              }
+            ],
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "versatile",
+            "name": "Versatile"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Гуманоид",
+        "size": "Средний (около 4–7 футов ростом) или Маленький (около 2–4 футов ростом), выбирается при выборе этого вида",
+        "sizes": [
+          "Medium",
+          "Small"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "key": "resourceful",
+            "name": "Находчивость"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "list": "skills",
+                  "members": [
+                    {
+                      "name": "Акробатика",
+                      "slug": "acrobatics",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Уход за животными",
+                      "slug": "animal-handling",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Магия",
+                      "slug": "arcana",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Атлетика",
+                      "slug": "athletics",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Обман",
+                      "slug": "deception",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "История",
+                      "slug": "history",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Проницательность",
+                      "slug": "insight",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Запугивание",
+                      "slug": "intimidation",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Анализ",
+                      "slug": "investigation",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Медицина",
+                      "slug": "medicine",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Природа",
+                      "slug": "nature",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Внимательность",
+                      "slug": "perception",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Выступление",
+                      "slug": "performance",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Убеждение",
+                      "slug": "persuasion",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Религия",
+                      "slug": "religion",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Ловкость рук",
+                      "slug": "sleight-of-hand",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Скрытность",
+                      "slug": "stealth",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Выживание",
+                      "slug": "survival",
+                      "type": "skill"
+                    }
+                  ]
+                },
+                "id": "skill",
+                "kind": "skill",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "skillful",
+            "name": "Умелость"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "category": "origin"
+                  },
+                  "resource": "feats"
+                },
+                "id": "feat",
+                "kind": "feat",
+                "replace": "never",
+                "suggest": {
+                  "slug": "skilled"
+                }
+              }
+            ],
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "versatile",
+            "name": "Универсальность"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "af272de0c1a28714",
+    "ru": "43395085bb673993"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Shield",
+      "rarity": "Uncommon",
+      "type": "armor"
+    },
+    "subcategory": "Uncommon"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "щит",
+      "rarity": "Uncommon",
+      "type": "armor"
+    },
+    "subcategory": "Uncommon"
+  }
+}

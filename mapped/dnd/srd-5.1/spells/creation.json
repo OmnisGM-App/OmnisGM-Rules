@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2012a9f76a3bae57",
+    "ru": "938f38c3d0fdff21"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Special",
+      "level": 5,
+      "materials": "a tiny piece of matter of the same type of the item you plan to create",
+      "name": "Creation",
+      "range": "30 feet",
+      "ritual": false,
+      "school": "Illusion"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Особая",
+      "level": 5,
+      "materials": "крошечный кусочек материала того же типа, что и предмет, который вы планируете создать",
+      "name": "Сотворение",
+      "range": "30 футов",
+      "ritual": false,
+      "school": "Illusion"
+    },
+    "subcategory": "Illusion"
+  }
+}

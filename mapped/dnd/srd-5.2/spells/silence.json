@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "32593ac3e5d93a91",
+    "ru": "24710313b7c3599f"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "ranger"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 10 minutes",
+      "level": 2,
+      "name": "Silence",
+      "range": "120 feet",
+      "ritual": true,
+      "school": "Illusion",
+      "targets": "multiple"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "ranger"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 10 минут",
+      "level": 2,
+      "name": "Тишина",
+      "range": "120 футов",
+      "ritual": true,
+      "school": "Illusion",
+      "targets": "multiple"
+    },
+    "subcategory": "Illusion"
+  }
+}

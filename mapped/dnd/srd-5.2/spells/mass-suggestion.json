@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4ad4344196485884",
+    "ru": "f45df52012683462"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 hours",
+      "durationGrows": true,
+      "level": 6,
+      "materials": "a snake's tongue",
+      "name": "Mass Suggestion",
+      "range": "60 feet",
+      "ritual": false,
+      "saveCondition": "Charmed",
+      "school": "Enchantment",
+      "targets": "multiple"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 часа",
+      "durationGrows": true,
+      "level": 6,
+      "materials": "змеиный язык",
+      "name": "Массовое внушение",
+      "range": "60 футов",
+      "ritual": false,
+      "saveCondition": "Charmed",
+      "school": "Enchantment",
+      "targets": "multiple"
+    },
+    "subcategory": "Enchantment"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "29a9c3efe30e8f2c",
+    "ru": "9b91e66862b3f88b"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Legendary",
+      "spells": [
+        "wish"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Legendary"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Legendary",
+      "spells": [
+        "wish"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Legendary"
+  }
+}

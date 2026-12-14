@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "18d7e7f35ac97e5b",
+    "ru": "872a1e80b823a813"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "ranger",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 hours",
+      "level": 3,
+      "materials": "a short reed or piece of straw",
+      "name": "Water Breathing",
+      "range": "30 feet",
+      "ritual": true,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "ranger",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 часов",
+      "level": 3,
+      "materials": "короткий тростник или соломинка",
+      "name": "Дыхание под водой",
+      "range": "30 футов",
+      "ritual": true,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  }
+}

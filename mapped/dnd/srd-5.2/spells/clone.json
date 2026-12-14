@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "f8cc6386f3d7be77",
+    "ru": "4750eda79f52d41f"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 8,
+      "materials": "a diamond worth 1,000+ GP, which the spell consumes, and a sealable vessel worth 2,000+ GP that is large enough to hold the creature being cloned",
+      "name": "Clone",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "single"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 8,
+      "materials": "алмаз стоимостью 1000+ зм, потребляемый заклинанием, и герметичный сосуд стоимостью 2000+ зм, достаточно большой, чтобы вместить клонируемое существо",
+      "name": "Клон",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "single"
+    },
+    "subcategory": "Necromancy"
+  }
+}

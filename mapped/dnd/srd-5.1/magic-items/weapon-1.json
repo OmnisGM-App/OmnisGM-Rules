@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c65deda275526e2c",
+    "ru": "5f1751dd128b922d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Any",
+      "bonus": 1,
+      "rarity": "Uncommon",
+      "type": "weapon"
+    },
+    "subcategory": "Uncommon"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "любое",
+      "bonus": 1,
+      "rarity": "Uncommon",
+      "type": "weapon"
+    },
+    "subcategory": "Uncommon"
+  }
+}

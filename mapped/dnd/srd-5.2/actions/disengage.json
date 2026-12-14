@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "729bcd9fe5330773",
+    "ru": "e1f9a54074094418"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "disengage",
+          "name": "Disengage",
+          "roll": "none"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  },
+  "ru": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "disengage",
+          "name": "Отход",
+          "roll": "none"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  }
+}

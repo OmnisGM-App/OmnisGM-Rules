@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "951578959fdff98a",
+    "ru": "52a3c24a8d3aa859"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "help",
+          "name": "Help",
+          "roll": "none"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  },
+  "ru": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "help",
+          "name": "Помощь",
+          "roll": "none"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  }
+}

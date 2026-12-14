@@ -1,0 +1,121 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "f43b7150b192edfd",
+    "ru": "e53c3384dc290f9a"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "action",
+              "slot": "test",
+              "tags": [
+                "attack"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "stat",
+              "tags": [
+                "attack",
+                "spell"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "stat",
+              "tags": [
+                "check"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "action",
+              "slot": "test",
+              "tags": [
+                "check"
+              ]
+            },
+            "value": 0
+          }
+        ],
+        "id": "Frightened",
+        "slug": "frightened"
+      }
+    },
+    "subcategory": "condition"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "action",
+              "slot": "test",
+              "tags": [
+                "attack"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "stat",
+              "tags": [
+                "attack",
+                "spell"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "stat",
+              "tags": [
+                "check"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "action",
+              "slot": "test",
+              "tags": [
+                "check"
+              ]
+            },
+            "value": 0
+          }
+        ],
+        "id": "Frightened",
+        "slug": "frightened"
+      }
+    },
+    "subcategory": "condition"
+  }
+}

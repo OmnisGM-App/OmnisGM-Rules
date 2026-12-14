@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "7a2e868fe3a1afe1",
+    "ru": "1ac69774f3a31729"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {},
+    "subcategory": "area-of-effect"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {},
+    "subcategory": "area-of-effect"
+  }
+}

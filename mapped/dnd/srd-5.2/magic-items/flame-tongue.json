@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e2ee184d62a194f5",
+    "ru": "2667ae8d86b70d85"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Any Melee Weapon",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "любое оружие ближнего боя",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  }
+}

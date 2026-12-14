@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e1bb8c354667c575",
+    "ru": "062cbca6afd0c799"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Medium or Heavy, but not Hide",
+      "rarity": "Uncommon",
+      "type": "armor"
+    },
+    "subcategory": "Uncommon"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "средний или тяжёлый, кроме шкурного",
+      "rarity": "Uncommon",
+      "type": "armor"
+    },
+    "subcategory": "Uncommon"
+  }
+}

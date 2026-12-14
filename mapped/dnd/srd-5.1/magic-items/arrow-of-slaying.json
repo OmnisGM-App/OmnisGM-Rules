@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "f109a667dd234172",
+    "ru": "1ef98af14836f996"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Arrow",
+      "rarity": "Very Rare",
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "стрела",
+      "rarity": "Very Rare",
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  }
+}

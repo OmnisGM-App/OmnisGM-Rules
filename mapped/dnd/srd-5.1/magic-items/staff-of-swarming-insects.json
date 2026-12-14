@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "8106cc261ed5a94d",
+    "ru": "07a30befb2640096"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "By a Bard, Cleric, Druid, Sorcerer, Warlock, or Wizard",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "giant-insect",
+        "insect-plague"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "бардом, жрецом, друидом, чародеем, колдуном или волшебником",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "giant-insect",
+        "insect-plague"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  }
+}

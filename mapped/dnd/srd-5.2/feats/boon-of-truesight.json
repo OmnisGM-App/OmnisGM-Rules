@@ -1,0 +1,136 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "83d5d36b3b50e044",
+    "ru": "16351373f8cd1d2a"
+  },
+  "deps": {
+    "choice-lists/abilities": {
+      "en": "15e7a75bbf788cef",
+      "ru": "8239bc75b6a5915f"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Strength",
+                "slug": "str",
+                "type": "ability"
+              },
+              {
+                "name": "Dexterity",
+                "slug": "dex",
+                "type": "ability"
+              },
+              {
+                "name": "Constitution",
+                "slug": "con",
+                "type": "ability"
+              },
+              {
+                "name": "Intelligence",
+                "slug": "int",
+                "type": "ability"
+              },
+              {
+                "name": "Wisdom",
+                "slug": "wis",
+                "type": "ability"
+              },
+              {
+                "name": "Charisma",
+                "slug": "cha",
+                "type": "ability"
+              }
+            ]
+          },
+          "id": "ability-score",
+          "increase": [
+            {
+              "amounts": [
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 30,
+          "replace": "never"
+        }
+      ],
+      "kind": "feat",
+      "prerequisite": "Level 19+",
+      "prerequisiteLevel": 19
+    },
+    "subcategory": "epic-boon"
+  },
+  "ru": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Сила",
+                "slug": "str",
+                "type": "ability"
+              },
+              {
+                "name": "Ловкость",
+                "slug": "dex",
+                "type": "ability"
+              },
+              {
+                "name": "Телосложение",
+                "slug": "con",
+                "type": "ability"
+              },
+              {
+                "name": "Интеллект",
+                "slug": "int",
+                "type": "ability"
+              },
+              {
+                "name": "Мудрость",
+                "slug": "wis",
+                "type": "ability"
+              },
+              {
+                "name": "Харизма",
+                "slug": "cha",
+                "type": "ability"
+              }
+            ]
+          },
+          "id": "ability-score",
+          "increase": [
+            {
+              "amounts": [
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 30,
+          "replace": "never"
+        }
+      ],
+      "kind": "feat",
+      "prerequisite": "Уровень 19+",
+      "prerequisiteLevel": 19
+    },
+    "subcategory": "epic-boon"
+  }
+}

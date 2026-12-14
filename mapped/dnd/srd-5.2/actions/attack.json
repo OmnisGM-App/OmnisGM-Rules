@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2145bdafc991a596",
+    "ru": "3c37c23314add4c0"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "action",
+    "data": {
+      "reference": true
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "action",
+    "data": {
+      "reference": true
+    },
+    "subcategory": null
+  }
+}

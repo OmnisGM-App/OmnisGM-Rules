@@ -1,0 +1,77 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "70b136443acbbb59",
+    "ru": "0f09a074d59dca11"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "advantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0
+          },
+          {
+            "op": "autoFail",
+            "target": "saves.str",
+            "value": 0
+          },
+          {
+            "op": "autoFail",
+            "target": "saves.dex",
+            "value": 0
+          }
+        ],
+        "id": "Stunned",
+        "includes": [
+          "Incapacitated"
+        ],
+        "slug": "stunned"
+      }
+    },
+    "subcategory": "condition"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "advantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0
+          },
+          {
+            "op": "autoFail",
+            "target": "saves.str",
+            "value": 0
+          },
+          {
+            "op": "autoFail",
+            "target": "saves.dex",
+            "value": 0
+          }
+        ],
+        "id": "Stunned",
+        "includes": [
+          "Incapacitated"
+        ],
+        "slug": "stunned"
+      }
+    },
+    "subcategory": "condition"
+  }
+}

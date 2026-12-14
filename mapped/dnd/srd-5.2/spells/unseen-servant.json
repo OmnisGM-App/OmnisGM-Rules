@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "aeafff4188e18693",
+    "ru": "74e2a66573a5904d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 hour",
+      "level": 1,
+      "materials": "a bit of string and of wood",
+      "name": "Unseen Servant",
+      "range": "60 feet",
+      "ritual": true,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 час",
+      "level": 1,
+      "materials": "кусочек верёвки и деревяшка",
+      "name": "Невидимый слуга",
+      "range": "60 футов",
+      "ritual": true,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  }
+}

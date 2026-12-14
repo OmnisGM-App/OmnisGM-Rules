@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "9b4111943eba85fa",
+    "ru": "5182190ca904963e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "action",
+              "slot": "test",
+              "tags": [
+                "attack"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "stat",
+              "tags": [
+                "attack",
+                "spell"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "advantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0
+          }
+        ],
+        "id": "Blinded",
+        "slug": "blinded"
+      }
+    },
+    "subcategory": "condition"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "action",
+              "slot": "test",
+              "tags": [
+                "attack"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "stat",
+              "tags": [
+                "attack",
+                "spell"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "advantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0
+          }
+        ],
+        "id": "Blinded",
+        "slug": "blinded"
+      }
+    },
+    "subcategory": "condition"
+  }
+}

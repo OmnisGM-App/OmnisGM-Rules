@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "9b7b2dc01b430f27",
+    "ru": "efb4d231a65dc381"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "feat",
+    "data": {
+      "kind": "feat",
+      "prerequisite": "Fighting Style Feature",
+      "prerequisiteFeature": "fighting-style"
+    },
+    "subcategory": "fighting-style"
+  },
+  "ru": {
+    "category": "feat",
+    "data": {
+      "kind": "feat",
+      "prerequisite": "Умение «Боевой стиль»",
+      "prerequisiteFeature": "fighting-style"
+    },
+    "subcategory": "fighting-style"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "be9feb622c72a73f",
+    "ru": "021eb434bc2102a3"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 hour",
+      "level": 1,
+      "materials": "a pinch of soot and salt",
+      "name": "Comprehend Languages",
+      "range": "Self",
+      "ritual": true,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 час",
+      "level": 1,
+      "materials": "щепотка сажи и соли",
+      "name": "Понимание языков",
+      "range": "На себя",
+      "ritual": true,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "56d5bf64e3dc8072",
+    "ru": "f2f1d73440e1612d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "paladin"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": false,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 2,
+      "name": "Find Steed",
+      "range": "30 feet",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "paladin"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": false,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 2,
+      "name": "Поиск скакуна",
+      "range": "30 футов",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  }
+}

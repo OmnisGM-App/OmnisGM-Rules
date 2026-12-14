@@ -1,0 +1,118 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2955907a2a626f4e",
+    "ru": "bbdb118cd8a07104"
+  },
+  "deps": {
+    "choice-lists/abilities": {
+      "en": "15e7a75bbf788cef",
+      "ru": "8239bc75b6a5915f"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Strength",
+                "slug": "str",
+                "type": "ability"
+              },
+              {
+                "name": "Dexterity",
+                "slug": "dex",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "str",
+              "dex"
+            ]
+          },
+          "id": "ability-score",
+          "increase": [
+            {
+              "amounts": [
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 20,
+          "replace": "never"
+        }
+      ],
+      "kind": "feat",
+      "prerequisite": "Level 4+, Strength or Dexterity 13+",
+      "prerequisiteAbilities": {
+        "abilities": [
+          "str",
+          "dex"
+        ],
+        "min": 13
+      },
+      "prerequisiteLevel": 4
+    },
+    "subcategory": "general"
+  },
+  "ru": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Сила",
+                "slug": "str",
+                "type": "ability"
+              },
+              {
+                "name": "Ловкость",
+                "slug": "dex",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "str",
+              "dex"
+            ]
+          },
+          "id": "ability-score",
+          "increase": [
+            {
+              "amounts": [
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 20,
+          "replace": "never"
+        }
+      ],
+      "kind": "feat",
+      "prerequisite": "Уровень 4+, Сила или Ловкость 13+",
+      "prerequisiteAbilities": {
+        "abilities": [
+          "str",
+          "dex"
+        ],
+        "min": 13
+      },
+      "prerequisiteLevel": 4
+    },
+    "subcategory": "general"
+  }
+}

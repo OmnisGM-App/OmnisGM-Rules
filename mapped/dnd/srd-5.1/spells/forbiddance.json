@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "758940fd5af3a749",
+    "ru": "df882c711d5890b5"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "10 minutes",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 day",
+      "level": 6,
+      "materials": "a sprinkling of holy water, rare incense, and powdered ruby worth at least 1,000 gp",
+      "name": "Forbiddance",
+      "range": "Touch",
+      "ritual": true,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "10 minutes",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 день",
+      "level": 6,
+      "materials": "капля святой воды, редкое благовоние и рубиновый порошок стоимостью не менее 1 000 зм",
+      "name": "Запрет",
+      "range": "Касание",
+      "ritual": true,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  }
+}

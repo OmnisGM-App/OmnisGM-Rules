@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "111b5b13f531bc35",
+    "ru": "baa1bf3380b9a844"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "By a Druid",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "animal-friendship",
+        "awaken",
+        "barkskin",
+        "locate-animals-or-plants",
+        "speak-with-animals",
+        "speak-with-plants",
+        "wall-of-thorns",
+        "pass-without-trace",
+        "detect-magic"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "друидом",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "animal-friendship",
+        "awaken",
+        "barkskin",
+        "locate-animals-or-plants",
+        "speak-with-animals",
+        "speak-with-plants",
+        "wall-of-thorns",
+        "pass-without-trace",
+        "detect-magic"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "6c80912df4d29a5d",
+    "ru": "12cc8fc247275286"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "travel",
+    "data": {
+      "availability": "Village, town, or city",
+      "cost": {
+        "amount": 200,
+        "currency": "gp"
+      }
+    },
+    "subcategory": "spellcasting"
+  },
+  "ru": {
+    "category": "travel",
+    "data": {
+      "availability": "Деревня, посёлок или город",
+      "cost": {
+        "amount": 200,
+        "currency": "gp"
+      }
+    },
+    "subcategory": "spellcasting"
+  }
+}

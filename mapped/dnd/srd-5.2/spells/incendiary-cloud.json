@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "1c11b43968e947d5",
+    "ru": "44c85e9de5cdb0fd"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 8,
+      "name": "Incendiary Cloud",
+      "range": "150 feet",
+      "ritual": false,
+      "school": "Conjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 8,
+      "name": "Огненное облако",
+      "range": "150 футов",
+      "ritual": false,
+      "school": "Conjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Conjuration"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "cb6a103f8ea79e4a",
+    "ru": "db517d1ae39e2842"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Maul",
+      "rarity": "Legendary",
+      "type": "weapon"
+    },
+    "subcategory": "Legendary"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "молот",
+      "rarity": "Legendary",
+      "type": "weapon"
+    },
+    "subcategory": "Legendary"
+  }
+}

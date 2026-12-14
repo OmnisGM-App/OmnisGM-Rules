@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ce53399a89737b29",
+    "ru": "05626d802771d3b5"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "druid",
+        "ranger",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": false,
+      "concentration": false,
+      "duration": "1 minute",
+      "level": 1,
+      "name": "Jump",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single-grows"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "druid",
+        "ranger",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": false,
+      "concentration": false,
+      "duration": "1 минута",
+      "level": 1,
+      "name": "Прыжок",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single-grows"
+    },
+    "subcategory": "Transmutation"
+  }
+}

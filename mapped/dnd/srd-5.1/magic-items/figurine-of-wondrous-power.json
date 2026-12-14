@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "31d1cc78c2e339d4",
+    "ru": "27531034dda0d777"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarities": [
+        "Uncommon",
+        "Rare",
+        "Very Rare"
+      ],
+      "spells": [
+        "animal-messenger"
+      ],
+      "type": "gear"
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarities": [
+        "Uncommon",
+        "Rare",
+        "Very Rare"
+      ],
+      "spells": [
+        "animal-messenger"
+      ],
+      "type": "gear"
+    },
+    "subcategory": null
+  }
+}

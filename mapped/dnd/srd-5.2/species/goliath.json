@@ -1,0 +1,344 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "00fe67c675ad91c1",
+    "ru": "fd40fc078b473536"
+  },
+  "deps": {
+    "species-lineages/goliath-cloud-giant": {
+      "en": "2f5b51a3c7ab23c1",
+      "ru": "bad6da39a91d6e41"
+    },
+    "species-lineages/goliath-fire-giant": {
+      "en": "019ff12d82807b20",
+      "ru": "e8a9e4f3dde889c3"
+    },
+    "species-lineages/goliath-frost-giant": {
+      "en": "2d4ea2390c5ce9c0",
+      "ru": "dbac96d428c6df9a"
+    },
+    "species-lineages/goliath-hill-giant": {
+      "en": "ba4ed101446a474e",
+      "ru": "fce23058c41975f3"
+    },
+    "species-lineages/goliath-stone-giant": {
+      "en": "07692e7fc59f2aa8",
+      "ru": "61223d3eab01007b"
+    },
+    "species-lineages/goliath-storm-giant": {
+      "en": "b9733d0d0f4b6a91",
+      "ru": "a9081389354fda98"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Humanoid",
+        "lineages": [
+          {
+            "description": {
+              "$text": "/lineage_records/0/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "spells": [],
+              "uses": {
+                "count": "proficiency-bonus",
+                "recharge": "long-rest"
+              }
+            },
+            "key": "goliath-cloud-giant",
+            "name": "Cloud's Jaunt (Cloud Giant)",
+            "trait": "giant-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/1/description_md"
+            },
+            "grants": {
+              "damageType": "fire",
+              "resistances": [],
+              "spells": [],
+              "uses": {
+                "count": "proficiency-bonus",
+                "recharge": "long-rest"
+              }
+            },
+            "key": "goliath-fire-giant",
+            "name": "Fire's Burn (Fire Giant)",
+            "trait": "giant-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/2/description_md"
+            },
+            "grants": {
+              "damageType": "cold",
+              "resistances": [],
+              "spells": [],
+              "uses": {
+                "count": "proficiency-bonus",
+                "recharge": "long-rest"
+              }
+            },
+            "key": "goliath-frost-giant",
+            "name": "Frost's Chill (Frost Giant)",
+            "trait": "giant-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/3/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "spells": [],
+              "uses": {
+                "count": "proficiency-bonus",
+                "recharge": "long-rest"
+              }
+            },
+            "key": "goliath-hill-giant",
+            "name": "Hill's Tumble (Hill Giant)",
+            "trait": "giant-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/4/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "spells": [],
+              "uses": {
+                "count": "proficiency-bonus",
+                "recharge": "long-rest"
+              }
+            },
+            "key": "goliath-stone-giant",
+            "name": "Stone's Endurance (Stone Giant)",
+            "trait": "giant-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/5/description_md"
+            },
+            "grants": {
+              "damageType": "thunder",
+              "resistances": [],
+              "spells": [],
+              "uses": {
+                "count": "proficiency-bonus",
+                "recharge": "long-rest"
+              }
+            },
+            "key": "goliath-storm-giant",
+            "name": "Storm's Thunder (Storm Giant)",
+            "trait": "giant-ancestry"
+          }
+        ],
+        "size": "Medium (about 7–8 feet tall)",
+        "sizes": [
+          "Medium"
+        ],
+        "speed": 35,
+        "traits": [
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "species": "goliath"
+                  },
+                  "resource": "species-lineages"
+                },
+                "id": "lineage",
+                "kind": "lineage",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "key": "giant-ancestry",
+            "name": "Giant Ancestry"
+          },
+          {
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "large-form",
+            "name": "Large Form"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "powerful-build",
+            "name": "Powerful Build"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Гуманоид",
+        "lineages": [
+          {
+            "description": {
+              "$text": "/lineage_records/0/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "spells": [],
+              "uses": {
+                "count": "proficiency-bonus",
+                "recharge": "long-rest"
+              }
+            },
+            "key": "goliath-cloud-giant",
+            "name": "Прыжок облака (Облачный великан)",
+            "trait": "giant-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/1/description_md"
+            },
+            "grants": {
+              "damageType": "fire",
+              "resistances": [],
+              "spells": [],
+              "uses": {
+                "count": "proficiency-bonus",
+                "recharge": "long-rest"
+              }
+            },
+            "key": "goliath-fire-giant",
+            "name": "Ожог огня (Огненный великан)",
+            "trait": "giant-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/2/description_md"
+            },
+            "grants": {
+              "damageType": "cold",
+              "resistances": [],
+              "spells": [],
+              "uses": {
+                "count": "proficiency-bonus",
+                "recharge": "long-rest"
+              }
+            },
+            "key": "goliath-frost-giant",
+            "name": "Холод мороза (Ледяной великан)",
+            "trait": "giant-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/3/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "spells": [],
+              "uses": {
+                "count": "proficiency-bonus",
+                "recharge": "long-rest"
+              }
+            },
+            "key": "goliath-hill-giant",
+            "name": "Опрокидывание холма (Холмовой великан)",
+            "trait": "giant-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/4/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "spells": [],
+              "uses": {
+                "count": "proficiency-bonus",
+                "recharge": "long-rest"
+              }
+            },
+            "key": "goliath-stone-giant",
+            "name": "Стойкость камня (Каменный великан)",
+            "trait": "giant-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/5/description_md"
+            },
+            "grants": {
+              "damageType": "thunder",
+              "resistances": [],
+              "spells": [],
+              "uses": {
+                "count": "proficiency-bonus",
+                "recharge": "long-rest"
+              }
+            },
+            "key": "goliath-storm-giant",
+            "name": "Гром бури (Штормовой великан)",
+            "trait": "giant-ancestry"
+          }
+        ],
+        "size": "Средний (около 7–8 футов ростом)",
+        "sizes": [
+          "Medium"
+        ],
+        "speed": 35,
+        "traits": [
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "species": "goliath"
+                  },
+                  "resource": "species-lineages"
+                },
+                "id": "lineage",
+                "kind": "lineage",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "key": "giant-ancestry",
+            "name": "Наследие великанов"
+          },
+          {
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "large-form",
+            "name": "Большая форма"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "powerful-build",
+            "name": "Мощное телосложение"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  }
+}

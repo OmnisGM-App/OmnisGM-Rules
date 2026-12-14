@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e42a59a524c7bd7f",
+    "ru": "f2e7174fab19e09a"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "spells": [
+        "detect-thoughts"
+      ],
+      "type": "consumable"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "spells": [
+        "detect-thoughts"
+      ],
+      "type": "consumable"
+    },
+    "subcategory": "Rare"
+  }
+}

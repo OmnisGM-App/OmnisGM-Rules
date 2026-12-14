@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2d51c5ed289a24ab",
+    "ru": "de5d37ece5402079"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "10 minutes",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "10 days",
+      "level": 6,
+      "materials": "a gem-encrusted statuette of yourself worth 1,500+ GP",
+      "name": "Contingency",
+      "range": "Self",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "10 minutes",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "10 дней",
+      "level": 6,
+      "materials": "украшенная самоцветами статуэтка вас самих стоимостью 1500+ зм",
+      "name": "Предусмотрительность",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  }
+}

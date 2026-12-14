@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "07ae5c67fd6bf204",
+    "ru": "c9f624283104d959"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": false,
+      "concentration": false,
+      "duration": "10 days",
+      "level": 1,
+      "materials": "a lead-based ink worth at least 10 gp, which the spell consumes",
+      "name": "Illusory Script",
+      "range": "Touch",
+      "ritual": true,
+      "school": "Illusion"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": false,
+      "concentration": false,
+      "duration": "10 дней",
+      "level": 1,
+      "materials": "чернила на основе свинца стоимостью не менее 10 зм, расходуемые заклинанием",
+      "name": "Иллюзорный текст",
+      "range": "Касание",
+      "ritual": true,
+      "school": "Illusion"
+    },
+    "subcategory": "Illusion"
+  }
+}

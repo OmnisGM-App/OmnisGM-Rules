@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4b3f890754496023",
+    "ru": "fa7144fcdc596ad5"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "cleric",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Special",
+      "level": 9,
+      "materials": "for each creature you affect with this spell, you must provide one jacinth worth at least 1,000 gp and one ornately carved bar of silver worth at least 100 gp, all of which the spell consumes",
+      "name": "Astral Projection",
+      "range": "10 feet",
+      "ritual": false,
+      "school": "Necromancy"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "cleric",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Особая",
+      "level": 9,
+      "materials": "для каждого существа, на которое вы воздействуете этим заклинанием, вы должны предоставить один гиацинт стоимостью не менее 1 000 зм и один искусно вырезанный серебряный слиток стоимостью не менее 100 зм, всё это расходуется заклинанием",
+      "name": "Астральная проекция",
+      "range": "10 футов",
+      "ritual": false,
+      "school": "Necromancy"
+    },
+    "subcategory": "Necromancy"
+  }
+}

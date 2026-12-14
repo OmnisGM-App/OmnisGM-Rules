@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "1c266a762674ef4b",
+    "ru": "98e19bdccba1179f"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "action",
+              "slot": "test",
+              "tags": [
+                "attack"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "stat",
+              "tags": [
+                "attack",
+                "spell"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "advantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0,
+            "when": "optional"
+          }
+        ],
+        "id": "Prone",
+        "slug": "prone"
+      }
+    },
+    "subcategory": "condition"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "action",
+              "slot": "test",
+              "tags": [
+                "attack"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "stat",
+              "tags": [
+                "attack",
+                "spell"
+              ]
+            },
+            "value": 0
+          },
+          {
+            "op": "advantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "incoming": true,
+              "kind": "action"
+            },
+            "value": 0,
+            "when": "optional"
+          }
+        ],
+        "id": "Prone",
+        "slug": "prone"
+      }
+    },
+    "subcategory": "condition"
+  }
+}

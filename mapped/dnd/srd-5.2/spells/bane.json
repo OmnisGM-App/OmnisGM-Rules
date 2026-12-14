@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "136f879bbd806d0d",
+    "ru": "51709423987d1457"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "warlock"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 1,
+      "materials": "a drop of blood",
+      "name": "Bane",
+      "range": "30 feet",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "multiple"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "warlock"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 1 минуты",
+      "level": 1,
+      "materials": "капля крови",
+      "name": "Порча",
+      "range": "30 футов",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "multiple"
+    },
+    "subcategory": "Enchantment"
+  }
+}

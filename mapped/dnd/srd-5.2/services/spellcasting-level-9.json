@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "fe3efa8899cbc932",
+    "ru": "3a269cbafe9f691d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "travel",
+    "data": {
+      "availability": "City only",
+      "cost": {
+        "amount": 100000,
+        "currency": "gp"
+      }
+    },
+    "subcategory": "spellcasting"
+  },
+  "ru": {
+    "category": "travel",
+    "data": {
+      "availability": "Только город",
+      "cost": {
+        "amount": 100000,
+        "currency": "gp"
+      }
+    },
+    "subcategory": "spellcasting"
+  }
+}
