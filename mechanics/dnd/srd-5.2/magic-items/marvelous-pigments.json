@@ -3,7 +3,7 @@
   "basedOn": "2fe49772b58d31c5",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Paint",
           "actionType": "other",
           "roll": "none",
-          "summary": "Expend a pot of pigment to paint objects and terrain features that become real after 10 minutes.",
+          "summary": "Expend a pot of pigment to paint objects and terrain features that become real after 10 minutes of work.",
           "cost": {
             "amount": 1
           }
@@ -38,7 +38,7 @@
           "name": "Рисование",
           "actionType": "other",
           "roll": "none",
-          "summary": "Расходуйте горшочек краски, чтобы нарисовать объекты и элементы ландшафта, которые становятся реальными через 10 минут.",
+          "summary": "Потратьте горшочек краски, чтобы нарисовать объекты и элементы ландшафта, которые станут настоящими после 10 минут работы.",
           "cost": {
             "amount": 1
           }
@@ -62,8 +62,8 @@
           "ru": "Рисование"
         },
         "summary": {
-          "en": "Expend a pot of pigment to paint objects and terrain features that become real after 10 minutes.",
-          "ru": "Расходуйте горшочек краски, чтобы нарисовать объекты и элементы ландшафта, которые становятся реальными через 10 минут."
+          "en": "Expend a pot of pigment to paint objects and terrain features that become real after 10 minutes of work.",
+          "ru": "Потратьте горшочек краски, чтобы нарисовать объекты и элементы ландшафта, которые станут настоящими после 10 минут работы."
         },
         "actionType": "other",
         "roll": "none",
@@ -92,7 +92,7 @@
   "quotes": [
     {
       "value": "1d4",
-      "quote": "1d4 pots of pigment"
+      "quote": "contains 1d4 pots of pigment"
     },
     {
       "value": "1",
@@ -102,7 +102,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

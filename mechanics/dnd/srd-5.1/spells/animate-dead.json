@@ -3,8 +3,8 @@
   "basedOn": "28a1bf33cb616f8d",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,32 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "This use of the spell reasserts your control over up to four creatures you have animated with this spell",
+      "reason": "The number of creatures whose control can be reasserted is not represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "you animate or reassert control over two additional undead creatures for each slot level above 3rd",
+      "reason": "Additional creatures at higher slot levels are not represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

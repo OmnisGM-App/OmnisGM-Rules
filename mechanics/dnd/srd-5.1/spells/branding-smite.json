@@ -3,30 +3,159 @@
   "basedOn": "6a4cec8335b5c8a4",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
     "en": {
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "type": "Radiant"
+          }
+        ]
+      },
       "status": {
         "name": "Branding Smite",
-        "effects": [],
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "2d6",
+              "type": "Radiant"
+            }
+          }
+        ],
         "clearsOn": "hit"
       }
     },
     "ru": {
+      "higherLevels": {
+        "damageParts": [
+          {
+            "dice": "1d6",
+            "type": "Radiant"
+          }
+        ]
+      },
       "status": {
         "name": "Клеймящая кара",
-        "effects": [],
+        "effects": [
+          {
+            "roll": {
+              "kind": "action",
+              "tags": [
+                "attack",
+                "weapon"
+              ]
+            },
+            "op": "addPart",
+            "value": 0,
+            "part": {
+              "dice": "2d6",
+              "type": "Radiant"
+            }
+          }
+        ],
         "clearsOn": "hit"
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": [
+      {
+        "dice": "1d6",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Branding Smite",
+        "ru": "Клеймящая кара"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack",
+              "weapon"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "addPart",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": {
+            "dice": "2d6",
+            "bonus": null,
+            "type": "Radiant",
+            "save": null,
+            "on": null
+          }
+        }
+      ],
+      "clearsOn": [
+        "hit"
+      ],
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "2d6",
+      "quote": "2d6 radiant damage"
+    },
+    {
+      "value": "1d6",
+      "quote": "the extra damage increases by 1d6"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the target, which becomes visible if it's invisible, and the target sheds dim light in a 5-foot radius and can't become invisible until the spell ends",
+      "reason": "The hit removes invisibility and prevents the target from becoming invisible.",
+      "kind": "rider"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

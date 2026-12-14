@@ -3,8 +3,8 @@
   "basedOn": "3652a313abed1352",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,37 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Roll a d20 at the end of each of your turns for the duration of the spell. On a roll of 11 or higher, you vanish from your current plane of existence and appear in the Ethereal Plane",
+      "reason": "The recurring roll and its conditional planar movement cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "you return to an unoccupied space of your choice that you can see within 10 feet of the space you vanished from",
+      "reason": "The return movement cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "you can't see anything there more than 60 feet away",
+      "reason": "The sight limitation applies only while on the Ethereal Plane.",
+      "kind": "sense"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

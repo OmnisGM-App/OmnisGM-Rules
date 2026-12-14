@@ -3,7 +3,7 @@
   "basedOn": "de9b9e973d4ab0d1",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -57,14 +57,14 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "you can cast *Comprehend Languages* from it",
-      "reason": "The item casts a spell.",
+      "quote": "you can cast Comprehend Languages from it",
+      "reason": "The spell is not represented by the action fields.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

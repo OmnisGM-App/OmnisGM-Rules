@@ -3,8 +3,8 @@
   "basedOn": "0da5a1b4979ad287",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,48 +13,45 @@
     "en": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Dominate Beast",
-        "effects": [
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.wis"
-              ]
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     },
     "ru": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Подчинение зверя",
-        "effects": [
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.wis"
-              ]
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "It must succeed on a Wisdom saving throw or be charmed by you for the duration.",
+      "reason": "A condition imposed on a failed save cannot be carried by status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "If you or creatures that are friendly to you are fighting it, it has advantage on the saving throw.",
+      "reason": "Situational advantage on the target's saving throw cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "Each time the target takes damage, it makes a new Wisdom saving throw against the spell. If the saving throw succeeds, the spell ends.",
+      "reason": "A repeat save triggered by damage cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

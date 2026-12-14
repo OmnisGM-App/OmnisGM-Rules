@@ -3,7 +3,7 @@
   "basedOn": "290c4f1eb803b0a1",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,21 +17,21 @@
           "name": "Emit Light",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Cause the weapon to emit green Dim Light as a Bonus Action or after rolling Initiative."
+          "summary": "Cause the weapon to emit green Dim Light out to 10 feet; you can also do so after rolling Initiative."
         },
         {
           "key": "alter-form",
           "name": "Alter Form",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Turn the weapon into a rod or pole."
+          "summary": "Turn the weapon into a 6-inch rod or a 10-foot pole, or revert it to a Quarterstaff."
         },
         {
           "key": "attack-deflection",
           "name": "Attack Deflection",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Gain a +5 bonus to AC against the triggering attack.",
+          "summary": "When hit by an attack while holding the Quarterstaff, gain +5 AC against that attack.",
           "cost": {
             "amount": 1
           }
@@ -97,24 +97,24 @@
       "actions": [
         {
           "key": "light",
-          "name": "Испускать свет",
+          "name": "Испустить свет",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Заставьте оружие испускать зелёный тусклый свет бонусным действием или после броска Инициативы."
+          "summary": "Оружие испускает зелёный тусклый свет на 10 футов; это также можно сделать после броска Инициативы."
         },
         {
           "key": "alter-form",
           "name": "Изменить форму",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Превратите оружие в стержень или шест."
+          "summary": "Превратите оружие в 6-дюймовый стержень или 10-футовый шест либо верните ему облик боевого посоха."
         },
         {
           "key": "attack-deflection",
           "name": "Отражение атаки",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Получите бонус +5 к Классу доспеха против вызвавшей атаки.",
+          "summary": "Когда по вам попадает атака, пока вы держите боевой посох, получите +5 к КД против этой атаки.",
           "cost": {
             "amount": 1
           }
@@ -183,11 +183,11 @@
         "key": "light",
         "name": {
           "en": "Emit Light",
-          "ru": "Испускать свет"
+          "ru": "Испустить свет"
         },
         "summary": {
-          "en": "Cause the weapon to emit green Dim Light as a Bonus Action or after rolling Initiative.",
-          "ru": "Заставьте оружие испускать зелёный тусклый свет бонусным действием или после броска Инициативы."
+          "en": "Cause the weapon to emit green Dim Light out to 10 feet; you can also do so after rolling Initiative.",
+          "ru": "Оружие испускает зелёный тусклый свет на 10 футов; это также можно сделать после броска Инициативы."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -205,8 +205,8 @@
           "ru": "Изменить форму"
         },
         "summary": {
-          "en": "Turn the weapon into a rod or pole.",
-          "ru": "Превратите оружие в стержень или шест."
+          "en": "Turn the weapon into a 6-inch rod or a 10-foot pole, or revert it to a Quarterstaff.",
+          "ru": "Превратите оружие в 6-дюймовый стержень или 10-футовый шест либо верните ему облик боевого посоха."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -224,8 +224,8 @@
           "ru": "Отражение атаки"
         },
         "summary": {
-          "en": "Gain a +5 bonus to AC against the triggering attack.",
-          "ru": "Получите бонус +5 к Классу доспеха против вызвавшей атаки."
+          "en": "When hit by an attack while holding the Quarterstaff, gain +5 AC against that attack.",
+          "ru": "Когда по вам попадает атака, пока вы держите боевой посох, получите +5 к КД против этой атаки."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -317,8 +317,8 @@
       "max": 1,
       "maxFrom": null,
       "recharge": {
-        "short": "all",
-        "long": "all",
+        "short": "1",
+        "long": "1",
         "dawn": null
       },
       "maxDice": null,
@@ -329,28 +329,28 @@
   "quotes": [
     {
       "value": "2",
-      "quote": "+2 bonus"
+      "quote": "+2 bonus to attack rolls and damage rolls made with this magic weapon"
     },
     {
       "value": "1",
-      "quote": "You can't use this property again until you finish a Short or Long Rest."
+      "quote": "You can't use this property again until you finish a Short or Long Rest"
     }
   ],
   "gaps": [
     {
       "quote": "gaining a +5 bonus to your Armor Class against the triggering attack",
-      "reason": "A bonus to AC against one attack cannot be represented as a sheet-number effect.",
+      "reason": "A bonus against one attack cannot be represented as a sheet number.",
       "kind": "other"
     },
     {
       "quote": "a normal range of 30 feet and a long range of 120 feet",
-      "reason": "The schema cannot change the weapon's range.",
+      "reason": "The weapon's added thrown range cannot be represented as an effect.",
       "kind": "reach"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "de9d6aebc3ab5158",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -23,13 +23,13 @@
   "gaps": [
     {
       "quote": "You have Resistance to one type of damage while you wear this armor. The GM chooses the type or determines it randomly by rolling on the following table.",
-      "reason": "The damage type is chosen or determined randomly, and the schema cannot represent that choice.",
+      "reason": "The chosen resistance type cannot be represented as a choice.",
       "kind": "choice"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

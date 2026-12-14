@@ -3,7 +3,7 @@
   "basedOn": "479cc683c8ae9583",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,22 +13,22 @@
     "en": {
       "actions": [
         {
-          "key": "plane-shift",
-          "name": "Plane Shift",
+          "key": "travel-to-another-plane",
+          "name": "Travel to Another Plane",
           "actionType": "action",
           "roll": "none",
-          "summary": "Name a familiar location on another plane and make an Intelligence (Arcana) check; on a success, cast Plane Shift, and on a failure, travel to a random destination with nearby creatures and objects."
+          "summary": "Name a familiar location on another plane and make an Intelligence (Arcana) check; the result determines where you travel."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "plane-shift",
-          "name": "Переход между планами",
+          "key": "travel-to-another-plane",
+          "name": "Путешествие на другой план",
           "actionType": "action",
           "roll": "none",
-          "summary": "Назовите знакомое место на другом плане и совершите проверку Интеллекта (Магия); при успехе сотворите «Переход между планами», а при провале перенеситесь в случайное место вместе с ближайшими существами и предметами."
+          "summary": "Назовите знакомое место на другом плане и совершите проверку Интеллекта (Магия); результат определяет место перемещения."
         }
       ]
     }
@@ -36,14 +36,14 @@
   "answer": {
     "actions": [
       {
-        "key": "plane-shift",
+        "key": "travel-to-another-plane",
         "name": {
-          "en": "Plane Shift",
-          "ru": "Переход между планами"
+          "en": "Travel to Another Plane",
+          "ru": "Путешествие на другой план"
         },
         "summary": {
-          "en": "Name a familiar location on another plane and make an Intelligence (Arcana) check; on a success, cast Plane Shift, and on a failure, travel to a random destination with nearby creatures and objects.",
-          "ru": "Назовите знакомое место на другом плане и совершите проверку Интеллекта (Магия); при успехе сотворите «Переход между планами», а при провале перенеситесь в случайное место вместе с ближайшими существами и предметами."
+          "en": "Name a familiar location on another plane and make an Intelligence (Arcana) check; the result determines where you travel.",
+          "ru": "Назовите знакомое место на другом плане и совершите проверку Интеллекта (Магия); результат определяет место перемещения."
         },
         "actionType": "action",
         "roll": "none",
@@ -63,23 +63,33 @@
   "gaps": [
     {
       "quote": "make a DC 15 Intelligence (Arcana) check",
-      "reason": "The action's ability check cannot be represented.",
+      "reason": "The action's ability check and its DC cannot be represented.",
       "kind": "other"
     },
     {
-      "quote": "On a successful check, you cast *Plane Shift*.",
+      "quote": "On a successful check, you cast *Plane Shift*",
       "reason": "The item casts a spell.",
       "kind": "spell"
     },
     {
-      "quote": "On a failed check, you and each creature and object within 15 feet of you travel to a random destination determined by rolling 1d100 and consulting the following table.",
-      "reason": "The failed check transports nearby creatures and objects to a randomly determined destination.",
+      "quote": "On a failed check, you and each creature and object within 15 feet of you travel to a random destination determined by rolling 1d100",
+      "reason": "The failed check moves nearby creatures and objects to a randomly determined destination.",
       "kind": "movement"
+    },
+    {
+      "quote": "Random location on an Inner Plane determined by rolling 1d6",
+      "reason": "The destination is determined by an additional random roll.",
+      "kind": "other"
+    },
+    {
+      "quote": "Random location on an Outer Plane determined by rolling 1d8",
+      "reason": "The destination is determined by an additional random roll.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

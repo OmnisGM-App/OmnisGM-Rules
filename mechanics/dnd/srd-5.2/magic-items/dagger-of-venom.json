@@ -3,7 +3,7 @@
   "basedOn": "a09e86689d196e5a",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Coat the Blade",
           "actionType": "bonus",
           "roll": "none",
+          "summary": "Coat the blade with poison for 1 minute or until an attack with it hits a creature.",
           "cost": {
             "amount": 1
           }
@@ -98,6 +99,7 @@
           "name": "Покрыть клинок ядом",
           "actionType": "bonus",
           "roll": "none",
+          "summary": "Покрыть клинок ядом на 1 минуту или до попадания атакой по существу.",
           "cost": {
             "amount": 1
           }
@@ -147,7 +149,7 @@
         }
       },
       "status": {
-        "name": "Клинок, покрытый ядом",
+        "name": "Отравленный клинок",
         "effects": [
           {
             "roll": {
@@ -181,7 +183,10 @@
           "en": "Coat the Blade",
           "ru": "Покрыть клинок ядом"
         },
-        "summary": null,
+        "summary": {
+          "en": "Coat the blade with poison for 1 minute or until an attack with it hits a creature.",
+          "ru": "Покрыть клинок ядом на 1 минуту или до попадания атакой по существу."
+        },
         "actionType": "bonus",
         "roll": "none",
         "ability": null,
@@ -256,7 +261,7 @@
     "status": {
       "name": {
         "en": "Poisoned Blade",
-        "ru": "Клинок, покрытый ядом"
+        "ru": "Отравленный клинок"
       },
       "effects": [
         {
@@ -306,7 +311,7 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "a +1 bonus"
+      "quote": "+1 bonus"
     },
     {
       "value": "2d10",
@@ -319,18 +324,22 @@
     {
       "value": "0",
       "quote": "2d10 Poison damage"
+    },
+    {
+      "value": "1",
+      "quote": "The weapon can't be used this way again until the next dawn."
     }
   ],
   "gaps": [
     {
       "quote": "have the Poisoned condition for 1 minute",
-      "reason": "The condition is applied to the creature hit on a failed save.",
+      "reason": "The condition applies to the creature hit if it fails the saving throw.",
       "kind": "condition"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

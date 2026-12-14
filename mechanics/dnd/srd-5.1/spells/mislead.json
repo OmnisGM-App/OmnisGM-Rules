@@ -3,8 +3,8 @@
   "basedOn": "c5ae4c788a1470ee",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -12,33 +12,73 @@
   "sheet": {
     "en": {
       "status": {
-        "name": "Invisibility",
+        "name": "Mislead",
         "effects": [
           {
             "op": "giveCondition",
             "value": 0,
             "condition": "Invisible"
           }
-        ],
-        "clearsOn": "attackRoll"
+        ]
       }
     },
     "ru": {
       "status": {
-        "name": "Невидимость",
+        "name": "Введение в заблуждение",
         "effects": [
           {
             "op": "giveCondition",
             "value": 0,
             "condition": "Invisible"
           }
-        ],
-        "clearsOn": "attackRoll"
+        ]
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Mislead",
+        "ru": "Введение в заблуждение"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Invisible"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "the invisibility ends if you attack or cast a spell",
+      "reason": "The conditional ending cannot be represented by clearsOn.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You can use your action to move your illusory double up to twice your speed",
+      "reason": "Movement of the double cannot be represented as the bearer's speed.",
+      "kind": "movement"
+    },
+    {
+      "quote": "While you are using its senses, you are blinded and deafened in regard to your own surroundings.",
+      "reason": "The conditional and limited application of these conditions cannot be represented by the status.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

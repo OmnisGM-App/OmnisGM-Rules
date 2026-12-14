@@ -3,8 +3,8 @@
   "basedOn": "f6b99124c23159f2",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -33,8 +33,45 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "6d10",
+        "bonus": null,
+        "type": "Slashing",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "6d10",
+      "quote": "6d10 slashing damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "When a creature enters the wall's area for the first time on a turn or starts its turn there, the creature must make a Dexterity saving throw.",
+      "reason": "The damage and save recur when a creature enters or starts its turn in the wall.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The wall provides three-quarters cover to creatures behind it",
+      "reason": "Situational cover for other creatures cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

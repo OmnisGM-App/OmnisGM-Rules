@@ -3,7 +3,7 @@
   "basedOn": "10cd33b5b491e948",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "command-rope",
-          "name": "Command the Rope",
+          "name": "Command Rope",
           "actionType": "action",
           "roll": "none",
+          "summary": "Command the rope to move toward a destination or manipulate itself.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -67,6 +68,7 @@
           "name": "Приказать верёвке",
           "actionType": "action",
           "roll": "none",
+          "summary": "Прикажите верёвке двигаться к цели или изменить своё положение.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -116,10 +118,13 @@
       {
         "key": "command-rope",
         "name": {
-          "en": "Command the Rope",
+          "en": "Command Rope",
           "ru": "Приказать верёвке"
         },
-        "summary": null,
+        "summary": {
+          "en": "Command the rope to move toward a destination or manipulate itself.",
+          "ru": "Прикажите верёвке двигаться к цели или изменить своё положение."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -192,22 +197,23 @@
     {
       "value": "60",
       "quote": "This 60-foot length of rope"
-    },
-    {
-      "value": "0",
-      "quote": "drops to 0 Hit Points"
     }
   ],
   "gaps": [
     {
+      "quote": "That end moves 10 feet on your turn when you first command it and 10 feet at the start of each of your subsequent turns",
+      "reason": "The rope's movement is not a character speed.",
+      "kind": "movement"
+    },
+    {
       "quote": "The rope has AC 20, HP 20, and Immunity to Poison and Psychic damage. It regains 1 Hit Point every 5 minutes as long as it has at least 1 Hit Point.",
-      "reason": "The rope's own defenses, hit points, and regeneration are not character statistics.",
+      "reason": "The rope's own statistics and healing are not character effects.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

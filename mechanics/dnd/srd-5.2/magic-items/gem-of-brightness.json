@@ -3,7 +3,7 @@
   "basedOn": "57f240ac56fd1b03",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -24,7 +24,7 @@
           "name": "Second Command Word",
           "actionType": "action",
           "roll": "save",
-          "summary": "Fire a beam at a creature; on a failed save, it has the Blinded condition for 1 minute and repeats the save at the end of each turn.",
+          "summary": "Fire a beam at one creature you can see; on a failed save it is Blinded for 1 minute and repeats the save at the end of each turn.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -43,7 +43,7 @@
           "name": "Third Command Word",
           "actionType": "action",
           "roll": "save",
-          "summary": "Creatures in a cone make saves as if struck by the beam.",
+          "summary": "Each creature in the cone saves as if struck by the second command word's beam.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -76,7 +76,7 @@
           "name": "Второе командное слово",
           "actionType": "action",
           "roll": "save",
-          "summary": "Луч поражает существо; при провале спасброска оно получает состояние «Ослеплённый» на 1 минуту и повторяет спасбросок в конце каждого своего хода.",
+          "summary": "Направьте луч на одно видимое существо; при провале спасброска оно ослеплено на 1 минуту и повторяет спасбросок в конце каждого своего хода.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -95,7 +95,7 @@
           "name": "Третье командное слово",
           "actionType": "action",
           "roll": "save",
-          "summary": "Существа в конусе совершают спасбросок, как если бы их поразил луч.",
+          "summary": "Каждое существо в конусе совершает спасбросок, как если бы его поразил луч второго командного слова.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -143,8 +143,8 @@
           "ru": "Второе командное слово"
         },
         "summary": {
-          "en": "Fire a beam at a creature; on a failed save, it has the Blinded condition for 1 minute and repeats the save at the end of each turn.",
-          "ru": "Луч поражает существо; при провале спасброска оно получает состояние «Ослеплённый» на 1 минуту и повторяет спасбросок в конце каждого своего хода."
+          "en": "Fire a beam at one creature you can see; on a failed save it is Blinded for 1 minute and repeats the save at the end of each turn.",
+          "ru": "Направьте луч на одно видимое существо; при провале спасброска оно ослеплено на 1 минуту и повторяет спасбросок в конце каждого своего хода."
         },
         "actionType": "action",
         "roll": "save",
@@ -171,8 +171,8 @@
           "ru": "Третье командное слово"
         },
         "summary": {
-          "en": "Creatures in a cone make saves as if struck by the beam.",
-          "ru": "Существа в конусе совершают спасбросок, как если бы их поразил луч."
+          "en": "Each creature in the cone saves as if struck by the second command word's beam.",
+          "ru": "Каждое существо в конусе совершает спасбросок, как если бы его поразил луч второго командного слова."
         },
         "actionType": "action",
         "roll": "save",
@@ -185,7 +185,7 @@
         },
         "range": {
           "kind": "self",
-          "normal": null,
+          "normal": 30,
           "max": null
         },
         "damageParts": [],
@@ -210,35 +210,39 @@
   "quotes": [
     {
       "value": "50",
-      "quote": "This prism has 50 charges."
+      "quote": "50"
     },
     {
       "value": "1",
-      "quote": "You expend 1 charge"
+      "quote": "1 charge"
     },
     {
       "value": "60",
-      "quote": "within 60 feet"
+      "quote": "60 feet"
     },
     {
       "value": "15",
-      "quote": "DC 15 Constitution saving throw"
+      "quote": "DC 15"
     },
     {
       "value": "5",
-      "quote": "You expend 5 charges"
+      "quote": "5 charges"
+    },
+    {
+      "value": "30",
+      "quote": "30 foot Cone"
     }
   ],
   "gaps": [
     {
-      "quote": "The creature must succeed on a DC 15 Constitution saving throw or have the Blinded condition for 1 minute. The creature repeats the save at the end of each of its turns, ending the effect on itself on a success.",
-      "reason": "The failed-save condition and repeated save apply to a target.",
+      "quote": "have the Blinded condition for 1 minute. The creature repeats the save at the end of each of its turns, ending the effect on itself on a success.",
+      "reason": "The condition and repeated save apply to the target on a failed save.",
       "kind": "condition"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

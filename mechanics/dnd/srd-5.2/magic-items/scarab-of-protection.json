@@ -3,7 +3,7 @@
   "basedOn": "f414f882b26e3eac",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Preservation",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Expend a charge to turn a failed saving throw against a Necromancy spell or a harmful effect originating from an Undead into a success.",
+          "summary": "Turn a failed saving throw against a Necromancy spell or harmful effect from an Undead into a success.",
           "cost": {
             "amount": 1
           }
@@ -63,7 +63,7 @@
           "name": "Сохранение",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Израсходуйте заряд, чтобы превратить проваленный спасбросок против заклинания школы Некромантии или вредоносного эффекта, исходящего от Нежити, в успех.",
+          "summary": "Превратите проваленный спасбросок против заклинания школы Некромантии или вредоносного эффекта Нежити в успех.",
           "cost": {
             "amount": 1
           }
@@ -112,8 +112,8 @@
           "ru": "Сохранение"
         },
         "summary": {
-          "en": "Expend a charge to turn a failed saving throw against a Necromancy spell or a harmful effect originating from an Undead into a success.",
-          "ru": "Израсходуйте заряд, чтобы превратить проваленный спасбросок против заклинания школы Некромантии или вредоносного эффекта, исходящего от Нежити, в успех."
+          "en": "Turn a failed saving throw against a Necromancy spell or harmful effect from an Undead into a success.",
+          "ru": "Превратите проваленный спасбросок против заклинания школы Некромантии или вредоносного эффекта Нежити в успех."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -194,22 +194,18 @@
     {
       "value": "12",
       "quote": "The scarab has 12 charges."
-    },
-    {
-      "value": "0",
-      "quote": "You have Advantage on saving throws against spells."
     }
   ],
   "gaps": [
     {
       "quote": "turn the failed save into a successful one",
-      "reason": "The reaction turns a failed saving throw into a success; this transformation is not represented by an action.",
+      "reason": "The reaction changes a failed saving throw into a success.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

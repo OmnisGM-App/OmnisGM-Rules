@@ -3,7 +3,7 @@
   "basedOn": "df34a171b9fec364",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink Potion",
+          "name": "Drink",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Your Strength score becomes 27 for 1 hour if it is lower than 27."
         }
       ],
       "status": {
@@ -39,9 +40,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
+          "name": "Выпить",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Значение вашей Силы становится равным 27 на 1 час, если оно ниже 27."
         }
       ],
       "status": {
@@ -66,10 +68,13 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink Potion",
-          "ru": "Выпить зелье"
+          "en": "Drink",
+          "ru": "Выпить"
         },
-        "summary": null,
+        "summary": {
+          "en": "Your Strength score becomes 27 for 1 hour if it is lower than 27.",
+          "ru": "Значение вашей Силы становится равным 27 на 1 час, если оно ниже 27."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -120,7 +125,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

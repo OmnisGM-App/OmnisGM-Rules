@@ -3,8 +3,8 @@
   "basedOn": "b4ecd7583a4a5cb4",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,7 +21,8 @@
               "incoming": true
             },
             "op": "disadvantage",
-            "value": 0
+            "value": 0,
+            "when": "optional"
           }
         ]
       }
@@ -37,14 +38,75 @@
               "incoming": true
             },
             "op": "disadvantage",
-            "value": 0
+            "value": 0,
+            "when": "optional"
           }
         ]
       }
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Dispel Evil and Good",
+        "ru": "Рассеивание добра и зла"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": null,
+            "statId": null,
+            "incoming": true,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "disadvantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The creature you touch is no longer charmed, frightened, or possessed by such creatures.",
+      "reason": "Ending these effects on another creature is not represented.",
+      "kind": "condition"
+    },
+    {
+      "quote": "On a hit, you attempt to drive the creature back to its home plane. The creature must succeed on a Charisma saving throw or be sent back to its home plane",
+      "reason": "The Charisma save and planar displacement following the attack are not represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

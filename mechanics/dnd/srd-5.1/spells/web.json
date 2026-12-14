@@ -3,8 +3,8 @@
   "basedOn": "3c970804e0c3b251",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -33,8 +33,55 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "2d4",
+        "bonus": null,
+        "type": "Fire",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2d4",
+      "quote": "2d4 fire damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Each creature that starts its turn in the webs or that enters them during its turn must make a\n\nDexterity saving throw.",
+      "reason": "The recurring area save trigger cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "On a failed save, the creature is restrained as long as it remains in the webs or until it breaks free.",
+      "reason": "The condition is applied through a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "A creature restrained by the webs can use its action to make a Strength check against your spell save DC. If it succeeds, it is no longer restrained.",
+      "reason": "The check to escape cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Any 5-foot cube of webs exposed to fire burns away in 1 round, dealing 2d4 fire damage to any creature that starts its turn in the fire.",
+      "reason": "The conditional area damage trigger cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

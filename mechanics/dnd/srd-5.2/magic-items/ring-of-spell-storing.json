@@ -3,7 +3,7 @@
   "basedOn": "39199236bfc5c97f",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -24,7 +24,7 @@
       "actions": [
         {
           "key": "cast-stored-spell",
-          "name": "Сотворение хранимого заклинания",
+          "name": "Сотворить хранимое заклинание",
           "actionType": "other",
           "roll": "none"
         }
@@ -37,7 +37,7 @@
         "key": "cast-stored-spell",
         "name": {
           "en": "Cast a Stored Spell",
-          "ru": "Сотворение хранимого заклинания"
+          "ru": "Сотворить хранимое заклинание"
         },
         "summary": null,
         "actionType": "other",
@@ -58,28 +58,23 @@
   "gaps": [
     {
       "quote": "The ring can store up to 5 levels worth of spells at a time.",
-      "reason": "The shared capacity for stored spell levels cannot be tracked.",
+      "reason": "The ring stores a changing collection of spells measured in spell levels.",
       "kind": "charges"
     },
     {
-      "quote": "it contains 1d6 − 1 levels of stored spells chosen by the GM",
-      "reason": "The initial stored spells and their rolled total level cannot be represented.",
+      "quote": "When found, it contains 1d6 − 1 levels of stored spells chosen by the GM.",
+      "reason": "The initial stored spells and their total levels are determined separately.",
       "kind": "spell"
     },
     {
-      "quote": "cast a spell of level 1 through 5 into the ring",
-      "reason": "The stored spell and its slot level must be tracked.",
-      "kind": "spell"
-    },
-    {
-      "quote": "you can cast any spell stored in it",
-      "reason": "The ring casts a stored spell using the original caster's spell statistics.",
+      "quote": "While wearing this ring, you can cast any spell stored in it.",
+      "reason": "The stored spell and its original caster's spellcasting values vary.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

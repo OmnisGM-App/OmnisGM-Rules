@@ -3,7 +3,7 @@
   "basedOn": "fa29ae4fdb18d8f2",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -207,7 +207,7 @@
           "against": "Cold",
           "except": null
         },
-        "op": "set",
+        "op": "add",
         "value": 0,
         "dice": null,
         "stat": null,
@@ -238,10 +238,6 @@
       "quote": "The staff has 10 charges."
     },
     {
-      "value": "1d6+4",
-      "quote": "The staff regains 1d6 + 4 expended charges daily at dawn."
-    },
-    {
       "value": "5",
       "quote": "| Cone of Cold | 5           |"
     },
@@ -252,23 +248,27 @@
     {
       "value": "4",
       "quote": "| Ice Storm    | 4           |"
+    },
+    {
+      "value": "1d6+4",
+      "quote": "The staff regains 1d6 + 4 expended charges daily at dawn."
     }
   ],
   "gaps": [
     {
       "quote": "you can cast one of the spells on the following table from it",
-      "reason": "The staff casts spells.",
+      "reason": "The staff casts the listed spells.",
       "kind": "spell"
     },
     {
       "quote": "If you expend the last charge, roll 1d20. On a 1, the staff turns to water and is destroyed.",
-      "reason": "The destruction roll is not represented.",
-      "kind": "other"
+      "reason": "The destruction roll after spending the last charge is not tracked.",
+      "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

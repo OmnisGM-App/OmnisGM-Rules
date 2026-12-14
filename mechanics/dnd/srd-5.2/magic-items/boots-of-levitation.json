@@ -3,7 +3,7 @@
   "basedOn": "a3baf5b0d7554378",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "levitate",
-          "name": "Levitate",
+          "key": "cast-levitate",
+          "name": "Cast Levitate",
           "actionType": "other",
           "roll": "none",
           "range": {
@@ -26,8 +26,8 @@
     "ru": {
       "actions": [
         {
-          "key": "levitate",
-          "name": "Левитация",
+          "key": "cast-levitate",
+          "name": "Сотворить «Левитацию»",
           "actionType": "other",
           "roll": "none",
           "range": {
@@ -40,10 +40,10 @@
   "answer": {
     "actions": [
       {
-        "key": "levitate",
+        "key": "cast-levitate",
         "name": {
-          "en": "Levitate",
-          "ru": "Левитация"
+          "en": "Cast Levitate",
+          "ru": "Сотворить «Левитацию»"
         },
         "summary": null,
         "actionType": "other",
@@ -74,7 +74,7 @@
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

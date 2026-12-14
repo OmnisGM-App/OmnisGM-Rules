@@ -3,162 +3,57 @@
   "basedOn": "1db3e20dc68c2220",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "damageParts": [
-        {
-          "dice": "2d6",
-          "type": "TempHP"
-        }
-      ],
-      "status": {
-        "name": "Enhance Ability",
-        "effects": [
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.con"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.str"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.dex"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.cha"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.int"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.wis"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          }
-        ]
-      }
-    },
-    "ru": {
-      "damageParts": [
-        {
-          "dice": "2d6",
-          "type": "TempHP"
-        }
-      ],
-      "status": {
-        "name": "Улучшение характеристики",
-        "effects": [
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.con"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.str"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.dex"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.cha"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.int"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.wis"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          }
-        ]
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Choose one of the following effects; the target gains that effect until the spell ends.",
+      "reason": "The chosen enhancement and its distinct effects cannot be represented as alternatives in one status.",
+      "kind": "choice"
+    },
+    {
+      "quote": "It also gains 2d6 temporary hit points, which are lost when the spell ends.",
+      "reason": "Temporary hit points are granted only when Bear's Endurance is chosen.",
+      "kind": "choice"
+    },
+    {
+      "quote": "his or her carrying capacity doubles",
+      "reason": "The sheet has no carrying capacity effect.",
+      "kind": "other"
+    },
+    {
+      "quote": "It also doesn't take damage from falling 20 feet or less if it isn't incapacitated.",
+      "reason": "Conditional immunity to falling damage cannot be represented.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "you can target one additional creature for each slot level above 2nd",
+      "reason": "Additional targets at higher slot levels cannot be represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

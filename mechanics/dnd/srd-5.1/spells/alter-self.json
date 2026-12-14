@@ -3,148 +3,57 @@
   "basedOn": "5d4782ab41fe1a1b",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "status": {
-        "name": "Alter Self",
-        "effects": [
-          {
-            "op": "giveStatus",
-            "value": 0,
-            "status": {
-              "name": "Aquatic Adaptation",
-              "effects": []
-            }
-          },
-          {
-            "op": "giveStatus",
-            "value": 0,
-            "status": {
-              "name": "Change Appearance",
-              "effects": []
-            }
-          },
-          {
-            "op": "giveStatus",
-            "value": 0,
-            "status": {
-              "name": "Natural Weapons",
-              "effects": [
-                {
-                  "roll": {
-                    "kind": "action",
-                    "tags": [
-                      "attack",
-                      "weapon"
-                    ],
-                    "slot": "test"
-                  },
-                  "op": "add",
-                  "value": 0,
-                  "terms": [
-                    {
-                      "const": 1
-                    }
-                  ]
-                },
-                {
-                  "roll": {
-                    "kind": "action",
-                    "tags": [
-                      "attack",
-                      "weapon"
-                    ],
-                    "slot": "effect"
-                  },
-                  "op": "add",
-                  "value": 0,
-                  "terms": [
-                    {
-                      "const": 1
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        ]
-      }
-    },
-    "ru": {
-      "status": {
-        "name": "Смена обличья",
-        "effects": [
-          {
-            "op": "giveStatus",
-            "value": 0,
-            "status": {
-              "name": "Водная адаптация",
-              "effects": []
-            }
-          },
-          {
-            "op": "giveStatus",
-            "value": 0,
-            "status": {
-              "name": "Изменение внешности",
-              "effects": []
-            }
-          },
-          {
-            "op": "giveStatus",
-            "value": 0,
-            "status": {
-              "name": "Природное оружие",
-              "effects": [
-                {
-                  "roll": {
-                    "kind": "action",
-                    "tags": [
-                      "attack",
-                      "weapon"
-                    ],
-                    "slot": "test"
-                  },
-                  "op": "add",
-                  "value": 0,
-                  "terms": [
-                    {
-                      "const": 1
-                    }
-                  ]
-                },
-                {
-                  "roll": {
-                    "kind": "action",
-                    "tags": [
-                      "attack",
-                      "weapon"
-                    ],
-                    "slot": "effect"
-                  },
-                  "op": "add",
-                  "value": 0,
-                  "terms": [
-                    {
-                      "const": 1
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        ]
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "When you cast the spell, choose one of the following options, the effects of which last for the duration of the spell. While the spell lasts, you can end one option as an action to gain the benefits of a different one.",
+      "reason": "The selectable and switchable forms cannot be represented.",
+      "kind": "choice"
+    },
+    {
+      "quote": "gain a swimming speed equal to your walking speed",
+      "reason": "A swimming speed derived from walking speed cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "Your unarmed strikes deal 1d6 bludgeoning, piercing, or slashing damage, as appropriate to the natural weapon you chose",
+      "reason": "The replacement damage die and type for the chosen natural weapon cannot be represented.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "you are proficient with your unarmed strikes",
+      "reason": "Proficiency with these unarmed strikes cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "you have a +1 bonus to the attack and damage rolls you make using it",
+      "reason": "The bonuses apply only to the natural weapon created by this form, which cannot be identified by the available roll tags.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

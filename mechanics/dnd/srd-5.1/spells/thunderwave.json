@@ -3,8 +3,8 @@
   "basedOn": "5edae0729ab0dd70",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -49,8 +49,52 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "2d8",
+        "bonus": null,
+        "type": "Thunder",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Thunder",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "2d8",
+      "quote": "takes 2d8 thunder damage"
+    },
+    {
+      "value": "1d8",
+      "quote": "damage increases by 1d8"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "is pushed 10 feet away from you",
+      "reason": "Forced movement of other creatures cannot be represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

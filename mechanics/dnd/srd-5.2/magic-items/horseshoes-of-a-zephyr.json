@@ -3,7 +3,7 @@
   "basedOn": "eec1ad703330a800",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -22,14 +22,19 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "travel for up to 12 hours a day without gaining Exhaustion levels from extended travel",
-      "reason": "The extended travel limit cannot be represented.",
+      "quote": "The creature leaves no tracks and ignores Difficult Terrain.",
+      "reason": "Ignoring Difficult Terrain is not represented as an effect on another creature.",
+      "kind": "movement"
+    },
+    {
+      "quote": "the creature can travel for up to 12 hours a day without gaining Exhaustion levels from extended travel",
+      "reason": "The extended travel benefit is not represented.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

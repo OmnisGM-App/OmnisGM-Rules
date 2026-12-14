@@ -3,7 +3,7 @@
   "basedOn": "6a588555bd75f2de",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -100,6 +100,10 @@
   },
   "quotes": [
     {
+      "value": "0",
+      "quote": "roll a 20 on the d20"
+    },
+    {
       "value": "15",
       "quote": "15 Necrotic damage"
     }
@@ -112,13 +116,13 @@
     },
     {
       "quote": "you gain Temporary Hit Points equal to the amount of Necrotic damage taken",
-      "reason": "Temporary Hit Points gained from the damage on a roll of 20 cannot be represented.",
+      "reason": "Temporary Hit Points depend on damage dealt.",
       "kind": "crit"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

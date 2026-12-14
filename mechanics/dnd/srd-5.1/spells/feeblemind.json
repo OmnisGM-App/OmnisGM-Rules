@@ -3,8 +3,8 @@
   "basedOn": "652aa0ec9ad2c17d",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -83,8 +83,91 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "int",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "4d6",
+        "bonus": null,
+        "type": "Psychic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Feeblemind",
+        "ru": "Помрачение"
+      },
+      "effects": [
+        {
+          "target": "abilities.int.score",
+          "roll": null,
+          "defence": null,
+          "op": "set",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "abilities.cha.score",
+          "roll": null,
+          "defence": null,
+          "op": "set",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "4d6",
+      "quote": "4d6 psychic damage"
+    },
+    {
+      "value": "1",
+      "quote": "Intelligence and Charisma scores become 1"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "At the end of every 30 days, the creature can repeat its saving throw against this spell.",
+      "reason": "The repeat save against the spell and its 30-day interval cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The creature can't cast spells, activate magic items, understand language, or communicate in any intelligible way.",
+      "reason": "These restrictions cannot be represented as status effects.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

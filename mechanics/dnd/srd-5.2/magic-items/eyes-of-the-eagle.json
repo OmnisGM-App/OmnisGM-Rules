@@ -3,7 +3,7 @@
   "basedOn": "22125f836e98a126",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -78,13 +78,13 @@
   "gaps": [
     {
       "quote": "In conditions of clear visibility, you can make out details of even extremely distant creatures and objects as small as 2 feet across.",
-      "reason": "The sheet has no address for this situational visual capability.",
+      "reason": "The sheet has no address for this situational visual detail.",
       "kind": "sense"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

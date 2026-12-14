@@ -3,7 +3,7 @@
   "basedOn": "bbf0617df1a84799",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,14 +17,18 @@
           "name": "Toss the Sword",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "The sword hovers, flies, and attacks a creature."
+          "summary": "Toss the weapon; it hovers, flies up to 30 feet, and attacks a creature within 5 feet of itself."
         },
         {
-          "key": "direct",
-          "name": "Direct the Sword",
+          "key": "move-and-attack",
+          "name": "Move the Sword",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Move the hovering sword and optionally make it attack."
+          "summary": "Move the hovering weapon up to 30 feet to a spot within 30 feet of you and optionally attack a creature within 5 feet of it.",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          }
         }
       ]
     },
@@ -35,14 +39,18 @@
           "name": "Подбросить меч",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Меч парит, летит и атакует существо."
+          "summary": "Подбросить оружие; оно парит, летит на расстояние до 30 футов и атакует существо в пределах 5 футов от себя."
         },
         {
-          "key": "direct",
-          "name": "Направить меч",
+          "key": "move-and-attack",
+          "name": "Переместить меч",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Переместите парящий меч и при желании заставьте его атаковать."
+          "summary": "Переместить парящее оружие на расстояние до 30 футов к месту в пределах 30 футов от вас и при желании атаковать существо в пределах 5 футов от него.",
+          "range": {
+            "kind": "distance",
+            "normal": 30
+          }
         }
       ]
     }
@@ -56,8 +64,8 @@
           "ru": "Подбросить меч"
         },
         "summary": {
-          "en": "The sword hovers, flies, and attacks a creature.",
-          "ru": "Меч парит, летит и атакует существо."
+          "en": "Toss the weapon; it hovers, flies up to 30 feet, and attacks a creature within 5 feet of itself.",
+          "ru": "Подбросить оружие; оно парит, летит на расстояние до 30 футов и атакует существо в пределах 5 футов от себя."
         },
         "actionType": "bonus",
         "roll": "attack",
@@ -69,20 +77,24 @@
         "costMax": null
       },
       {
-        "key": "direct",
+        "key": "move-and-attack",
         "name": {
-          "en": "Direct the Sword",
-          "ru": "Направить меч"
+          "en": "Move the Sword",
+          "ru": "Переместить меч"
         },
         "summary": {
-          "en": "Move the hovering sword and optionally make it attack.",
-          "ru": "Переместите парящий меч и при желании заставьте его атаковать."
+          "en": "Move the hovering weapon up to 30 feet to a spot within 30 feet of you and optionally attack a creature within 5 feet of it.",
+          "ru": "Переместить парящее оружие на расстояние до 30 футов к месту в пределах 30 футов от вас и при желании атаковать существо в пределах 5 футов от него."
         },
         "actionType": "bonus",
         "roll": "attack",
         "ability": null,
         "save": null,
-        "range": null,
+        "range": {
+          "kind": "distance",
+          "normal": 30,
+          "max": null
+        },
         "damageParts": [],
         "cost": null,
         "costMax": null
@@ -92,27 +104,27 @@
     "uses": null,
     "status": null
   },
-  "quotes": [],
+  "quotes": [
+    {
+      "value": "30",
+      "quote": "another spot within 30 feet of you"
+    }
+  ],
   "gaps": [
     {
       "quote": "flies up to 30 feet, and attacks one creature of your choice within 5 feet of itself",
-      "reason": "The weapon moves and attacks from its own position.",
-      "kind": "movement"
-    },
-    {
-      "quote": "fly up to 30 feet to another spot within 30 feet of you",
-      "reason": "The weapon's movement and position are not tracked.",
+      "reason": "The weapon moves independently and attacks a target measured from its own position.",
       "kind": "movement"
     },
     {
       "quote": "After the hovering weapon attacks for the fourth time",
-      "reason": "The sheet cannot track the number of attacks before the weapon returns.",
+      "reason": "The sheet cannot track the hovering weapon's attack count.",
       "kind": "count"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

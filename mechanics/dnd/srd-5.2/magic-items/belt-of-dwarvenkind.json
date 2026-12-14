@@ -3,7 +3,7 @@
   "basedOn": "f7b5cbfe991b6435",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -113,34 +113,43 @@
   },
   "quotes": [
     {
+      "value": "0",
+      "quote": "Advantage"
+    },
+    {
       "value": "2",
       "quote": "Constitution increases by 2"
     },
     {
       "value": "20",
-      "quote": "to a maximum of 20"
+      "quote": "maximum of 20"
     }
   ],
   "gaps": [
     {
-      "quote": "If you aren't a dwarf or duergar, you gain the following additional benefits while wearing the belt",
+      "quote": "If you aren't a dwarf or duergar, you gain the following additional benefits while wearing the belt:",
       "reason": "The additional benefits depend on the wearer's ancestry, which the sheet cannot gate.",
       "kind": "other"
     },
     {
       "quote": "You have Darkvision with a range of 60 feet.",
-      "reason": "This Darkvision is conditional on the wearer's ancestry.",
+      "reason": "This Darkvision is granted only to wearers who aren't dwarves or duergar.",
       "kind": "sense"
     },
     {
-      "quote": "You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition.",
-      "reason": "These benefits are conditional on the wearer's ancestry.",
+      "quote": "You have Resistance to Poison damage.",
+      "reason": "This resistance is granted only to wearers who aren't dwarves or duergar.",
+      "kind": "other"
+    },
+    {
+      "quote": "You also have Advantage on saving throws you make to avoid or end the Poisoned condition.",
+      "reason": "This advantage is granted only to wearers who aren't dwarves or duergar.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "62912faa680f3865",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Elemental Compulsion",
           "actionType": "action",
           "roll": "save",
+          "summary": "Try to compel an Elemental you can see.",
           "save": {
             "ability": "wis",
             "dc": 18,
@@ -32,7 +33,6 @@
           "name": "Chain Lightning",
           "actionType": "other",
           "roll": "none",
-          "summary": "Air ring.",
           "cost": {
             "amount": 3
           }
@@ -41,15 +41,13 @@
           "key": "feather-fall",
           "name": "Feather Fall",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Air ring."
+          "roll": "none"
         },
         {
           "key": "gust-of-wind",
           "name": "Gust of Wind",
           "actionType": "other",
           "roll": "none",
-          "summary": "Air ring.",
           "cost": {
             "amount": 2
           }
@@ -59,7 +57,6 @@
           "name": "Wind Wall",
           "actionType": "other",
           "roll": "none",
-          "summary": "Air ring.",
           "cost": {
             "amount": 1
           }
@@ -69,7 +66,6 @@
           "name": "Earthquake",
           "actionType": "other",
           "roll": "none",
-          "summary": "Earth ring.",
           "cost": {
             "amount": 5
           }
@@ -79,7 +75,6 @@
           "name": "Stone Shape",
           "actionType": "other",
           "roll": "none",
-          "summary": "Earth ring.",
           "cost": {
             "amount": 2
           }
@@ -89,7 +84,6 @@
           "name": "Stoneskin",
           "actionType": "other",
           "roll": "none",
-          "summary": "Earth ring.",
           "cost": {
             "amount": 3
           }
@@ -99,7 +93,6 @@
           "name": "Wall of Stone",
           "actionType": "other",
           "roll": "none",
-          "summary": "Earth ring.",
           "cost": {
             "amount": 3
           }
@@ -109,7 +102,6 @@
           "name": "Burning Hands",
           "actionType": "other",
           "roll": "none",
-          "summary": "Fire ring.",
           "cost": {
             "amount": 1
           }
@@ -119,7 +111,6 @@
           "name": "Fireball",
           "actionType": "other",
           "roll": "none",
-          "summary": "Fire ring.",
           "cost": {
             "amount": 2
           }
@@ -129,7 +120,6 @@
           "name": "Fire Storm",
           "actionType": "other",
           "roll": "none",
-          "summary": "Fire ring.",
           "cost": {
             "amount": 4
           }
@@ -139,7 +129,6 @@
           "name": "Wall of Fire",
           "actionType": "other",
           "roll": "none",
-          "summary": "Fire ring.",
           "cost": {
             "amount": 3
           }
@@ -149,7 +138,6 @@
           "name": "Create or Destroy Water",
           "actionType": "other",
           "roll": "none",
-          "summary": "Water ring.",
           "cost": {
             "amount": 1
           }
@@ -159,7 +147,6 @@
           "name": "Ice Storm",
           "actionType": "other",
           "roll": "none",
-          "summary": "Water ring.",
           "cost": {
             "amount": 2
           }
@@ -169,7 +156,6 @@
           "name": "Tsunami",
           "actionType": "other",
           "roll": "none",
-          "summary": "Water ring.",
           "cost": {
             "amount": 5
           }
@@ -179,7 +165,6 @@
           "name": "Wall of Ice",
           "actionType": "other",
           "roll": "none",
-          "summary": "Water ring.",
           "cost": {
             "amount": 3
           }
@@ -189,7 +174,6 @@
           "name": "Water Walk",
           "actionType": "other",
           "roll": "none",
-          "summary": "Water ring.",
           "cost": {
             "amount": 2
           }
@@ -235,6 +219,7 @@
           "name": "Принуждение стихий",
           "actionType": "action",
           "roll": "save",
+          "summary": "Попытайтесь подчинить Элементаля, которого видите.",
           "save": {
             "ability": "wis",
             "dc": 18,
@@ -250,7 +235,6 @@
           "name": "Цепная молния",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо воздуха.",
           "cost": {
             "amount": 3
           }
@@ -259,15 +243,13 @@
           "key": "feather-fall",
           "name": "Падение пёрышком",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Кольцо воздуха."
+          "roll": "none"
         },
         {
           "key": "gust-of-wind",
           "name": "Порыв ветра",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо воздуха.",
           "cost": {
             "amount": 2
           }
@@ -277,7 +259,6 @@
           "name": "Стена ветра",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо воздуха.",
           "cost": {
             "amount": 1
           }
@@ -287,7 +268,6 @@
           "name": "Землетрясение",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо земли.",
           "cost": {
             "amount": 5
           }
@@ -297,7 +277,6 @@
           "name": "Изменение формы камня",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо земли.",
           "cost": {
             "amount": 2
           }
@@ -307,7 +286,6 @@
           "name": "Каменная кожа",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо земли.",
           "cost": {
             "amount": 3
           }
@@ -317,7 +295,6 @@
           "name": "Каменная стена",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо земли.",
           "cost": {
             "amount": 3
           }
@@ -327,7 +304,6 @@
           "name": "Огненные руки",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо огня.",
           "cost": {
             "amount": 1
           }
@@ -337,7 +313,6 @@
           "name": "Огненный шар",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо огня.",
           "cost": {
             "amount": 2
           }
@@ -347,7 +322,6 @@
           "name": "Огненная буря",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо огня.",
           "cost": {
             "amount": 4
           }
@@ -357,7 +331,6 @@
           "name": "Стена огня",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо огня.",
           "cost": {
             "amount": 3
           }
@@ -367,7 +340,6 @@
           "name": "Сотворение или уничтожение воды",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо воды.",
           "cost": {
             "amount": 1
           }
@@ -377,7 +349,6 @@
           "name": "Град",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо воды.",
           "cost": {
             "amount": 2
           }
@@ -387,7 +358,6 @@
           "name": "Цунами",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо воды.",
           "cost": {
             "amount": 5
           }
@@ -397,7 +367,6 @@
           "name": "Стена льда",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо воды.",
           "cost": {
             "amount": 3
           }
@@ -407,7 +376,6 @@
           "name": "Хождение по воде",
           "actionType": "other",
           "roll": "none",
-          "summary": "Кольцо воды.",
           "cost": {
             "amount": 2
           }
@@ -455,7 +423,10 @@
           "en": "Elemental Compulsion",
           "ru": "Принуждение стихий"
         },
-        "summary": null,
+        "summary": {
+          "en": "Try to compel an Elemental you can see.",
+          "ru": "Попытайтесь подчинить Элементаля, которого видите."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -480,10 +451,7 @@
           "en": "Chain Lightning",
           "ru": "Цепная молния"
         },
-        "summary": {
-          "en": "Air ring.",
-          "ru": "Кольцо воздуха."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -499,10 +467,7 @@
           "en": "Feather Fall",
           "ru": "Падение пёрышком"
         },
-        "summary": {
-          "en": "Air ring.",
-          "ru": "Кольцо воздуха."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -518,10 +483,7 @@
           "en": "Gust of Wind",
           "ru": "Порыв ветра"
         },
-        "summary": {
-          "en": "Air ring.",
-          "ru": "Кольцо воздуха."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -537,10 +499,7 @@
           "en": "Wind Wall",
           "ru": "Стена ветра"
         },
-        "summary": {
-          "en": "Air ring.",
-          "ru": "Кольцо воздуха."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -556,10 +515,7 @@
           "en": "Earthquake",
           "ru": "Землетрясение"
         },
-        "summary": {
-          "en": "Earth ring.",
-          "ru": "Кольцо земли."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -575,10 +531,7 @@
           "en": "Stone Shape",
           "ru": "Изменение формы камня"
         },
-        "summary": {
-          "en": "Earth ring.",
-          "ru": "Кольцо земли."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -594,10 +547,7 @@
           "en": "Stoneskin",
           "ru": "Каменная кожа"
         },
-        "summary": {
-          "en": "Earth ring.",
-          "ru": "Кольцо земли."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -613,10 +563,7 @@
           "en": "Wall of Stone",
           "ru": "Каменная стена"
         },
-        "summary": {
-          "en": "Earth ring.",
-          "ru": "Кольцо земли."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -632,10 +579,7 @@
           "en": "Burning Hands",
           "ru": "Огненные руки"
         },
-        "summary": {
-          "en": "Fire ring.",
-          "ru": "Кольцо огня."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -651,10 +595,7 @@
           "en": "Fireball",
           "ru": "Огненный шар"
         },
-        "summary": {
-          "en": "Fire ring.",
-          "ru": "Кольцо огня."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -670,10 +611,7 @@
           "en": "Fire Storm",
           "ru": "Огненная буря"
         },
-        "summary": {
-          "en": "Fire ring.",
-          "ru": "Кольцо огня."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -689,10 +627,7 @@
           "en": "Wall of Fire",
           "ru": "Стена огня"
         },
-        "summary": {
-          "en": "Fire ring.",
-          "ru": "Кольцо огня."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -708,10 +643,7 @@
           "en": "Create or Destroy Water",
           "ru": "Сотворение или уничтожение воды"
         },
-        "summary": {
-          "en": "Water ring.",
-          "ru": "Кольцо воды."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -727,10 +659,7 @@
           "en": "Ice Storm",
           "ru": "Град"
         },
-        "summary": {
-          "en": "Water ring.",
-          "ru": "Кольцо воды."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -746,10 +675,7 @@
           "en": "Tsunami",
           "ru": "Цунами"
         },
-        "summary": {
-          "en": "Water ring.",
-          "ru": "Кольцо воды."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -765,10 +691,7 @@
           "en": "Wall of Ice",
           "ru": "Стена льда"
         },
-        "summary": {
-          "en": "Water ring.",
-          "ru": "Кольцо воды."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -784,10 +707,7 @@
           "en": "Water Walk",
           "ru": "Хождение по воде"
         },
-        "summary": {
-          "en": "Water ring.",
-          "ru": "Кольцо воды."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -865,16 +785,12 @@
   },
   "quotes": [
     {
-      "value": "0",
-      "quote": "Feather Fall (0 charges)"
+      "value": "60",
+      "quote": "within 60 feet"
     },
     {
       "value": "18",
       "quote": "DC 18 Wisdom saving throw"
-    },
-    {
-      "value": "60",
-      "quote": "within 60 feet of yourself"
     },
     {
       "value": "5",
@@ -887,6 +803,10 @@
     {
       "value": "3",
       "quote": "Chain Lightning (3 charges)"
+    },
+    {
+      "value": "0",
+      "quote": "Feather Fall (0 charges)"
     },
     {
       "value": "2",
@@ -904,23 +824,28 @@
   "gaps": [
     {
       "quote": "the Elemental has the Charmed condition until the start your next turn",
-      "reason": "The condition applies to the target on a failed save.",
+      "reason": "The condition is applied to the target on a failed save.",
       "kind": "condition"
     },
     {
-      "quote": "additional properties corresponding to the ring's linked Elemental Plane",
-      "reason": "The linked plane determines additional defenses, movement, and other benefits.",
+      "quote": "you benefit from additional properties corresponding to the ring's linked Elemental Plane",
+      "reason": "The linked plane determines which defenses and movement benefits apply; the sheet cannot encode that selection.",
       "kind": "choice"
     },
     {
-      "quote": "you can cast a spell from it",
-      "reason": "The available spells depend on the linked plane and have a specified save DC.",
+      "quote": "you have a Fly Speed equal to your Speed and can hover",
+      "reason": "A fly speed equal to the holder's speed cannot be represented as a fixed speed.",
+      "kind": "movement"
+    },
+    {
+      "quote": "the spell, which has a save DC of 18",
+      "reason": "The ring sets the save DC for its spells.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

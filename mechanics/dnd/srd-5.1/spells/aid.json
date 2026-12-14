@@ -3,8 +3,8 @@
   "basedOn": "6544a14ae2cf3e9b",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -45,8 +45,69 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Aid",
+        "ru": "Помощь"
+      },
+      "effects": [
+        {
+          "target": "hp.max",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 5,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "5",
+      "quote": "increase by 5"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Choose up to three creatures within range.",
+      "reason": "The target count cannot be represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "Each target's hit point maximum and current hit points increase by 5 for the duration.",
+      "reason": "The increase to current hit points is not a healing roll or a persistent sheet-number effect.",
+      "kind": "other"
+    },
+    {
+      "quote": "a target's hit points increase by an additional 5 for each slot level above 2nd",
+      "reason": "Scaling the hit point maximum and current hit point increases by slot level cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

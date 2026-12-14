@@ -3,7 +3,7 @@
   "basedOn": "e4be5942a033bb5a",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -265,7 +265,7 @@
     },
     {
       "value": "1d6",
-      "quote": "it regains 1d6 expended charges daily at dawn"
+      "quote": "it regains 1d6 expended charges daily at dawn."
     },
     {
       "value": "1",
@@ -287,13 +287,13 @@
   "gaps": [
     {
       "quote": "cast the spell associated with it (save DC 17)",
-      "reason": "The cube casts the spells listed in its table with a specified save DC.",
+      "reason": "Each face casts its associated spell with a specified save DC.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

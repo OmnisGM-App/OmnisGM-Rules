@@ -3,8 +3,8 @@
   "basedOn": "90fb13597ed473e9",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "cha",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On a success, the target resists your efforts to possess it, and you can't attempt to possess it again for 24 hours.",
+      "reason": "The restriction on repeated possession attempts is not tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "Your game statistics are replaced by the statistics of the creature, though you retain your alignment and your Intelligence, Wisdom, and Charisma scores.",
+      "reason": "Replacing the caster's statistics with those of another creature is not supported.",
+      "kind": "other"
+    },
+    {
+      "quote": "If the host body dies while you're in it, the creature dies, and you must make a Charisma saving throw against your own spellcasting DC.",
+      "reason": "The conditional saving throw and its outcome are not tracked.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

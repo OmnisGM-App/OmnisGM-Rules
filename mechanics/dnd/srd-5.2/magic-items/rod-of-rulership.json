@@ -3,7 +3,7 @@
   "basedOn": "5018585222d7195c",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Command Obedience",
           "actionType": "action",
           "roll": "save",
+          "summary": "Present the rod and command obedience from creatures you can see.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -46,6 +47,7 @@
           "name": "Потребовать повиновения",
           "actionType": "action",
           "roll": "save",
+          "summary": "Предъявите жезл и потребуйте повиновения от существ, которых видите.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -77,7 +79,10 @@
           "en": "Command Obedience",
           "ru": "Потребовать повиновения"
         },
-        "summary": null,
+        "summary": {
+          "en": "Present the rod and command obedience from creatures you can see.",
+          "ru": "Предъявите жезл и потребуйте повиновения от существ, которых видите."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -104,7 +109,7 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "1"
+        "dawn": "all"
       },
       "maxDice": null,
       "manual": null
@@ -134,7 +139,7 @@
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

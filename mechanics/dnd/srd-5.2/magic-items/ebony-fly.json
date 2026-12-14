@@ -3,7 +3,7 @@
   "basedOn": "053a7e7a5282d9c1",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "throw-figurine",
+          "key": "summon",
           "name": "Throw the Figurine",
           "actionType": "action",
           "roll": "none",
-          "summary": "Throw the figurine to a point on the ground, where it becomes a Giant Fly.",
+          "summary": "Throw the figurine to a point on the ground, transforming it into a Giant Fly for up to 12 hours.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -36,11 +36,11 @@
     "ru": {
       "actions": [
         {
-          "key": "throw-figurine",
+          "key": "summon",
           "name": "Бросить фигурку",
           "actionType": "action",
           "roll": "none",
-          "summary": "Бросьте фигурку в точку на земле, где она станет гигантской мухой.",
+          "summary": "Бросьте фигурку в точку на земле, превратив её в гигантскую муху на срок до 12 часов.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -60,14 +60,14 @@
   "answer": {
     "actions": [
       {
-        "key": "throw-figurine",
+        "key": "summon",
         "name": {
           "en": "Throw the Figurine",
           "ru": "Бросить фигурку"
         },
         "summary": {
-          "en": "Throw the figurine to a point on the ground, where it becomes a Giant Fly.",
-          "ru": "Бросьте фигурку в точку на земле, где она станет гигантской мухой."
+          "en": "Throw the figurine to a point on the ground, transforming it into a Giant Fly for up to 12 hours.",
+          "ru": "Бросьте фигурку в точку на земле, превратив её в гигантскую муху на срок до 12 часов."
         },
         "actionType": "action",
         "roll": "none",
@@ -111,13 +111,13 @@
     },
     {
       "value": "2 days",
-      "quote": "until 2 days have passed"
+      "quote": "2 days"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

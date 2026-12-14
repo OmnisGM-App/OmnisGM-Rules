@@ -3,7 +3,7 @@
   "basedOn": "6dc81e816a36a147",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -60,7 +60,7 @@
       "actions": [
         {
           "key": "regain-hit-points",
-          "name": "Восстановление хитов",
+          "name": "Восстановить хиты",
           "actionType": "action",
           "roll": "none",
           "summary": "Восстановите 2d4 + 2 хита.",
@@ -109,7 +109,7 @@
         "key": "regain-hit-points",
         "name": {
           "en": "Regain Hit Points",
-          "ru": "Восстановление хитов"
+          "ru": "Восстановить хиты"
         },
         "summary": {
           "en": "Regain 2d4 + 2 Hit Points.",
@@ -189,12 +189,16 @@
     {
       "value": "1",
       "quote": "Once used"
+    },
+    {
+      "value": "next dawn",
+      "quote": "the next dawn"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

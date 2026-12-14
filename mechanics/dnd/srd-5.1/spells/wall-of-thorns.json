@@ -3,8 +3,8 @@
   "basedOn": "2d1397684a567710",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -18,6 +18,10 @@
         {
           "dice": "7d8",
           "type": "Piercing"
+        },
+        {
+          "dice": "7d8",
+          "type": "Slashing"
         }
       ],
       "higherLevels": {
@@ -25,6 +29,10 @@
           {
             "dice": "1d8",
             "type": "Piercing"
+          },
+          {
+            "dice": "1d8",
+            "type": "Slashing"
           }
         ]
       }
@@ -37,6 +45,10 @@
         {
           "dice": "7d8",
           "type": "Piercing"
+        },
+        {
+          "dice": "7d8",
+          "type": "Slashing"
         }
       ],
       "higherLevels": {
@@ -44,13 +56,80 @@
           {
             "dice": "1d8",
             "type": "Piercing"
+          },
+          {
+            "dice": "1d8",
+            "type": "Slashing"
           }
         ]
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "7d8",
+        "bonus": null,
+        "type": "Piercing",
+        "typeChoices": null,
+        "spellMod": false
+      },
+      {
+        "dice": "7d8",
+        "bonus": null,
+        "type": "Slashing",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Piercing",
+        "typeChoices": null,
+        "spellMod": false
+      },
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Slashing",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "7d8",
+      "quote": "7d8 piercing damage"
+    },
+    {
+      "value": "1d8",
+      "quote": "both types of damage increase by 1d8"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "For every 1 foot a creature moves through the wall, it must spend 4 feet of movement.",
+      "reason": "The movement cost through the wall cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "the first time a creature enters the wall on a turn or ends its turn there, the creature must make a Dexterity saving throw. It takes 7d8 slashing damage on a failed save, or half as much damage on a successful one.",
+      "reason": "The recurring area trigger for the slashing damage cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

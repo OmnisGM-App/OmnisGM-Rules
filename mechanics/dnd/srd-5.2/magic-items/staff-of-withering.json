@@ -3,7 +3,7 @@
   "basedOn": "32d568d461cfb321",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "withering-strike",
-          "name": "Withering Strike",
+          "key": "withering",
+          "name": "Withering",
           "actionType": "other",
           "roll": "save",
           "summary": "On a hit, expend a charge to deal extra Necrotic damage and force a Constitution saving throw.",
@@ -47,11 +47,11 @@
     "ru": {
       "actions": [
         {
-          "key": "withering-strike",
-          "name": "Удар увядания",
+          "key": "withering",
+          "name": "Увядание",
           "actionType": "other",
           "roll": "save",
-          "summary": "При попадании израсходовать заряд, чтобы нанести дополнительный некротический урон и вызвать спасбросок Телосложения.",
+          "summary": "При попадании израсходуйте заряд, чтобы нанести дополнительный некротический урон и заставить цель совершить спасбросок Телосложения.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -82,14 +82,14 @@
   "answer": {
     "actions": [
       {
-        "key": "withering-strike",
+        "key": "withering",
         "name": {
-          "en": "Withering Strike",
-          "ru": "Удар увядания"
+          "en": "Withering",
+          "ru": "Увядание"
         },
         "summary": {
           "en": "On a hit, expend a charge to deal extra Necrotic damage and force a Constitution saving throw.",
-          "ru": "При попадании израсходовать заряд, чтобы нанести дополнительный некротический урон и вызвать спасбросок Телосложения."
+          "ru": "При попадании израсходуйте заряд, чтобы нанести дополнительный некротический урон и заставить цель совершить спасбросок Телосложения."
         },
         "actionType": "other",
         "roll": "save",
@@ -129,11 +129,11 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "This staff has 3 charges"
+      "quote": "has 3 charges"
     },
     {
       "value": "1d3",
-      "quote": "regains 1d3 expended charges daily at dawn."
+      "quote": "regains 1d3 expended charges daily at dawn"
     },
     {
       "value": "1",
@@ -141,7 +141,7 @@
     },
     {
       "value": "2d10",
-      "quote": "an extra 2d10 Necrotic damage"
+      "quote": "extra 2d10 Necrotic damage"
     },
     {
       "value": "15",
@@ -151,13 +151,13 @@
   "gaps": [
     {
       "quote": "On a failed save, the target has Disadvantage for 1 hour on any ability check or saving throw that uses Strength or Constitution.",
-      "reason": "The failed save applies penalties to another creature.",
-      "kind": "condition"
+      "reason": "The failed save applies a temporary roll penalty to another creature.",
+      "kind": "rider"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

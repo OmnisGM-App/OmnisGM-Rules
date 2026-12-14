@@ -3,7 +3,7 @@
   "basedOn": "81609ec729a9cf45",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "summon-lion",
-          "name": "Summon Lion",
+          "key": "activate-figurine",
+          "name": "Activate Figurine",
           "actionType": "action",
           "roll": "none",
-          "summary": "Throw one figurine or both simultaneously to summon lions for up to 1 hour.",
+          "summary": "Throw one or both figurines to become lions.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -36,11 +36,11 @@
     "ru": {
       "actions": [
         {
-          "key": "summon-lion",
-          "name": "Призвать льва",
+          "key": "activate-figurine",
+          "name": "Активация фигурки",
           "actionType": "action",
           "roll": "none",
-          "summary": "Бросьте одну фигурку или обе одновременно, чтобы призвать львов на срок до 1 часа.",
+          "summary": "Бросьте одну или обе фигурки, чтобы они стали львами.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -60,14 +60,14 @@
   "answer": {
     "actions": [
       {
-        "key": "summon-lion",
+        "key": "activate-figurine",
         "name": {
-          "en": "Summon Lion",
-          "ru": "Призвать льва"
+          "en": "Activate Figurine",
+          "ru": "Активация фигурки"
         },
         "summary": {
-          "en": "Throw one figurine or both simultaneously to summon lions for up to 1 hour.",
-          "ru": "Бросьте одну фигурку или обе одновременно, чтобы призвать львов на срок до 1 часа."
+          "en": "Throw one or both figurines to become lions.",
+          "ru": "Бросьте одну или обе фигурки, чтобы они стали львами."
         },
         "actionType": "action",
         "roll": "none",
@@ -103,27 +103,27 @@
   "quotes": [
     {
       "value": "60",
-      "quote": "within 60 feet of yourself"
+      "quote": "60 feet"
     },
     {
       "value": "1",
       "quote": "Once a lion has been used"
     },
     {
-      "value": "7 days",
-      "quote": "until 7 days have passed"
+      "value": "7",
+      "quote": "7 days"
     }
   ],
   "gaps": [
     {
       "quote": "You can use one figurine or both simultaneously.",
-      "reason": "Each figurine has its own use and recharge; both can be activated together.",
+      "reason": "Each figurine has its own use and both can be activated simultaneously.",
       "kind": "count"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

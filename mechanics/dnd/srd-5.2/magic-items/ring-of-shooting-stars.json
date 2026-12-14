@@ -3,7 +3,7 @@
   "basedOn": "f3dfa16267e06f08",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -318,7 +318,7 @@
     },
     {
       "value": "120",
-      "quote": "within 120 feet"
+      "quote": "within 120 feet of yourself"
     },
     {
       "value": "3",
@@ -326,7 +326,7 @@
     },
     {
       "value": "60",
-      "quote": "within 60 feet"
+      "quote": "within 60 feet of yourself"
     },
     {
       "value": "15",
@@ -339,34 +339,34 @@
   ],
   "gaps": [
     {
-      "quote": "cast *Dancing Lights* or *Light* from the ring",
-      "reason": "The ring casts spells.",
+      "quote": "You can cast *Dancing Lights* or *Light* from the ring.",
+      "reason": "The ring casts these spells.",
       "kind": "spell"
     },
     {
       "quote": "cast *Faerie Fire* from the ring",
-      "reason": "The ring casts a spell.",
+      "reason": "The ring casts this spell.",
       "kind": "spell"
     },
     {
       "quote": "create up to four 3-foot-diameter spheres of lightning",
-      "reason": "The number of spheres is a choice.",
+      "reason": "The number of spheres cannot be tracked.",
       "kind": "count"
     },
     {
       "quote": "The first time the sphere comes within 5 feet of a creature other than you that isn't behind Total Cover, the sphere discharges lightning at that creature and disappears.",
-      "reason": "The sphere's triggered save and damage, which depends on the number created, cannot be represented as a recurring trigger.",
+      "reason": "The triggered discharge and damage that depends on the number of spheres cannot be represented by the creation or movement action.",
       "kind": "trigger"
     },
     {
-      "quote": "For every charge you expend, you launch a glowing mote of light",
+      "quote": "For every charge you expend, you launch a glowing mote of light from the ring at a point you can see within 60 feet of yourself.",
       "reason": "The number of motes depends on charges spent.",
       "kind": "count"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "05a3e4fb2b826d07",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "animate-figurine",
-          "name": "Animate Figurine",
+          "key": "transform",
+          "name": "Transform",
           "actionType": "action",
           "roll": "none",
+          "summary": "Throw a figurine to a point on the ground, transforming it into a creature.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -27,10 +28,11 @@
     "ru": {
       "actions": [
         {
-          "key": "animate-figurine",
-          "name": "Оживить фигурку",
+          "key": "transform",
+          "name": "Превращение",
           "actionType": "action",
           "roll": "none",
+          "summary": "Бросьте фигурку в точку на земле, превратив её в существо.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -42,12 +44,15 @@
   "answer": {
     "actions": [
       {
-        "key": "animate-figurine",
+        "key": "transform",
         "name": {
-          "en": "Animate Figurine",
-          "ru": "Оживить фигурку"
+          "en": "Transform",
+          "ru": "Превращение"
         },
-        "summary": null,
+        "summary": {
+          "en": "Throw a figurine to a point on the ground, transforming it into a creature.",
+          "ru": "Бросьте фигурку в точку на земле, превратив её в существо."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -69,13 +74,13 @@
   "quotes": [
     {
       "value": "60",
-      "quote": "within 60 feet"
+      "quote": "within 60 feet of yourself"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

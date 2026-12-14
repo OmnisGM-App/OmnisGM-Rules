@@ -3,8 +3,8 @@
   "basedOn": "1f27e9c9b4ceed64",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -26,14 +26,38 @@
           },
           {
             "roll": {
+              "kind": "action",
+              "tags": [
+                "check"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
               "kind": "stat",
               "statId": [
+                "initiative",
+                "deathSave",
                 "checks.str",
                 "checks.dex",
                 "checks.con",
                 "checks.int",
                 "checks.wis",
                 "checks.cha",
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha",
+                "attack.spell.str",
+                "attack.spell.dex",
+                "attack.spell.con",
+                "attack.spell.int",
+                "attack.spell.wis",
+                "attack.spell.cha",
                 "skills.Acrobatics",
                 "skills.Animal Handling",
                 "skills.Arcana",
@@ -52,21 +76,6 @@
                 "skills.Sleight of Hand",
                 "skills.Stealth",
                 "skills.Survival"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.str",
-                "saves.dex",
-                "saves.con",
-                "saves.int",
-                "saves.wis",
-                "saves.cha"
               ]
             },
             "op": "advantage",
@@ -99,14 +108,38 @@
           },
           {
             "roll": {
+              "kind": "action",
+              "tags": [
+                "check"
+              ]
+            },
+            "op": "advantage",
+            "value": 0
+          },
+          {
+            "roll": {
               "kind": "stat",
               "statId": [
+                "initiative",
+                "deathSave",
                 "checks.str",
                 "checks.dex",
                 "checks.con",
                 "checks.int",
                 "checks.wis",
                 "checks.cha",
+                "saves.str",
+                "saves.dex",
+                "saves.con",
+                "saves.int",
+                "saves.wis",
+                "saves.cha",
+                "attack.spell.str",
+                "attack.spell.dex",
+                "attack.spell.con",
+                "attack.spell.int",
+                "attack.spell.wis",
+                "attack.spell.cha",
                 "skills.Acrobatics",
                 "skills.Animal Handling",
                 "skills.Arcana",
@@ -132,21 +165,6 @@
           },
           {
             "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.str",
-                "saves.dex",
-                "saves.con",
-                "saves.int",
-                "saves.wis",
-                "saves.cha"
-              ]
-            },
-            "op": "advantage",
-            "value": 0
-          },
-          {
-            "roll": {
               "kind": "action",
               "incoming": true
             },
@@ -157,8 +175,88 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Foresight",
+        "ru": "Предвидение"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "d20",
+            "tags": null,
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "advantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": null,
+            "statId": null,
+            "incoming": true,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "disadvantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "the target can't be surprised",
+      "reason": "Immunity to surprise has no corresponding effect.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "This spell immediately ends if you cast it again before its duration ends.",
+      "reason": "The status cannot track ending when the caster casts the spell again.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }
