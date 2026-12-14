@@ -7,7 +7,7 @@
     "pack": 1
   },
   "by": "codex",
-  "reviewed": false,
+  "reviewed": true,
   "status": "done",
   "sheet": {
     "en": {
@@ -180,31 +180,6 @@
                     "dice": "2d6",
                     "type": "Fire"
                   }
-                }
-              ]
-            }
-          },
-          {
-            "op": "giveStatus",
-            "value": 0,
-            "status": {
-              "name": "Button 5",
-              "effects": [
-                {
-                  "roll": {
-                    "kind": "stat",
-                    "statId": [
-                      "skills.Athletics"
-                    ]
-                  },
-                  "op": "add",
-                  "value": 0,
-                  "terms": [
-                    {
-                      "const": 10
-                    }
-                  ],
-                  "when": "optional"
                 }
               ]
             }
@@ -382,31 +357,6 @@
                     "dice": "2d6",
                     "type": "Fire"
                   }
-                }
-              ]
-            }
-          },
-          {
-            "op": "giveStatus",
-            "value": 0,
-            "status": {
-              "name": "Кнопка 5",
-              "effects": [
-                {
-                  "roll": {
-                    "kind": "stat",
-                    "statId": [
-                      "skills.Athletics"
-                    ]
-                  },
-                  "op": "add",
-                  "value": 0,
-                  "terms": [
-                    {
-                      "const": 10
-                    }
-                  ],
-                  "when": "optional"
                 }
               ]
             }
@@ -735,44 +685,6 @@
           "conditions": null,
           "turnRoll": null,
           "repeatSave": null
-        },
-        {
-          "name": {
-            "en": "Button 5",
-            "ru": "Кнопка 5"
-          },
-          "effects": [
-            {
-              "target": null,
-              "roll": {
-                "kind": "stat",
-                "tags": null,
-                "statId": [
-                  "skills.Athletics"
-                ],
-                "incoming": false,
-                "slot": null,
-                "own": false
-              },
-              "defence": null,
-              "op": "add",
-              "value": 10,
-              "dice": null,
-              "stat": null,
-              "when": [
-                "optional"
-              ],
-              "types": null,
-              "defaultType": null,
-              "incomingCrit": null,
-              "cap": null,
-              "part": null
-            }
-          ],
-          "clearsOn": null,
-          "conditions": null,
-          "turnRoll": null,
-          "repeatSave": null
         }
       ]
     }
@@ -841,6 +753,11 @@
       "quote": "A fiery blade sprouts from the end opposite the rod's flanged head",
       "reason": "The mace's attack and damage bonus does not apply to the blade form.",
       "kind": "other"
+    },
+    {
+      "quote": "a button's effect lasts until you push a different button",
+      "reason": "Only one button acts at a time; the Button 5 bonus to Strength (Athletics) checks would stack with the Button 1 blade on one status, so it stays text.",
+      "kind": "choice"
     }
   ],
   "run": {
