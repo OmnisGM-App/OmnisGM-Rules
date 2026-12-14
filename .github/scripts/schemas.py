@@ -1591,8 +1591,72 @@ INLINE_MECHANICS_SCHEMA = {
 }
 
 
+def _with_key(schema: dict, key: str, value: dict) -> dict:
+    if "oneOf" in schema:
+        return {**schema, "oneOf": [_with_key(branch, key, value) for branch in schema["oneOf"]]}
+    return {**schema, "properties": {**schema["properties"], key: value}}
+
+
 def with_mechanics(schema: dict) -> dict:
     """`schema` of a record (or each branch of its `oneOf`) that also allows its `mechanics` key."""
-    if "oneOf" in schema:
-        return {**schema, "oneOf": [with_mechanics(branch) for branch in schema["oneOf"]]}
-    return {**schema, "properties": {**schema["properties"], "mechanics": INLINE_MECHANICS_SCHEMA}}
+    return _with_key(schema, "mechanics", INLINE_MECHANICS_SCHEMA)
+
+
+# Mapper file under mapped/<game>/<srd dir>/<resource>/<slug>.json (Table#2568). A string of `data` may stand as a text
+# reference `{"$text": <JSON pointer into the record>}`; where it lands is the importer's check.
+_HASH = {"type": "string", "pattern": "^[0-9a-f]{16}$"}
+_HASH_PAIR = {
+    "type": "object", "additionalProperties": False, "required": ["en", "ru"],
+    "properties": {"en": _HASH, "ru": {"anyOf": [_HASH, {"type": "null"}]}},
+}
+_MAPPED_DATA = {
+    "$id": "urn:omnisgm:mapped-data",
+    "type": "object",
+    "additionalProperties": {"$ref": "#/$defs/value"},
+    "$defs": {"value": {"anyOf": [
+        {"type": ["string", "number", "boolean", "null"]},
+        {"type": "array", "items": {"$ref": "#/$defs/value"}},
+        {"type": "object", "additionalProperties": False, "required": ["$text"],
+         "properties": {"$text": {"type": "string", "pattern": "^(/([^~/]|~[01])*)+$"}}},
+        {"type": "object", "not": {"required": ["$text"]}, "additionalProperties": {"$ref": "#/$defs/value"}},
+    ]}},
+}
+_MAPPED_PART = {
+    "category": {"type": "string", "minLength": 1},
+    "subcategory": {"anyOf": [{"type": "string", "minLength": 1}, {"type": "null"}]},
+    "data": _MAPPED_DATA,
+    "mechanics": {"const": True},
+}
+_MAPPED_ENVELOPE = {
+    "basedOn": _HASH_PAIR,
+    "deps": {"type": "object", "propertyNames": {"pattern": "^[a-z0-9-]+/[a-z0-9-]+$"}, "additionalProperties": _HASH_PAIR},
+    "mapper": {"type": "object", "additionalProperties": False, "required": ["version"],
+               "properties": {"version": {"type": "integer", "minimum": 1}}},
+}
+_MAPPED_LANG = {"type": "object", "additionalProperties": False, "required": ["category", "subcategory", "data"],
+                "properties": _MAPPED_PART}
+MAPPED_SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": ["slug", "format", "basedOn", "deps", "mapper", "en", "ru"],
+    "properties": {
+        "slug": {"type": "string", "minLength": 1},
+        "format": {"const": 1},
+        **_MAPPED_ENVELOPE,
+        "en": _MAPPED_LANG,
+        "ru": _MAPPED_LANG,
+    },
+}
+
+# The `mapped` key of a record: `mapped.inline` of its file, one language.
+INLINE_MAPPED_SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": ["basedOn", "deps", "mapper", "category", "subcategory", "data"],
+    "properties": {**_MAPPED_ENVELOPE, **_MAPPED_PART},
+}
+
+
+def with_mapped(schema: dict) -> dict:
+    """`schema` of a record (or each branch of its `oneOf`) that also allows its `mapped` key."""
+    return _with_key(schema, "mapped", INLINE_MAPPED_SCHEMA)

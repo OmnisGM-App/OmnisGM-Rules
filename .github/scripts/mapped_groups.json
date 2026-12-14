@@ -1,0 +1,32 @@
+{
+  "srd52": {
+    "actions": "actions",
+    "ammunition": "equipment",
+    "areas-of-effect": "areas-of-effect",
+    "armor": "armor",
+    "backgrounds": "backgrounds",
+    "conditions": "conditions",
+    "equipment": "equipment",
+    "feats": "feats",
+    "magic-items": "magic-items",
+    "masteries": "masteries",
+    "mounts": "mounts",
+    "rules-terms": "rules-terms",
+    "services": "services",
+    "species": "species",
+    "spells": "spells",
+    "vehicles": "vehicles",
+    "weapon-properties": "weapon-properties",
+    "weapons": "weapons"
+  },
+  "srd51": {
+    "ammunition": "equipment",
+    "armor": "armor",
+    "conditions": "conditions",
+    "equipment": "equipment",
+    "magic-items": "magic-items",
+    "spells": "spells",
+    "weapon-properties": "weapon-properties",
+    "weapons": "weapons"
+  }
+}

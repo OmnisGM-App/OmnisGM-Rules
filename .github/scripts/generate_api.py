@@ -38,7 +38,8 @@ from parsers import (parse_spells, parse_monsters, parse_proficiency_by_cr, pars
                      parse_table_terms, parse_languages, parse_price_tables, parse_toolbox)
 from parsers.base import slugify
 from parsers.spell import parse_area_51
-from schemas import MECHANICS_SCHEMA, RESOURCE_SCHEMAS, SYSTEM_SCHEMA, with_mechanics
+from schemas import MAPPED_SCHEMA, MECHANICS_SCHEMA, RESOURCE_SCHEMAS, SYSTEM_SCHEMA, with_mapped, with_mechanics
+import mapped
 import mechanics
 from choices import SCHOOLS, attach_choices, build_choice_lists
 from kits import attach_kits
@@ -1190,6 +1191,8 @@ def main():
                         help="Сборка сайта: писать и ресурсы, которых нет в публичном API (SITE_ONLY)")
     parser.add_argument("--mechanics-root", default=str(mechanics.DEFAULT_ROOT),
                         help="Root of the mechanics files (Table#2042); read for --game dnd")
+    parser.add_argument("--mapped-root", default=str(mapped.DEFAULT_ROOT),
+                        help="Root of the mapper files (Table#2568); read for --game dnd")
     parser.add_argument("--emit-sources", default=None,
                         help="Path to write {ver/lang/resource: [source .md paths]} JSON")
     args = parser.parse_args()
@@ -1466,10 +1469,31 @@ def main():
                     sys.exit(1)
         mechanics.attach(all_data, mechanics_tree)
 
+    # Mapper files, served inline the same way (Table#2568); whether a file is fresh is check_mapped.py's report.
+    mapped_carriers: set[tuple[str, str]] = set()
+    if SYSTEM == "dnd" and not args.site_data:
+        try:
+            mapped_tree = mapped.load_tree(Path(args.mapped_root), SYSTEM, SOURCES)
+        except ValueError as exc:
+            print(f"\nMapper tree error: {exc}", file=sys.stderr)
+            sys.exit(1)
+        if jsonschema is not None and not args.no_validate:
+            for (ver, resource), items in sorted(mapped_tree.items()):
+                validate_entities(items, MAPPED_SCHEMA, resource, f"{ver}/mapped")
+        for (ver, resource), items in sorted(mapped_tree.items()):
+            for item in items:
+                errors = mapped.file_errors(item)
+                if errors:
+                    print(f"\nMapper file error in {ver}/mapped — {resource}, entity '{item['slug']}':\n  {errors[0]}", file=sys.stderr)
+                    sys.exit(1)
+        mapped_carriers = mapped.attach(all_data, mapped_tree)
+
     def record_schema(ver: str, resource: str) -> dict | None:
-        """The schema a record of `resource` is validated and published with; a Codex resource allows `mechanics`."""
+        """The schema a record of `resource` is validated and published with: `mechanics` for a Codex resource, `mapped` for a resource whose records carry a mapper file."""
         schema = RESOURCE_SCHEMAS.get(resource)
-        return with_mechanics(schema) if schema and (ver, resource) in mechanics_tree else schema
+        if schema and (ver, resource) in mechanics_tree:
+            schema = with_mechanics(schema)
+        return with_mapped(schema) if schema and (ver, resource) in mapped_carriers else schema
 
     # Write files and collect hierarchy info
     file_count = 0

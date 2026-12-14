@@ -200,6 +200,10 @@ jobs:
         run: python3 .github/scripts/test_mechanics.py
       - name: Unit — mechanics files against the API (changed, complete)
         run: python3 .github/scripts/test_check_mechanics.py
+      - name: Unit — mapper files (record hash, schema, inline key)
+        run: python3 .github/scripts/test_mapped.py
+      - name: Unit — mapper files against the API (freshness report)
+        run: python3 .github/scripts/test_check_mapped.py
 
       - name: Validate JSON API schema
         run: |
@@ -231,6 +235,10 @@ jobs:
           python3 .github/scripts/check_mechanics.py --api "$RUNNER_TEMP/api-validate" --changed "origin/$BASE_REF" || rc=1
           python3 .github/scripts/check_mechanics.py --api "$RUNNER_TEMP/api-validate" --complete --labels "$PR_LABELS" || rc=1
           exit $rc
+
+      # A report: stale mapper files are rewritten by Table's refresh run, a content PR is not stopped by them (Table#2568).
+      - name: Mapper files — freshness report
+        run: python3 .github/scripts/check_mapped.py --api "$RUNNER_TEMP/api-validate"
 
       # Инварианты сборки <meta description> markdown-страниц (#213): сниппет берётся из
       # вступления/структуры страницы, а не из служебной таблицы или куска CSS. На живом
