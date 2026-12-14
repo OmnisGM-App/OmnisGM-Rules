@@ -44,7 +44,11 @@ for lang in ("en", "ru"):
     for resource, count in (("classes", 12), ("backgrounds", 4)):
         records = FIXTURE[lang]["records"][resource]
         eq(f"{lang} {resource}: records", len(records), count)
-        got = records_kits(resource, records, FIXTURE["en"]["records"][resource], EN, catalog(lang))
+        try:
+            got = records_kits(resource, records, FIXTURE["en"]["records"][resource], EN, catalog(lang))
+        except KitError as err:
+            failures.append(f"{lang} {resource}: the port refuses a line the Table parser reads: {err}")
+            continue
         for slug, kits in got.items():
             eq(f"{lang} {resource}/{slug}: kits as Table parses them", kits, FIXTURE[lang]["kits"][f"{resource}/{slug}"])
             if not jsonschema.Draft7Validator(KIT_SCHEMA).is_valid(kits):
