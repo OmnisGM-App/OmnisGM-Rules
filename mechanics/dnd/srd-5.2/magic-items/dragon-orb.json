@@ -3,7 +3,7 @@
   "basedOn": "80248550b0709f17",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,8 +17,7 @@
           "name": "Peer into the Orb",
           "actionType": "action",
           "roll": "save",
-          "summary": "Make a DC 15 Charisma saving throw to control the orb; on a failure, it charms you while you remain attuned.",
-          "ability": "cha",
+          "summary": "Make a DC 15 Charisma saving throw to control the orb; on a failure, the orb Charms you while you remain attuned.",
           "save": {
             "ability": "cha",
             "dc": 15,
@@ -30,6 +29,7 @@
           "name": "Cure Wounds",
           "actionType": "other",
           "roll": "none",
+          "summary": "Cast the level 9 version of Cure Wounds.",
           "cost": {
             "amount": 4
           }
@@ -63,6 +63,7 @@
           "name": "Scrying",
           "actionType": "other",
           "roll": "none",
+          "summary": "Cast Scrying with save DC 18.",
           "cost": {
             "amount": 3
           }
@@ -72,7 +73,7 @@
           "name": "Call Dragons",
           "actionType": "action",
           "roll": "none",
-          "summary": "Issue a telepathic call to chromatic dragons within 40 miles. This property cannot be used again for 1 hour."
+          "summary": "Issue a telepathic call to Chromatic dragons within 40 miles; this property can't be used again for 1 hour."
         }
       ],
       "uses": {
@@ -93,8 +94,7 @@
           "name": "Заглянуть в сферу",
           "actionType": "action",
           "roll": "save",
-          "summary": "Совершите спасбросок Харизмы СЛ 15, чтобы управлять сферой; при провале она очаровывает вас, пока вы настроены на неё.",
-          "ability": "cha",
+          "summary": "Совершите спасбросок Харизмы СЛ 15, чтобы управлять сферой; при провале сфера Очаровывает вас, пока вы настроены на неё.",
           "save": {
             "ability": "cha",
             "dc": 15,
@@ -106,6 +106,7 @@
           "name": "Лечение ран",
           "actionType": "other",
           "roll": "none",
+          "summary": "Сотворите Лечение ран 9-го уровня.",
           "cost": {
             "amount": 4
           }
@@ -139,6 +140,7 @@
           "name": "Наблюдение",
           "actionType": "other",
           "roll": "none",
+          "summary": "Сотворите Наблюдение со СЛ спасброска 18.",
           "cost": {
             "amount": 3
           }
@@ -148,7 +150,7 @@
           "name": "Призыв драконов",
           "actionType": "action",
           "roll": "none",
-          "summary": "Издать телепатический зов хроматическим драконам в пределах 40 миль. Свойство нельзя использовать снова в течение 1 часа."
+          "summary": "Издайте телепатический зов к хроматическим драконам в пределах 40 миль; свойство нельзя использовать снова в течение 1 часа."
         }
       ],
       "uses": {
@@ -172,12 +174,12 @@
           "ru": "Заглянуть в сферу"
         },
         "summary": {
-          "en": "Make a DC 15 Charisma saving throw to control the orb; on a failure, it charms you while you remain attuned.",
-          "ru": "Совершите спасбросок Харизмы СЛ 15, чтобы управлять сферой; при провале она очаровывает вас, пока вы настроены на неё."
+          "en": "Make a DC 15 Charisma saving throw to control the orb; on a failure, the orb Charms you while you remain attuned.",
+          "ru": "Совершите спасбросок Харизмы СЛ 15, чтобы управлять сферой; при провале сфера Очаровывает вас, пока вы настроены на неё."
         },
         "actionType": "action",
         "roll": "save",
-        "ability": "cha",
+        "ability": null,
         "save": {
           "ability": "cha",
           "dcFrom": null,
@@ -195,7 +197,10 @@
           "en": "Cure Wounds",
           "ru": "Лечение ран"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast the level 9 version of Cure Wounds.",
+          "ru": "Сотворите Лечение ран 9-го уровня."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -259,7 +264,10 @@
           "en": "Scrying",
           "ru": "Наблюдение"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Scrying with save DC 18.",
+          "ru": "Сотворите Наблюдение со СЛ спасброска 18."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -276,8 +284,8 @@
           "ru": "Призыв драконов"
         },
         "summary": {
-          "en": "Issue a telepathic call to chromatic dragons within 40 miles. This property cannot be used again for 1 hour.",
-          "ru": "Издать телепатический зов хроматическим драконам в пределах 40 миль. Свойство нельзя использовать снова в течение 1 часа."
+          "en": "Issue a telepathic call to Chromatic dragons within 40 miles; this property can't be used again for 1 hour.",
+          "ru": "Издайте телепатический зов к хроматическим драконам в пределах 40 миль; свойство нельзя использовать снова в течение 1 часа."
         },
         "actionType": "action",
         "roll": "none",
@@ -309,79 +317,79 @@
       "quote": "DC 15 Charisma saving throw"
     },
     {
+      "value": "4",
+      "quote": "| Cure Wounds (level 9 version) | 4"
+    },
+    {
+      "value": "1",
+      "quote": "| Daylight                      | 1"
+    },
+    {
+      "value": "2",
+      "quote": "| Death Ward                    | 2"
+    },
+    {
+      "value": "0",
+      "quote": "| Detect Magic                  | 0"
+    },
+    {
+      "value": "3",
+      "quote": "| Scrying (save DC 18)          | 3"
+    },
+    {
       "value": "7",
       "quote": "The orb has 7 charges"
     },
     {
       "value": "1d4+3",
       "quote": "regains 1d4 + 3 expended charges daily at dawn"
-    },
-    {
-      "value": "4",
-      "quote": "Cure Wounds (level 9 version) | 4"
-    },
-    {
-      "value": "1",
-      "quote": "Daylight                      | 1"
-    },
-    {
-      "value": "2",
-      "quote": "Death Ward                    | 2"
-    },
-    {
-      "value": "0",
-      "quote": "Detect Magic                  | 0"
-    },
-    {
-      "value": "3",
-      "quote": "Scrying (save DC 18)          | 3"
     }
   ],
   "gaps": [
     {
-      "quote": "On a failed save, the orb imposes the Charmed condition on you for as long as you remain attuned to it.",
-      "reason": "The condition applies on a failed save, rather than as a toggled status.",
+      "quote": "On a failed save, the orb imposes the Charmed condition on you for as long as you remain attuned to it",
+      "reason": "The condition depends on the outcome of the orb's saving throw.",
       "kind": "condition"
     },
     {
       "quote": "the orb casts *Suggestion* on you at will (save DC 18)",
-      "reason": "The orb casts a spell on the attuned creature.",
+      "reason": "The orb casts a spell on the Charmed bearer.",
       "kind": "spell"
     },
     {
-      "quote": "Cure Wounds (level 9 version) | 4",
-      "reason": "The item casts Cure Wounds at level 9.",
+      "quote": "| Cure Wounds (level 9 version) | 4",
+      "reason": "The item casts Cure Wounds.",
       "kind": "spell"
     },
     {
-      "quote": "Daylight                      | 1",
+      "quote": "| Daylight                      | 1",
       "reason": "The item casts Daylight.",
       "kind": "spell"
     },
     {
-      "quote": "Death Ward                    | 2",
+      "quote": "| Death Ward                    | 2",
       "reason": "The item casts Death Ward.",
       "kind": "spell"
     },
     {
-      "quote": "Detect Magic                  | 0",
+      "quote": "| Detect Magic                  | 0",
       "reason": "The item casts Detect Magic.",
       "kind": "spell"
     },
     {
-      "quote": "Scrying (save DC 18)          | 3",
+      "quote": "| Scrying (save DC 18)          | 3",
       "reason": "The item casts Scrying with a stated save DC.",
       "kind": "spell"
     },
     {
-      "quote": "Once you have used this property, it can't be used again for 1 hour.",
-      "reason": "The separate Call Dragons cooldown cannot share the orb's charge resource.",
+      "quote": "Once you have used this property, it can't be used again for 1 hour",
+      "reason": "The separate recharge for Call Dragons cannot be tracked alongside the orb's charges.",
       "kind": "recharge"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

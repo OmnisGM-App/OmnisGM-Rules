@@ -3,8 +3,8 @@
   "basedOn": "168157811e931bb1",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,42 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "be paralyzed for the duration",
+      "reason": "A condition imposed by a failed saving throw is not represented as a status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "At the end of each of its turns, the target can make another Wisdom saving throw",
+      "reason": "A repeated save against the caster's spell save DC is not tracked.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "you can target one additional creature for each slot level above 5th",
+      "reason": "Additional targets at higher slot levels are not tracked.",
+      "kind": "count"
+    },
+    {
+      "quote": "The creatures must be within 30 feet of each other when you target them",
+      "reason": "The restriction on spacing between targets is not tracked.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

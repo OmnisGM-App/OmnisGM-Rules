@@ -3,7 +3,7 @@
   "basedOn": "9ce6e671e8dad777",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Charm Person",
           "actionType": "other",
           "roll": "none",
-          "summary": "Expend charges to cast Charm Person; each additional charge increases the spell's level by one.",
+          "summary": "Expend charges to cast Charm Person; each additional charge increases its level by one.",
           "cost": {
             "amount": 1
           }
@@ -38,7 +38,7 @@
           "name": "Очарование личности",
           "actionType": "other",
           "roll": "none",
-          "summary": "Израсходуйте заряды, чтобы сотворить «Очарование личности»; каждый дополнительный заряд повышает уровень заклинания на один.",
+          "summary": "Потратьте заряды, чтобы сотворить «Очарование личности»; каждый дополнительный заряд повышает уровень заклинания на один.",
           "cost": {
             "amount": 1
           }
@@ -62,8 +62,8 @@
           "ru": "Очарование личности"
         },
         "summary": {
-          "en": "Expend charges to cast Charm Person; each additional charge increases the spell's level by one.",
-          "ru": "Израсходуйте заряды, чтобы сотворить «Очарование личности»; каждый дополнительный заряд повышает уровень заклинания на один."
+          "en": "Expend charges to cast Charm Person; each additional charge increases its level by one.",
+          "ru": "Потратьте заряды, чтобы сотворить «Очарование личности»; каждый дополнительный заряд повышает уровень заклинания на один."
         },
         "actionType": "other",
         "roll": "none",
@@ -96,19 +96,23 @@
     },
     {
       "value": "1",
-      "quote": "expend 1 or more charges"
+      "quote": "1 or more charges"
+    },
+    {
+      "value": "all",
+      "quote": "The lenses regain all expended charges daily at dawn."
     }
   ],
   "gaps": [
     {
       "quote": "cast *Charm Person* (save DC 13)",
-      "reason": "The item casts a spell with a specified save DC.",
+      "reason": "The item casts a spell with a stated save DC.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "662778001bf6c83e",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Breath Weapon",
           "actionType": "action",
           "roll": "save",
-          "summary": "Replace an attack with a damaging breath.",
+          "summary": "Exhale energy in a cone or line; damage type depends on your ancestry.",
           "save": {
             "ability": "dex",
             "dcFrom": "con",
@@ -35,7 +35,10 @@
           "name": "Draconic Flight",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Sprout spectral wings for 10 minutes."
+          "summary": "At level 5, sprout spectral wings for 10 minutes.",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "uses": {
@@ -69,7 +72,7 @@
           "name": "Драконье дыхание",
           "actionType": "action",
           "roll": "save",
-          "summary": "Замените атаку драконьим дыханием, наносящим урон.",
+          "summary": "Выдохните энергию конусом или линией; тип урона зависит от происхождения.",
           "save": {
             "ability": "dex",
             "dcFrom": "con",
@@ -87,7 +90,10 @@
           "name": "Драконий полёт",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Отрастите призрачные крылья на 10 минут."
+          "summary": "Начиная с 5-го уровня, отрастите призрачные крылья на 10 минут.",
+          "cost": {
+            "amount": 1
+          }
         }
       ],
       "uses": {
@@ -124,8 +130,8 @@
           "ru": "Драконье дыхание"
         },
         "summary": {
-          "en": "Replace an attack with a damaging breath.",
-          "ru": "Замените атаку драконьим дыханием, наносящим урон."
+          "en": "Exhale energy in a cone or line; damage type depends on your ancestry.",
+          "ru": "Выдохните энергию конусом или линией; тип урона зависит от происхождения."
         },
         "actionType": "action",
         "roll": "save",
@@ -152,8 +158,8 @@
           "ru": "Драконий полёт"
         },
         "summary": {
-          "en": "Sprout spectral wings for 10 minutes.",
-          "ru": "Отрастите призрачные крылья на 10 минут."
+          "en": "At level 5, sprout spectral wings for 10 minutes.",
+          "ru": "Начиная с 5-го уровня, отрастите призрачные крылья на 10 минут."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -161,7 +167,7 @@
         "save": null,
         "range": null,
         "damageParts": [],
-        "cost": null,
+        "cost": 1,
         "costMax": null
       }
     ],
@@ -213,43 +219,35 @@
       "quote": "replace one of your attacks"
     },
     {
-      "value": "PB",
-      "quote": "a number of times equal to your Proficiency Bonus"
-    },
-    {
-      "value": "all",
-      "quote": "regain all expended uses when you finish a Long Rest"
-    },
-    {
       "value": "0",
-      "quote": "During that time, you have a Fly Speed equal to your Speed"
+      "quote": "Fly Speed equal to your Speed"
     }
   ],
   "gaps": [
     {
-      "quote": "Choose the kind of dragon from the Draconic Ancestors table",
-      "reason": "The ancestry determines the breath damage type and resistance.",
+      "quote": "On a failed save, a creature takes 1d10 damage of the type determined by your Draconic Ancestry trait.",
+      "reason": "Damage type depends on a prior ancestry choice.",
       "kind": "choice"
     },
     {
-      "quote": "a creature takes 1d10 damage of the type determined by your Draconic Ancestry trait",
-      "reason": "The damage type depends on the ancestry choice.",
-      "kind": "choice"
-    },
-    {
-      "quote": "This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10)",
+      "quote": "This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10).",
       "reason": "Breath damage scales with character level.",
       "kind": "damage-roll"
     },
     {
-      "quote": "Once you use this trait, you can't use it again until you finish a Long Rest",
-      "reason": "Draconic Flight has a separate once-per-Long-Rest use.",
-      "kind": "charges"
+      "quote": "You have Resistance to the damage type determined by your Draconic Ancestry trait.",
+      "reason": "Resistance depends on the ancestry choice.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Once you use this trait, you can't use it again until you finish a Long Rest.",
+      "reason": "Draconic Flight has a separate once-per-Long-Rest use from Breath Weapon.",
+      "kind": "count"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

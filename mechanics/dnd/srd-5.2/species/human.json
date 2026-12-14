@@ -3,7 +3,7 @@
   "basedOn": "3d2753937e5f9670",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -24,13 +24,18 @@
   "gaps": [
     {
       "quote": "You gain Heroic Inspiration whenever you finish a Long Rest.",
-      "reason": "The sheet cannot represent gaining Heroic Inspiration on a rest.",
+      "reason": "The sheet cannot represent gaining Heroic Inspiration on a Long Rest.",
       "kind": "other"
+    },
+    {
+      "quote": "You gain an Origin feat of your choice",
+      "reason": "The sheet cannot represent the Origin feat choice.",
+      "kind": "choice"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

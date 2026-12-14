@@ -3,7 +3,7 @@
   "basedOn": "3da42be667d6ee23",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -112,13 +112,17 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "1 foot"
+      "quote": "a range of 1 foot"
+    },
+    {
+      "value": "0",
+      "quote": "Advantage on Intelligence (Investigation) checks"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

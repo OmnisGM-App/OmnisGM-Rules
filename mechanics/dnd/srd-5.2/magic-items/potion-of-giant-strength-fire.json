@@ -3,7 +3,7 @@
   "basedOn": "5a909d59cc96db51",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -16,11 +16,12 @@
           "key": "drink",
           "name": "Drink",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Your Strength score becomes 25 for 1 hour if it is lower than 25."
         }
       ],
       "status": {
-        "name": "Giant Strength",
+        "name": "Potion of Giant Strength (fire)",
         "effects": [
           {
             "target": "abilities.str.score",
@@ -41,11 +42,12 @@
           "key": "drink",
           "name": "Выпить",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Значение вашей Силы становится равным 25 на 1 час, если оно ниже 25."
         }
       ],
       "status": {
-        "name": "Сила великана",
+        "name": "Зелье силы великана (огненного)",
         "effects": [
           {
             "target": "abilities.str.score",
@@ -69,7 +71,10 @@
           "en": "Drink",
           "ru": "Выпить"
         },
-        "summary": null,
+        "summary": {
+          "en": "Your Strength score becomes 25 for 1 hour if it is lower than 25.",
+          "ru": "Значение вашей Силы становится равным 25 на 1 час, если оно ниже 25."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -84,8 +89,8 @@
     "uses": null,
     "status": {
       "name": {
-        "en": "Giant Strength",
-        "ru": "Сила великана"
+        "en": "Potion of Giant Strength (fire)",
+        "ru": "Зелье силы великана (огненного)"
       },
       "effects": [
         {
@@ -120,7 +125,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

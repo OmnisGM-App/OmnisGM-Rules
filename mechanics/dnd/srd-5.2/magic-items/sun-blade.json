@@ -3,7 +3,7 @@
   "basedOn": "3aeeb043b930600f",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Blade of Radiance",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Cause the blade to spring into existence while grasping the hilt."
+          "summary": "Cause the blade to spring into existence."
         },
         {
           "key": "sunlight",
@@ -102,14 +102,14 @@
           "name": "Клинок сияния",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Сжимая эфес, вызвать появление клинка."
+          "summary": "Вызвать появление клинка."
         },
         {
           "key": "sunlight",
           "name": "Солнечный свет",
           "actionType": "action",
           "roll": "none",
-          "summary": "Расширить или уменьшить свет клинка, пока он существует."
+          "summary": "Увеличить или уменьшить радиус света, пока клинок существует."
         }
       ],
       "effects": [
@@ -190,8 +190,8 @@
           "ru": "Клинок сияния"
         },
         "summary": {
-          "en": "Cause the blade to spring into existence while grasping the hilt.",
-          "ru": "Сжимая эфес, вызвать появление клинка."
+          "en": "Cause the blade to spring into existence.",
+          "ru": "Вызвать появление клинка."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -210,7 +210,7 @@
         },
         "summary": {
           "en": "Expand or reduce the blade's light while the blade persists.",
-          "ru": "Расширить или уменьшить свет клинка, пока он существует."
+          "ru": "Увеличить или уменьшить радиус света, пока клинок существует."
         },
         "actionType": "action",
         "roll": "none",
@@ -339,14 +339,24 @@
       "quote": "+2 bonus"
     },
     {
+      "value": "0",
+      "quote": "deals Radiant damage instead of Slashing damage"
+    },
+    {
       "value": "1d8",
-      "quote": "1d8 Radiant damage"
+      "quote": "extra 1d8 Radiant damage"
     }
   ],
-  "gaps": [],
+  "gaps": [
+    {
+      "quote": "If you are proficient with Longswords or Shortswords, you are proficient with the Sun Blade",
+      "reason": "Conditional weapon proficiency is not represented by an effect.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

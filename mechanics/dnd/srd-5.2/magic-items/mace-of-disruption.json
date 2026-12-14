@@ -3,7 +3,7 @@
   "basedOn": "b614803364401bea",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -98,19 +98,14 @@
   ],
   "gaps": [
     {
-      "quote": "If the target has 25 Hit Points or fewer after taking this damage, it must succeed on a DC 15 Wisdom saving throw or be destroyed.",
-      "reason": "The conditional saving throw and destruction cannot be attached to the damage part.",
+      "quote": "If the target has 25 Hit Points or fewer after taking this damage, it must succeed on a DC 15 Wisdom saving throw or be destroyed. On a successful save, the creature has the Frightened condition until the end of your next turn.",
+      "reason": "The conditional saving throw, destruction, and Frightened condition on a hit cannot be represented.",
       "kind": "rider"
-    },
-    {
-      "quote": "On a successful save, the creature has the Frightened condition until the end of your next turn.",
-      "reason": "The condition is applied to the target on a successful save.",
-      "kind": "condition"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

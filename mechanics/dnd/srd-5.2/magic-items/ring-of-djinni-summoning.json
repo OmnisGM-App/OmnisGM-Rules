@@ -3,7 +3,7 @@
   "basedOn": "cbdef0575b54e54f",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,10 +17,7 @@
           "name": "Summon Djinni",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 120
-          },
+          "summary": "Summon the ring's djinni while wearing the ring.",
           "cost": {
             "amount": 1
           }
@@ -39,10 +36,7 @@
           "name": "Призыв джинна",
           "actionType": "action",
           "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 120
-          },
+          "summary": "Призовите джинна кольца, пока носите кольцо.",
           "cost": {
             "amount": 1
           }
@@ -51,7 +45,7 @@
       "uses": {
         "max": 1,
         "used": 0,
-        "manual": "24 часов"
+        "manual": "24 часа"
       }
     }
   },
@@ -63,16 +57,15 @@
           "en": "Summon Djinni",
           "ru": "Призыв джинна"
         },
-        "summary": null,
+        "summary": {
+          "en": "Summon the ring's djinni while wearing the ring.",
+          "ru": "Призовите джинна кольца, пока носите кольцо."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
         "save": null,
-        "range": {
-          "kind": "distance",
-          "normal": 120,
-          "max": null
-        },
+        "range": null,
         "damageParts": [],
         "cost": 1,
         "costMax": null
@@ -90,25 +83,25 @@
       "maxDice": null,
       "manual": {
         "en": "24 hours",
-        "ru": "24 часов"
+        "ru": "24 часа"
       }
     },
     "status": null
   },
   "quotes": [
     {
-      "value": "120",
-      "quote": "within 120 feet of yourself"
-    },
-    {
       "value": "1",
       "quote": "1 hour"
+    },
+    {
+      "value": "24 hours",
+      "quote": "24 hours"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

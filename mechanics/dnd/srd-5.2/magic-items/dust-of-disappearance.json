@@ -3,7 +3,7 @@
   "basedOn": "efdd4fcb4037301b",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,7 +14,7 @@
       "actions": [
         {
           "key": "throw-dust",
-          "name": "Throw Dust",
+          "name": "Throw the Dust",
           "actionType": "action",
           "roll": "none",
           "summary": "You and creatures and objects in the emanation become Invisible.",
@@ -49,7 +49,7 @@
           "name": "Подбросить пыль",
           "actionType": "action",
           "roll": "none",
-          "summary": "Вы, а также существа и объекты в эманации становитесь невидимыми.",
+          "summary": "Вы, существа и объекты в эманации становитесь невидимыми.",
           "range": {
             "kind": "self"
           },
@@ -80,12 +80,12 @@
       {
         "key": "throw-dust",
         "name": {
-          "en": "Throw Dust",
+          "en": "Throw the Dust",
           "ru": "Подбросить пыль"
         },
         "summary": {
           "en": "You and creatures and objects in the emanation become Invisible.",
-          "ru": "Вы, а также существа и объекты в эманации становитесь невидимыми."
+          "ru": "Вы, существа и объекты в эманации становитесь невидимыми."
         },
         "actionType": "action",
         "roll": "none",
@@ -133,7 +133,7 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "There is enough of it for one use."
+      "quote": "one use"
     },
     {
       "value": "10",
@@ -143,13 +143,13 @@
   "gaps": [
     {
       "quote": "deals damage, or casts a spell",
-      "reason": "The status cannot track these additional ending events.",
+      "reason": "The status also ends when the affected creature deals damage or casts a spell; those endings are not tracked.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

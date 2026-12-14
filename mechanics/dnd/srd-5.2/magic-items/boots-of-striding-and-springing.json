@@ -3,7 +3,7 @@
   "basedOn": "5f214d164ca506bb",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -64,24 +64,24 @@
   "quotes": [
     {
       "value": "30",
-      "quote": "your Speed becomes 30 feet"
+      "quote": "your Speed becomes 30 feet unless your Speed is higher"
     }
   ],
   "gaps": [
     {
       "quote": "your Speed isn't reduced by you carrying weight in excess of your carrying capacity or wearing Heavy Armor",
-      "reason": "The sheet cannot express immunity to these specific Speed reductions.",
+      "reason": "The sheet cannot express these exceptions to speed reductions.",
       "kind": "movement"
     },
     {
       "quote": "Once on each of your turns, you can jump up to 30 feet by spending only 10 feet of movement.",
-      "reason": "The special jump distance and movement cost cannot be represented.",
+      "reason": "The sheet cannot track this jump distance and movement cost.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

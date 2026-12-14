@@ -3,8 +3,8 @@
   "basedOn": "4c6e4675fe78aec5",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,32 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "each creature standing in its area must succeed on a Dexterity saving throw or fall prone",
+      "reason": "The prone condition is applied on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "A creature that enters the area or ends its turn there must also succeed on a Dexterity saving throw or fall prone.",
+      "reason": "The area triggers further saves and can apply the prone condition.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

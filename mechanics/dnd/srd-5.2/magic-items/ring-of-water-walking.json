@@ -3,7 +3,7 @@
   "basedOn": "5d032ef69731760c",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,6 @@
           "name": "Water Walk",
           "actionType": "other",
           "roll": "none",
-          "summary": "Cast Water Walk, targeting only yourself.",
           "range": {
             "kind": "self"
           }
@@ -31,7 +30,6 @@
           "name": "Хождение по воде",
           "actionType": "other",
           "roll": "none",
-          "summary": "Сотворите «Хождение по воде», нацеливаясь только на себя.",
           "range": {
             "kind": "self"
           }
@@ -47,10 +45,7 @@
           "en": "Water Walk",
           "ru": "Хождение по воде"
         },
-        "summary": {
-          "en": "Cast Water Walk, targeting only yourself.",
-          "ru": "Сотворите «Хождение по воде», нацеливаясь только на себя."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -72,14 +67,14 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "you cast *Water Walk* from it",
-      "reason": "The item casts a spell.",
+      "quote": "you cast *Water Walk* from it, targeting only yourself",
+      "reason": "The ring casts a spell.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

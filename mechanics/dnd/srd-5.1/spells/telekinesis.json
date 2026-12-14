@@ -3,18 +3,87 @@
   "basedOn": "eed99861665ac802",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "status": {
+        "name": "Telekinesis",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Restrained"
+          }
+        ]
+      }
+    },
+    "ru": {
+      "status": {
+        "name": "Телекинез",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Restrained"
+          }
+        ]
+      }
+    }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Telekinesis",
+        "ru": "Телекинез"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Restrained"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Make an ability check with your spellcasting ability contested by the creature's Strength check.",
+      "reason": "The contested check is not represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "you move the creature up to 30 feet in any direction",
+      "reason": "Movement of another creature is not represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "On subsequent rounds, you can use your action to attempt to maintain your telekinetic grip on the creature by repeating the contest.",
+      "reason": "The repeated contest to maintain the grip is not represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "you must make an ability check with your spellcasting ability contested by that creature's Strength check",
+      "reason": "The contested check for a held object is not represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

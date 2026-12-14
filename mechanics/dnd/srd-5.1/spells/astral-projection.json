@@ -3,40 +3,52 @@
   "basedOn": "30a5af4a5a137cba",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "status": {
-        "name": "Astral Projection",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Unconscious"
-          }
-        ]
-      }
-    },
-    "ru": {
-      "status": {
-        "name": "Астральная проекция",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Unconscious"
-          }
-        ]
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "You and up to eight willing creatures within range",
+      "reason": "The sheet does not track the number of additional targets.",
+      "kind": "count"
+    },
+    {
+      "quote": "The material body you leave behind is unconscious",
+      "reason": "The sheet cannot apply the condition specifically to the material body left behind.",
+      "kind": "condition"
+    },
+    {
+      "quote": "If the cord is cut-something that can happen only when an effect specifically states that it does-your soul and body are separated, killing you instantly.",
+      "reason": "The sheet cannot track death triggered by cutting the silver cord.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If a creature's original body or its astral form drops to 0 hit points, the spell ends for that creature.",
+      "reason": "The sheet cannot track this ending for either body.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

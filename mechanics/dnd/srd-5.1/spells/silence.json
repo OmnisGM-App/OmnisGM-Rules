@@ -3,56 +3,42 @@
   "basedOn": "71f7baf1d1d3cf3b",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "status": {
-        "name": "Silence",
-        "effects": [
-          {
-            "defence": {
-              "kind": "immunity",
-              "against": "Thunder"
-            },
-            "op": "add",
-            "value": 0
-          },
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Deafened"
-          }
-        ]
-      }
-    },
-    "ru": {
-      "status": {
-        "name": "Тишина",
-        "effects": [
-          {
-            "defence": {
-              "kind": "immunity",
-              "against": "Thunder"
-            },
-            "op": "add",
-            "value": 0
-          },
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Deafened"
-          }
-        ]
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Any creature or object entirely inside the sphere is immune to thunder damage, and creatures are deafened while entirely inside it.",
+      "reason": "Immunity and the condition depend on being entirely inside the area.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Casting a spell that includes a verbal component is impossible there.",
+      "reason": "The conditional restriction on spellcasting cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

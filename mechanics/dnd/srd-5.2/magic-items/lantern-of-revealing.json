@@ -3,7 +3,7 @@
   "basedOn": "d832cb142da574c2",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "lower-hood",
-          "name": "Lower Hood",
+          "name": "Lower the Hood",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Lower the hood, reducing the lantern's light to Dim Light in a 5-foot radius."
         }
       ]
     },
@@ -26,7 +27,8 @@
           "key": "lower-hood",
           "name": "Опустить заслонку",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Опустите заслонку, уменьшив свет фонаря до тусклого в радиусе 5 футов."
         }
       ]
     }
@@ -36,10 +38,13 @@
       {
         "key": "lower-hood",
         "name": {
-          "en": "Lower Hood",
+          "en": "Lower the Hood",
           "ru": "Опустить заслонку"
         },
-        "summary": null,
+        "summary": {
+          "en": "Lower the hood, reducing the lantern's light to Dim Light in a 5-foot radius.",
+          "ru": "Опустите заслонку, уменьшив свет фонаря до тусклого в радиусе 5 футов."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -55,16 +60,10 @@
     "status": null
   },
   "quotes": [],
-  "gaps": [
-    {
-      "quote": "Invisible creatures and objects are visible as long as they are in the lantern's Bright Light.",
-      "reason": "Revealing invisible creatures and objects in the light is not represented by a sheet effect.",
-      "kind": "sense"
-    }
-  ],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

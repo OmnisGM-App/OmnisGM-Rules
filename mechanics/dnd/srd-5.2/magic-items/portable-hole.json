@@ -3,7 +3,7 @@
   "basedOn": "32e0e44262e89ed7",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,36 +13,22 @@
     "en": {
       "actions": [
         {
-          "key": "open",
-          "name": "Open the Portable Hole",
+          "key": "unfold",
+          "name": "Unfold",
           "actionType": "action",
           "roll": "none",
-          "summary": "Unfold the cloth and place it on or against a solid surface to create the hole."
-        },
-        {
-          "key": "escape",
-          "name": "Escape the Closed Hole",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "A creature inside the closed hole can attempt to force its way out."
+          "summary": "Unfold the hole and place it on or against a solid surface."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "open",
-          "name": "Открыть переносную дыру",
+          "key": "unfold",
+          "name": "Развернуть",
           "actionType": "action",
           "roll": "none",
-          "summary": "Разверните ткань и разместите её на твёрдой поверхности или прислоните к ней, чтобы создать дыру."
-        },
-        {
-          "key": "escape",
-          "name": "Выбраться из закрытой дыры",
-          "actionType": "action",
-          "roll": "none",
-          "summary": "Существо внутри закрытой дыры может попытаться силой выбраться наружу."
+          "summary": "Разверните дыру и разместите её на твёрдой поверхности или прислоните к ней."
         }
       ]
     }
@@ -50,33 +36,14 @@
   "answer": {
     "actions": [
       {
-        "key": "open",
+        "key": "unfold",
         "name": {
-          "en": "Open the Portable Hole",
-          "ru": "Открыть переносную дыру"
+          "en": "Unfold",
+          "ru": "Развернуть"
         },
         "summary": {
-          "en": "Unfold the cloth and place it on or against a solid surface to create the hole.",
-          "ru": "Разверните ткань и разместите её на твёрдой поверхности или прислоните к ней, чтобы создать дыру."
-        },
-        "actionType": "action",
-        "roll": "none",
-        "ability": null,
-        "save": null,
-        "range": null,
-        "damageParts": [],
-        "cost": null,
-        "costMax": null
-      },
-      {
-        "key": "escape",
-        "name": {
-          "en": "Escape the Closed Hole",
-          "ru": "Выбраться из закрытой дыры"
-        },
-        "summary": {
-          "en": "A creature inside the closed hole can attempt to force its way out.",
-          "ru": "Существо внутри закрытой дыры может попытаться силой выбраться наружу."
+          "en": "Unfold the hole and place it on or against a solid surface.",
+          "ru": "Разверните дыру и разместите её на твёрдой поверхности или прислоните к ней."
         },
         "actionType": "action",
         "roll": "none",
@@ -96,18 +63,13 @@
   "gaps": [
     {
       "quote": "a creature within the hole's extradimensional space can take an action to make a DC 10 Strength (Athletics) check",
-      "reason": "The action's ability check and its DC cannot be represented.",
+      "reason": "The check to escape cannot be represented.",
       "kind": "other"
-    },
-    {
-      "quote": "A closed *Portable Hole* holds enough air for 1 hour of breathing, divided by the number of breathing creatures inside.",
-      "reason": "The available breathing time depends on the number of creatures inside.",
-      "kind": "count"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

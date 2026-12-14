@@ -3,7 +3,7 @@
   "basedOn": "8a604fa113bebeb7",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Stonecunning",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Gain Tremorsense while in contact with stone for 10 minutes.",
+          "summary": "Gain Tremorsense while on or touching stone for 10 minutes.",
           "cost": {
             "amount": 1
           }
@@ -47,6 +47,16 @@
           "op": "advantage",
           "value": 0,
           "when": "optional"
+        },
+        {
+          "target": "hp.max",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
         }
       ],
       "uses": {
@@ -68,7 +78,7 @@
           "name": "Чутьё камня",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Получите чувство вибрации при контакте с камнем на 10 минут.",
+          "summary": "Получите чувство вибрации на 10 минут, находясь на камне или касаясь его.",
           "cost": {
             "amount": 1
           }
@@ -98,6 +108,16 @@
           "op": "advantage",
           "value": 0,
           "when": "optional"
+        },
+        {
+          "target": "hp.max",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
         }
       ],
       "uses": {
@@ -122,8 +142,8 @@
           "ru": "Чутьё камня"
         },
         "summary": {
-          "en": "Gain Tremorsense while in contact with stone for 10 minutes.",
-          "ru": "Получите чувство вибрации при контакте с камнем на 10 минут."
+          "en": "Gain Tremorsense while on or touching stone for 10 minutes.",
+          "ru": "Получите чувство вибрации на 10 минут, находясь на камне или касаясь его."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -185,6 +205,21 @@
         "incomingCrit": null,
         "cap": null,
         "part": null
+      },
+      {
+        "target": "hp.max",
+        "roll": null,
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
       }
     ],
     "uses": {
@@ -212,33 +247,29 @@
   },
   "quotes": [
     {
+      "value": "0",
+      "quote": "Resistance to Poison damage"
+    },
+    {
       "value": "1",
       "quote": "Your Hit Point maximum increases by 1"
-    },
-    {
-      "value": "PB",
-      "quote": "a number of times equal to your Proficiency Bonus"
-    },
-    {
-      "value": "all",
-      "quote": "regain all expended uses when you finish a Long Rest"
     }
   ],
   "gaps": [
     {
-      "quote": "Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level",
-      "reason": "The hit point increase scales with character level.",
+      "quote": "it increases by 1 again whenever you gain a level",
+      "reason": "The additional Hit Points scale with character level.",
       "kind": "other"
     },
     {
-      "quote": "You gain Tremorsense with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense.",
-      "reason": "The sense works only while on or touching stone.",
+      "quote": "You must be on a stone surface or touching a stone surface to use this Tremorsense.",
+      "reason": "Tremorsense works only while on or touching stone.",
       "kind": "sense"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "2766af7039814c66",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,9 @@
           "name": "Drink",
           "actionType": "other",
           "roll": "none",
+          "range": {
+            "kind": "self"
+          },
           "damageParts": [
             {
               "dice": "4d4",
@@ -34,6 +37,9 @@
           "name": "Выпить",
           "actionType": "other",
           "roll": "none",
+          "range": {
+            "kind": "self"
+          },
           "damageParts": [
             {
               "dice": "4d4",
@@ -58,7 +64,11 @@
         "roll": "none",
         "ability": null,
         "save": null,
-        "range": null,
+        "range": {
+          "kind": "self",
+          "normal": null,
+          "max": null
+        },
         "damageParts": [
           {
             "dice": "4d4",
@@ -87,7 +97,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

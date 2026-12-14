@@ -3,8 +3,8 @@
   "basedOn": "8709fc257018904c",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,42 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "If you move up or down, every foot of movement costs an extra foot.",
+      "reason": "The sheet cannot track this conditional movement cost.",
+      "kind": "movement"
+    },
+    {
+      "quote": "you can't see anything more than 60 feet away",
+      "reason": "The sheet cannot track this conditional limit on vision.",
+      "kind": "sense"
+    },
+    {
+      "quote": "take force damage equal to twice the number of feet you are moved",
+      "reason": "The damage depends on the distance moved.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "you can target up to three willing creatures (including you) for each slot level above 7th",
+      "reason": "The sheet cannot track additional targets per slot level.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

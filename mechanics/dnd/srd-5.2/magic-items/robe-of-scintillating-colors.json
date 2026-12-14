@@ -3,7 +3,7 @@
   "basedOn": "a5e788d95df75660",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Scintillating Colors",
           "actionType": "action",
           "roll": "save",
-          "summary": "Expend 1 charge to display dazzling hues until the end of your next turn.",
+          "summary": "Display dazzling hues until the end of your next turn; creatures in the Bright Light that can see you must save or be Stunned until the effect ends.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -62,7 +62,7 @@
           "name": "Мерцающие цвета",
           "actionType": "action",
           "roll": "save",
-          "summary": "Израсходуйте 1 заряд, чтобы отображать ослепительные краски до конца вашего следующего хода.",
+          "summary": "Одеяние отображает ослепительные краски до конца вашего следующего хода; видящие вас существа в ярком свете должны совершить спасбросок или получить состояние «Ошеломлённый» до окончания эффекта.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -110,8 +110,8 @@
           "ru": "Мерцающие цвета"
         },
         "summary": {
-          "en": "Expend 1 charge to display dazzling hues until the end of your next turn.",
-          "ru": "Израсходуйте 1 заряд, чтобы отображать ослепительные краски до конца вашего следующего хода."
+          "en": "Display dazzling hues until the end of your next turn; creatures in the Bright Light that can see you must save or be Stunned until the effect ends.",
+          "ru": "Одеяние отображает ослепительные краски до конца вашего следующего хода; видящие вас существа в ярком свете должны совершить спасбросок или получить состояние «Ошеломлённый» до окончания эффекта."
         },
         "actionType": "action",
         "roll": "save",
@@ -124,7 +124,7 @@
         },
         "range": {
           "kind": "self",
-          "normal": null,
+          "normal": 30,
           "max": null
         },
         "damageParts": [],
@@ -185,15 +185,19 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "This robe has 3 charges"
+      "quote": "has 3 charges"
     },
     {
       "value": "1d3",
-      "quote": "it regains 1d3 expended charges daily at dawn"
+      "quote": "regains 1d3 expended charges daily at dawn"
     },
     {
       "value": "1",
       "quote": "expend 1 charge"
+    },
+    {
+      "value": "30",
+      "quote": "Bright Light in a 30-foot radius"
     },
     {
       "value": "15",
@@ -202,14 +206,14 @@
   ],
   "gaps": [
     {
-      "quote": "Any creature in the Bright Light that can see you when the robe's power is activated must succeed on a DC 15 Wisdom saving throw or have the Stunned condition until the effect ends.",
-      "reason": "The condition applies to other creatures on a failed save.",
+      "quote": "have the Stunned condition until the effect ends",
+      "reason": "The condition is applied to other creatures on a failed save.",
       "kind": "condition"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "312f7a453e7c8ce8",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -166,10 +166,6 @@
       "quote": "This staff has 10 charges."
     },
     {
-      "value": "1d6+4",
-      "quote": "The staff regains 1d6 + 4 expended charges daily at dawn."
-    },
-    {
       "value": "1",
       "quote": "1 charge per spell level"
     },
@@ -184,23 +180,27 @@
     {
       "value": "5",
       "quote": "| Mass Cure Wounds   | 5                                                        |"
+    },
+    {
+      "value": "1d6+4",
+      "quote": "The staff regains 1d6 + 4 expended charges daily at dawn."
     }
   ],
   "gaps": [
     {
       "quote": "you can cast one of the spells on the following table from it, using your spellcasting ability modifier",
-      "reason": "The staff casts spells using the holder's spellcasting ability modifier.",
+      "reason": "The staff casts the listed spells.",
       "kind": "spell"
     },
     {
       "quote": "If you expend the last charge, roll 1d20. On a 1, the staff vanishes in a flash of light, lost forever.",
-      "reason": "The loss roll is not represented.",
-      "kind": "other"
+      "reason": "The loss roll after spending the last charge is not tracked.",
+      "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

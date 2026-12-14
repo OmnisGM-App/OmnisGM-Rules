@@ -3,7 +3,7 @@
   "basedOn": "80ee5eba8acec545",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -28,7 +28,7 @@
           "name": "Извлечь предмет",
           "actionType": "action",
           "roll": "none",
-          "summary": "Извлеките предмет из сумки."
+          "summary": "Извлечь предмет из сумки."
         }
       ]
     }
@@ -43,7 +43,7 @@
         },
         "summary": {
           "en": "Retrieve an item from the bag.",
-          "ru": "Извлеките предмет из сумки."
+          "ru": "Извлечь предмет из сумки."
         },
         "actionType": "action",
         "roll": "none",
@@ -60,21 +60,10 @@
     "status": null
   },
   "quotes": [],
-  "gaps": [
-    {
-      "quote": "The bag holds enough air for 10 minutes of breathing, divided by the number of breathing creatures inside.",
-      "reason": "The shared air supply is not tracked.",
-      "kind": "other"
-    },
-    {
-      "quote": "Any creature within a 10-foot-radius Sphere centered on the gate is sucked through it to a random location on the Astral Plane.",
-      "reason": "The gate transports creatures to another location.",
-      "kind": "movement"
-    }
-  ],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

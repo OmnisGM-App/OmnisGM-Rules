@@ -3,8 +3,8 @@
   "basedOn": "0d4fc4370b4ab57b",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -45,8 +45,57 @@
       }
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "3d6",
+        "bonus": null,
+        "type": "Necrotic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d6",
+        "bonus": null,
+        "type": "Necrotic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3d6",
+      "quote": "3d6 necrotic damage"
+    },
+    {
+      "value": "1d6",
+      "quote": "damage increases by 1d6"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you regain hit points equal to half the amount of necrotic damage dealt",
+      "reason": "Healing based on damage dealt cannot be expressed as a healing part.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Until the spell ends, you can make the attack again on each of your turns as an action.",
+      "reason": "Repeated attacks during the spell's duration require manual tracking.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

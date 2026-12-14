@@ -3,7 +3,7 @@
   "basedOn": "c2d39bf9dcb9c775",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "imperceptible",
-          "name": "Make Ring Imperceptible",
+          "name": "Make Imperceptible",
           "actionType": "action",
           "roll": "none",
-          "summary": "Make the ring imperceptible until you make it perceptible, remove it, or die."
+          "summary": "Make the ring imperceptible."
         }
       ]
     },
@@ -25,10 +25,10 @@
       "actions": [
         {
           "key": "imperceptible",
-          "name": "Сделать кольцо неощутимым",
+          "name": "Сделать неощутимым",
           "actionType": "action",
           "roll": "none",
-          "summary": "Сделайте кольцо неощутимым, пока не сделаете его ощутимым, не снимете или не умрёте."
+          "summary": "Сделайте кольцо неощутимым."
         }
       ]
     }
@@ -38,12 +38,12 @@
       {
         "key": "imperceptible",
         "name": {
-          "en": "Make Ring Imperceptible",
-          "ru": "Сделать кольцо неощутимым"
+          "en": "Make Imperceptible",
+          "ru": "Сделать неощутимым"
         },
         "summary": {
-          "en": "Make the ring imperceptible until you make it perceptible, remove it, or die.",
-          "ru": "Сделайте кольцо неощутимым, пока не сделаете его ощутимым, не снимете или не умрёте."
+          "en": "Make the ring imperceptible.",
+          "ru": "Сделайте кольцо неощутимым."
         },
         "actionType": "action",
         "roll": "none",
@@ -63,13 +63,13 @@
   "gaps": [
     {
       "quote": "you are immune to magic that allows other creatures to read your thoughts, determine whether you are lying, know your alignment, or know your creature type",
-      "reason": "The sheet cannot represent immunity to these specific magical effects.",
+      "reason": "Immunity to these magical effects cannot be represented as a damage or condition immunity.",
       "kind": "immunity"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

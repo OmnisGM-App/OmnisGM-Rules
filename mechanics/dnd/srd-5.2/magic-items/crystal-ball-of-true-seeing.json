@@ -3,7 +3,7 @@
   "basedOn": "e9c236bfbc40eec0",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -58,7 +58,7 @@
   "gaps": [
     {
       "quote": "you can cast *Scrying* (save DC 17) with it",
-      "reason": "The item casts a spell with a specified save DC.",
+      "reason": "The item casts Scrying with a specified save DC.",
       "kind": "spell"
     },
     {
@@ -69,7 +69,7 @@
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

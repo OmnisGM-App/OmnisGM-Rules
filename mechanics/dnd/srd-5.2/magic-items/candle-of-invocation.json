@@ -3,7 +3,7 @@
   "basedOn": "df783777e4d90434",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -16,13 +16,15 @@
           "key": "light",
           "name": "Light the Candle",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Light the candle to activate its magic."
         },
         {
           "key": "gate",
-          "name": "Gate",
-          "actionType": "other",
-          "roll": "none"
+          "name": "Cast Gate",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "When first lighting the candle, cast Gate with it, destroying the candle."
         }
       ],
       "status": {
@@ -107,13 +109,15 @@
           "key": "light",
           "name": "Зажечь свечу",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Зажгите свечу, чтобы активировать её магию."
         },
         {
           "key": "gate",
-          "name": "Врата",
-          "actionType": "other",
-          "roll": "none"
+          "name": "Сотворить Врата",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Зажигая свечу впервые, сотворите ею Врата; свеча уничтожается."
         }
       ],
       "status": {
@@ -201,7 +205,10 @@
           "en": "Light the Candle",
           "ru": "Зажечь свечу"
         },
-        "summary": null,
+        "summary": {
+          "en": "Light the candle to activate its magic.",
+          "ru": "Зажгите свечу, чтобы активировать её магию."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -214,11 +221,14 @@
       {
         "key": "gate",
         "name": {
-          "en": "Gate",
-          "ru": "Врата"
+          "en": "Cast Gate",
+          "ru": "Сотворить Врата"
         },
-        "summary": null,
-        "actionType": "other",
+        "summary": {
+          "en": "When first lighting the candle, cast Gate with it, destroying the candle.",
+          "ru": "Зажигая свечу впервые, сотворите ею Врата; свеча уничтожается."
+        },
+        "actionType": "action",
         "roll": "none",
         "ability": null,
         "save": null,
@@ -272,12 +282,12 @@
   "gaps": [
     {
       "quote": "After burning for 4 hours, the candle is destroyed. You can snuff it out early for use at a later time. Deduct the time it burned in increments of 1 minute from its total burn time.",
-      "reason": "The cumulative burn-time budget is not tracked.",
-      "kind": "charges"
+      "reason": "The candle's cumulative burn time must be tracked.",
+      "kind": "other"
     },
     {
       "quote": "a Cleric or Druid in the light can cast level 1 spells they have prepared without expending spell slots",
-      "reason": "Conditional casting without spell slots is not represented.",
+      "reason": "The conditional spell-slot benefit cannot be represented.",
       "kind": "spell"
     },
     {
@@ -288,7 +298,7 @@
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "5d66327075e7f191",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -106,24 +106,24 @@
     },
     {
       "value": "1d6+1",
-      "quote": "The wand regains 1d6 + 1 expended charges daily at dawn."
+      "quote": "1d6 + 1 expended charges daily at dawn"
     }
   ],
   "gaps": [
     {
-      "quote": "cast *Web* (save DC 13) from it",
+      "quote": "cast *Web* (save DC 13)",
       "reason": "The item casts a spell with a specified save DC.",
       "kind": "spell"
     },
     {
       "quote": "If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
-      "reason": "The last-charge destruction roll is not represented.",
+      "reason": "The destruction roll is not tracked.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

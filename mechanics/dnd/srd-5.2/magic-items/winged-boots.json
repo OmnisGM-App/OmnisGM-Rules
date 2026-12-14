@@ -3,7 +3,7 @@
   "basedOn": "b6ea75f58471d30c",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "fly",
-          "name": "Fly",
+          "key": "activate",
+          "name": "Activate Wings",
           "actionType": "action",
           "roll": "none",
           "summary": "Expend 1 charge to gain a Fly Speed of 30 feet for 1 hour.",
@@ -51,8 +51,8 @@
     "ru": {
       "actions": [
         {
-          "key": "fly",
-          "name": "Полёт",
+          "key": "activate",
+          "name": "Активировать полёт",
           "actionType": "action",
           "roll": "none",
           "summary": "Израсходуйте 1 заряд, чтобы получить скорость полёта 30 футов на 1 час.",
@@ -90,10 +90,10 @@
   "answer": {
     "actions": [
       {
-        "key": "fly",
+        "key": "activate",
         "name": {
-          "en": "Fly",
-          "ru": "Полёт"
+          "en": "Activate Wings",
+          "ru": "Активировать полёт"
         },
         "summary": {
           "en": "Expend 1 charge to gain a Fly Speed of 30 feet for 1 hour.",
@@ -165,19 +165,19 @@
     },
     {
       "value": "30",
-      "quote": "Fly Speed of 30 feet"
+      "quote": "a Fly Speed of 30 feet"
     }
   ],
   "gaps": [
     {
       "quote": "you descend at a rate of 30 feet per round until you land",
-      "reason": "The descent rate after flight expires cannot be tracked.",
+      "reason": "The conditional descent rate cannot be represented as a speed effect.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

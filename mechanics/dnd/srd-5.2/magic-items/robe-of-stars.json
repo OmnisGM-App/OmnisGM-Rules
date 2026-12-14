@@ -3,7 +3,7 @@
   "basedOn": "75222cae3310af67",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Magic Missile",
           "actionType": "action",
           "roll": "none",
-          "summary": "Remove and expend one star to cast the level 5 version of Magic Missile.",
+          "summary": "Expend a star to cast the level 5 version of Magic Missile.",
           "cost": {
             "amount": 1
           }
@@ -95,7 +95,7 @@
       "uses": {
         "max": 6,
         "used": 0,
-        "manual": "dusk"
+        "manual": "daily at dusk"
       }
     },
     "ru": {
@@ -105,7 +105,7 @@
           "name": "Магическая стрела",
           "actionType": "action",
           "roll": "none",
-          "summary": "Снимите и израсходуйте одну звезду, чтобы сотворить «Магическую стрелу» на уровне 5.",
+          "summary": "Израсходовать звезду, чтобы сотворить «Магическую стрелу» на уровне 5.",
           "cost": {
             "amount": 1
           }
@@ -115,7 +115,7 @@
           "name": "Перемещение на Астральный План",
           "actionType": "action",
           "roll": "none",
-          "summary": "Переместитесь на Астральный План вместе со всем, что носите и несёте."
+          "summary": "Переместиться на Астральный План вместе со всем, что вы носите и несёте."
         }
       ],
       "effects": [
@@ -183,7 +183,7 @@
       "uses": {
         "max": 6,
         "used": 0,
-        "manual": "сумерках"
+        "manual": "ежедневно в сумерках"
       }
     }
   },
@@ -196,8 +196,8 @@
           "ru": "Магическая стрела"
         },
         "summary": {
-          "en": "Remove and expend one star to cast the level 5 version of Magic Missile.",
-          "ru": "Снимите и израсходуйте одну звезду, чтобы сотворить «Магическую стрелу» на уровне 5."
+          "en": "Expend a star to cast the level 5 version of Magic Missile.",
+          "ru": "Израсходовать звезду, чтобы сотворить «Магическую стрелу» на уровне 5."
         },
         "actionType": "action",
         "roll": "none",
@@ -216,7 +216,7 @@
         },
         "summary": {
           "en": "Enter the Astral Plane with everything you are wearing and carrying.",
-          "ru": "Переместитесь на Астральный План вместе со всем, что носите и несёте."
+          "ru": "Переместиться на Астральный План вместе со всем, что вы носите и несёте."
         },
         "actionType": "action",
         "roll": "none",
@@ -330,8 +330,8 @@
       },
       "maxDice": null,
       "manual": {
-        "en": "dusk",
-        "ru": "сумерках"
+        "en": "daily at dusk",
+        "ru": "ежедневно в сумерках"
       }
     },
     "status": null
@@ -339,33 +339,33 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "a +1 bonus to saving throws"
+      "quote": "+1 bonus"
     },
     {
       "value": "6",
-      "quote": "Six stars, located on the robe's upper-front portion, are particularly large"
+      "quote": "Six stars"
     }
   ],
   "gaps": [
     {
-      "quote": "cast the level 5 version of *Magic Missile*",
-      "reason": "The item casts a spell.",
+      "quote": "cast the level 5 version of Magic Missile",
+      "reason": "The spell and its level are not represented by the action fields.",
       "kind": "spell"
     },
     {
       "quote": "Daily at dusk, 1d6 removed stars reappear on the robe.",
-      "reason": "The manual recharge cannot record the number of stars regained.",
+      "reason": "The amount regained at dusk cannot be represented by the manual recharge field.",
       "kind": "recharge"
     },
     {
       "quote": "enter the Astral Plane along with everything you are wearing and carrying",
-      "reason": "Travel to another plane cannot be represented.",
+      "reason": "Travel between planes is not represented by the action fields.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "62544440456e3689",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -17,97 +17,7 @@
           "name": "Merge with Shadows",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Become Invisible in Dim Light or Darkness."
-        }
-      ],
-      "effects": [
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Bludgeoning"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Piercing"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Slashing"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Acid"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Cold"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Fire"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Force"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Lightning"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Necrotic"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Poison"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Thunder"
-          },
-          "op": "add",
-          "value": 0
+          "summary": "Become Invisible in Dim Light or Darkness until you take an action, Bonus Action, or Reaction."
         }
       ],
       "status": {
@@ -128,97 +38,7 @@
           "name": "Слияние с тенями",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Станьте невидимым в тусклом свете или тьме."
-        }
-      ],
-      "effects": [
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Bludgeoning"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Piercing"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Slashing"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Acid"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Cold"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Fire"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Force"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Lightning"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Necrotic"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Poison"
-          },
-          "op": "add",
-          "value": 0
-        },
-        {
-          "defence": {
-            "kind": "resistance",
-            "against": "Thunder"
-          },
-          "op": "add",
-          "value": 0
+          "summary": "Станьте невидимым в тусклом свете или тьме до совершения действия, бонусного действия или реакции."
         }
       ],
       "status": {
@@ -242,8 +62,8 @@
           "ru": "Слияние с тенями"
         },
         "summary": {
-          "en": "Become Invisible in Dim Light or Darkness.",
-          "ru": "Станьте невидимым в тусклом свете или тьме."
+          "en": "Become Invisible in Dim Light or Darkness until you take an action, Bonus Action, or Reaction.",
+          "ru": "Станьте невидимым в тусклом свете или тьме до совершения действия, бонусного действия или реакции."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -255,30 +75,7 @@
         "costMax": null
       }
     ],
-    "effects": [
-      {
-        "target": null,
-        "roll": null,
-        "defence": {
-          "kind": "resistance",
-          "against": "all",
-          "except": [
-            "Psychic",
-            "Radiant"
-          ]
-        },
-        "op": "add",
-        "value": 0,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      }
-    ],
+    "effects": [],
     "uses": null,
     "status": {
       "name": {
@@ -300,18 +97,18 @@
   "gaps": [
     {
       "quote": "The condition ends on you immediately after you take an action, a Bonus Action, or a Reaction.",
-      "reason": "These endings are not supported by the status.",
+      "reason": "These endings are not supported status events.",
       "kind": "trigger"
     },
     {
       "quote": "While within Dim Light or Darkness, you have Resistance to all damage except Psychic and Radiant.",
-      "reason": "The lighting condition must be tracked manually.",
-      "kind": "trigger"
+      "reason": "Conditional resistance based on lighting cannot be represented.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "f564bd00cf1ad099",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,112 +13,60 @@
     "en": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Sickened",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.str",
-                "checks.dex",
-                "checks.con",
-                "checks.int",
-                "checks.wis",
-                "checks.cha",
-                "skills.Acrobatics",
-                "skills.Animal Handling",
-                "skills.Arcana",
-                "skills.Athletics",
-                "skills.Deception",
-                "skills.History",
-                "skills.Insight",
-                "skills.Intimidation",
-                "skills.Investigation",
-                "skills.Medicine",
-                "skills.Nature",
-                "skills.Perception",
-                "skills.Performance",
-                "skills.Persuasion",
-                "skills.Religion",
-                "skills.Sleight of Hand",
-                "skills.Stealth",
-                "skills.Survival"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     },
     "ru": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Тошнота",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.str",
-                "checks.dex",
-                "checks.con",
-                "checks.int",
-                "checks.wis",
-                "checks.cha",
-                "skills.Acrobatics",
-                "skills.Animal Handling",
-                "skills.Arcana",
-                "skills.Athletics",
-                "skills.Deception",
-                "skills.History",
-                "skills.Insight",
-                "skills.Intimidation",
-                "skills.Investigation",
-                "skills.Medicine",
-                "skills.Nature",
-                "skills.Perception",
-                "skills.Performance",
-                "skills.Persuasion",
-                "skills.Religion",
-                "skills.Sleight of Hand",
-                "skills.Stealth",
-                "skills.Survival"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On each of your turns until the spell ends, you can use your action to target another creature",
+      "reason": "The sheet cannot track recurring targets.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The target falls unconscious.",
+      "reason": "The condition is applied through a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "The target is frightened of you.",
+      "reason": "The condition is applied through a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "The target has disadvantage on attack rolls and ability checks.",
+      "reason": "This chosen debuff is applied through a failed save.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "At the end of each of its turns, it can make another Wisdom saving throw. If it succeeds, the effect ends.",
+      "reason": "The repeat save is against the caster's spell save DC.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "the frightened creature must take the Dash action and move away from you by the safest and shortest available route",
+      "reason": "The sheet cannot track the target's forced movement.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

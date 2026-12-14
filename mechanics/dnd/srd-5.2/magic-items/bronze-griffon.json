@@ -3,7 +3,7 @@
   "basedOn": "1fd4b2e99c81dbd0",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Summon Griffon",
           "actionType": "action",
           "roll": "none",
+          "summary": "Throw the figurine to a point on the ground, where it becomes a Griffon for up to 6 hours.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -39,6 +40,7 @@
           "name": "Призвать грифона",
           "actionType": "action",
           "roll": "none",
+          "summary": "Бросьте фигурку в точку на земле, где она станет грифоном на срок до 6 часов.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -63,7 +65,10 @@
           "en": "Summon Griffon",
           "ru": "Призвать грифона"
         },
-        "summary": null,
+        "summary": {
+          "en": "Throw the figurine to a point on the ground, where it becomes a Griffon for up to 6 hours.",
+          "ru": "Бросьте фигурку в точку на земле, где она станет грифоном на срок до 6 часов."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -97,22 +102,22 @@
   },
   "quotes": [
     {
-      "value": "1",
-      "quote": "Once it has been used, it can't be used again until 5 days have passed."
-    },
-    {
-      "value": "5",
-      "quote": "Once it has been used, it can't be used again until 5 days have passed."
-    },
-    {
       "value": "60",
-      "quote": "a point on the ground within 60 feet of yourself"
+      "quote": "within 60 feet"
+    },
+    {
+      "value": "1",
+      "quote": "Once it has been used"
+    },
+    {
+      "value": "5 days",
+      "quote": "until 5 days have passed"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

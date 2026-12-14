@@ -3,7 +3,7 @@
   "basedOn": "f6e21954024e757f",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -152,19 +152,19 @@
   ],
   "gaps": [
     {
-      "quote": "A *Light* spell cast on the robe or a *Daylight* spell cast within 5 feet of the robe gives you the Blinded condition for 1 minute.",
-      "reason": "The condition is triggered by either spell.",
+      "quote": "A Light spell cast on the robe or a Daylight spell cast within 5 feet of the robe gives you the Blinded condition for 1 minute.",
+      "reason": "The condition is triggered by either spell, with a different repeat-save DC for each.",
       "kind": "condition"
     },
     {
-      "quote": "At the end of each of your turns, you make a Constitution saving throw (DC 11 for *Light* or DC 15 for *Daylight*), ending the condition on yourself on a success.",
-      "reason": "The repeat save has a different DC depending on the triggering spell.",
+      "quote": "At the end of each of your turns, you make a Constitution saving throw (DC 11 for Light or DC 15 for Daylight), ending the condition on yourself on a success.",
+      "reason": "The repeat-save DC depends on the triggering spell.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

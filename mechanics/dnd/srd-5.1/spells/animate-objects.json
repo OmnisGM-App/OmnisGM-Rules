@@ -3,8 +3,8 @@
   "basedOn": "3903170629a42cda",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,52 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Choose up to ten nonmagical objects within range that are not being worn or carried. Medium targets count as two objects, Large targets count as four objects, Huge targets count as eight objects.",
+      "reason": "The number of animated objects and their size-dependent cost are not represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "Table: Animate Object Stats",
+      "reason": "The size-dependent statistics and attacks of animated objects are not represented on the caster's sheet.",
+      "kind": "other"
+    },
+    {
+      "quote": "Its Constitution is 10 and its Intelligence and Wisdom are 3, and its Charisma is 1.",
+      "reason": "The animated objects' ability scores are not represented on the caster's sheet.",
+      "kind": "other"
+    },
+    {
+      "quote": "30 feet; if the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover.",
+      "reason": "The animated objects' movement speeds are not represented on the caster's sheet.",
+      "kind": "movement"
+    },
+    {
+      "quote": "It has blindsight with a radius of 30 feet and is blind beyond that distance.",
+      "reason": "The animated objects' senses are not represented on the caster's sheet.",
+      "kind": "sense"
+    },
+    {
+      "quote": "you can animate two additional objects for each slot level above 5th",
+      "reason": "Additional objects at higher slot levels are not represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "daf35fd6e787bb01",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Forceful Bash",
           "actionType": "action",
           "roll": "attack",
-          "summary": "Make an attack with the Shield; on a hit, it deals Force damage and can push or knock down a creature.",
+          "summary": "Make an attack with the shield; on a hit, it can push the target and knock a creature Prone.",
           "ability": "str",
           "range": {
             "kind": "touch"
@@ -35,7 +35,7 @@
           "name": "Protective Field",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Create a protective emanation when you or a nearby ally is targeted by an attack or saves against an area of effect.",
+          "summary": "Create a protective field in response to an attack or an area effect.",
           "cost": {
             "amount": 1
           }
@@ -68,7 +68,7 @@
           "name": "Мощный удар щитом",
           "actionType": "action",
           "roll": "attack",
-          "summary": "Совершите атаку щитом; при попадании он наносит урон силовым полем и может оттолкнуть существо или сбить его с ног.",
+          "summary": "Совершите атаку щитом; при попадании можно оттолкнуть цель и сбить существо с ног.",
           "ability": "str",
           "range": {
             "kind": "touch"
@@ -86,7 +86,7 @@
           "name": "Защитное поле",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Создайте защитную эманацию, когда вы или ближайший союзник становитесь целью атаки или совершаете спасбросок против области воздействия.",
+          "summary": "Создайте защитное поле в ответ на атаку или воздействие по области.",
           "cost": {
             "amount": 1
           }
@@ -122,8 +122,8 @@
           "ru": "Мощный удар щитом"
         },
         "summary": {
-          "en": "Make an attack with the Shield; on a hit, it deals Force damage and can push or knock down a creature.",
-          "ru": "Совершите атаку щитом; при попадании он наносит урон силовым полем и может оттолкнуть существо или сбить его с ног."
+          "en": "Make an attack with the shield; on a hit, it can push the target and knock a creature Prone.",
+          "ru": "Совершите атаку щитом; при попадании можно оттолкнуть цель и сбить существо с ног."
         },
         "actionType": "action",
         "roll": "attack",
@@ -151,8 +151,8 @@
           "ru": "Защитное поле"
         },
         "summary": {
-          "en": "Create a protective emanation when you or a nearby ally is targeted by an attack or saves against an area of effect.",
-          "ru": "Создайте защитную эманацию, когда вы или ближайший союзник становитесь целью атаки или совершаете спасбросок против области воздействия."
+          "en": "Create a protective field in response to an attack or an area effect.",
+          "ru": "Создайте защитное поле в ответ на атаку или воздействие по области."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -187,7 +187,7 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "1"
+        "dawn": "all"
       },
       "maxDice": null,
       "manual": null
@@ -197,7 +197,7 @@
   "quotes": [
     {
       "value": "2",
-      "quote": "+2 bonus to Armor Class"
+      "quote": "a +2 bonus to Armor Class"
     },
     {
       "value": "2d6",
@@ -211,28 +211,28 @@
   "gaps": [
     {
       "quote": "you can push it up to 10 feet directly away from yourself",
-      "reason": "The push on a hit cannot be represented.",
+      "reason": "The attack's push cannot be represented.",
       "kind": "rider"
     },
     {
       "quote": "you can also knock it down, giving it the Prone condition",
-      "reason": "The condition applied on a hit cannot be represented.",
-      "kind": "condition"
+      "reason": "The condition applied by the attack cannot be represented.",
+      "kind": "rider"
     },
     {
       "quote": "The attack or area of effect that triggered the Reaction has no effect on creatures and objects inside the Emanation",
-      "reason": "Protection against the triggering attack or area effect cannot be represented.",
+      "reason": "The field's protection against the triggering attack or effect cannot be represented.",
       "kind": "immunity"
     },
     {
-      "quote": "A creature or object inside the Emanation can't be damaged by attacks or effects originating from outside, nor can a creature inside the Emanation damage anything outside it.",
-      "reason": "The conditional protection and restriction cannot be represented.",
-      "kind": "other"
+      "quote": "A creature or object inside the Emanation can't be damaged by attacks or effects originating from outside",
+      "reason": "The field's conditional protection cannot be represented.",
+      "kind": "immunity"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

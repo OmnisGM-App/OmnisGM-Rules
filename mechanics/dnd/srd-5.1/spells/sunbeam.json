@@ -3,8 +3,8 @@
   "basedOn": "fb1231a52f4d7b6e",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -33,8 +33,50 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "6d8",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "6d8",
+      "quote": "6d8 radiant damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "a creature takes 6d8 radiant damage and is blinded until your next turn",
+      "reason": "The blinded condition is applied on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Undead and oozes have disadvantage on this saving throw.",
+      "reason": "The save disadvantage applies only to specific creature types.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "You can create a new line of radiance as your action on any turn until the spell ends.",
+      "reason": "The repeated line and its effects cannot be tracked.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

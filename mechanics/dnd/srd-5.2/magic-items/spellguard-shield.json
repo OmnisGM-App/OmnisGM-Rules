@@ -3,7 +3,7 @@
   "basedOn": "62e6593a29d01cad",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -27,15 +27,6 @@
           "op": "advantage",
           "value": 0,
           "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "action",
-            "incoming": true
-          },
-          "op": "disadvantage",
-          "value": 0,
-          "when": "optional"
         }
       ]
     },
@@ -54,15 +45,6 @@
             ]
           },
           "op": "advantage",
-          "value": 0,
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "action",
-            "incoming": true
-          },
-          "op": "disadvantage",
           "value": 0,
           "when": "optional"
         }
@@ -102,40 +84,22 @@
         "incomingCrit": null,
         "cap": null,
         "part": null
-      },
-      {
-        "target": null,
-        "roll": {
-          "kind": "action",
-          "tags": null,
-          "statId": null,
-          "incoming": true,
-          "slot": null,
-          "own": false
-        },
-        "defence": null,
-        "op": "disadvantage",
-        "value": 0,
-        "dice": null,
-        "stat": null,
-        "when": [
-          "optional"
-        ],
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
       }
     ],
     "uses": null,
     "status": null
   },
   "quotes": [],
-  "gaps": [],
+  "gaps": [
+    {
+      "quote": "spell attack rolls have Disadvantage against you",
+      "reason": "Incoming roll effects cannot be restricted to spell attacks.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

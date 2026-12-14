@@ -3,7 +3,7 @@
   "basedOn": "622cbb59b8a141d9",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -31,7 +31,7 @@
           "name": "Whip Attack",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Make a melee spell attack against a creature within 10 feet of the whip, with a +9 attack bonus.",
+          "summary": "Make a melee spell attack with the whip against a creature within 10 feet of it.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -45,11 +45,11 @@
           ]
         },
         {
-          "key": "move-and-attack",
-          "name": "Move Whip and Attack",
+          "key": "direct-whip",
+          "name": "Direct Whip",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Direct the whip to fly up to 20 feet and repeat the attack.",
+          "summary": "Direct the whip to fly up to 20 feet and repeat its attack against a creature within 10 feet of it.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -89,7 +89,7 @@
           "name": "Атака кнутом",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Совершите рукопашную атаку заклинанием по существу в пределах 10 футов от кнута с бонусом атаки +9.",
+          "summary": "Совершите рукопашную атаку заклинанием кнутом по существу в пределах 10 футов от него.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -103,11 +103,11 @@
           ]
         },
         {
-          "key": "move-and-attack",
-          "name": "Переместить кнут и атаковать",
+          "key": "direct-whip",
+          "name": "Направить кнут",
           "actionType": "bonus",
           "roll": "attack",
-          "summary": "Направьте кнут пролететь до 20 футов и повторить атаку.",
+          "summary": "Направьте кнут пролететь до 20 футов и повторить атаку по существу в пределах 10 футов от него.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -159,8 +159,8 @@
           "ru": "Атака кнутом"
         },
         "summary": {
-          "en": "Make a melee spell attack against a creature within 10 feet of the whip, with a +9 attack bonus.",
-          "ru": "Совершите рукопашную атаку заклинанием по существу в пределах 10 футов от кнута с бонусом атаки +9."
+          "en": "Make a melee spell attack with the whip against a creature within 10 feet of it.",
+          "ru": "Совершите рукопашную атаку заклинанием кнутом по существу в пределах 10 футов от него."
         },
         "actionType": "bonus",
         "roll": "attack",
@@ -182,14 +182,14 @@
         "costMax": null
       },
       {
-        "key": "move-and-attack",
+        "key": "direct-whip",
         "name": {
-          "en": "Move Whip and Attack",
-          "ru": "Переместить кнут и атаковать"
+          "en": "Direct Whip",
+          "ru": "Направить кнут"
         },
         "summary": {
-          "en": "Direct the whip to fly up to 20 feet and repeat the attack.",
-          "ru": "Направьте кнут пролететь до 20 футов и повторить атаку."
+          "en": "Direct the whip to fly up to 20 feet and repeat its attack against a creature within 10 feet of it.",
+          "ru": "Направьте кнут пролететь до 20 футов и повторить атаку по существу в пределах 10 футов от него."
         },
         "actionType": "bonus",
         "roll": "attack",
@@ -228,36 +228,41 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "single-use effect"
+      "quote": "each with a different single-use effect"
     },
     {
       "value": "10",
-      "quote": "within 10 feet"
+      "quote": "within 10 feet of yourself"
     },
     {
       "value": "1d6",
-      "quote": "1d6 + 5"
+      "quote": "1d6 + 5 Force damage"
     },
     {
       "value": "5",
-      "quote": "1d6 + 5"
+      "quote": "1d6 + 5 Force damage"
     }
   ],
   "gaps": [
     {
       "quote": "with an attack bonus of +9",
-      "reason": "The action schema has no field for a fixed attack bonus.",
+      "reason": "The action cannot specify a fixed attack bonus.",
+      "kind": "other"
+    },
+    {
+      "quote": "within 10 feet of the whip",
+      "reason": "The attack's range is measured from the whip rather than the holder.",
       "kind": "other"
     },
     {
       "quote": "direct the whip to fly up to 20 feet",
-      "reason": "The whip's movement is not the holder's movement.",
+      "reason": "The whip's movement cannot be tracked.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

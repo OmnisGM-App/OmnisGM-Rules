@@ -3,7 +3,7 @@
   "basedOn": "4119305a334ec1cd",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -19,11 +19,7 @@
           "roll": "none",
           "summary": "Cast a spell stored in the stone using the original caster's spell statistics."
         }
-      ],
-      "uses": {
-        "max": 4,
-        "used": 0
-      }
+      ]
     },
     "ru": {
       "actions": [
@@ -34,11 +30,7 @@
           "roll": "none",
           "summary": "Сотворите хранимое в камне заклинание, используя характеристики заклинания исходного заклинателя."
         }
-      ],
-      "uses": {
-        "max": 4,
-        "used": 0
-      }
+      ]
     }
   },
   "answer": {
@@ -64,45 +56,30 @@
       }
     ],
     "effects": [],
-    "uses": {
-      "max": 4,
-      "maxFrom": null,
-      "recharge": {
-        "short": null,
-        "long": null,
-        "dawn": null
-      },
-      "maxDice": null,
-      "manual": null
-    },
+    "uses": null,
     "status": null
   },
-  "quotes": [
-    {
-      "value": "4",
-      "quote": "The stone can store up to 4 levels of spells at a time."
-    }
-  ],
+  "quotes": [],
   "gaps": [
     {
-      "quote": "The level of the slot used to cast the spell determines how much space it uses.",
-      "reason": "The number of stored spell levels used varies with the spell slot.",
+      "quote": "The stone can store up to 4 levels of spells at a time.",
+      "reason": "The sheet cannot track a refillable pool of stored spell levels.",
       "kind": "charges"
     },
     {
       "quote": "When found, it contains 1d4 levels of stored spells chosen by the GM.",
-      "reason": "The initial stored spells and their levels are determined by the GM.",
-      "kind": "choice"
+      "reason": "The initial stored spell levels are rolled.",
+      "kind": "charges"
     },
     {
       "quote": "While this stone orbits your head, you can cast any spell stored in it.",
-      "reason": "The stored spell is chosen dynamically and uses the original caster's statistics.",
+      "reason": "The stored spell is chosen from spells cast into the stone.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

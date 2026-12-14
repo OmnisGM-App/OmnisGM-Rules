@@ -3,7 +3,7 @@
   "basedOn": "9745b3a2395c2cc7",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -63,13 +63,13 @@
   "gaps": [
     {
       "quote": "The next time you see a creature within 10 minutes after drinking this philter, you are charmed by that creature and have the Charmed condition for 1 hour.",
-      "reason": "The condition is applied later when you see a creature, rather than immediately when the philter is consumed.",
-      "kind": "condition"
+      "reason": "The condition is applied when the drinker later sees a creature.",
+      "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

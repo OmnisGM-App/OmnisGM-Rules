@@ -3,8 +3,8 @@
   "basedOn": "10fcb8b26a7b7fdb",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,60 +13,40 @@
     "en": {
       "attackType": "save",
       "saveAbility": "dex",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Faerie Fire",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "incoming": true
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "defence": {
-              "kind": "immunity",
-              "against": "Invisible"
-            },
-            "op": "add",
-            "value": 0
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     },
     "ru": {
       "attackType": "save",
       "saveAbility": "dex",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Огонь фей",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "incoming": true
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          },
-          {
-            "defence": {
-              "kind": "immunity",
-              "against": "Invisible"
-            },
-            "op": "add",
-            "value": 0
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Any attack roll against an affected creature or object has advantage if the attacker can see it",
+      "reason": "This conditional benefit is applied to a target through its failed save.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "the affected creature or object can't benefit from being invisible",
+      "reason": "The sheet cannot track suppression of the benefits of invisibility.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

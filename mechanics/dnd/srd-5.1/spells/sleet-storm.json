@@ -3,8 +3,8 @@
   "basedOn": "04e3bcdfbc68cfc2",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On a failed save, it falls prone.",
+      "reason": "The prone condition is applied on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "When a creature enters the spell's area for the first time on a turn or starts its turn there, it must make a Dexterity saving throw.",
+      "reason": "The saving throw is triggered by entering or starting a turn in the area.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If a creature starts its turn in the spell's area and is concentrating on a spell, the creature must make a successful Constitution saving throw against your spell save DC or lose concentration.",
+      "reason": "The conditional concentration saving throw cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

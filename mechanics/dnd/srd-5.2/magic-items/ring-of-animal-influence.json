@@ -3,7 +3,7 @@
   "basedOn": "5a2c67585d06dfe4",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -164,7 +164,7 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "This ring has 3 charges"
+      "quote": "has 3 charges"
     },
     {
       "value": "1d3",
@@ -184,7 +184,7 @@
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

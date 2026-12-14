@@ -3,7 +3,7 @@
   "basedOn": "794c7c16cfa5efb9",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,66 +13,44 @@
     "en": {
       "actions": [
         {
-          "key": "control",
+          "key": "control-sphere",
           "name": "Control the Sphere",
           "actionType": "action",
           "roll": "none",
-          "summary": "Make a DC 25 Intelligence (Arcana) check to control the sphere.",
+          "summary": "Attempt to take control of a sphere within 60 feet.",
           "range": {
             "kind": "distance",
             "normal": 60
           }
         },
         {
-          "key": "move",
+          "key": "move-sphere",
           "name": "Move the Sphere",
           "actionType": "bonus",
-          "roll": "save",
-          "summary": "While controlling the sphere, move it in one direction. Creatures whose space it enters must make a Dexterity saving throw.",
-          "save": {
-            "ability": "dex",
-            "dc": 19,
-            "onSuccess": "none"
-          },
-          "damageParts": [
-            {
-              "dice": "8d10",
-              "type": "Force"
-            }
-          ]
+          "roll": "none",
+          "summary": "While controlling the sphere, move it in one direction."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "control",
+          "key": "control-sphere",
           "name": "Управление сферой",
           "actionType": "action",
           "roll": "none",
-          "summary": "Совершите проверку Интеллекта (Магия) со СЛ 25, чтобы взять сферу под контроль.",
+          "summary": "Попытаться взять под контроль сферу в пределах 60 футов.",
           "range": {
             "kind": "distance",
             "normal": 60
           }
         },
         {
-          "key": "move",
-          "name": "Перемещение сферы",
+          "key": "move-sphere",
+          "name": "Переместить сферу",
           "actionType": "bonus",
-          "roll": "save",
-          "summary": "Контролируя сферу, переместите её в одном направлении. Существа, в пространство которых она входит, совершают спасбросок Ловкости.",
-          "save": {
-            "ability": "dex",
-            "dc": 19,
-            "onSuccess": "none"
-          },
-          "damageParts": [
-            {
-              "dice": "8d10",
-              "type": "Force"
-            }
-          ]
+          "roll": "none",
+          "summary": "Контролируя сферу, переместить её в одном направлении."
         }
       ]
     }
@@ -80,14 +58,14 @@
   "answer": {
     "actions": [
       {
-        "key": "control",
+        "key": "control-sphere",
         "name": {
           "en": "Control the Sphere",
           "ru": "Управление сферой"
         },
         "summary": {
-          "en": "Make a DC 25 Intelligence (Arcana) check to control the sphere.",
-          "ru": "Совершите проверку Интеллекта (Магия) со СЛ 25, чтобы взять сферу под контроль."
+          "en": "Attempt to take control of a sphere within 60 feet.",
+          "ru": "Попытаться взять под контроль сферу в пределах 60 футов."
         },
         "actionType": "action",
         "roll": "none",
@@ -103,32 +81,21 @@
         "costMax": null
       },
       {
-        "key": "move",
+        "key": "move-sphere",
         "name": {
           "en": "Move the Sphere",
-          "ru": "Перемещение сферы"
+          "ru": "Переместить сферу"
         },
         "summary": {
-          "en": "While controlling the sphere, move it in one direction. Creatures whose space it enters must make a Dexterity saving throw.",
-          "ru": "Контролируя сферу, переместите её в одном направлении. Существа, в пространство которых она входит, совершают спасбросок Ловкости."
+          "en": "While controlling the sphere, move it in one direction.",
+          "ru": "Контролируя сферу, переместить её в одном направлении."
         },
         "actionType": "bonus",
-        "roll": "save",
+        "roll": "none",
         "ability": null,
-        "save": {
-          "ability": "dex",
-          "dcFrom": null,
-          "dc": 19,
-          "onSuccess": "none"
-        },
+        "save": null,
         "range": null,
-        "damageParts": [
-          {
-            "dice": "8d10",
-            "bonus": null,
-            "type": "Force"
-          }
-        ],
+        "damageParts": [],
         "cost": null,
         "costMax": null
       }
@@ -140,52 +107,39 @@
   "quotes": [
     {
       "value": "60",
-      "quote": "within 60 feet of a sphere"
-    },
-    {
-      "value": "19",
-      "quote": "DC 19 Dexterity saving throw"
-    },
-    {
-      "value": "8d10",
-      "quote": "8d10 Force damage"
+      "quote": "within 60 feet"
     }
   ],
   "gaps": [
+    {
+      "quote": "Anything else that touches the sphere but isn't wholly engulfed and obliterated by it takes 8d10 Force damage.",
+      "reason": "Damage triggered by touching the sphere cannot be represented as a passive effect.",
+      "kind": "trigger"
+    },
     {
       "quote": "make a DC 25 Intelligence (Arcana) check",
       "reason": "The action's ability check cannot be represented.",
       "kind": "other"
     },
     {
-      "quote": "the sphere moves 10 feet toward you in a straight line",
-      "reason": "Movement on a failed check is not represented.",
+      "quote": "On a failed check, the sphere moves 10 feet toward you in a straight line.",
+      "reason": "The sphere's movement on a failed check cannot be represented.",
       "kind": "movement"
     },
     {
       "quote": "up to a number of feet equal to 5 times your Intelligence modifier (minimum 5 feet)",
-      "reason": "The sphere's movement depends on the holder's Intelligence modifier.",
+      "reason": "Movement of the sphere depends on the holder's Intelligence modifier.",
       "kind": "movement"
     },
     {
-      "quote": "Anything else that touches the sphere but isn't wholly engulfed and obliterated by it takes 8d10 Force damage.",
-      "reason": "Damage from touching the sphere outside the movement action is triggered by contact.",
+      "quote": "Any creature whose space the sphere enters must succeed on a DC 19 Dexterity saving throw or be touched by it, taking 8d10 Force damage.",
+      "reason": "Damage and a save triggered by the sphere entering another creature's space cannot be represented.",
       "kind": "trigger"
-    },
-    {
-      "quote": "A creature reduced to 0 Hit Points by this damage is obliterated",
-      "reason": "The consequence of reducing a creature to 0 hit points is not represented.",
-      "kind": "other"
-    },
-    {
-      "quote": "A spatial rift sends the sphere and each creature and object within 180 feet of the sphere to a random plane of existence.",
-      "reason": "The random planar movement is not represented.",
-      "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

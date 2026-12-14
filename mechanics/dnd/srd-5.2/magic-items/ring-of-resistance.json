@@ -3,7 +3,7 @@
   "basedOn": "72c57f3e6c85e6cc",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -22,14 +22,14 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "You have Resistance to one damage type while wearing this ring.",
-      "reason": "The ring's damage type is chosen or determined randomly.",
+      "quote": "You have Resistance to one damage type while wearing this ring. The gemstone in the ring indicates the type, which the GM chooses or determines randomly by rolling on the following table.",
+      "reason": "The damage type is determined for the individual ring; the schema cannot represent this choice.",
       "kind": "choice"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

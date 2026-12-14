@@ -3,7 +3,7 @@
   "basedOn": "ebf4886183c4d9e4",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -64,19 +64,13 @@
   "quotes": [
     {
       "value": "60",
-      "quote": "a Swim Speed of 60 feet"
+      "quote": "Swim Speed of 60 feet"
     }
   ],
-  "gaps": [
-    {
-      "quote": "you can breathe underwater",
-      "reason": "Underwater breathing has no sheet field.",
-      "kind": "other"
-    }
-  ],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

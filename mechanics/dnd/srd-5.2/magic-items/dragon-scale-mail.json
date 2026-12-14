@@ -3,7 +3,7 @@
   "basedOn": "26121d26b7f8ba12",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "sense-dragon",
-          "name": "Sense Dragon",
+          "key": "find-dragon",
+          "name": "Find Dragon",
           "actionType": "action",
           "roll": "none",
-          "summary": "Discern the distance and direction to the closest dragon of the armor's type within 30 miles.",
+          "summary": "Discern the distance and direction to the closest dragon within 30 miles of the armor's type.",
           "cost": {
             "amount": 1
           }
@@ -62,11 +62,11 @@
     "ru": {
       "actions": [
         {
-          "key": "sense-dragon",
-          "name": "Почувствовать дракона",
+          "key": "find-dragon",
+          "name": "Найти дракона",
           "actionType": "action",
           "roll": "none",
-          "summary": "Определить расстояние и направление до ближайшего дракона того же типа, что и доспех, в пределах 30 миль.",
+          "summary": "Определите расстояние и направление до ближайшего дракона того же вида, что и доспех, в пределах 30 миль.",
           "cost": {
             "amount": 1
           }
@@ -112,14 +112,14 @@
   "answer": {
     "actions": [
       {
-        "key": "sense-dragon",
+        "key": "find-dragon",
         "name": {
-          "en": "Sense Dragon",
-          "ru": "Почувствовать дракона"
+          "en": "Find Dragon",
+          "ru": "Найти дракона"
         },
         "summary": {
-          "en": "Discern the distance and direction to the closest dragon of the armor's type within 30 miles.",
-          "ru": "Определить расстояние и направление до ближайшего дракона того же типа, что и доспех, в пределах 30 миль."
+          "en": "Discern the distance and direction to the closest dragon within 30 miles of the armor's type.",
+          "ru": "Определите расстояние и направление до ближайшего дракона того же вида, что и доспех, в пределах 30 миль."
         },
         "actionType": "action",
         "roll": "none",
@@ -185,7 +185,7 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "1"
+        "dawn": "all"
       },
       "maxDice": null,
       "manual": null
@@ -195,28 +195,24 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "This action can't be used again until the next dawn"
-    },
-    {
-      "value": "1",
-      "quote": "+1 bonus to Armor Class"
+      "quote": "a +1 bonus to Armor Class"
     }
   ],
   "gaps": [
     {
-      "quote": "you have Resistance to one damage type determined by the kind of dragon that provided the scales",
-      "reason": "The resistance type depends on the armor's dragon type.",
+      "quote": "Resistance to one damage type determined by the kind of dragon that provided the scales",
+      "reason": "The resistance depends on the armor's dragon type.",
       "kind": "choice"
     },
     {
-      "quote": "discern the distance and direction to the closest dragon within 30 miles of yourself that is of the same type as the armor",
-      "reason": "This conditional dragon detection has no sense address.",
-      "kind": "sense"
+      "quote": "Advantage on saving throws against the breath weapons of Dragons",
+      "reason": "The sheet cannot identify the source of the saving throw; the advantage requires manual selection.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

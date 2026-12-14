@@ -3,7 +3,7 @@
   "basedOn": "9719449d2c6f1b85",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,7 +14,7 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink",
+          "name": "Drink the Elixir",
           "actionType": "other",
           "roll": "none",
           "summary": "Cures magical contagions and ends the Blinded, Deafened, Paralyzed, and Poisoned conditions on you."
@@ -25,10 +25,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить",
+          "name": "Выпить эликсир",
           "actionType": "other",
           "roll": "none",
-          "summary": "Излечивает от магических заражений и прекращает состояния «Ослеплённый», «Оглохший», «Парализованный» и «Отравленный»."
+          "summary": "Излечивает магические заражения и прекращает на вас состояния Ослеплённый, Оглохший, Парализованный и Отравленный."
         }
       ]
     }
@@ -38,12 +38,12 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink",
-          "ru": "Выпить"
+          "en": "Drink the Elixir",
+          "ru": "Выпить эликсир"
         },
         "summary": {
           "en": "Cures magical contagions and ends the Blinded, Deafened, Paralyzed, and Poisoned conditions on you.",
-          "ru": "Излечивает от магических заражений и прекращает состояния «Ослеплённый», «Оглохший», «Парализованный» и «Отравленный»."
+          "ru": "Излечивает магические заражения и прекращает на вас состояния Ослеплённый, Оглохший, Парализованный и Отравленный."
         },
         "actionType": "other",
         "roll": "none",
@@ -63,13 +63,18 @@
   "gaps": [
     {
       "quote": "the following conditions end on you: Blinded, Deafened, Paralyzed, and Poisoned",
-      "reason": "The schema cannot represent ending existing conditions.",
+      "reason": "Ending existing conditions is not represented by a status.",
       "kind": "condition"
+    },
+    {
+      "quote": "you are cured of all magical contagions",
+      "reason": "The sheet cannot represent curing magical contagions.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "6d7034a0c42de696",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -71,16 +71,10 @@
     "status": null
   },
   "quotes": [],
-  "gaps": [
-    {
-      "quote": "you and allies within 30 feet of you gain the following benefits",
-      "reason": "The benefits also apply to nearby allies.",
-      "kind": "other"
-    }
-  ],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

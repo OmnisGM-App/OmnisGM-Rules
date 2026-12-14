@@ -3,7 +3,7 @@
   "basedOn": "1ce5d0e5488bcfe9",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,18 +13,18 @@
     "en": {
       "actions": [
         {
-          "key": "escape",
+          "key": "escape-bag",
           "name": "Escape the Bag",
           "actionType": "action",
           "roll": "none",
-          "summary": "A creature inside the bag can attempt to escape with a DC 15 Strength (Athletics) check."
+          "summary": "Attempt to escape from inside the bag."
         },
         {
           "key": "pull-creature-out",
           "name": "Pull a Creature Out",
           "actionType": "action",
           "roll": "none",
-          "summary": "Reach into the bag and attempt to pull a creature out with a DC 20 Strength (Athletics) check.",
+          "summary": "Reach into the bag and attempt to pull a creature out.",
           "range": {
             "kind": "touch"
           }
@@ -34,18 +34,18 @@
     "ru": {
       "actions": [
         {
-          "key": "escape",
+          "key": "escape-bag",
           "name": "Выбраться из сумки",
           "actionType": "action",
           "roll": "none",
-          "summary": "Существо внутри сумки может попытаться выбраться проверкой Силы (Атлетика) со СЛ 15."
+          "summary": "Попытаться выбраться из сумки."
         },
         {
           "key": "pull-creature-out",
           "name": "Вытащить существо",
           "actionType": "action",
           "roll": "none",
-          "summary": "Засуньте руку в сумку и попытайтесь вытащить существо проверкой Силы (Атлетика) со СЛ 20.",
+          "summary": "Засунуть руку в сумку и попытаться вытащить существо.",
           "range": {
             "kind": "touch"
           }
@@ -56,14 +56,14 @@
   "answer": {
     "actions": [
       {
-        "key": "escape",
+        "key": "escape-bag",
         "name": {
           "en": "Escape the Bag",
           "ru": "Выбраться из сумки"
         },
         "summary": {
-          "en": "A creature inside the bag can attempt to escape with a DC 15 Strength (Athletics) check.",
-          "ru": "Существо внутри сумки может попытаться выбраться проверкой Силы (Атлетика) со СЛ 15."
+          "en": "Attempt to escape from inside the bag.",
+          "ru": "Попытаться выбраться из сумки."
         },
         "actionType": "action",
         "roll": "none",
@@ -81,8 +81,8 @@
           "ru": "Вытащить существо"
         },
         "summary": {
-          "en": "Reach into the bag and attempt to pull a creature out with a DC 20 Strength (Athletics) check.",
-          "ru": "Засуньте руку в сумку и попытайтесь вытащить существо проверкой Силы (Атлетика) со СЛ 20."
+          "en": "Reach into the bag and attempt to pull a creature out.",
+          "ru": "Засунуть руку в сумку и попытаться вытащить существо."
         },
         "actionType": "action",
         "roll": "none",
@@ -107,27 +107,27 @@
     {
       "quote": "there is a 50 percent chance that the creature is pulled inside the bag",
       "reason": "The chance of being pulled inside is not represented.",
-      "kind": "trigger"
+      "kind": "other"
     },
     {
       "quote": "a successful DC 15 Strength (Athletics) check",
-      "reason": "The action's ability check and DC cannot be represented.",
+      "reason": "The action's ability check cannot be represented.",
       "kind": "other"
     },
     {
       "quote": "a successful DC 20 Strength (Athletics) check",
-      "reason": "The action's ability check and DC cannot be represented.",
+      "reason": "The action's ability check cannot be represented.",
       "kind": "other"
     },
     {
       "quote": "Any creature that starts its turn inside the bag is devoured, its body destroyed.",
-      "reason": "The turn-start effect cannot be represented.",
+      "reason": "The recurring turn-start consequence is not represented.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

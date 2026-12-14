@@ -3,7 +3,7 @@
   "basedOn": "af48408838aac275",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "create-tree",
-          "name": "Create Tree",
+          "key": "plant-tree",
+          "name": "Plant Tree",
           "actionType": "action",
           "roll": "none",
-          "summary": "Outdoors, touch the token to an unoccupied space on the ground to create an oak tree.",
+          "summary": "Touch the token to an unoccupied space outdoors to create an oak tree.",
           "range": {
             "kind": "touch"
           },
@@ -34,11 +34,11 @@
     "ru": {
       "actions": [
         {
-          "key": "create-tree",
-          "name": "Создать дерево",
+          "key": "plant-tree",
+          "name": "Вырастить дерево",
           "actionType": "action",
           "roll": "none",
-          "summary": "Под открытым небом коснитесь талисманом свободного пространства на земле, чтобы создать дуб.",
+          "summary": "Коснитесь талисманом свободного пространства под открытым небом, чтобы создать дуб.",
           "range": {
             "kind": "touch"
           },
@@ -56,14 +56,14 @@
   "answer": {
     "actions": [
       {
-        "key": "create-tree",
+        "key": "plant-tree",
         "name": {
-          "en": "Create Tree",
-          "ru": "Создать дерево"
+          "en": "Plant Tree",
+          "ru": "Вырастить дерево"
         },
         "summary": {
-          "en": "Outdoors, touch the token to an unoccupied space on the ground to create an oak tree.",
-          "ru": "Под открытым небом коснитесь талисманом свободного пространства на земле, чтобы создать дуб."
+          "en": "Touch the token to an unoccupied space outdoors to create an oak tree.",
+          "ru": "Коснитесь талисманом свободного пространства под открытым небом, чтобы создать дуб."
         },
         "actionType": "action",
         "roll": "none",
@@ -96,13 +96,13 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "single-use effect"
+      "quote": "each with a different single-use effect"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

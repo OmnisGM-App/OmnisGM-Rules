@@ -3,7 +3,7 @@
   "basedOn": "d3b9e8a8f3ca4eba",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,22 +13,36 @@
     "en": {
       "actions": [
         {
-          "key": "retrieve-item",
+          "key": "retrieve-item-action",
+          "name": "Retrieve an Item",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Retrieve an item from the haversack using a Utilize action."
+        },
+        {
+          "key": "retrieve-item-bonus",
           "name": "Retrieve an Item",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Retrieve an item using a Utilize action or a Bonus Action."
+          "summary": "Retrieve an item from the haversack using a Bonus Action."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "retrieve-item",
-          "name": "Извлечь предмет",
+          "key": "retrieve-item-action",
+          "name": "Извлечение предмета",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Извлеките предмет из рюкзака действием «Использование»."
+        },
+        {
+          "key": "retrieve-item-bonus",
+          "name": "Извлечение предмета",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Извлеките предмет действием «Использование» или бонусным действием."
+          "summary": "Извлеките предмет из рюкзака бонусным действием."
         }
       ]
     }
@@ -36,14 +50,33 @@
   "answer": {
     "actions": [
       {
-        "key": "retrieve-item",
+        "key": "retrieve-item-action",
         "name": {
           "en": "Retrieve an Item",
-          "ru": "Извлечь предмет"
+          "ru": "Извлечение предмета"
         },
         "summary": {
-          "en": "Retrieve an item using a Utilize action or a Bonus Action.",
-          "ru": "Извлеките предмет действием «Использование» или бонусным действием."
+          "en": "Retrieve an item from the haversack using a Utilize action.",
+          "ru": "Извлеките предмет из рюкзака действием «Использование»."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "retrieve-item-bonus",
+        "name": {
+          "en": "Retrieve an Item",
+          "ru": "Извлечение предмета"
+        },
+        "summary": {
+          "en": "Retrieve an item from the haversack using a Bonus Action.",
+          "ru": "Извлеките предмет из рюкзака бонусным действием."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -62,19 +95,19 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "Retrieving an item from the haversack requires a Utilize action or a Bonus Action (your choice).",
-      "reason": "The action can alternatively use a Utilize action.",
-      "kind": "choice"
+      "quote": "Each pouch of the haversack holds enough air for 10 minutes of breathing, divided by the number of breathing creatures inside.",
+      "reason": "The shared supply of breathable air cannot be tracked.",
+      "kind": "other"
     },
     {
       "quote": "Any creature within 10 feet of the gate and not behind Total Cover is sucked through it and deposited in a random location on the Astral Plane.",
-      "reason": "The gate moves affected creatures to another plane.",
+      "reason": "Forced planar movement cannot be represented.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

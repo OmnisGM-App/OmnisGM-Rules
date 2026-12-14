@@ -3,7 +3,7 @@
   "basedOn": "aa30222d34a8e0e4",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,18 +17,31 @@
           "name": "Draw a Card",
           "actionType": "action",
           "roll": "none",
+          "summary": "Draw a random card and throw it to a point within 30 feet, creating an illusion.",
           "range": {
             "kind": "distance",
             "normal": 30
+          },
+          "cost": {
+            "amount": 1
           }
         },
         {
           "key": "move-illusion",
           "name": "Move the Illusion",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "While within 120 feet of the illusion and able to see it, move it to a point within 30 feet of its card.",
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          }
         }
-      ]
+      ],
+      "uses": {
+        "max": 34,
+        "used": 0
+      }
     },
     "ru": {
       "actions": [
@@ -37,18 +50,31 @@
           "name": "Вытянуть карту",
           "actionType": "action",
           "roll": "none",
+          "summary": "Вытянуть случайную карту и бросить её в точку в пределах 30 футов, создав иллюзию.",
           "range": {
             "kind": "distance",
             "normal": 30
+          },
+          "cost": {
+            "amount": 1
           }
         },
         {
           "key": "move-illusion",
           "name": "Переместить иллюзию",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Находясь в пределах 120 футов от иллюзии и видя её, переместить её в место в пределах 30 футов от карты.",
+          "range": {
+            "kind": "distance",
+            "normal": 120
+          }
         }
-      ]
+      ],
+      "uses": {
+        "max": 34,
+        "used": 0
+      }
     }
   },
   "answer": {
@@ -59,7 +85,10 @@
           "en": "Draw a Card",
           "ru": "Вытянуть карту"
         },
-        "summary": null,
+        "summary": {
+          "en": "Draw a random card and throw it to a point within 30 feet, creating an illusion.",
+          "ru": "Вытянуть случайную карту и бросить её в точку в пределах 30 футов, создав иллюзию."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -70,7 +99,7 @@
           "max": null
         },
         "damageParts": [],
-        "cost": null,
+        "cost": 1,
         "costMax": null
       },
       {
@@ -79,52 +108,81 @@
           "en": "Move the Illusion",
           "ru": "Переместить иллюзию"
         },
-        "summary": null,
+        "summary": {
+          "en": "While within 120 feet of the illusion and able to see it, move it to a point within 30 feet of its card.",
+          "ru": "Находясь в пределах 120 футов от иллюзии и видя её, переместить её в место в пределах 30 футов от карты."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
         "save": null,
-        "range": null,
+        "range": {
+          "kind": "distance",
+          "normal": 120,
+          "max": null
+        },
         "damageParts": [],
         "cost": null,
         "costMax": null
       }
     ],
     "effects": [],
-    "uses": null,
+    "uses": {
+      "max": 34,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
     "status": null
   },
   "quotes": [
     {
+      "value": "34",
+      "quote": "A full deck has 34 cards: 32 depicting specific creatures and two with a mirrored surface."
+    },
+    {
       "value": "30",
       "quote": "a point within 30 feet of yourself"
+    },
+    {
+      "value": "120",
+      "quote": "within 120 feet of the illusory creature"
+    },
+    {
+      "value": "1",
+      "quote": "1d20 − 1 cards"
     }
   ],
   "gaps": [
     {
-      "quote": "A full deck has 34 cards",
-      "reason": "The deck has a variable number of consumable cards.",
+      "quote": "A deck found as treasure is usually missing 1d20 − 1 cards.",
+      "reason": "The initial number of available cards varies.",
       "kind": "charges"
     },
     {
       "quote": "determined by rolling on the Deck of Illusions table",
-      "reason": "The resulting illusion is determined by a table roll.",
+      "reason": "The sheet cannot track the random illusion table.",
       "kind": "other"
     },
     {
       "quote": "a successful DC 15 Intelligence (Investigation) check",
-      "reason": "The check made by another creature to identify the illusion is not represented.",
+      "reason": "The sheet cannot track another creature's check to identify the illusion.",
       "kind": "other"
     },
     {
-      "quote": "within 120 feet of the illusory creature",
-      "reason": "The action to move the illusion depends on the holder's distance from it.",
-      "kind": "other"
+      "quote": "move it anywhere within 30 feet of its card",
+      "reason": "The destination is measured from the card rather than the holder.",
+      "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

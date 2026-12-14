@@ -3,7 +3,7 @@
   "basedOn": "334e33aef26e78be",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Pure Rebuke",
           "actionType": "action",
           "roll": "save",
-          "summary": "Expend a charge to target a creature; on a failed save it is destroyed, and on a successful save it takes Psychic damage.",
+          "summary": "Expend 1 charge to target a creature on the ground. It makes a DC 20 Dexterity saving throw; on a failure it is destroyed, and on a success it takes 4d6 Psychic damage. Fiends and Undead have Disadvantage on the save.",
           "save": {
             "ability": "dex",
             "dc": 20,
@@ -63,7 +63,7 @@
           "name": "Чистое возмездие",
           "actionType": "action",
           "roll": "save",
-          "summary": "Израсходовать заряд и выбрать существо; при провале спасброска оно уничтожается, а при успехе получает психический урон.",
+          "summary": "Расходуйте 1 заряд и выберите существо на земле. Оно совершает спасбросок Ловкости со СЛ 20; при провале оно уничтожается, а при успехе получает 4d6 психического урона. Исчадия и нежить совершают спасбросок с помехой.",
           "save": {
             "ability": "dex",
             "dc": 20,
@@ -112,8 +112,8 @@
           "ru": "Чистое возмездие"
         },
         "summary": {
-          "en": "Expend a charge to target a creature; on a failed save it is destroyed, and on a successful save it takes Psychic damage.",
-          "ru": "Израсходовать заряд и выбрать существо; при провале спасброска оно уничтожается, а при успехе получает психический урон."
+          "en": "Expend 1 charge to target a creature on the ground. It makes a DC 20 Dexterity saving throw; on a failure it is destroyed, and on a success it takes 4d6 Psychic damage. Fiends and Undead have Disadvantage on the save.",
+          "ru": "Расходуйте 1 заряд и выберите существо на земле. Оно совершает спасбросок Ловкости со СЛ 20; при провале оно уничтожается, а при успехе получает 4d6 психического урона. Исчадия и нежить совершают спасбросок с помехой."
         },
         "actionType": "action",
         "roll": "save",
@@ -181,7 +181,7 @@
     },
     {
       "value": "7",
-      "quote": "7 charges."
+      "quote": "The talisman has 7 charges."
     },
     {
       "value": "1",
@@ -199,12 +199,12 @@
   "gaps": [
     {
       "quote": "A Fiend or an Undead that touches the talisman takes 8d6 Radiant damage and takes the damage again each time it ends its turn holding or carrying the talisman.",
-      "reason": "Damage to other creatures on contact and at the end of their turns cannot be represented.",
+      "reason": "Damage to other creatures on contact and on their turns cannot be represented.",
       "kind": "trigger"
     },
     {
       "quote": "If the target is a Fiend or an Undead, it has Disadvantage on the save.",
-      "reason": "Disadvantage on a target's save for particular creature types cannot be represented.",
+      "reason": "The target's situational saving throw disadvantage cannot be represented.",
       "kind": "other"
     },
     {
@@ -214,13 +214,13 @@
     },
     {
       "quote": "On a successful save, the target isn't cast into the fissure but takes 4d6 Psychic damage",
-      "reason": "Damage dealt only on a successful save cannot be represented.",
+      "reason": "Damage dealt only on a successful save cannot be represented as an action damage part.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "4e4670ae007e473c",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "One creature or loose object of your choice that you can see within range rises vertically, up to 20 feet, and remains suspended there for the duration.",
+      "reason": "The target's levitation cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "The spell can levitate a target that weighs up to 500 pounds.",
+      "reason": "The target weight limit cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "You can change the target's altitude by up to 20 feet in either direction on your turn.",
+      "reason": "Changing the target's altitude cannot be represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

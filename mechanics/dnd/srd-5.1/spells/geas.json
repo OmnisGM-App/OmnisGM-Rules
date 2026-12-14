@@ -3,8 +3,8 @@
   "basedOn": "bb63ccb940468bbb",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,32 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "it must succeed on a Wisdom saving throw or become charmed by you for the duration",
+      "reason": "The Charmed condition follows a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "it takes 5d10 psychic damage each time it acts in a manner directly counter to your instructions, but no more than once each day",
+      "reason": "Conditional damage and its daily limit cannot be tracked.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

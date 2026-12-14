@@ -3,7 +3,7 @@
   "basedOn": "04b8db93154bf474",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink Potion",
+          "name": "Drink",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Gain a Fly Speed equal to your Speed and the ability to hover for 1 hour."
         }
       ],
       "status": {
@@ -39,9 +40,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
+          "name": "Выпить",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Вы получаете скорость полёта, равную вашей скорости, и можете парить в течение 1 часа."
         }
       ],
       "status": {
@@ -66,10 +68,13 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink Potion",
-          "ru": "Выпить зелье"
+          "en": "Drink",
+          "ru": "Выпить"
         },
-        "summary": null,
+        "summary": {
+          "en": "Gain a Fly Speed equal to your Speed and the ability to hover for 1 hour.",
+          "ru": "Вы получаете скорость полёта, равную вашей скорости, и можете парить в течение 1 часа."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -115,13 +120,13 @@
   "gaps": [
     {
       "quote": "can hover",
-      "reason": "Hovering has no field in the schema.",
+      "reason": "Hovering is not represented by the Fly Speed effect.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

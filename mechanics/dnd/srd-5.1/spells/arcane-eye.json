@@ -3,8 +3,8 @@
   "basedOn": "a48905514b4237d5",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,32 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "You mentally receive visual information from the eye, which has normal vision and darkvision out to 30 feet.",
+      "reason": "The eye's remote vision is not a sense granted to the bearer.",
+      "kind": "sense"
+    },
+    {
+      "quote": "As an action, you can move the eye up to 30 feet in any direction.",
+      "reason": "Movement of the eye cannot be represented as the bearer's speed.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

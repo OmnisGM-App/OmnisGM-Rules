@@ -3,7 +3,7 @@
   "basedOn": "0748388cbb681e4c",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -23,13 +23,13 @@
   "gaps": [
     {
       "quote": "You regain 15 Hit Points at the end of each hour this pearly white spindle orbits your head if you have at least 1 Hit Point.",
-      "reason": "Hourly conditional healing is not tracked by the sheet.",
+      "reason": "Hourly conditional healing cannot be tracked.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

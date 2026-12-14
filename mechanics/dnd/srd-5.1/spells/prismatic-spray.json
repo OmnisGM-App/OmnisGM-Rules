@@ -3,21 +3,115 @@
   "basedOn": "2eea95dc53a108bf",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "10d6",
+          "type": "Fire",
+          "typeChoices": [
+            "Fire",
+            "Acid",
+            "Lightning",
+            "Poison",
+            "Cold"
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "dex",
+      "saveOnSuccess": "half",
+      "damageParts": [
+        {
+          "dice": "10d6",
+          "type": "Fire",
+          "typeChoices": [
+            "Fire",
+            "Acid",
+            "Lightning",
+            "Poison",
+            "Cold"
+          ]
+        }
+      ]
+    }
   },
-  "blocked": [
-    "quote check: quote «For each target, roll a d8 to determine which color ray affects it» does not contain «8»"
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "10d6",
+        "bonus": null,
+        "type": "Fire",
+        "typeChoices": [
+          "Fire",
+          "Acid",
+          "Lightning",
+          "Poison",
+          "Cold"
+        ],
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10d6",
+      "quote": "10d6 fire damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "For each target, roll a d8 to determine which color ray affects it.",
+      "reason": "The randomly determined ray and its effects cannot be represented as a damage type choice.",
+      "kind": "choice"
+    },
+    {
+      "quote": "On a failed save, the target is restrained.",
+      "reason": "A condition imposed through a failed save cannot be represented in status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "It must then make a Constitution saving throw at the end of each of its turns. If it successfully saves three times, the spell ends. If it fails its save three times, it permanently turns to stone and is subjected to the petrified condition.",
+      "reason": "The repeated saves, accumulated successes and failures, and resulting condition cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "On a failed save, the target is blinded.",
+      "reason": "A condition imposed through a failed save cannot be represented in status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "It must then make a Wisdom saving throw at the start of your next turn. A successful save ends the blindness. If it fails that save, the creature is transported to another plane of existence of the GM's choosing and is no longer blinded.",
+      "reason": "The subsequent save and transport cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The target is struck by two rays. Roll twice more, rerolling any 8.",
+      "reason": "The special result and additional random rays cannot be represented.",
+      "kind": "trigger"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

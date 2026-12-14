@@ -3,7 +3,7 @@
   "basedOn": "3bbf7f9cecec1b19",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -64,14 +64,14 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "Immunity to damage from the *Magic Missile* spell",
+      "quote": "you have Immunity to damage from the *Magic Missile* spell",
       "reason": "Immunity to damage from a specific spell cannot be represented.",
       "kind": "immunity"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

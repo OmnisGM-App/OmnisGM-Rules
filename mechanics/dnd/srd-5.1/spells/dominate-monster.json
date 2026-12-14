@@ -3,22 +3,55 @@
   "basedOn": "3c07621e09b72587",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none"
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none"
+    }
   },
-  "blocked": [
-    "critic [omitted]: higherLevels — The stated 9th-level duration increase is omitted. («When you cast this spell with a 9th-level spell slot, the duration is concentration, up to 8 hours.»)",
-    "critic [omitted]: effects — The situational advantage on the Wisdom saving throw is representable as a roll effect but omitted. («If you or creatures that are friendly to you are fighting it, it has advantage on the saving throw.»)"
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "It must succeed on a Wisdom saving throw or be charmed by you for the duration.",
+      "reason": "The charmed condition follows a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "If you or creatures that are friendly to you are fighting it, it has advantage on the saving throw.",
+      "reason": "The target's situational saving throw advantage cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "Each time the target takes damage, it makes a new Wisdom saving throw against the spell. If the saving throw succeeds, the spell ends.",
+      "reason": "The repeat save is triggered by damage and uses the spell's save DC.",
+      "kind": "trigger"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

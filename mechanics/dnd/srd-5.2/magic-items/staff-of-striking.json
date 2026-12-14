@@ -3,7 +3,7 @@
   "basedOn": "765bd71c902fccce",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,13 +17,7 @@
           "name": "Striking",
           "actionType": "other",
           "roll": "none",
-          "summary": "When you hit with a melee attack using the staff, expend charges to deal extra Force damage.",
-          "damageParts": [
-            {
-              "dice": "1d6",
-              "type": "Force"
-            }
-          ],
+          "summary": "When you hit with a melee attack using the staff, expend up to 3 charges to deal extra Force damage for each charge spent.",
           "cost": {
             "min": 1,
             "max": 3
@@ -84,13 +78,7 @@
           "name": "Поражение",
           "actionType": "other",
           "roll": "none",
-          "summary": "При попадании рукопашной атакой посохом расходуйте заряды, чтобы нанести дополнительный урон Силовым полем.",
-          "damageParts": [
-            {
-              "dice": "1d6",
-              "type": "Force"
-            }
-          ],
+          "summary": "При попадании рукопашной атакой посохом можно израсходовать до 3 зарядов, чтобы нанести дополнительный урон Силовым полем за каждый заряд.",
           "cost": {
             "min": 1,
             "max": 3
@@ -154,21 +142,15 @@
           "ru": "Поражение"
         },
         "summary": {
-          "en": "When you hit with a melee attack using the staff, expend charges to deal extra Force damage.",
-          "ru": "При попадании рукопашной атакой посохом расходуйте заряды, чтобы нанести дополнительный урон Силовым полем."
+          "en": "When you hit with a melee attack using the staff, expend up to 3 charges to deal extra Force damage for each charge spent.",
+          "ru": "При попадании рукопашной атакой посохом можно израсходовать до 3 зарядов, чтобы нанести дополнительный урон Силовым полем за каждый заряд."
         },
         "actionType": "other",
         "roll": "none",
         "ability": null,
         "save": null,
         "range": null,
-        "damageParts": [
-          {
-            "dice": "1d6",
-            "bonus": null,
-            "type": "Force"
-          }
-        ],
+        "damageParts": [],
         "cost": 1,
         "costMax": 3
       }
@@ -243,36 +225,32 @@
     },
     {
       "value": "10",
-      "quote": "The staff has 10 charges"
+      "quote": "The staff has 10 charges."
     },
     {
       "value": "1",
-      "quote": "On a 1"
-    },
-    {
-      "value": "1d6",
-      "quote": "an extra 1d6 Force damage"
+      "quote": "On a 1, the staff becomes a nonmagical Quarterstaff."
     },
     {
       "value": "1d6+4",
-      "quote": "The staff regains 1d6 + 4 expended charges daily at dawn"
+      "quote": "1d6 + 4 expended charges daily at dawn."
     }
   ],
   "gaps": [
     {
       "quote": "For each charge you expend, the target takes an extra 1d6 Force damage.",
-      "reason": "The extra damage scales with the number of charges spent.",
+      "reason": "The extra damage scales with the number of charges expended.",
       "kind": "damage-roll"
     },
     {
       "quote": "If you expend the last charge, roll 1d20. On a 1, the staff becomes a nonmagical Quarterstaff.",
-      "reason": "The last charge triggers a roll that can remove the staff's magic.",
+      "reason": "The last-charge roll and loss of magic are not tracked.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

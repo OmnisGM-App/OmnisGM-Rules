@@ -3,7 +3,7 @@
   "basedOn": "02bda7d1282b74c0",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -47,23 +47,19 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "The manual then loses its magic"
-    },
-    {
-      "value": "a century",
-      "quote": "in a century"
+      "quote": "The manual then loses its magic but regains it in a century."
     }
   ],
   "gaps": [
     {
       "quote": "your Strength increases by 2, to a maximum of 30",
-      "reason": "The permanent ability score increase is not an ongoing effect.",
+      "reason": "A permanent score increase from studying the book is not an ongoing effect.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

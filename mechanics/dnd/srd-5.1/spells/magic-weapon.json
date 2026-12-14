@@ -3,98 +3,42 @@
   "basedOn": "2ac28671759d39db",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "status": {
-        "name": "Magic Weapon",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ],
-              "slot": "test"
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ],
-              "slot": "effect"
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          }
-        ]
-      }
-    },
-    "ru": {
-      "status": {
-        "name": "Волшебное оружие",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ],
-              "slot": "test"
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          },
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack",
-                "weapon"
-              ],
-              "slot": "effect"
-            },
-            "op": "add",
-            "value": 0,
-            "terms": [
-              {
-                "const": 1
-              }
-            ]
-          }
-        ]
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "that weapon becomes a magic weapon with a +1 bonus to attack rolls and damage rolls",
+      "reason": "The bonus applies to one weapon rather than to a creature's rolls generally.",
+      "kind": "other"
+    },
+    {
+      "quote": "When you cast this spell using a spell slot of 4th level or higher, the bonus increases to +2. When you use a spell slot of 6th level or higher, the bonus increases to +3.",
+      "reason": "The weapon's attack and damage bonuses change at specified slot levels.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

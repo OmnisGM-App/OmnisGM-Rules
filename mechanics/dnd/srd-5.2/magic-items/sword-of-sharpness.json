@@ -3,7 +3,7 @@
   "basedOn": "f133272517633b33",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -100,6 +100,10 @@
   },
   "quotes": [
     {
+      "value": "0",
+      "quote": "roll a 20 on the d20"
+    },
+    {
       "value": "14",
       "quote": "14 Slashing damage"
     }
@@ -107,18 +111,18 @@
   "gaps": [
     {
       "quote": "maximize your weapon damage dice against the target",
-      "reason": "Maximizing damage dice against an object cannot be represented.",
+      "reason": "Maximizing damage dice against objects cannot be represented.",
       "kind": "damage-roll"
     },
     {
       "quote": "gains 1 Exhaustion level",
-      "reason": "Exhaustion gained on a roll of 20 cannot be represented.",
+      "reason": "The target gains an Exhaustion level on a roll of 20.",
       "kind": "crit"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

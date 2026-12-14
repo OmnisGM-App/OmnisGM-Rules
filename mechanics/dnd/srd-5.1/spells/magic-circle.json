@@ -3,8 +3,8 @@
   "basedOn": "5dbb14d3a088b29d",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,32 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "cha",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The creature has disadvantage on attack rolls against targets within the cylinder.",
+      "reason": "The conditional effect applies to creatures in relation to an area, not to a status bearer.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Targets within the cylinder can't be charmed, frightened, or possessed by the creature.",
+      "reason": "Protection against these effects depends on the creature and the targets' position relative to the circle.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

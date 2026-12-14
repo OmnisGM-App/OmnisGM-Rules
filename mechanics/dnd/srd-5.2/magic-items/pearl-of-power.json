@@ -3,7 +3,7 @@
   "basedOn": "d9569331e459e07a",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -93,18 +93,22 @@
     {
       "value": "1",
       "quote": "Once you use the pearl"
+    },
+    {
+      "value": "next dawn",
+      "quote": "the next dawn"
     }
   ],
   "gaps": [
     {
       "quote": "regain one expended spell slot of level 3 or lower",
-      "reason": "The action restores a spell slot subject to a level limit.",
+      "reason": "The sheet cannot represent restoration of a spell slot with a level limit.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

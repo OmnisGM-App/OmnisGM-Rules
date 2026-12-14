@@ -3,8 +3,8 @@
   "basedOn": "baad72b35f03c787",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -16,7 +16,7 @@
         "effects": [
           {
             "target": "speed.fly",
-            "op": "set",
+            "op": "setBase",
             "value": 0,
             "terms": [
               {
@@ -33,7 +33,7 @@
         "effects": [
           {
             "target": "speed.fly",
-            "op": "set",
+            "op": "setBase",
             "value": 0,
             "terms": [
               {
@@ -45,8 +45,79 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Wind Walk",
+        "ru": "Хождение по ветру"
+      },
+      "effects": [
+        {
+          "target": "speed.fly",
+          "roll": null,
+          "defence": null,
+          "op": "setBase",
+          "value": 300,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "300",
+      "quote": "a flying speed of 300 feet"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You and up to ten willing creatures",
+      "reason": "The number of additional targets is not tracked.",
+      "kind": "count"
+    },
+    {
+      "quote": "has resistance to damage from nonmagical weapons",
+      "reason": "Resistance limited to nonmagical weapons cannot be represented by a damage type alone.",
+      "kind": "other"
+    },
+    {
+      "quote": "The only actions a creature can take in this form are the Dash action or to revert to its normal form.",
+      "reason": "The restriction on available actions is not represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "Reverting takes 1 minute, during which time a creature is incapacitated and can't move.",
+      "reason": "The transformation temporarily incapacitates the creature and prevents movement.",
+      "kind": "condition"
+    },
+    {
+      "quote": "If a creature is in cloud form and flying when the effect ends, the creature descends 60 feet per round for 1 minute until it lands",
+      "reason": "The conditional descent is not tracked.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

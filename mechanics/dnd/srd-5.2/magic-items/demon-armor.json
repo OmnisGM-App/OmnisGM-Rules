@@ -3,7 +3,7 @@
   "basedOn": "1643f20db44843cb",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -175,24 +175,24 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "+1 bonus to Armor Class"
+      "quote": "a +1 bonus to Armor Class"
     }
   ],
   "gaps": [
     {
-      "quote": "the armor's clawed gauntlets allow your Unarmed Strikes to deal 1d8 Slashing damage instead of the usual Bludgeoning damage",
-      "reason": "The replacement damage die and type apply specifically to Unarmed Strikes, which the roll tags cannot identify.",
+      "quote": "your Unarmed Strikes to deal 1d8 Slashing damage instead of the usual Bludgeoning damage",
+      "reason": "The replacement damage die and restriction to Unarmed Strikes cannot be represented.",
       "kind": "damage-roll"
     },
     {
-      "quote": "you gain a +1 bonus to the attack and damage rolls of your Unarmed Strikes",
-      "reason": "The roll selector cannot identify Unarmed Strikes specifically.",
+      "quote": "a +1 bonus to the attack and damage rolls of your Unarmed Strikes",
+      "reason": "The roll filter cannot restrict the bonus to Unarmed Strikes.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

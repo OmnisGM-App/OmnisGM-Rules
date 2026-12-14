@@ -3,31 +3,14 @@
   "basedOn": "b46e3388dc9dbd69",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
     "en": {
-      "damageParts": [
-        {
-          "dice": "",
-          "type": "TempHP",
-          "terms": [
-            {
-              "const": 0
-            },
-            {
-              "const": 1,
-              "times": {
-                "var": "spellMod"
-              }
-            }
-          ]
-        }
-      ],
       "status": {
         "name": "Heroism",
         "effects": [
@@ -43,23 +26,6 @@
       }
     },
     "ru": {
-      "damageParts": [
-        {
-          "dice": "",
-          "type": "TempHP",
-          "terms": [
-            {
-              "const": 0
-            },
-            {
-              "const": 1,
-              "times": {
-                "var": "spellMod"
-              }
-            }
-          ]
-        }
-      ],
       "status": {
         "name": "Героизм",
         "effects": [
@@ -75,8 +41,63 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Heroism",
+        "ru": "Героизм"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "immunity",
+            "against": "Frightened",
+            "except": null
+          },
+          "op": "set",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "gains temporary hit points equal to your spellcasting ability modifier at the start of each of its turns",
+      "reason": "Recurring temporary hit points based on the caster's spellcasting ability modifier cannot be represented.",
+      "kind": "ability-mod"
+    },
+    {
+      "quote": "you can target one additional creature for each slot level above 1st",
+      "reason": "Additional targets at higher slot levels are not tracked.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "4aae10163b708a38",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,32 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "After moving in this way, it can make another Wisdom saving to try to end the effect.",
+      "reason": "The repeated saving throw after movement cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Each affected target must use as much of its movement as possible to move in that direction on its next turn.",
+      "reason": "The compelled movement of other creatures cannot be represented.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

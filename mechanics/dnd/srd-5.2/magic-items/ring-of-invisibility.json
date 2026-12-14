@@ -3,7 +3,7 @@
   "basedOn": "987888af442785f3",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Invisibility",
           "actionType": "action",
           "roll": "none",
-          "summary": "Give yourself the Invisible condition until the ring is removed or you become visible again.",
+          "summary": "Give yourself the Invisible condition.",
           "range": {
             "kind": "self"
           }
@@ -41,7 +41,7 @@
           "name": "Невидимость",
           "actionType": "action",
           "roll": "none",
-          "summary": "Вы получаете состояние «Невидимый», пока кольцо не снято или пока вы не станете снова видимым.",
+          "summary": "Дайте себе состояние «Невидимый».",
           "range": {
             "kind": "self"
           }
@@ -68,8 +68,8 @@
           "ru": "Невидимость"
         },
         "summary": {
-          "en": "Give yourself the Invisible condition until the ring is removed or you become visible again.",
-          "ru": "Вы получаете состояние «Невидимый», пока кольцо не снято или пока вы не станете снова видимым."
+          "en": "Give yourself the Invisible condition.",
+          "ru": "Дайте себе состояние «Невидимый»."
         },
         "actionType": "action",
         "roll": "none",
@@ -106,7 +106,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

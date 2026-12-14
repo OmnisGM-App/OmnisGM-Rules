@@ -3,52 +3,47 @@
   "basedOn": "ceccaf72ffedbb71",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "status": {
-        "name": "Deaf and blind through own senses",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Blinded"
-          },
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Deafened"
-          }
-        ],
-        "clearsOn": "turnStart"
-      }
-    },
-    "ru": {
-      "status": {
-        "name": "Глухота и слепота собственных чувств",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Blinded"
-          },
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Deafened"
-          }
-        ],
-        "clearsOn": "turnStart"
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "gaining the benefits of any special senses that the familiar has",
+      "reason": "The familiar's chosen senses are not specified.",
+      "kind": "sense"
+    },
+    {
+      "quote": "During this time, you are deaf and blind with regard to your own senses.",
+      "reason": "The limitations apply only to the caster's own senses.",
+      "kind": "condition"
+    },
+    {
+      "quote": "You can't have more than one familiar at a time.",
+      "reason": "The familiar limit cannot be tracked.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }
