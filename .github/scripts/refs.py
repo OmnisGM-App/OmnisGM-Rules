@@ -39,6 +39,7 @@ def attach_refs(all_data: dict) -> list[str]:
         elif resource == "backgrounds":
             for record in [r for r in records if "feat" in r]:
                 record["feat"]["ref"] = ref("feats", record["feat"]["slug"])
+                record["feat"]["variant_ref"] = ref("classes", record["feat"]["variant"])
                 record["tool"]["ref"] = ref("equipment", record["tool"]["slug"])
         elif resource == OPTIONS:
             lists = {r["slug"]: r["feature"]["key"] for r in records}

@@ -1171,6 +1171,16 @@ def attach_images(all_data: dict, system: str, images_root: Path, origin: str) -
     return count
 
 
+def served_refs(all_data: dict) -> None:
+    """Attaches the record references in place; exits 1 on a prerequisite that is not an option."""
+    ref_errors = attach_refs(all_data)
+    if ref_errors:
+        print("Error: record references (Table#2568):", file=sys.stderr)
+        for msg in ref_errors:
+            print(f"  {msg}", file=sys.stderr)
+        sys.exit(1)
+
+
 def served_option_lists(all_data: dict) -> dict[str, set[str]]:
     """Builds the class option lists next to every served resource name; exits 1 on any list error."""
     option_lists, list_errors = build_option_lists(all_data, set(RESOURCE_SCHEMAS))
@@ -1480,12 +1490,7 @@ def main():
         mechanics.attach(all_data, mechanics_tree)
 
     if not args.site_data:
-        ref_errors = attach_refs(all_data)
-        if ref_errors:
-            print("Error: record references (Table#2568):", file=sys.stderr)
-            for msg in ref_errors:
-                print(f"  {msg}", file=sys.stderr)
-            sys.exit(1)
+        served_refs(all_data)
     option_lists: dict[str, set[str]] = {} if args.site_data else served_option_lists(all_data)
 
     def record_schema(ver: str, resource: str) -> dict | None:

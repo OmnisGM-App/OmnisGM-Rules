@@ -13,6 +13,7 @@ ROOT = SCRIPTS.parents[1]
 sys.path.insert(0, str(SCRIPTS))
 import jsonschema  # noqa: E402
 from refs import attach_refs  # noqa: E402
+from generate_api import served_refs  # noqa: E402
 from schemas import BACKGROUND_SCHEMA, CLASS_OPTION_SCHEMA, CLASS_SCHEMA, SUBCLASS_SCHEMA  # noqa: E402
 
 failures = []
@@ -41,7 +42,7 @@ def unit_data():
                                       "features": [{"languages": ["thieves-cant"]}, {"languages": []}]}],
         ("srd52", "en", "subclasses"): [{"slug": "thief", "class": "rogue", "always_prepared": [],
                                          "features": [{"languages": []}]}],
-        ("srd52", "en", "backgrounds"): [{"slug": "soldier", "feat": {"slug": "savage-attacker"},
+        ("srd52", "en", "backgrounds"): [{"slug": "soldier", "feat": {"slug": "savage-attacker", "variant": None},
                                           "tool": {"slug": None}}],
         ("srd51", "en", "backgrounds"): [{"slug": "acolyte", "skills": {"slugs": ["insight"]}}],
         ("srd52", "en", "class-options"): [option("pact-of-the-blade", "eldritch-invocations"),
@@ -64,6 +65,12 @@ eq("unit: subclass features", data[("srd52", "en", "subclasses")][0]["features"]
 bg = data[("srd52", "en", "backgrounds")][0]
 eq("unit: background feat and a tool without slug",
    (bg["feat"].get("ref"), bg["tool"].get("ref", "absent")), ({"resource": "feats", "slug": "savage-attacker"}, None))
+eq("unit: background feat without a variant", bg["feat"].get("variant_ref", "absent"), None)
+sage = unit_data()
+sage[("srd52", "en", "backgrounds")][0]["feat"]["variant"] = "wizard"
+attach_refs(sage)
+eq("unit: background feat variant names its class", sage[("srd52", "en", "backgrounds")][0]["feat"]["variant_ref"],
+   {"resource": "classes", "slug": "wizard"})
 eq("unit: srd51 background untouched", data[("srd51", "en", "backgrounds")][0], unit_data()[("srd51", "en", "backgrounds")][0])
 blade, thirst, trip = data[("srd52", "en", "class-options")]
 eq("unit: option class and no subclass", (blade["class_ref"], blade["subclass_ref"]),
@@ -77,6 +84,21 @@ orphan = unit_data()
 orphan[("srd52", "ru", "class-options")] = [option("thirsting-blade", "eldritch-invocations", needs=["gone"])]
 eq("unit: a prerequisite that is not an option is an error", attach_refs(orphan),
    ["srd52/ru/class-options/thirsting-blade: prerequisite option «gone» is not an option"])
+en_only = unit_data()
+en_only[("srd52", "ru", "class-options")] = [option("thirsting-blade", "eldritch-invocations", needs=["pact-of-the-blade"])]
+eq("unit: a prerequisite is looked up in its own language", attach_refs(en_only),
+   ["srd52/ru/class-options/thirsting-blade: prerequisite option «pact-of-the-blade» is not an option"])
+try:
+    served_refs(unit_data())
+    clean_exit = None
+except SystemExit as stop:
+    clean_exit = stop.code
+try:
+    served_refs(orphan)
+    orphan_exit = None
+except SystemExit as stop:
+    orphan_exit = stop.code
+eq("build: a prerequisite that is not an option fails the build, a clean set does not", (clean_exit, orphan_exit), (None, 1))
 
 for name, schema, record in (
         ("subclass class_ref", SUBCLASS_SCHEMA["properties"]["class_ref"], {"resource": "subclasses", "slug": "rogue"}),
@@ -84,19 +106,30 @@ for name, schema, record in (
         ("background feat ref", BACKGROUND_SCHEMA["oneOf"][0]["properties"]["feat"]["properties"]["ref"],
          {"resource": "feats", "slug": "alert", "name": "Alert"}),
         ("class spell_refs", CLASS_SCHEMA["properties"]["always_prepared"]["items"]["properties"]["spell_refs"],
-         [{"resource": "spell", "slug": "fly"}])):
+         [{"resource": "spell", "slug": "fly"}]),
+        ("class feature language_refs", CLASS_SCHEMA["properties"]["features"]["items"]["properties"]["language_refs"],
+         [{"resource": "language", "slug": "common"}]),
+        ("class tools ref", CLASS_SCHEMA["properties"]["proficiencies"]["properties"]["tools"],
+         {"text": "t", "slug": "x", "ref": {"resource": "items", "slug": "x"}}),
+        ("option class_ref", CLASS_OPTION_SCHEMA["properties"]["class_ref"], {"resource": "class", "slug": "rogue"}),
+        ("option prerequisite option_refs naming class-options",
+         CLASS_OPTION_SCHEMA["properties"]["prerequisites"]["anyOf"][1]["properties"]["option_refs"],
+         [{"resource": "class-options", "slug": "pact-of-the-blade"}]),
+        ("background tool ref", BACKGROUND_SCHEMA["oneOf"][0]["properties"]["tool"]["properties"]["ref"],
+         {"resource": "tools", "slug": "x"}),
+        ("background feat variant_ref", BACKGROUND_SCHEMA["oneOf"][0]["properties"]["feat"]["properties"]["variant_ref"],
+         {"resource": "subclasses", "slug": "wizard"})):
     if jsonschema.Draft7Validator(schema).is_valid(record):
         failures.append(f"schema: {name} accepts {record!r}")
 
 
-def build():
-    out = Path(tempfile.mkdtemp())
+def build(out, *flags):
     run = subprocess.run([sys.executable, str(SCRIPTS / "generate_api.py"), "--src-root", str(ROOT / "src/dnd"),
-                          "--output-dir", str(out)], capture_output=True, text=True)
+                          "--output-dir", str(out), *flags], capture_output=True, text=True)
     if run.returncode:
-        print(f"❌ refs: generate_api failed\n{run.stderr[-2000:]}")
+        print(f"❌ refs: generate_api {' '.join(flags)} failed\n{run.stderr[-2000:]}")
         sys.exit(1)
-    return out / "dnd"
+    return Path(out) / "dnd"
 
 
 def refs_of(value, path=""):
@@ -120,7 +153,9 @@ def pair(where, old, refs, resource):
        {resource} if any(old) else set())
 
 
-api = build()
+tmp_dir = tempfile.TemporaryDirectory()
+tmp = tmp_dir.name
+api = build(tmp)
 kinds = Counter()
 for lang_dir in sorted(api.glob("*/*")):
     if not lang_dir.is_dir() or lang_dir.name not in ("en", "ru"):
@@ -150,6 +185,8 @@ for lang_dir in sorted(api.glob("*/*")):
     for b in [b for b in records.get("backgrounds", []) if "feat" in b]:
         pair(f"{where}/backgrounds/{b['slug']}.feat", [b["feat"]["slug"]], [b["feat"].get("ref")], "feats")
         pair(f"{where}/backgrounds/{b['slug']}.tool", [b["tool"]["slug"]], [b["tool"].get("ref", "absent")], "equipment")
+        pair(f"{where}/backgrounds/{b['slug']}.feat.variant", [b["feat"]["variant"]], [b["feat"].get("variant_ref", "absent")],
+             "classes")
     lists = {o["feature"]["key"] for o in records.get("class-options", [])}
     for name in ["class-options", *sorted(lists)]:
         for o in records.get(name, []):
@@ -166,6 +203,12 @@ for lang_dir in sorted(api.glob("*/*")):
 for name in ("classes", "subclasses", "backgrounds", "class-options", "eldritch-invocations"):
     if not kinds[name]:
         failures.append(f"live: no reference in {name}")
+
+site = build(Path(tmp) / "site", "--no-validate", "--site-data")
+eq("site data: no record carries a reference",
+   sorted({f"{p.parent.parent.name}/{p.parent.name}" for p in site.glob("*/*/*/all.json")
+           if any(True for r in json.loads(p.read_text(encoding="utf-8")) for _ in refs_of(r))}), [])
+tmp_dir.cleanup()
 
 if failures:
     print(f"❌ refs: {len(failures)} failure(s)")

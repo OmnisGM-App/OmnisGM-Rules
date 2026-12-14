@@ -1017,7 +1017,7 @@ CLASS_OPTION_SCHEMA = {
                 "text": {"type": "string"},
                 "level": {"type": ["integer", "null"], "minimum": 1, "maximum": 20},
                 "options": {"type": "array", "items": {"type": "string"}},
-                "option_refs": {"type": "array", "items": _ref({"type": "string", "minLength": 1})},
+                "option_refs": {"type": "array", "items": _ref({"type": "string", "minLength": 1, "not": {"const": "class-options"}})},
                 "cantrip": {"enum": [None, "damage", "damage-attack-roll"]},
             },
             "required": ["text", "level", "options", "cantrip"],
@@ -1233,7 +1233,8 @@ BACKGROUND_SCHEMA = {
         "feat": {
             "type": "object",
             "properties": {"text": {"type": "string"}, "slug": {"type": "string"}, "variant": _SLUG_OR_NULL,
-                           "ref": _ref({"const": "feats"})},
+                           "ref": _ref({"const": "feats"}),
+                           "variant_ref": {"anyOf": [_ref({"const": "classes"}), {"type": "null"}]}},
             "required": ["text", "slug", "variant"],
             "additionalProperties": False,
         },
