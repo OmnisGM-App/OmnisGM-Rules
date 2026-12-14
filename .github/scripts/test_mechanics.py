@@ -20,7 +20,7 @@ FIXTURES = SCRIPTS / "fixtures" / "mechanics"
 sys.path.insert(0, str(SCRIPTS))
 import config  # noqa: E402
 import mechanics  # noqa: E402
-from schemas import MECHANICS_SCHEMA, RESOURCE_SCHEMAS  # noqa: E402
+from schemas import INLINE_MECHANICS_SCHEMA, MECHANICS_SCHEMA, RESOURCE_SCHEMAS  # noqa: E402
 
 failures = []
 
@@ -66,6 +66,16 @@ eq("schema: gaps that are not a list", schema_errors({**FW, "slug": "x", "gaps":
 eq("file_errors: a run that is not an object", mechanics.file_errors({**read("valid/srd52-spells-ember-burst.json"), "run": "x"}, "srd52", "spells"), ["run.at: YYYY-MM-DD"])
 eq("file_errors: a contract that is not an object", mechanics.file_errors({**read("valid/srd52-spells-ember-burst.json"), "contract": "x"}, "srd52", "spells"), ["contract.group «None» is not «spell»"])
 eq("file_errors: the basic ISO date form", mechanics.file_errors({**read("valid/srd52-spells-ember-burst.json"), "run": {"mode": "seed", "at": "20261212"}}, "srd52", "spells"), ["run.at: YYYY-MM-DD"])
+ember = read("valid/srd52-spells-ember-burst.json")
+for key in ("status", "basedOn", "contract", "by", "reviewed", "sheet"):
+    eq(f"file_errors: a file without {key}", f"no {key}" in mechanics.file_errors({k: v for k, v in ember.items() if k != key}, "srd52", "spells"), True)
+eq("file_errors: a sheet without ru", mechanics.file_errors({**ember, "sheet": {"en": {}}}, "srd52", "spells"), ["sheet: no ru"])
+served_key = mechanics.inline(ember, "en")
+inline_errors = lambda data: [e.message for e in jsonschema.Draft202012Validator(INLINE_MECHANICS_SCHEMA).iter_errors(data)]
+eq("inline schema: the served key of a file passes", inline_errors(served_key), [])
+eq("inline schema: a served key with the answer fails", bool(inline_errors({**served_key, "answer": {}})), True)
+eq("inline schema: a served key without sheet fails", bool(inline_errors({k: v for k, v in served_key.items() if k != "sheet"})), True)
+eq("inline schema: a sheet that is not an object fails", bool(inline_errors({**served_key, "sheet": []})), True)
 eq("hash: a top-level null is dropped",
    mechanics.hash_rules_text({"name": "A", "range": None}), mechanics.hash_rules_text({"name": "A"}))
 
@@ -111,7 +121,11 @@ for case in CASES["valid"]:
 VALID["srd-5.2/spells/acid-mist.json"] = VALID["srd-5.2/spells/ember-burst.json"]
 VALID["srd-5.2/spells/shield.json"] = VALID["srd-5.2/spells/ember-burst.json"]
 VALID["srd-5.2/spells/shield-of-faith.json"] = VALID["srd-5.2/spells/ember-burst.json"]
-SERVED = ["acid-mist", "ember-burst", "flare-ward", "shield", "shield-of-faith"]
+VALID["srd-5.2/spells/fireball.json"] = VALID["srd-5.2/spells/flare-ward.json"]
+VALID["srd-5.2/conditions/blinded.json"] = VALID["srd-5.2/conditions/dazzled.json"]
+VALID["srd-5.2/feats/alert.json"] = VALID["srd-5.2/feats/quick-wits.json"]
+VALID["srd-5.2/backgrounds/acolyte.json"] = VALID["srd-5.2/feats/quick-wits.json"]
+SERVED = ["acid-mist", "ember-burst", "fireball", "flare-ward", "shield", "shield-of-faith"]
 
 with tempfile.TemporaryDirectory() as tmp:
     tmp = Path(tmp)
@@ -172,6 +186,30 @@ with tempfile.TemporaryDirectory() as tmp:
         eq("generator: an empty resource is []", json.loads((out / "srd52/mechanics/species/all.json").read_text()), [])
         eq("generator: meta.json", json.loads((out / "srd51/mechanics/magic-items/meta.json").read_text()),
            {"resource": "magic-items", "total": 1, "slugs": ["plain-ring"]})
+        def record(lang, resource, slug):
+            path = out / "srd52" / lang / resource / "all.json"
+            return next(r for r in json.loads(path.read_text(encoding="utf-8")) if r["slug"] == slug)
+
+        def inline(file, lang, *extra):
+            return {**{k: file[k] for k in ("status", "basedOn", "contract", "by", "reviewed", *extra)}, "sheet": file["sheet"][lang]}
+
+        dazzled = VALID["srd-5.2/conditions/dazzled.json"]
+        eq("inline: a record carries its file's sheet in its own language, en",
+           record("en", "conditions", "blinded").get("mechanics"), inline(dazzled, "en"))
+        eq("inline: a record carries its file's sheet in its own language, ru",
+           record("ru", "conditions", "blinded").get("mechanics"), inline(dazzled, "ru"))
+        eq("inline: the gaps of a file come along",
+           record("en", "spells", "fireball").get("mechanics"), inline(VALID["srd-5.2/spells/flare-ward.json"], "en", "gaps"))
+        eq("inline: a blocked file serves its status and reasons",
+           record("en", "feats", "alert").get("mechanics"), inline(VALID["srd-5.2/feats/quick-wits.json"], "en", "blocked"))
+        eq("inline: a background, a feature group served beside other shapes, carries its key",
+           record("en", "backgrounds", "acolyte").get("mechanics"), inline(VALID["srd-5.2/feats/quick-wits.json"], "en", "blocked"))
+        eq("inline: a record without a file has no mechanics key", "mechanics" in record("en", "spells", "light"), False)
+        eq("inline: a record of a resource without Codex files has none", "mechanics" in record("en", "weapons", "longsword"), False)
+        eq("inline: the schema a Codex resource page publishes allows mechanics",
+           '&quot;mechanics&quot;' in (out / "srd52/en/spells/index.html").read_text(encoding="utf-8"), True)
+        eq("inline: the schema of a resource without Codex files does not",
+           '&quot;mechanics&quot;' in (out / "srd52/en/weapons/index.html").read_text(encoding="utf-8"), False)
         index = (out / "srd52/index.html").read_text(encoding="utf-8")
         eq("generator: the version index links languages and mechanics",
            [h for h in ("en/", "ru/", "mechanics/") if f'href="{h}"' in index], ["en/", "ru/", "mechanics/"])
@@ -180,6 +218,8 @@ with tempfile.TemporaryDirectory() as tmp:
         eq("generator: a resource index exists", (out / "srd52/mechanics/feats/index.html").is_file(), True)
     eq("generator --site-data: passes", done["site"][0], 0)
     eq("generator --site-data: no mechanics", list((tmp / "out-site").glob("dnd/*/mechanics")), [])
+    eq("generator --site-data: no record carries mechanics",
+       [p.name for p in (tmp / "out-site").rglob("*.json") if '"mechanics"' in p.read_text(encoding="utf-8")], [])
     eq("generator: a schema error fails the run", done["schema"][0], 1)
     eq("generator: the schema error names the file", "'broken'" in done["schema"][1], True)
     eq("generator: a wrong group fails the run", done["group"][0], 1)
