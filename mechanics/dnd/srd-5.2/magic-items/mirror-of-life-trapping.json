@@ -3,7 +3,7 @@
   "basedOn": "e9e8df7176166465",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,21 +17,21 @@
           "name": "Activate",
           "actionType": "action",
           "roll": "none",
-          "summary": "Activate the mirror while it hangs on a vertical surface and you are within 5 feet."
+          "summary": "Activate the mirror while it hangs vertically and you are within 5 feet of it."
         },
         {
-          "key": "contact-prisoner",
-          "name": "Contact a Trapped Creature",
+          "key": "name-creature-or-cell",
+          "name": "Name Creature or Cell",
           "actionType": "action",
           "roll": "none",
-          "summary": "Name a trapped creature or a cell to communicate with its occupant."
+          "summary": "Name a trapped creature or a cell to display the creature's image and communicate with it."
         },
         {
-          "key": "free-prisoner",
-          "name": "Free a Trapped Creature",
+          "key": "free-creature",
+          "name": "Free Creature",
           "actionType": "action",
           "roll": "none",
-          "summary": "Use the second command word to free one trapped creature."
+          "summary": "Use the second command word to free a trapped creature."
         }
       ],
       "status": {
@@ -46,21 +46,21 @@
           "name": "Активировать",
           "actionType": "action",
           "roll": "none",
-          "summary": "Активируйте зеркало, пока оно висит на вертикальной поверхности и вы находитесь в пределах 5 футов от него."
+          "summary": "Активируйте зеркало, пока оно висит вертикально и вы находитесь в пределах 5 футов от него."
         },
         {
-          "key": "contact-prisoner",
-          "name": "Связаться с заключённым существом",
+          "key": "name-creature-or-cell",
+          "name": "Назвать существо или отсек",
           "actionType": "action",
           "roll": "none",
-          "summary": "Назовите заключённое существо или отсек, чтобы общаться с его обитателем."
+          "summary": "Назовите заключённое существо или отсек, чтобы показать изображение существа и общаться с ним."
         },
         {
-          "key": "free-prisoner",
-          "name": "Освободить заключённое существо",
+          "key": "free-creature",
+          "name": "Освободить существо",
           "actionType": "action",
           "roll": "none",
-          "summary": "Произнесите второе командное слово, чтобы освободить одно заключённое существо."
+          "summary": "Произнесите второе командное слово, чтобы освободить заключённое существо."
         }
       ],
       "status": {
@@ -78,8 +78,8 @@
           "ru": "Активировать"
         },
         "summary": {
-          "en": "Activate the mirror while it hangs on a vertical surface and you are within 5 feet.",
-          "ru": "Активируйте зеркало, пока оно висит на вертикальной поверхности и вы находитесь в пределах 5 футов от него."
+          "en": "Activate the mirror while it hangs vertically and you are within 5 feet of it.",
+          "ru": "Активируйте зеркало, пока оно висит вертикально и вы находитесь в пределах 5 футов от него."
         },
         "actionType": "action",
         "roll": "none",
@@ -91,14 +91,14 @@
         "costMax": null
       },
       {
-        "key": "contact-prisoner",
+        "key": "name-creature-or-cell",
         "name": {
-          "en": "Contact a Trapped Creature",
-          "ru": "Связаться с заключённым существом"
+          "en": "Name Creature or Cell",
+          "ru": "Назвать существо или отсек"
         },
         "summary": {
-          "en": "Name a trapped creature or a cell to communicate with its occupant.",
-          "ru": "Назовите заключённое существо или отсек, чтобы общаться с его обитателем."
+          "en": "Name a trapped creature or a cell to display the creature's image and communicate with it.",
+          "ru": "Назовите заключённое существо или отсек, чтобы показать изображение существа и общаться с ним."
         },
         "actionType": "action",
         "roll": "none",
@@ -110,14 +110,14 @@
         "costMax": null
       },
       {
-        "key": "free-prisoner",
+        "key": "free-creature",
         "name": {
-          "en": "Free a Trapped Creature",
-          "ru": "Освободить заключённое существо"
+          "en": "Free Creature",
+          "ru": "Освободить существо"
         },
         "summary": {
-          "en": "Use the second command word to free one trapped creature.",
-          "ru": "Произнесите второе командное слово, чтобы освободить одно заключённое существо."
+          "en": "Use the second command word to free a trapped creature.",
+          "ru": "Произнесите второе командное слово, чтобы освободить заключённое существо."
         },
         "actionType": "action",
         "roll": "none",
@@ -148,28 +148,23 @@
   "gaps": [
     {
       "quote": "Any creature other than you that sees its reflection in the activated mirror while within 30 feet of the mirror must succeed on a DC 15 Charisma saving throw or be trapped",
-      "reason": "The activated mirror triggers a saving throw and traps other creatures.",
-      "kind": "trigger"
-    },
-    {
-      "quote": "A creature that knows the mirror's nature makes the save with Advantage, and Constructs succeed on the save automatically.",
-      "reason": "The saving throw has target-specific exceptions.",
+      "reason": "The mirror triggers a saving throw against creatures that see their reflection; the status cannot represent this trigger or imprisonment.",
       "kind": "trigger"
     },
     {
       "quote": "one of the mirror's twelve extradimensional cells",
-      "reason": "The mirror has twelve cells for trapped creatures.",
+      "reason": "The sheet cannot track the mirror's occupied cells.",
       "kind": "count"
     },
     {
       "quote": "Any creature within 10 feet of the gate and not behind Total Cover is sucked through it to a random location on the Astral Plane.",
-      "reason": "The gate moves other creatures to another plane.",
+      "reason": "The sheet cannot track this triggered planar movement.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

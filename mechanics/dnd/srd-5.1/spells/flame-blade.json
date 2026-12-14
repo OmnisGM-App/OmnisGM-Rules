@@ -3,8 +3,8 @@
   "basedOn": "540ddfdd23a94e4f",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,15 +17,7 @@
           "dice": "3d6",
           "type": "Fire"
         }
-      ],
-      "higherLevels": {
-        "damageParts": [
-          {
-            "dice": "1d6",
-            "type": "Fire"
-          }
-        ]
-      }
+      ]
     },
     "ru": {
       "attackType": "attack",
@@ -34,19 +26,43 @@
           "dice": "3d6",
           "type": "Fire"
         }
-      ],
-      "higherLevels": {
-        "damageParts": [
-          {
-            "dice": "1d6",
-            "type": "Fire"
-          }
-        ]
-      }
+      ]
     }
   },
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "3d6",
+        "bonus": null,
+        "type": "Fire",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3d6",
+      "quote": "3d6 fire damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the damage increases by 1d6 for every two slot levels above 2nd",
+      "reason": "Damage increases every two slot levels, which higherLevels cannot represent.",
+      "kind": "damage-roll"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

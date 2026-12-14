@@ -3,8 +3,8 @@
   "basedOn": "a3bccd98a129f57d",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On a failed save, it is restrained as its flesh begins to harden.",
+      "reason": "Restrained is applied through a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "A creature restrained by this spell must make another Constitution saving throw at the end of each of its turns.",
+      "reason": "The recurring save is against the caster's spell save DC.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If it successfully saves against this spell three times, the spell ends. If it fails its saves three times, it is turned to stone and subjected to the petrified condition for the duration.",
+      "reason": "The sheet cannot track the accumulated saves or the resulting Petrified condition.",
+      "kind": "condition"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

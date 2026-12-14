@@ -3,7 +3,7 @@
   "basedOn": "db8f250d6e5cbbd6",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Operate Levers",
           "actionType": "action",
           "roll": "none",
-          "summary": "Move up to two levers to operate the apparatus."
+          "summary": "Move up to two of the apparatus's levers up or down."
         }
       ]
     },
@@ -28,7 +28,7 @@
           "name": "Управление рычагами",
           "actionType": "action",
           "roll": "none",
-          "summary": "Переместите до двух рычагов для управления аппаратом."
+          "summary": "Переместите до двух рычагов аппарата вверх или вниз."
         }
       ]
     }
@@ -42,8 +42,8 @@
           "ru": "Управление рычагами"
         },
         "summary": {
-          "en": "Move up to two levers to operate the apparatus.",
-          "ru": "Переместите до двух рычагов для управления аппаратом."
+          "en": "Move up to two of the apparatus's levers up or down.",
+          "ru": "Переместите до двух рычагов аппарата вверх или вниз."
         },
         "actionType": "action",
         "roll": "none",
@@ -67,34 +67,49 @@
       "kind": "other"
     },
     {
+      "quote": "AC 20; HP 200; Speed 30 ft., Swim 30 ft. (or 0 ft. for both if the legs aren't extended); Immunity to Poison and Psychic damage",
+      "reason": "The apparatus's own statistics are not holder effects.",
+      "kind": "other"
+    },
+    {
+      "quote": "The compartment holds enough air for 10 hours of breathing, divided by the number of breathing creatures inside",
+      "reason": "The compartment's limited air supply cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "Below that, the vehicle takes 2d6 Bludgeoning damage each minute from pressure",
+      "reason": "Recurring damage to the vehicle cannot be tracked as the holder's status.",
+      "kind": "trigger"
+    },
+    {
       "quote": "move as many as two of the apparatus's levers up or down",
-      "reason": "The number of levers operated by the action cannot be represented.",
+      "reason": "The number of levers operated per action cannot be represented.",
       "kind": "count"
     },
     {
       "quote": "Each extended claw makes the following melee attack: +8 to hit, reach 5 ft. *Hit:* 7 (2d6) Bludgeoning damage.",
-      "reason": "The apparatus's claw attacks have a fixed attack bonus and damage that the action cannot represent.",
+      "reason": "The apparatus's claw attacks have a fixed attack bonus that the action schema cannot represent.",
       "kind": "other"
     },
     {
       "quote": "Each extended claw makes the following melee attack: +8 to hit, reach 5 ft. *Hit:* The target has the Grappled condition (escape DC 15).",
-      "reason": "The claw attack applies Grappled with an escape DC.",
+      "reason": "The apparatus's claw attack can grapple a target with a fixed escape DC.",
       "kind": "rider"
     },
     {
-      "quote": "Speed 30 ft., Swim 30 ft. (or 0 ft. for both if the legs aren't extended)",
-      "reason": "The apparatus's own speeds cannot be represented as the holder's effects.",
+      "quote": "The apparatus sinks up to 20 feet if it's in liquid.",
+      "reason": "Movement of the apparatus is not a holder speed effect.",
       "kind": "movement"
     },
     {
-      "quote": "Below that, the vehicle takes 2d6 Bludgeoning damage each minute from pressure.",
-      "reason": "Recurring damage to the apparatus cannot be represented.",
-      "kind": "trigger"
+      "quote": "The apparatus rises up to 20 feet if it's in liquid.",
+      "reason": "Movement of the apparatus is not a holder speed effect.",
+      "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

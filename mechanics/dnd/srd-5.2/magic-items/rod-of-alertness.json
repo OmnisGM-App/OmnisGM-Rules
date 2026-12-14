@@ -3,7 +3,7 @@
   "basedOn": "aed23a6080db23e4",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -52,16 +52,7 @@
           "roll": {
             "kind": "stat",
             "statId": [
-              "skills.Perception"
-            ]
-          },
-          "op": "advantage",
-          "value": 0
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
+              "skills.Perception",
               "initiative"
             ]
           },
@@ -119,16 +110,7 @@
           "roll": {
             "kind": "stat",
             "statId": [
-              "skills.Perception"
-            ]
-          },
-          "op": "advantage",
-          "value": 0
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
+              "skills.Perception",
               "initiative"
             ]
           },
@@ -238,30 +220,7 @@
           "kind": "stat",
           "tags": null,
           "statId": [
-            "skills.Perception"
-          ],
-          "incoming": false,
-          "slot": null,
-          "own": false
-        },
-        "defence": null,
-        "op": "advantage",
-        "value": 0,
-        "dice": null,
-        "stat": null,
-        "when": null,
-        "types": null,
-        "defaultType": null,
-        "incomingCrit": null,
-        "cap": null,
-        "part": null
-      },
-      {
-        "target": null,
-        "roll": {
-          "kind": "stat",
-          "tags": null,
-          "statId": [
+            "skills.Perception",
             "initiative"
           ],
           "incoming": false,
@@ -287,7 +246,7 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "1"
+        "dawn": "all"
       },
       "maxDice": null,
       "manual": null
@@ -298,28 +257,32 @@
     {
       "value": "1",
       "quote": "Once used, this property can't be used again until the next dawn."
+    },
+    {
+      "value": "0",
+      "quote": "you have Advantage on Wisdom (Perception) checks and on Initiative rolls"
     }
   ],
   "gaps": [
     {
-      "quote": "While holding the rod, you can cast the following spells from it:",
+      "quote": "you can cast the following spells from it",
       "reason": "The rod casts the listed spells.",
       "kind": "spell"
     },
     {
       "quote": "While in that Bright Light, you and your allies gain a +1 bonus to Armor Class and saving throws",
-      "reason": "The aura's situational bonuses also apply to other creatures and depend on their location.",
+      "reason": "The aura's bonuses depend on each creature's location.",
       "kind": "other"
     },
     {
       "quote": "can sense the location of any Invisible creature that is also in the Bright Light",
-      "reason": "This location sense applies only within the aura's bright light.",
+      "reason": "This conditional sense has no sheet address.",
       "kind": "sense"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

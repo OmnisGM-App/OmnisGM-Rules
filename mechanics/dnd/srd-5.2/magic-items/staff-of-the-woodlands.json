@@ -3,7 +3,7 @@
   "basedOn": "010303860ade4473",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -89,7 +89,7 @@
           "name": "Tree Form",
           "actionType": "action",
           "roll": "none",
-          "summary": "Transform the staff into a tree.",
+          "summary": "Plant the staff in earth and transform it into a tree.",
           "cost": {
             "amount": 1
           }
@@ -237,7 +237,7 @@
           "name": "Форма дерева",
           "actionType": "action",
           "roll": "none",
-          "summary": "Превратить посох в дерево.",
+          "summary": "Воткнуть посох в землю и превратить его в дерево.",
           "cost": {
             "amount": 1
           }
@@ -444,8 +444,8 @@
           "ru": "Форма дерева"
         },
         "summary": {
-          "en": "Transform the staff into a tree.",
-          "ru": "Превратить посох в дерево."
+          "en": "Plant the staff in earth and transform it into a tree.",
+          "ru": "Воткнуть посох в землю и превратить его в дерево."
         },
         "actionType": "action",
         "roll": "none",
@@ -552,7 +552,7 @@
     },
     {
       "value": "2",
-      "quote": "+2 bonus to attack rolls"
+      "quote": "+2 bonus"
     },
     {
       "value": "1",
@@ -568,24 +568,24 @@
     },
     {
       "value": "1d6",
-      "quote": "The staff regains 1d6 expended charges daily at dawn."
+      "quote": "1d6 expended charges daily at dawn."
     }
   ],
   "gaps": [
     {
       "quote": "you can cast one of the spells on the following table from it",
-      "reason": "The staff casts spells.",
+      "reason": "The staff casts the listed spells.",
       "kind": "spell"
     },
     {
       "quote": "If you expend the last charge, roll 1d20. On a 1, the staff loses its properties and becomes a nonmagical Quarterstaff.",
-      "reason": "The last charge can cause the staff to lose its magic.",
-      "kind": "other"
+      "reason": "The last-charge roll and loss of magic are not tracked.",
+      "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,32 +3,52 @@
   "basedOn": "14e208bb044e8637",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
   "status": "done",
   "sheet": {
-    "en": {
-      "damageParts": [
-        {
-          "dice": "4d8",
-          "type": "Piercing"
-        }
-      ]
-    },
-    "ru": {
-      "damageParts": [
-        {
-          "dice": "4d8",
-          "type": "Piercing"
-        }
-      ]
-    }
+    "en": {},
+    "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "At the start of each of your turns, the hound attempts to bite one creature within 5 feet of it that is hostile to you.",
+      "reason": "The hound's recurring attack is not a spell attack made by the caster.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The hound's attack bonus is equal to your spellcasting ability modifier + your proficiency bonus.",
+      "reason": "The hound's attack bonus cannot be applied to the caster's rolls.",
+      "kind": "ability-mod"
+    },
+    {
+      "quote": "On a hit, it deals 4d8 piercing damage.",
+      "reason": "The hound's recurring damage cannot be represented as a spell damage part.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The hound sees invisible creatures and can see into the Ethereal Plane. It ignores illusions.",
+      "reason": "The hound's special senses cannot be represented on the caster's sheet.",
+      "kind": "sense"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

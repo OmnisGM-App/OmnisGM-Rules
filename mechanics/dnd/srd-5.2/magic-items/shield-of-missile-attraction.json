@@ -3,7 +3,7 @@
   "basedOn": "15012bb4fb7656cc",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -23,18 +23,18 @@
   "gaps": [
     {
       "quote": "you have Resistance to damage from attacks made with Ranged weapons",
-      "reason": "Resistance limited to damage from ranged weapon attacks cannot be expressed as a damage-type defence.",
+      "reason": "Resistance limited to damage from ranged weapon attacks cannot be represented.",
       "kind": "other"
     },
     {
       "quote": "Whenever an attack with a Ranged weapon targets a creature within 10 feet of you, the curse causes you to become the target instead.",
-      "reason": "The sheet cannot track redirection of attacks targeting another creature.",
+      "reason": "The redirection of attacks cannot be represented.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

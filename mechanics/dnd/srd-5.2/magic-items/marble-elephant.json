@@ -3,7 +3,7 @@
   "basedOn": "7628e3e332d2278b",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "summon-elephant",
-          "name": "Summon Elephant",
+          "key": "become-elephant",
+          "name": "Become an Elephant",
           "actionType": "action",
           "roll": "none",
-          "summary": "Throw the figurine to a point on the ground to turn it into an Elephant for up to 24 hours.",
+          "summary": "Throw the figurine to a point on the ground to make it become an Elephant.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -36,11 +36,11 @@
     "ru": {
       "actions": [
         {
-          "key": "summon-elephant",
-          "name": "Призвать слона",
+          "key": "become-elephant",
+          "name": "Превращение в слона",
           "actionType": "action",
           "roll": "none",
-          "summary": "Бросьте фигурку в точку на земле, чтобы превратить её в слона на срок до 24 часов.",
+          "summary": "Бросьте фигурку в точку на земле, чтобы она превратилась в слона.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -60,14 +60,14 @@
   "answer": {
     "actions": [
       {
-        "key": "summon-elephant",
+        "key": "become-elephant",
         "name": {
-          "en": "Summon Elephant",
-          "ru": "Призвать слона"
+          "en": "Become an Elephant",
+          "ru": "Превращение в слона"
         },
         "summary": {
-          "en": "Throw the figurine to a point on the ground to turn it into an Elephant for up to 24 hours.",
-          "ru": "Бросьте фигурку в точку на земле, чтобы превратить её в слона на срок до 24 часов."
+          "en": "Throw the figurine to a point on the ground to make it become an Elephant.",
+          "ru": "Бросьте фигурку в точку на земле, чтобы она превратилась в слона."
         },
         "actionType": "action",
         "roll": "none",
@@ -110,14 +110,14 @@
       "quote": "Once it has been used"
     },
     {
-      "value": "7 days",
+      "value": "7",
       "quote": "until 7 days have passed"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

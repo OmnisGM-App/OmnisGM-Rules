@@ -3,21 +3,72 @@
   "basedOn": "f2bb1423f712ed46",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
     "en": {},
     "ru": {}
   },
-  "blocked": [
-    "quote check: quote «up to 25,000 gp in value» does not contain «25,000»"
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "duplicate any other spell of 8th level or lower",
+      "reason": "The duplicated spell is chosen when casting.",
+      "kind": "spell"
+    },
+    {
+      "quote": "You allow up to twenty creatures that you can see to regain all hit points",
+      "reason": "Restoring all hit points and the number of targets cannot be represented as a fixed healing part.",
+      "kind": "count"
+    },
+    {
+      "quote": "You grant up to ten creatures that you can see resistance to a damage type you choose.",
+      "reason": "The chosen damage resistance and number of targets cannot be represented as a single fixed effect.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You grant up to ten creatures you can see immunity to a single spell or other magical effect for 8 hours.",
+      "reason": "Immunity to a chosen spell or magical effect is not supported.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "forcing a reroll of any roll made within the last round (including your last turn)",
+      "reason": "A reroll of a past roll is not represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "each time you cast a spell until you finish a long rest, you take 1d10 necrotic damage per level of that spell",
+      "reason": "Damage triggered by casting and scaled by the cast spell's level is not represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "your Strength drops to 3, if it isn't 3 or lower already, for 2d4 days",
+      "reason": "The conditional score reduction and variable recovery duration cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "there is a 33 percent chance that you are unable to cast *wish* ever again if you suffer this stress",
+      "reason": "The chance of permanently losing the ability to cast the spell is not represented.",
+      "kind": "other"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

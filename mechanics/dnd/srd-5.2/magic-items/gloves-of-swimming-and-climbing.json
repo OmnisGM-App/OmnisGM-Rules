@@ -3,7 +3,7 @@
   "basedOn": "10d3c0f9e50066c9",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -157,13 +157,13 @@
   "quotes": [
     {
       "value": "5",
-      "quote": "+5 bonus to Strength (Athletics) checks"
+      "quote": "+5"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

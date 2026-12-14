@@ -3,8 +3,8 @@
   "basedOn": "4e48d1581725bf84",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "become frightened for the duration",
+      "reason": "The condition is applied through a failed saving throw.",
+      "kind": "condition"
+    },
+    {
+      "quote": "If the creature ends its turn in a location where it doesn't have line of sight to you, the creature can make a Wisdom saving throw.",
+      "reason": "The conditional repeat save against the spell cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "a creature must take the Dash action and move away from you by the safest available route on each of its turns",
+      "reason": "The compelled movement cannot be tracked.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

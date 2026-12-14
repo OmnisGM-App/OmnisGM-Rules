@@ -3,7 +3,7 @@
   "basedOn": "0a8a2ee472b22de7",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -23,18 +23,18 @@
   "gaps": [
     {
       "quote": "you regain 1d6 Hit Points every 10 minutes if you have at least 1 Hit Point",
-      "reason": "Recurring healing at a time interval cannot be represented.",
+      "reason": "Recurring healing at this interval and threshold cannot be represented.",
       "kind": "trigger"
     },
     {
-      "quote": "the missing part to regrow and return to full functionality after 1d6 + 1 days",
-      "reason": "Regrowth after a rolled duration cannot be represented.",
+      "quote": "the ring causes the missing part to regrow and return to full functionality after 1d6 + 1 days if you have at least 1 Hit Point the whole time",
+      "reason": "The delayed regrowth and its hit point requirement cannot be tracked.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

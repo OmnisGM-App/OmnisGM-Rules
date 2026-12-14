@@ -3,8 +3,8 @@
   "basedOn": "2eaa7b3e3229f6b5",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -73,8 +73,75 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Resistance",
+        "ru": "Сопротивление"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "stat",
+            "tags": null,
+            "statId": [
+              "saves.str",
+              "saves.dex",
+              "saves.con",
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "add",
+          "value": 0,
+          "dice": "1d4",
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1d4",
+      "quote": "roll a d4"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Once before the spell ends, the target can roll a d4 and add the number rolled to one saving throw of its choice.",
+      "reason": "The bonus can be used only once, after which the spell ends.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

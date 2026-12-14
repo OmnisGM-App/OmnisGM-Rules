@@ -3,7 +3,7 @@
   "basedOn": "043657246ea8d845",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -11,6 +11,18 @@
   "status": "done",
   "sheet": {
     "en": {
+      "actions": [
+        {
+          "key": "extinguish-flames",
+          "name": "Extinguish Flames",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "When you draw the weapon, extinguish nonmagical flames within 30 feet of yourself.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
       "effects": [
         {
           "roll": {
@@ -43,6 +55,18 @@
       }
     },
     "ru": {
+      "actions": [
+        {
+          "key": "extinguish-flames",
+          "name": "Погасить пламя",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Обнажая оружие, погасите немагическое пламя в пределах 30 футов от себя.",
+          "cost": {
+            "amount": 1
+          }
+        }
+      ],
       "effects": [
         {
           "roll": {
@@ -76,7 +100,27 @@
     }
   },
   "answer": {
-    "actions": [],
+    "actions": [
+      {
+        "key": "extinguish-flames",
+        "name": {
+          "en": "Extinguish Flames",
+          "ru": "Погасить пламя"
+        },
+        "summary": {
+          "en": "When you draw the weapon, extinguish nonmagical flames within 30 feet of yourself.",
+          "ru": "Обнажая оружие, погасите немагическое пламя в пределах 30 футов от себя."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
     "effects": [
       {
         "target": null,
@@ -151,17 +195,13 @@
     },
     {
       "value": "1",
-      "quote": "Once used, this property can't be used again for 1 hour."
-    },
-    {
-      "value": "1 hour",
-      "quote": "1 hour"
+      "quote": "Once used, this property can't be used again for 1 hour"
     }
   ],
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

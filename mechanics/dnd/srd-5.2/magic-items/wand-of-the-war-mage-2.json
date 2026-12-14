@@ -3,7 +3,7 @@
   "basedOn": "7c88829d4fc5156a",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -94,13 +94,13 @@
   "gaps": [
     {
       "quote": "you ignore Half Cover when making a spell attack roll",
-      "reason": "Ignoring cover is not represented.",
+      "reason": "Ignoring cover is not represented by an effect.",
       "kind": "reach"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

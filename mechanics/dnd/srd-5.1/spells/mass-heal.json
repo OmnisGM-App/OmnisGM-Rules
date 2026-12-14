@@ -3,8 +3,8 @@
   "basedOn": "6398067fb20cdfd5",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -37,8 +37,50 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "700",
+        "bonus": null,
+        "type": "Healing",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "700",
+      "quote": "700"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "divided as you choose among any number of creatures",
+      "reason": "The healing pool is divided among targets.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Creatures healed by this spell are also cured of all diseases and any effect making them blinded or deafened.",
+      "reason": "Removal of diseases and conditions is not represented.",
+      "kind": "condition"
+    },
+    {
+      "quote": "This spell has no effect on undead or constructs.",
+      "reason": "The excluded target types are not represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

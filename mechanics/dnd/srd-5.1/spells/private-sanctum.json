@@ -3,8 +3,8 @@
   "basedOn": "5f6d2fef39b091b6",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,37 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Creatures in the area can't be targeted by divination spells.",
+      "reason": "Protection from targeting by a category of spells applies to creatures in the area.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "Nothing can teleport into or out of the warded area.",
+      "reason": "The restriction on teleportation cannot be tracked.",
+      "kind": "movement"
+    },
+    {
+      "quote": "Planar travel is blocked within the warded area.",
+      "reason": "The restriction on planar travel cannot be tracked.",
+      "kind": "movement"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

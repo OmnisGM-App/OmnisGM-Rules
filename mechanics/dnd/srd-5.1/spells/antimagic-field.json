@@ -3,8 +3,8 @@
   "basedOn": "421501a0a76cef9a",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,32 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Spells and other magical effects, except those created by an artifact or a deity, are suppressed in the sphere and can't protrude into it.",
+      "reason": "Suppression of magical effects in the area cannot be represented.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "Spells and magical effects such as *dispel magic* have no effect on the sphere.",
+      "reason": "The sphere's immunity to magical effects cannot be represented.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

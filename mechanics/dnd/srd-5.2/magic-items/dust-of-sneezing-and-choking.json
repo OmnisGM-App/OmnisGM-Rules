@@ -3,7 +3,7 @@
   "basedOn": "b2f6bbbed70cbd03",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "throw-dust",
-          "name": "Throw Dust",
+          "name": "Throw the Dust",
           "actionType": "action",
           "roll": "save",
-          "summary": "Creatures in the emanation make a Constitution saving throw.",
+          "summary": "Force yourself and creatures in the emanation to make a Constitution saving throw.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -63,7 +63,7 @@
           "name": "Подбросить пыль",
           "actionType": "action",
           "roll": "save",
-          "summary": "Существа в эманации совершают спасбросок Телосложения.",
+          "summary": "Вынудить себя и существ в эманации совершить спасбросок Телосложения.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -108,12 +108,12 @@
       {
         "key": "throw-dust",
         "name": {
-          "en": "Throw Dust",
+          "en": "Throw the Dust",
           "ru": "Подбросить пыль"
         },
         "summary": {
-          "en": "Creatures in the emanation make a Constitution saving throw.",
-          "ru": "Существа в эманации совершают спасбросок Телосложения."
+          "en": "Force yourself and creatures in the emanation to make a Constitution saving throw.",
+          "ru": "Вынудить себя и существ в эманации совершить спасбросок Телосложения."
         },
         "actionType": "action",
         "roll": "save",
@@ -168,7 +168,7 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "There is enough of it for one use."
+      "quote": "one use"
     },
     {
       "value": "30",
@@ -182,23 +182,23 @@
   "gaps": [
     {
       "quote": "Constructs, Elementals, Oozes, Plants, and Undead succeed on the save automatically.",
-      "reason": "Automatic success for specific creature types cannot be represented.",
+      "reason": "Automatic success for specified creature types is not tracked.",
       "kind": "other"
     },
     {
       "quote": "is suffocating",
-      "reason": "Suffocation is not a supported condition.",
+      "reason": "Suffocation is not a supported status condition.",
       "kind": "condition"
     },
     {
       "quote": "The effect also ends on any creature targeted by a *Lesser Restoration* spell.",
-      "reason": "The spell ending the status cannot be tracked.",
+      "reason": "This ending is not tracked.",
       "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

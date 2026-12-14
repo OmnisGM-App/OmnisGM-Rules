@@ -3,7 +3,7 @@
   "basedOn": "cc7518895c6bbb47",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Hold Monster",
           "actionType": "other",
           "roll": "none",
+          "summary": "Cast Hold Monster (save DC 17).",
           "cost": {
             "amount": 5
           }
@@ -26,6 +27,7 @@
           "name": "Hold Person",
           "actionType": "other",
           "roll": "none",
+          "summary": "Cast Hold Person (save DC 17).",
           "cost": {
             "amount": 2
           }
@@ -49,6 +51,7 @@
           "name": "Удержание чудовища",
           "actionType": "other",
           "roll": "none",
+          "summary": "Сотворите «Удержание чудовища» (СЛ спасброска 17).",
           "cost": {
             "amount": 5
           }
@@ -58,6 +61,7 @@
           "name": "Удержание личности",
           "actionType": "other",
           "roll": "none",
+          "summary": "Сотворите «Удержание личности» (СЛ спасброска 17).",
           "cost": {
             "amount": 2
           }
@@ -83,7 +87,10 @@
           "en": "Hold Monster",
           "ru": "Удержание чудовища"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Hold Monster (save DC 17).",
+          "ru": "Сотворите «Удержание чудовища» (СЛ спасброска 17)."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -99,7 +106,10 @@
           "en": "Hold Person",
           "ru": "Удержание личности"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Hold Person (save DC 17).",
+          "ru": "Сотворите «Удержание личности» (СЛ спасброска 17)."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -127,19 +137,19 @@
   "quotes": [
     {
       "value": "7",
-      "quote": "This wand has 7 charges."
-    },
-    {
-      "value": "5",
-      "quote": "Hold Monster | 5"
-    },
-    {
-      "value": "2",
-      "quote": "Hold Person  | 2"
+      "quote": "This wand has 7 charges"
     },
     {
       "value": "1d6+1",
-      "quote": "1d6 + 1"
+      "quote": "The wand regains 1d6 + 1 expended charges daily at dawn"
+    },
+    {
+      "value": "5",
+      "quote": "| Hold Monster | 5           |"
+    },
+    {
+      "value": "2",
+      "quote": "| Hold Person  | 2           |"
     }
   ],
   "gaps": [
@@ -150,13 +160,13 @@
     },
     {
       "quote": "If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.",
-      "reason": "The destruction roll is not tracked.",
+      "reason": "The destruction roll after spending the last charge is not represented.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

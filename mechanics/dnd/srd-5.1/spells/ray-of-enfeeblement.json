@@ -3,21 +3,46 @@
   "basedOn": "248b416f96d3800d",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "attackType": "attack"
+    },
+    "ru": {
+      "attackType": "attack"
+    }
   },
-  "blocked": [
-    "quote check: «0.5» has no quote from the text"
+  "answer": {
+    "attackType": "attack",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On a hit, the target deals only half damage with weapon attacks that use Strength until the spell ends.",
+      "reason": "The sheet cannot represent halving damage for weapon attacks that use Strength.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "At the end of each of the target's turns, it can make a Constitution saving throw against the spell.",
+      "reason": "The repeated save is against the spell's save DC.",
+      "kind": "trigger"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,21 +3,85 @@
   "basedOn": "3adb11d78686fa6e",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "damageParts": [
+        {
+          "dice": "5d10",
+          "type": "Radiant",
+          "typeChoices": [
+            "Radiant",
+            "Necrotic"
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "damageParts": [
+        {
+          "dice": "5d10",
+          "type": "Radiant",
+          "typeChoices": [
+            "Radiant",
+            "Necrotic"
+          ]
+        }
+      ]
+    }
   },
-  "blocked": [
-    "quote check: quote «40,000 square feet» does not contain «40,000»"
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "5d10",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": [
+          "Radiant",
+          "Necrotic"
+        ],
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "5d10",
+      "quote": "5d10 radiant or necrotic damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "When a chosen creature enters the spell's area for the first time on a turn or starts its turn there, the creature takes 5d10 radiant or necrotic damage (your choice when you cast this spell).",
+      "reason": "Damage is triggered by entering or starting a turn in the area and applies only to chosen creature types.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "A creature that speaks the password as it enters the area takes no damage from the spell.",
+      "reason": "The password exempts a creature from the damage.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If you cast *forbiddance* every day for 30 days in the same location, the spell lasts until it is dispelled, and the material components are consumed on the last casting.",
+      "reason": "Repeated castings can make the spell permanent.",
+      "kind": "other"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

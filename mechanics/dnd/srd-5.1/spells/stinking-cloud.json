@@ -3,8 +3,8 @@
   "basedOn": "3a9b1ee5d821eb47",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,37 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Each creature that is completely within the cloud at the start of its turn must make a Constitution saving throw against poison.",
+      "reason": "The recurring saving throw at the start of a creature's turn cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "On a failed save, the creature spends its action that turn retching and reeling.",
+      "reason": "The loss of the target's action on a failed save cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "Creatures that don't need to breathe or are immune to poison automatically succeed on this saving throw.",
+      "reason": "Automatic success for these creatures cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

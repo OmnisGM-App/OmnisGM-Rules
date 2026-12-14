@@ -3,7 +3,7 @@
   "basedOn": "54a06383e87486d5",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -29,7 +29,7 @@
       "actions": [
         {
           "key": "cancel-spell",
-          "name": "Отмена заклинания",
+          "name": "Отменить заклинание",
           "actionType": "reaction",
           "roll": "none",
           "summary": "Отмените заклинание 4-го уровня или ниже, сотворённое существом, которое вы видите."
@@ -47,7 +47,7 @@
         "key": "cancel-spell",
         "name": {
           "en": "Cancel a Spell",
-          "ru": "Отмена заклинания"
+          "ru": "Отменить заклинание"
         },
         "summary": {
           "en": "Cancel a spell of level 4 or lower cast by a creature you can see.",
@@ -85,14 +85,19 @@
   ],
   "gaps": [
     {
-      "quote": "cancel a spell of level 4 or lower",
-      "reason": "The spell-level limit and variable number of spell levels spent from the stone's budget cannot be represented on the action.",
+      "quote": "cancel a spell of level 4 or lower cast by a creature you can see",
+      "reason": "The spell-level limit and cancellation are not represented by the action fields.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "Once the stone has canceled 20 levels of spells",
+      "reason": "Each cancellation spends a variable number of levels from the stone's budget.",
       "kind": "charges"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

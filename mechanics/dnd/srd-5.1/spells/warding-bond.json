@@ -3,8 +3,8 @@
   "basedOn": "deb69f1361818cab",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -25,17 +25,57 @@
             ]
           },
           {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.str",
-                "saves.dex",
-                "saves.con",
-                "saves.int",
-                "saves.wis",
-                "saves.cha"
-              ]
-            },
+            "target": "saves.str",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.dex",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.con",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.int",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.wis",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.cha",
             "op": "add",
             "value": 0,
             "terms": [
@@ -166,17 +206,57 @@
             ]
           },
           {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.str",
-                "saves.dex",
-                "saves.con",
-                "saves.int",
-                "saves.wis",
-                "saves.cha"
-              ]
-            },
+            "target": "saves.str",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.dex",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.con",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.int",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.wis",
+            "op": "add",
+            "value": 0,
+            "terms": [
+              {
+                "const": 1
+              }
+            ]
+          },
+          {
+            "target": "saves.cha",
             "op": "add",
             "value": 0,
             "terms": [
@@ -293,8 +373,178 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Warding Bond",
+        "ru": "Защитные узы"
+      },
+      "effects": [
+        {
+          "target": "ac",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.str",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.dex",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.con",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.int",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.wis",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": "saves.cha",
+          "roll": null,
+          "defence": null,
+          "op": "add",
+          "value": 1,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "resistance",
+            "against": "all",
+            "except": null
+          },
+          "op": "add",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "+1 bonus to AC and saving throws"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "each time it takes damage, you take the same amount of damage.",
+      "reason": "Damage transferred to the caster cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The spell ends if you drop to 0 hit points or if you and the target become separated by more than 60 feet.",
+      "reason": "These endings cannot be tracked by the status.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "It also ends if the spell is cast again on either of the connected creatures.",
+      "reason": "This ending cannot be tracked by the status.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

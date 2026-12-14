@@ -3,7 +3,7 @@
   "basedOn": "74ea3ba611f96fdd",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "peer-through-gem",
-          "name": "Peer Through the Gem",
+          "key": "truesight",
+          "name": "Truesight",
           "actionType": "action",
           "roll": "none",
-          "summary": "For 10 minutes, gain Truesight out to 120 feet when peering through the gem.",
+          "summary": "For 10 minutes, you have Truesight out to 120 feet when you peer through the gem.",
           "cost": {
             "amount": 1
           }
@@ -36,8 +36,8 @@
     "ru": {
       "actions": [
         {
-          "key": "peer-through-gem",
-          "name": "Посмотреть сквозь самоцвет",
+          "key": "truesight",
+          "name": "Истинное зрение",
           "actionType": "action",
           "roll": "none",
           "summary": "В течение 10 минут вы обладаете Истинным зрением на 120 футов, когда смотрите сквозь самоцвет.",
@@ -60,13 +60,13 @@
   "answer": {
     "actions": [
       {
-        "key": "peer-through-gem",
+        "key": "truesight",
         "name": {
-          "en": "Peer Through the Gem",
-          "ru": "Посмотреть сквозь самоцвет"
+          "en": "Truesight",
+          "ru": "Истинное зрение"
         },
         "summary": {
-          "en": "For 10 minutes, gain Truesight out to 120 feet when peering through the gem.",
+          "en": "For 10 minutes, you have Truesight out to 120 feet when you peer through the gem.",
           "ru": "В течение 10 минут вы обладаете Истинным зрением на 120 футов, когда смотрите сквозь самоцвет."
         },
         "actionType": "action",
@@ -96,11 +96,11 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "This gem has 3 charges."
+      "quote": "3"
     },
     {
       "value": "1",
-      "quote": "expend 1 charge"
+      "quote": "1 charge"
     },
     {
       "value": "1d3",
@@ -109,14 +109,14 @@
   ],
   "gaps": [
     {
-      "quote": "For the next 10 minutes, you have Truesight out to 120 feet when you peer through the gem.",
+      "quote": "you have Truesight out to 120 feet when you peer through the gem",
       "reason": "The sense works only while peering through the gem.",
       "kind": "sense"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

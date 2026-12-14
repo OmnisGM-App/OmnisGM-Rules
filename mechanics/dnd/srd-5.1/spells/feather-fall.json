@@ -3,8 +3,8 @@
   "basedOn": "3f4d969c46d7bba7",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,37 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Choose up to five falling creatures within range.",
+      "reason": "The target count cannot be represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "A falling creature's rate of descent slows to 60 feet per round until the spell ends.",
+      "reason": "A rate of descent cannot be represented as a sheet speed.",
+      "kind": "movement"
+    },
+    {
+      "quote": "it takes no falling damage",
+      "reason": "Immunity to falling damage cannot be represented by the damage-type defence vocabulary.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "e25a5a23a6fc7235",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "wings",
-          "name": "Wings",
+          "key": "activate",
+          "name": "Activate Wings",
           "actionType": "action",
           "roll": "none",
-          "summary": "Turn the cloak into wings for 1 hour.",
+          "summary": "Turn the cloak into wings for 1 hour, gaining a Fly Speed of 60 feet.",
           "cost": {
             "amount": 1
           }
@@ -47,11 +47,11 @@
     "ru": {
       "actions": [
         {
-          "key": "wings",
-          "name": "Крылья",
+          "key": "activate",
+          "name": "Активировать крылья",
           "actionType": "action",
           "roll": "none",
-          "summary": "Превратите плащ в крылья на 1 час.",
+          "summary": "Превратите плащ в крылья на 1 час, получая скорость полёта 60 футов.",
           "cost": {
             "amount": 1
           }
@@ -82,14 +82,14 @@
   "answer": {
     "actions": [
       {
-        "key": "wings",
+        "key": "activate",
         "name": {
-          "en": "Wings",
-          "ru": "Крылья"
+          "en": "Activate Wings",
+          "ru": "Активировать крылья"
         },
         "summary": {
-          "en": "Turn the cloak into wings for 1 hour.",
-          "ru": "Превратите плащ в крылья на 1 час."
+          "en": "Turn the cloak into wings for 1 hour, gaining a Fly Speed of 60 feet.",
+          "ru": "Превратите плащ в крылья на 1 час, получая скорость полёта 60 футов."
         },
         "actionType": "action",
         "roll": "none",
@@ -152,7 +152,7 @@
     },
     {
       "value": "60",
-      "quote": "Fly Speed of 60 feet"
+      "quote": "a Fly Speed of 60 feet"
     },
     {
       "value": "1d12",
@@ -162,7 +162,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

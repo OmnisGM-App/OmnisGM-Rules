@@ -3,8 +3,8 @@
   "basedOn": "85cbd5b64f357261",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -15,7 +15,7 @@
       "saveAbility": "con",
       "saveOnSuccess": "none",
       "status": {
-        "name": "Stunned",
+        "name": "Power Word Stun",
         "effects": [
           {
             "op": "giveCondition",
@@ -30,7 +30,7 @@
       "saveAbility": "con",
       "saveOnSuccess": "none",
       "status": {
-        "name": "Ошеломлённая",
+        "name": "Слово силы: оглушение",
         "effects": [
           {
             "op": "giveCondition",
@@ -41,8 +41,45 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Power Word Stun",
+        "ru": "Слово силы: оглушение"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Stunned"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "If the target has 150 hit points or fewer, it is stunned.",
+      "reason": "The hit-point threshold for applying the condition cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "The stunned target must make a Constitution saving throw at the end of each of its turns. On a successful save, this stunning effect ends.",
+      "reason": "The repeated save uses the caster's spell save DC.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

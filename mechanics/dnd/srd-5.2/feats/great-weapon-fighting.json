@@ -3,7 +3,7 @@
   "basedOn": "c3484d3a459d84dd",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -31,7 +31,8 @@
           ],
           "when": "optional"
         }
-      ]
+      ],
+      "summary": "Treat a 1 or 2 on an eligible two-handed melee weapon's damage die as a 3."
     },
     "ru": {
       "effects": [
@@ -54,7 +55,8 @@
           ],
           "when": "optional"
         }
-      ]
+      ],
+      "summary": "Считайте 1 или 2 на кости урона подходящего оружия ближнего боя, удерживаемого двумя руками, за 3."
     }
   },
   "answer": {
@@ -91,7 +93,10 @@
     ],
     "uses": null,
     "status": null,
-    "summary": null
+    "summary": {
+      "en": "Treat a 1 or 2 on an eligible two-handed melee weapon's damage die as a 3.",
+      "ru": "Считайте 1 или 2 на кости урона подходящего оружия ближнего боя, удерживаемого двумя руками, за 3."
+    }
   },
   "quotes": [
     {
@@ -102,7 +107,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "335985554573c69c",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -35,8 +35,40 @@
       "scalesWithLevel": true
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "1d6",
+        "bonus": null,
+        "type": "Acid",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": true,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1d6",
+      "quote": "1d6 acid damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Choose one creature you can see within range, or choose two creatures you can see within range that are within 5 feet of each other.",
+      "reason": "The number and spacing of targets cannot be represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

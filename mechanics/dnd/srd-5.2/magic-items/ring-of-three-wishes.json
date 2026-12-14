@@ -3,7 +3,7 @@
   "basedOn": "dc897ba1ad22494d",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "cast-wish",
-          "name": "Cast Wish",
+          "key": "wish",
+          "name": "Wish",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -30,8 +30,8 @@
     "ru": {
       "actions": [
         {
-          "key": "cast-wish",
-          "name": "Сотворить «Исполнение желаний»",
+          "key": "wish",
+          "name": "Исполнение желаний",
           "actionType": "other",
           "roll": "none",
           "cost": {
@@ -48,10 +48,10 @@
   "answer": {
     "actions": [
       {
-        "key": "cast-wish",
+        "key": "wish",
         "name": {
-          "en": "Cast Wish",
-          "ru": "Сотворить «Исполнение желаний»"
+          "en": "Wish",
+          "ru": "Исполнение желаний"
         },
         "summary": null,
         "actionType": "other",
@@ -80,24 +80,24 @@
   },
   "quotes": [
     {
-      "value": "1",
-      "quote": "expend 1 of its 3 charges"
-    },
-    {
       "value": "3",
       "quote": "its 3 charges"
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 of its 3 charges"
     }
   ],
   "gaps": [
     {
       "quote": "cast *Wish* from it",
-      "reason": "The ring casts Wish.",
+      "reason": "The ring casts a spell.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

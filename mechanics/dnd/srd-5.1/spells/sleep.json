@@ -3,8 +3,8 @@
   "basedOn": "14fd7eeb3a03faad",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -37,8 +37,57 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Sleep",
+        "ru": "Усыпление"
+      },
+      "effects": [],
+      "clearsOn": [
+        "damage"
+      ],
+      "conditions": [
+        "Unconscious"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Roll 5d8; the total is how many hit points of creatures this spell can affect.",
+      "reason": "The hit point pool determining affected creatures cannot be represented.",
+      "kind": "count"
+    },
+    {
+      "quote": "roll an additional 2d8 for each slot level above 1st",
+      "reason": "The increased hit point pool is not damage or healing.",
+      "kind": "count"
+    },
+    {
+      "quote": "someone uses an action to shake or slap the sleeper awake",
+      "reason": "Another creature can end the condition with an action.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Undead and creatures immune to being charmed aren't affected by this spell.",
+      "reason": "These target exclusions cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

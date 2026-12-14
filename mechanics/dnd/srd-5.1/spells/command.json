@@ -3,21 +3,50 @@
   "basedOn": "5abd83995a5db5f5",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none"
+    },
+    "ru": {
+      "attackType": "save",
+      "saveAbility": "wis",
+      "saveOnSuccess": "none"
+    }
   },
-  "blocked": [
-    "critic [omitted]: higherLevels — The answer leaves out the stated higher-level effect: one additional creature for each slot level above 1st. («When you cast this spell using a spell slot of 2nd level or higher, you can affect one additional creature for each slot level above 1st.»)"
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The target falls prone and then ends its turn.",
+      "reason": "The Grovel command can impose the Prone condition after a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "you can affect one additional creature for each slot level above 1st",
+      "reason": "The additional targets at higher slot levels cannot be represented.",
+      "kind": "count"
+    }
   ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

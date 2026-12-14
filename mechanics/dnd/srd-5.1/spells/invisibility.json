@@ -3,8 +3,8 @@
   "basedOn": "eca6599793658bf6",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -12,7 +12,7 @@
   "sheet": {
     "en": {
       "status": {
-        "name": "Invisible",
+        "name": "Invisibility",
         "effects": [
           {
             "op": "giveCondition",
@@ -24,7 +24,7 @@
     },
     "ru": {
       "status": {
-        "name": "Невидимый",
+        "name": "Невидимость",
         "effects": [
           {
             "op": "giveCondition",
@@ -35,8 +35,45 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Invisibility",
+        "ru": "Невидимость"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Invisible"
+      ],
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The spell ends for a target that attacks or casts a spell.",
+      "reason": "The status ending on an attack or casting a spell cannot be represented exactly.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "you can target one additional creature for each slot level above 2nd",
+      "reason": "The additional target count cannot be represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

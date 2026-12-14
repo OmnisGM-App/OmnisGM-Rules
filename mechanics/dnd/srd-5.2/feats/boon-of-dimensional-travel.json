@@ -3,7 +3,7 @@
   "basedOn": "ed1f780f2c1c54fc",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -30,14 +30,14 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "Immediately after you take the Attack action or the Magic action, you can teleport up to 30 feet to an unoccupied space you can see.",
-      "reason": "Teleportation cannot be represented.",
+      "quote": "you can teleport up to 30 feet to an unoccupied space you can see",
+      "reason": "Teleportation is not represented by an effect.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

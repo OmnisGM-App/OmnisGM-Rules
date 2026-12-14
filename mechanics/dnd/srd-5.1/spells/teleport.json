@@ -3,8 +3,8 @@
   "basedOn": "de12c952524c917c",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -27,8 +27,55 @@
       ]
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "3d10",
+        "bonus": null,
+        "type": "Force",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3d10",
+      "quote": "takes 3d10 force damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "you and up to eight willing creatures of your choice",
+      "reason": "The number of transported creatures cannot be tracked.",
+      "kind": "count"
+    },
+    {
+      "quote": "instantly transports you and up to eight willing creatures of your choice",
+      "reason": "Teleportation cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "The GM rolls d100 and consults the table.",
+      "reason": "The destination and mishap table cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "multiple mishaps can occur, dealing damage each time",
+      "reason": "Repeated mishap damage depends on rolls on the teleport table.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

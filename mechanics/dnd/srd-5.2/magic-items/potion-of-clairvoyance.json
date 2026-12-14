@@ -3,7 +3,7 @@
   "basedOn": "bb282c5248cbfb62",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,7 +14,7 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink the Potion",
+          "name": "Drink",
           "actionType": "other",
           "roll": "none",
           "summary": "Drink the potion to gain the effect of Clairvoyance without Concentration."
@@ -25,10 +25,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
+          "name": "Выпить",
           "actionType": "other",
           "roll": "none",
-          "summary": "Выпейте зелье, чтобы получить эффект заклинания «Ясновидение» без Концентрации."
+          "summary": "Выпейте зелье, чтобы получить эффект заклинания «Ясновидение» без концентрации."
         }
       ]
     }
@@ -38,12 +38,12 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink the Potion",
-          "ru": "Выпить зелье"
+          "en": "Drink",
+          "ru": "Выпить"
         },
         "summary": {
           "en": "Drink the potion to gain the effect of Clairvoyance without Concentration.",
-          "ru": "Выпейте зелье, чтобы получить эффект заклинания «Ясновидение» без Концентрации."
+          "ru": "Выпейте зелье, чтобы получить эффект заклинания «Ясновидение» без концентрации."
         },
         "actionType": "other",
         "roll": "none",
@@ -63,13 +63,13 @@
   "gaps": [
     {
       "quote": "you gain the effect of the *Clairvoyance* spell (no Concentration required)",
-      "reason": "The spell's effect is not represented in the item action.",
+      "reason": "The potion grants a spell effect.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

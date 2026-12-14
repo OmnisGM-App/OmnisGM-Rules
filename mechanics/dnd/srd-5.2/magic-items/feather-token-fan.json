@@ -3,7 +3,7 @@
   "basedOn": "e660a34799b4588b",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "fan",
-          "name": "Fan",
+          "key": "create-fan",
+          "name": "Create Fan",
           "actionType": "action",
           "roll": "none",
-          "summary": "While on a boat or ship, toss the token into the air to create a giant fan.",
+          "summary": "While on a boat or ship, toss the token into the air to create a fan.",
           "cost": {
             "amount": 1
           }
@@ -31,11 +31,11 @@
     "ru": {
       "actions": [
         {
-          "key": "fan",
-          "name": "Веер",
+          "key": "create-fan",
+          "name": "Создать веер",
           "actionType": "action",
           "roll": "none",
-          "summary": "Находясь на лодке или корабле, подбросьте талисман в воздух, чтобы создать гигантский веер.",
+          "summary": "Находясь на лодке или корабле, подбросьте талисман в воздух, чтобы создать веер.",
           "cost": {
             "amount": 1
           }
@@ -50,14 +50,14 @@
   "answer": {
     "actions": [
       {
-        "key": "fan",
+        "key": "create-fan",
         "name": {
-          "en": "Fan",
-          "ru": "Веер"
+          "en": "Create Fan",
+          "ru": "Создать веер"
         },
         "summary": {
-          "en": "While on a boat or ship, toss the token into the air to create a giant fan.",
-          "ru": "Находясь на лодке или корабле, подбросьте талисман в воздух, чтобы создать гигантский веер."
+          "en": "While on a boat or ship, toss the token into the air to create a fan.",
+          "ru": "Находясь на лодке или корабле, подбросьте талисман в воздух, чтобы создать веер."
         },
         "actionType": "action",
         "roll": "none",
@@ -91,14 +91,14 @@
   ],
   "gaps": [
     {
-      "quote": "This wind can fill the sails of one ship, increasing its speed by 5 miles per hour for 8 hours.",
-      "reason": "The sheet cannot track a speed increase to a ship.",
+      "quote": "increasing its speed by 5 miles per hour for 8 hours",
+      "reason": "The sheet cannot track a speed change to a ship.",
       "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

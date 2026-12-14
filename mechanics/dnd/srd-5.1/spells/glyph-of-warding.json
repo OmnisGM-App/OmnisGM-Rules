@@ -3,8 +3,8 @@
   "basedOn": "a5b414a256e2d803",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -77,8 +77,74 @@
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "5d8",
+        "bonus": null,
+        "type": "Acid",
+        "typeChoices": [
+          "Acid",
+          "Cold",
+          "Fire",
+          "Lightning",
+          "Thunder"
+        ],
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Acid",
+        "typeChoices": [
+          "Acid",
+          "Cold",
+          "Fire",
+          "Lightning",
+          "Thunder"
+        ],
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "5d8",
+      "quote": "5d8 acid, cold, fire, lightning, or thunder damage"
+    },
+    {
+      "value": "1d8",
+      "quote": "increases by 1d8"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "choose *explosive runes* or a *spell glyph*",
+      "reason": "The caster chooses between explosive runes and storing a spell.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You can store a prepared spell of 3rd level or lower in the glyph by casting it as part of creating the glyph.",
+      "reason": "The glyph can store and subsequently cast a chosen spell.",
+      "kind": "spell"
+    },
+    {
+      "quote": "you can store any spell of up to the same level as the slot you use for the *glyph of warding*",
+      "reason": "The maximum level of a stored spell increases with the slot used.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

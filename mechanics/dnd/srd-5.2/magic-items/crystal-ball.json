@@ -3,7 +3,7 @@
   "basedOn": "b3aa962f642b6c16",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -16,7 +16,8 @@
           "key": "scrying",
           "name": "Scrying",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cast Scrying while touching the crystal orb."
         }
       ]
     },
@@ -26,7 +27,8 @@
           "key": "scrying",
           "name": "Наблюдение",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Сотворите «Наблюдение», касаясь кристального шара."
         }
       ]
     }
@@ -39,7 +41,10 @@
           "en": "Scrying",
           "ru": "Наблюдение"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Scrying while touching the crystal orb.",
+          "ru": "Сотворите «Наблюдение», касаясь кристального шара."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -57,14 +62,14 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "you can cast *Scrying* (save DC 17) with it",
-      "reason": "The item casts a spell with a specified save DC.",
+      "quote": "cast *Scrying* (save DC 17)",
+      "reason": "The item casts a spell with a specified save DC; spell mechanics are not represented by the item action.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

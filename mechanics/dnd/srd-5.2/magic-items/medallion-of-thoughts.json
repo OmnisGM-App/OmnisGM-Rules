@@ -3,7 +3,7 @@
   "basedOn": "c87c461c2007e9e0",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Detect Thoughts",
           "actionType": "other",
           "roll": "none",
+          "summary": "Cast Detect Thoughts from the medallion (save DC 13).",
           "cost": {
             "amount": 1
           }
@@ -39,6 +40,7 @@
           "name": "Обнаружение мыслей",
           "actionType": "other",
           "roll": "none",
+          "summary": "Сотворите из медальона «Обнаружение мыслей» (СЛ спасброска 13).",
           "cost": {
             "amount": 1
           }
@@ -63,7 +65,10 @@
           "en": "Detect Thoughts",
           "ru": "Обнаружение мыслей"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Detect Thoughts from the medallion (save DC 13).",
+          "ru": "Сотворите из медальона «Обнаружение мыслей» (СЛ спасброска 13)."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -91,7 +96,7 @@
   "quotes": [
     {
       "value": "5",
-      "quote": "The medallion has 5 charges."
+      "quote": "has 5 charges"
     },
     {
       "value": "1",
@@ -99,7 +104,7 @@
     },
     {
       "value": "1d4",
-      "quote": "regains 1d4 expended charges daily at dawn."
+      "quote": "regains 1d4 expended charges daily at dawn"
     }
   ],
   "gaps": [
@@ -111,7 +116,7 @@
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

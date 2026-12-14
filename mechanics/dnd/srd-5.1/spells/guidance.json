@@ -3,8 +3,8 @@
   "basedOn": "4353e177ac58cc3f",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -109,8 +109,98 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Guidance",
+        "ru": "Указание"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "stat",
+            "tags": null,
+            "statId": [
+              "checks.str",
+              "checks.dex",
+              "checks.con",
+              "checks.int",
+              "checks.wis",
+              "checks.cha",
+              "skills.Acrobatics",
+              "skills.Animal Handling",
+              "skills.Arcana",
+              "skills.Athletics",
+              "skills.Deception",
+              "skills.History",
+              "skills.Insight",
+              "skills.Intimidation",
+              "skills.Investigation",
+              "skills.Medicine",
+              "skills.Nature",
+              "skills.Perception",
+              "skills.Performance",
+              "skills.Persuasion",
+              "skills.Religion",
+              "skills.Sleight of Hand",
+              "skills.Stealth",
+              "skills.Survival"
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "add",
+          "value": 0,
+          "dice": "1d4",
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1d4",
+      "quote": "roll a d4"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Once before the spell ends, the target can roll a d4 and add the number rolled to one ability check of its choice.",
+      "reason": "The sheet cannot track the single use of the bonus.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "The spell then ends.",
+      "reason": "The sheet cannot end the status when its bonus is used.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

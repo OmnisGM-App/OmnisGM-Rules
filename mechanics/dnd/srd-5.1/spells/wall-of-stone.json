@@ -3,8 +3,8 @@
   "basedOn": "dfe5314cce0383d2",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -21,8 +21,32 @@
       "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "On a success, it can use its reaction to move up to its speed so that it is no longer enclosed by the wall.",
+      "reason": "The target's conditional reaction movement cannot be represented.",
+      "kind": "movement"
+    },
+    {
+      "quote": "Each panel has AC 15 and 30 hit points per inch of thickness.",
+      "reason": "The wall panels' AC and hit points cannot be represented as character effects.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "a6307f971e90d0c1",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "trap-creature",
-          "name": "Trap Creature",
+          "name": "Trap a Creature",
           "actionType": "action",
           "roll": "save",
+          "summary": "Target a visible creature native to another plane; on a failed save it is trapped in the empty flask.",
           "save": {
             "ability": "wis",
             "dc": 17,
@@ -29,9 +30,10 @@
         },
         {
           "key": "release-creature",
-          "name": "Release Creature",
+          "name": "Release the Creature",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Remove the stopper and release the creature in the flask."
         }
       ]
     },
@@ -42,6 +44,7 @@
           "name": "Заключить существо",
           "actionType": "action",
           "roll": "save",
+          "summary": "Нацельтесь на видимое существо, происходящее с другого плана; при провале спасброска оно оказывается заключённым в пустую флягу.",
           "save": {
             "ability": "wis",
             "dc": 17,
@@ -56,7 +59,8 @@
           "key": "release-creature",
           "name": "Освободить существо",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Снимите пробку и освободите существо из фляги."
         }
       ]
     }
@@ -66,10 +70,13 @@
       {
         "key": "trap-creature",
         "name": {
-          "en": "Trap Creature",
+          "en": "Trap a Creature",
           "ru": "Заключить существо"
         },
-        "summary": null,
+        "summary": {
+          "en": "Target a visible creature native to another plane; on a failed save it is trapped in the empty flask.",
+          "ru": "Нацельтесь на видимое существо, происходящее с другого плана; при провале спасброска оно оказывается заключённым в пустую флягу."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -91,10 +98,13 @@
       {
         "key": "release-creature",
         "name": {
-          "en": "Release Creature",
+          "en": "Release the Creature",
           "ru": "Освободить существо"
         },
-        "summary": null,
+        "summary": {
+          "en": "Remove the stopper and release the creature in the flask.",
+          "ru": "Снимите пробку и освободите существо из фляги."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -111,29 +121,29 @@
   },
   "quotes": [
     {
-      "value": "17",
-      "quote": "DC 17 Wisdom saving throw"
-    },
-    {
       "value": "60",
       "quote": "within 60 feet"
+    },
+    {
+      "value": "17",
+      "quote": "DC 17 Wisdom saving throw"
     }
   ],
   "gaps": [
     {
       "quote": "If the target has been trapped by the flask before, it has Advantage on the save.",
-      "reason": "The target's conditional Advantage cannot be represented.",
+      "reason": "The sheet cannot apply conditional Advantage to the target's saving throw.",
       "kind": "other"
     },
     {
       "quote": "The flask can hold only one creature at a time.",
-      "reason": "The flask's creature capacity is not tracked.",
+      "reason": "The sheet cannot track the flask's creature capacity.",
       "kind": "count"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "073fbb201b2f0778",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,14 +17,23 @@
       "damageParts": [
         {
           "dice": "10d6",
-          "type": "Fire",
-          "typeChoices": [
-            "Fire",
-            "Acid",
-            "Lightning",
-            "Poison",
-            "Cold"
-          ]
+          "type": "Fire"
+        },
+        {
+          "dice": "10d6",
+          "type": "Acid"
+        },
+        {
+          "dice": "10d6",
+          "type": "Lightning"
+        },
+        {
+          "dice": "10d6",
+          "type": "Poison"
+        },
+        {
+          "dice": "10d6",
+          "type": "Cold"
         }
       ]
     },
@@ -35,20 +44,129 @@
       "damageParts": [
         {
           "dice": "10d6",
-          "type": "Fire",
-          "typeChoices": [
-            "Fire",
-            "Acid",
-            "Lightning",
-            "Poison",
-            "Cold"
-          ]
+          "type": "Fire"
+        },
+        {
+          "dice": "10d6",
+          "type": "Acid"
+        },
+        {
+          "dice": "10d6",
+          "type": "Lightning"
+        },
+        {
+          "dice": "10d6",
+          "type": "Poison"
+        },
+        {
+          "dice": "10d6",
+          "type": "Cold"
         }
       ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "dex",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "10d6",
+        "bonus": null,
+        "type": "Fire",
+        "typeChoices": null,
+        "spellMod": false
+      },
+      {
+        "dice": "10d6",
+        "bonus": null,
+        "type": "Acid",
+        "typeChoices": null,
+        "spellMod": false
+      },
+      {
+        "dice": "10d6",
+        "bonus": null,
+        "type": "Lightning",
+        "typeChoices": null,
+        "spellMod": false
+      },
+      {
+        "dice": "10d6",
+        "bonus": null,
+        "type": "Poison",
+        "typeChoices": null,
+        "spellMod": false
+      },
+      {
+        "dice": "10d6",
+        "bonus": null,
+        "type": "Cold",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10d6",
+      "quote": "10d6 fire damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "If another creature that can see the wall moves to within 20 feet of it or starts its turn there, the creature must succeed on a Constitution saving throw or become blinded for 1 minute.",
+      "reason": "A separate Constitution save can impose blindness when a creature approaches or starts its turn near the wall.",
+      "kind": "condition"
+    },
+    {
+      "quote": "On a failed save, the creature is restrained.",
+      "reason": "The indigo layer imposes a condition on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "It must then make a Constitution saving throw at the end of each of its turns. If it successfully saves three times, the spell ends. If it fails its save three times, it permanently turns to stone and is subjected to the petrified condition.",
+      "reason": "The repeated saves and their success and failure counts cannot be tracked.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "On a failed save, the creature is blinded.",
+      "reason": "The violet layer imposes a condition on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "It must then make a Wisdom saving throw at the start of your next turn.",
+      "reason": "The additional save occurs at the start of the caster's turn.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If it fails that save, the creature is transported to another plane of the GM's choosing and is no longer blinded.",
+      "reason": "The failed save transports the creature to another plane.",
+      "kind": "movement"
+    },
+    {
+      "quote": "The layer can be destroyed by dealing at least 25 cold damage to it.",
+      "reason": "The damage threshold for destroying the layer cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "This layer can be destroyed by dealing at least 60 force damage to it.",
+      "reason": "The damage threshold for destroying the layer cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "This layer can be destroyed by dealing at least 25 fire damage to it.",
+      "reason": "The damage threshold for destroying the layer cannot be tracked.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

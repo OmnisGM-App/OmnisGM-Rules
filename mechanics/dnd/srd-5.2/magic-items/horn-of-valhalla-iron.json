@@ -3,7 +3,7 @@
   "basedOn": "2e4cf962aaa4b595",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Blow the Horn",
           "actionType": "action",
           "roll": "none",
-          "summary": "Summon warrior spirits.",
+          "summary": "Summon 5 warrior spirits for up to 1 hour.",
           "cost": {
             "amount": 1
           }
@@ -36,7 +36,7 @@
           "name": "Подуть в рог",
           "actionType": "action",
           "roll": "none",
-          "summary": "Призвать духов воинов.",
+          "summary": "Призывает 5 духов воинов на срок до 1 часа.",
           "cost": {
             "amount": 1
           }
@@ -58,8 +58,8 @@
           "ru": "Подуть в рог"
         },
         "summary": {
-          "en": "Summon warrior spirits.",
-          "ru": "Призвать духов воинов."
+          "en": "Summon 5 warrior spirits for up to 1 hour.",
+          "ru": "Призывает 5 духов воинов на срок до 1 часа."
         },
         "actionType": "action",
         "roll": "none",
@@ -94,8 +94,8 @@
       "quote": "Once you use the horn"
     },
     {
-      "value": "7 days",
-      "quote": "until 7 days have passed"
+      "value": "7",
+      "quote": "7 days"
     }
   ],
   "gaps": [
@@ -107,7 +107,7 @@
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

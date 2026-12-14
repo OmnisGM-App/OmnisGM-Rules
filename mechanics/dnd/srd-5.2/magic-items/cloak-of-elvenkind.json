@@ -3,7 +3,7 @@
   "basedOn": "4644e122e5b7a140",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -74,13 +74,13 @@
   "gaps": [
     {
       "quote": "Wisdom (Perception) checks made to perceive you have Disadvantage",
-      "reason": "The sheet cannot track incoming ability checks.",
+      "reason": "The sheet does not track incoming ability checks.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

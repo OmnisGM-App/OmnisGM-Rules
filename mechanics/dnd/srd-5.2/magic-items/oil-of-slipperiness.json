@@ -3,7 +3,7 @@
   "basedOn": "a1df079cc5fee84e",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,14 +17,14 @@
           "name": "Apply Oil",
           "actionType": "other",
           "roll": "none",
-          "summary": "Apply the oil to a creature over 10 minutes, granting it the effect of Freedom of Movement for 8 hours."
+          "summary": "Apply the oil to a creature, granting it the effect of Freedom of Movement for 8 hours."
         },
         {
           "key": "pour-oil",
           "name": "Pour Oil",
           "actionType": "action",
           "roll": "none",
-          "summary": "Pour the oil on the ground to duplicate the effect of Grease for 8 hours."
+          "summary": "Pour the oil on the ground, duplicating Grease in a 10-foot square for 8 hours."
         }
       ]
     },
@@ -35,14 +35,14 @@
           "name": "Нанести масло",
           "actionType": "other",
           "roll": "none",
-          "summary": "Нанесите масло на существо за 10 минут; оно получает эффект заклинания «Свобода перемещения» на 8 часов."
+          "summary": "Нанесите масло на существо, давая ему эффект заклинания «Свобода перемещения» на 8 часов."
         },
         {
           "key": "pour-oil",
           "name": "Вылить масло",
           "actionType": "action",
           "roll": "none",
-          "summary": "Вылейте масло на землю, чтобы воспроизвести эффект заклинания «Скольжение» на 8 часов."
+          "summary": "Вылейте масло на землю, воспроизводя эффект заклинания «Скольжение» в квадрате 10 на 10 футов на 8 часов."
         }
       ]
     }
@@ -56,8 +56,8 @@
           "ru": "Нанести масло"
         },
         "summary": {
-          "en": "Apply the oil to a creature over 10 minutes, granting it the effect of Freedom of Movement for 8 hours.",
-          "ru": "Нанесите масло на существо за 10 минут; оно получает эффект заклинания «Свобода перемещения» на 8 часов."
+          "en": "Apply the oil to a creature, granting it the effect of Freedom of Movement for 8 hours.",
+          "ru": "Нанесите масло на существо, давая ему эффект заклинания «Свобода перемещения» на 8 часов."
         },
         "actionType": "other",
         "roll": "none",
@@ -75,8 +75,8 @@
           "ru": "Вылить масло"
         },
         "summary": {
-          "en": "Pour the oil on the ground to duplicate the effect of Grease for 8 hours.",
-          "ru": "Вылейте масло на землю, чтобы воспроизвести эффект заклинания «Скольжение» на 8 часов."
+          "en": "Pour the oil on the ground, duplicating Grease in a 10-foot square for 8 hours.",
+          "ru": "Вылейте масло на землю, воспроизводя эффект заклинания «Скольжение» в квадрате 10 на 10 футов на 8 часов."
         },
         "actionType": "action",
         "roll": "none",
@@ -95,29 +95,24 @@
   "quotes": [],
   "gaps": [
     {
-      "quote": "One vial of this oil can cover one Medium or smaller creature",
-      "reason": "The number and size of creatures covered are not tracked.",
-      "kind": "count"
-    },
-    {
       "quote": "one additional vial is required for each size category above Medium",
-      "reason": "The additional consumption depends on the creature's size.",
+      "reason": "The amount of oil required varies with the creature's size.",
       "kind": "charges"
     },
     {
-      "quote": "The affected creature then gains the effect of the *Freedom of Movement* spell for 8 hours.",
-      "reason": "The oil grants a spell effect.",
+      "quote": "gains the effect of the *Freedom of Movement* spell",
+      "reason": "The spell's effects are not represented by the item.",
       "kind": "spell"
     },
     {
-      "quote": "duplicating the effect of the *Grease* spell in that area for 8 hours",
-      "reason": "The oil duplicates a spell effect.",
+      "quote": "duplicating the effect of the *Grease* spell",
+      "reason": "The spell's effects are not represented by the item.",
       "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

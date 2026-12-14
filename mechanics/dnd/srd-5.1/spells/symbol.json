@@ -3,8 +3,8 @@
   "basedOn": "f78df26538a229c5",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -12,123 +12,111 @@
   "sheet": {
     "en": {
       "attackType": "save",
+      "saveAbility": "con",
       "saveOnSuccess": "half",
       "damageParts": [
         {
           "dice": "10d10",
           "type": "Necrotic"
         }
-      ],
-      "status": {
-        "name": "Discord",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.str",
-                "checks.dex",
-                "checks.con",
-                "checks.int",
-                "checks.wis",
-                "checks.cha",
-                "skills.Acrobatics",
-                "skills.Animal Handling",
-                "skills.Arcana",
-                "skills.Athletics",
-                "skills.Deception",
-                "skills.History",
-                "skills.Insight",
-                "skills.Intimidation",
-                "skills.Investigation",
-                "skills.Medicine",
-                "skills.Nature",
-                "skills.Perception",
-                "skills.Performance",
-                "skills.Persuasion",
-                "skills.Religion",
-                "skills.Sleight of Hand",
-                "skills.Stealth",
-                "skills.Survival"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0
-          }
-        ]
-      }
+      ]
     },
     "ru": {
       "attackType": "save",
+      "saveAbility": "con",
       "saveOnSuccess": "half",
       "damageParts": [
         {
           "dice": "10d10",
           "type": "Necrotic"
         }
-      ],
-      "status": {
-        "name": "Раздор",
-        "effects": [
-          {
-            "roll": {
-              "kind": "action",
-              "tags": [
-                "attack"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0
-          },
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "checks.str",
-                "checks.dex",
-                "checks.con",
-                "checks.int",
-                "checks.wis",
-                "checks.cha",
-                "skills.Acrobatics",
-                "skills.Animal Handling",
-                "skills.Arcana",
-                "skills.Athletics",
-                "skills.Deception",
-                "skills.History",
-                "skills.Insight",
-                "skills.Intimidation",
-                "skills.Investigation",
-                "skills.Medicine",
-                "skills.Nature",
-                "skills.Perception",
-                "skills.Performance",
-                "skills.Persuasion",
-                "skills.Religion",
-                "skills.Sleight of Hand",
-                "skills.Stealth",
-                "skills.Survival"
-              ]
-            },
-            "op": "disadvantage",
-            "value": 0
-          }
-        ]
-      }
+      ]
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "con",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "10d10",
+        "bonus": null,
+        "type": "Necrotic",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10d10",
+      "quote": "10d10 necrotic damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "When you inscribe the glyph, choose one of the options below for its effect.",
+      "reason": "The chosen glyph effect can use different saves and effects.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Each creature in the sphere when the glyph activates is targeted by its effect, as is a creature that enters the sphere for the first time on a turn or ends its turn there.",
+      "reason": "The glyph can affect creatures entering or ending a turn in its area.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "During this time, it is incapable of meaningful communication and has disadvantage on attack rolls and ability checks.",
+      "reason": "Discord's conditional penalties are one of several mutually exclusive glyph effects.",
+      "kind": "choice"
+    },
+    {
+      "quote": "Each target must make a Wisdom saving throw and becomes frightened for 1 minute on a failed save.",
+      "reason": "Fear applies frightened on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "must move at least 30 feet away from the glyph on each of its turns, if able",
+      "reason": "The forced movement cannot be tracked.",
+      "kind": "movement"
+    },
+    {
+      "quote": "During this time, it can't attack or target any creature with harmful abilities, spells, or other magical effects.",
+      "reason": "Hopelessness restricts the target's actions.",
+      "kind": "other"
+    },
+    {
+      "quote": "An insane creature can't take actions",
+      "reason": "Insanity prevents actions on a failed save.",
+      "kind": "other"
+    },
+    {
+      "quote": "Each target must make a Constitution saving throw and becomes incapacitated with excruciating pain for 1 minute on a failed save.",
+      "reason": "Pain applies incapacitated on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Each target must make a Wisdom saving throw and falls unconscious for 10 minutes on a failed save.",
+      "reason": "Sleep applies unconscious on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Each target must make a Wisdom saving throw and becomes stunned for 1 minute on a failed save.",
+      "reason": "Stunning applies stunned on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "requiring an Intelligence (Investigation) check against your spell save DC to find it",
+      "reason": "The check to find the glyph is not represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

@@ -3,7 +3,7 @@
   "basedOn": "2c333b091f64e35d",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -16,14 +16,9 @@
           "key": "drink",
           "name": "Drink",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Gain resistance to one damage type for 1 hour."
+          "roll": "none"
         }
-      ],
-      "status": {
-        "name": "Potion of Resistance",
-        "effects": []
-      }
+      ]
     },
     "ru": {
       "actions": [
@@ -31,14 +26,9 @@
           "key": "drink",
           "name": "Выпить",
           "actionType": "other",
-          "roll": "none",
-          "summary": "Получите сопротивление одному типу урона на 1 час."
+          "roll": "none"
         }
-      ],
-      "status": {
-        "name": "Зелье сопротивления",
-        "effects": []
-      }
+      ]
     }
   },
   "answer": {
@@ -49,10 +39,7 @@
           "en": "Drink",
           "ru": "Выпить"
         },
-        "summary": {
-          "en": "Gain resistance to one damage type for 1 hour.",
-          "ru": "Получите сопротивление одному типу урона на 1 час."
-        },
+        "summary": null,
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -65,30 +52,19 @@
     ],
     "effects": [],
     "uses": null,
-    "status": {
-      "name": {
-        "en": "Potion of Resistance",
-        "ru": "Зелье сопротивления"
-      },
-      "effects": [],
-      "clearsOn": null,
-      "conditions": null,
-      "turnRoll": null,
-      "repeatSave": null,
-      "nested": null
-    }
+    "status": null
   },
   "quotes": [],
   "gaps": [
     {
-      "quote": "The GM chooses the type or determines it randomly by rolling on the following table.",
-      "reason": "The resistance type is chosen or determined randomly; the schema cannot represent that choice.",
+      "quote": "you have Resistance to one type of damage for 1 hour. The GM chooses the type or determines it randomly by rolling on the following table.",
+      "reason": "The resistance type is chosen or determined randomly and cannot be specified as a fixed defence.",
       "kind": "choice"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

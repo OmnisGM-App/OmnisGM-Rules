@@ -3,7 +3,7 @@
   "basedOn": "51119bc28fbd6dad",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Evasion",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "When you fail a Dexterity saving throw, succeed instead.",
+          "summary": "When you fail a Dexterity saving throw, expend 1 charge to succeed instead.",
           "cost": {
             "amount": 1
           }
@@ -40,7 +40,7 @@
           "name": "Уклонение",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Когда вы проваливаете спасбросок Ловкости, вместо этого преуспейте.",
+          "summary": "Когда вы проваливаете спасбросок Ловкости, израсходуйте 1 заряд, чтобы вместо этого преуспеть.",
           "cost": {
             "amount": 1
           }
@@ -66,8 +66,8 @@
           "ru": "Уклонение"
         },
         "summary": {
-          "en": "When you fail a Dexterity saving throw, succeed instead.",
-          "ru": "Когда вы проваливаете спасбросок Ловкости, вместо этого преуспейте."
+          "en": "When you fail a Dexterity saving throw, expend 1 charge to succeed instead.",
+          "ru": "Когда вы проваливаете спасбросок Ловкости, израсходуйте 1 заряд, чтобы вместо этого преуспеть."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -109,14 +109,14 @@
   ],
   "gaps": [
     {
-      "quote": "succeed on that save instead",
-      "reason": "The reaction turns a failed Dexterity save into a success.",
-      "kind": "other"
+      "quote": "When you fail a Dexterity saving throw while wearing the ring, you can take a Reaction to expend 1 charge to succeed on that save instead.",
+      "reason": "The reaction changes a failed saving throw into a success.",
+      "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

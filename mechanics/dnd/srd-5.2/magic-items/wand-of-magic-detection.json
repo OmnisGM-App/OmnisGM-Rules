@@ -3,7 +3,7 @@
   "basedOn": "0b669a0adbaf3a3d",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -17,6 +17,7 @@
           "name": "Detect Magic",
           "actionType": "other",
           "roll": "none",
+          "summary": "Cast Detect Magic.",
           "cost": {
             "amount": 1
           }
@@ -39,6 +40,7 @@
           "name": "Обнаружение магии",
           "actionType": "other",
           "roll": "none",
+          "summary": "Сотворите «Обнаружение магии».",
           "cost": {
             "amount": 1
           }
@@ -63,7 +65,10 @@
           "en": "Detect Magic",
           "ru": "Обнаружение магии"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast Detect Magic.",
+          "ru": "Сотворите «Обнаружение магии»."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -91,15 +96,15 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "This wand has 3 charges."
+      "quote": "3 charges"
     },
     {
       "value": "1",
-      "quote": "expend 1 charge"
+      "quote": "1 charge"
     },
     {
       "value": "1d3",
-      "quote": "regains 1d3 expended charges daily at dawn."
+      "quote": "1d3"
     }
   ],
   "gaps": [
@@ -111,7 +116,7 @@
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

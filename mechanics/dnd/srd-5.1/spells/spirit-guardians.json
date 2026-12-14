@@ -3,8 +3,8 @@
   "basedOn": "5f107b16bd525350",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -35,21 +35,6 @@
             ]
           }
         ]
-      },
-      "status": {
-        "name": "Spirit Guardians speed reduction",
-        "effects": [
-          {
-            "target": "speed",
-            "op": "multiply",
-            "value": 0,
-            "terms": [
-              {
-                "const": 0.5
-              }
-            ]
-          }
-        ]
       }
     },
     "ru": {
@@ -77,26 +62,66 @@
             ]
           }
         ]
-      },
-      "status": {
-        "name": "Замедление духовными стражами",
-        "effects": [
-          {
-            "target": "speed",
-            "op": "multiply",
-            "value": 0,
-            "terms": [
-              {
-                "const": 0.5
-              }
-            ]
-          }
-        ]
       }
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "half",
+    "damageParts": [
+      {
+        "dice": "3d8",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": [
+          "Radiant",
+          "Necrotic"
+        ],
+        "spellMod": false
+      }
+    ],
+    "higherLevels": [
+      {
+        "dice": "1d8",
+        "bonus": null,
+        "type": "Radiant",
+        "typeChoices": [
+          "Radiant",
+          "Necrotic"
+        ],
+        "spellMod": false
+      }
+    ],
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "3d8",
+      "quote": "3d8 radiant damage"
+    },
+    {
+      "value": "1d8",
+      "quote": "damage increases by 1d8"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "An affected creature's speed is halved in the area",
+      "reason": "The spell changes other creatures' speed while they are in the area.",
+      "kind": "movement"
+    },
+    {
+      "quote": "when the creature enters the area for the first time on a turn or starts its turn there, it must make a Wisdom saving throw",
+      "reason": "The saving throw and damage recur when a creature enters or starts its turn in the area.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "gpt-6.1-terra"
   }
 }

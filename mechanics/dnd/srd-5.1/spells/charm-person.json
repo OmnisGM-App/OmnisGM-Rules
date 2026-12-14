@@ -3,8 +3,8 @@
   "basedOn": "2f80f49373b74d37",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,48 +13,45 @@
     "en": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Charm Person",
-        "effects": [
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.wis"
-              ]
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     },
     "ru": {
       "attackType": "save",
       "saveAbility": "wis",
-      "saveOnSuccess": "none",
-      "status": {
-        "name": "Очарование личности",
-        "effects": [
-          {
-            "roll": {
-              "kind": "stat",
-              "statId": [
-                "saves.wis"
-              ]
-            },
-            "op": "advantage",
-            "value": 0,
-            "when": "optional"
-          }
-        ]
-      }
+      "saveOnSuccess": "none"
     }
   },
+  "answer": {
+    "attackType": "save",
+    "saveAbility": "wis",
+    "saveOnSuccess": "none",
+    "damageParts": [],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "does so with advantage if you or your companions are fighting it",
+      "reason": "The target's conditional saving throw advantage is not represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "If it fails the saving throw, it is charmed by you until the spell ends or until you or your companions do anything harmful to it.",
+      "reason": "A condition imposed through a failed save is not carried by status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "you can target one additional creature for each slot level above 1st",
+      "reason": "Additional targets at higher slot levels are not represented.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-13",
+    "model": "gpt-6.1-terra"
   }
 }

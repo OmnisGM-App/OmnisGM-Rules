@@ -3,7 +3,7 @@
   "basedOn": "feff67a113cb86a1",
   "contract": {
     "group": "item",
-    "version": 22,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink Potion",
+          "name": "Drink",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Gain a Climb Speed equal to your Speed and Advantage on Strength (Athletics) checks to climb for 1 hour."
         }
       ],
       "status": {
@@ -50,9 +51,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить зелье",
+          "name": "Выпить",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Получите скорость лазания, равную вашей скорости, и преимущество на проверки Силы (Атлетика) для лазания на 1 час."
         }
       ],
       "status": {
@@ -88,10 +90,13 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink Potion",
-          "ru": "Выпить зелье"
+          "en": "Drink",
+          "ru": "Выпить"
         },
-        "summary": null,
+        "summary": {
+          "en": "Gain a Climb Speed equal to your Speed and Advantage on Strength (Athletics) checks to climb for 1 hour.",
+          "ru": "Получите скорость лазания, равную вашей скорости, и преимущество на проверки Силы (Атлетика) для лазания на 1 час."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -163,7 +168,7 @@
   "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
