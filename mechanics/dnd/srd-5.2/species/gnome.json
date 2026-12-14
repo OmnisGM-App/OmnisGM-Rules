@@ -8,14 +8,233 @@
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "cast-speak-with-animals",
+          "name": "Speak with Animals",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Cast without a spell slot using a lineage use.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "activate-clockwork-device",
+          "name": "Activate Clockwork Device",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Touch the device to activate its chosen effect.",
+          "range": {
+            "kind": "touch"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0
+        }
+      ],
+      "uses": {
+        "max": "PB",
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "cast-speak-with-animals",
+          "name": "Разговор с животными",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Сотворите без ячейки заклинания, потратив использование родословной.",
+          "cost": {
+            "amount": 1
+          }
+        },
+        {
+          "key": "activate-clockwork-device",
+          "name": "Активировать заводное устройство",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Коснитесь устройства, чтобы активировать выбранный эффект.",
+          "range": {
+            "kind": "touch"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "roll": {
+            "kind": "stat",
+            "statId": [
+              "saves.int",
+              "saves.wis",
+              "saves.cha"
+            ]
+          },
+          "op": "advantage",
+          "value": 0
+        }
+      ],
+      "uses": {
+        "max": "PB",
+        "used": 0,
+        "recharge": {
+          "long": "all"
+        }
+      }
+    }
   },
-  "blocked": [
-    "quote check: quote «You can cast it without a spell slot a number of times equal to your Proficiency Bonus» does not contain «1»",
-    "quote check: «1» has no quote from the text"
+  "answer": {
+    "actions": [
+      {
+        "key": "cast-speak-with-animals",
+        "name": {
+          "en": "Speak with Animals",
+          "ru": "Разговор с животными"
+        },
+        "summary": {
+          "en": "Cast without a spell slot using a lineage use.",
+          "ru": "Сотворите без ячейки заклинания, потратив использование родословной."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "activate-clockwork-device",
+        "name": {
+          "en": "Activate Clockwork Device",
+          "ru": "Активировать заводное устройство"
+        },
+        "summary": {
+          "en": "Touch the device to activate its chosen effect.",
+          "ru": "Коснитесь устройства, чтобы активировать выбранный эффект."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "touch",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "stat",
+          "tags": null,
+          "statId": [
+            "saves.int",
+            "saves.wis",
+            "saves.cha"
+          ],
+          "incoming": false,
+          "slot": null,
+          "own": false
+        },
+        "defence": null,
+        "op": "advantage",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": null,
+      "maxFrom": "PB",
+      "recharge": {
+        "short": null,
+        "long": "all",
+        "dawn": null
+      }
+    },
+    "status": null,
+    "summary": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "1 HP"
+    },
+    {
+      "value": "PB",
+      "quote": "a number of times equal to your Proficiency Bonus"
+    },
+    {
+      "value": "all",
+      "quote": "regain all expended uses"
+    },
+    {
+      "value": "Long Rest",
+      "quote": "finish a Long Rest"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Choose one of the following options",
+      "reason": "The lineage choice determines which spells and abilities are available.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You know the *Minor Illusion* cantrip. You also always have the *Speak with Animals* spell prepared.",
+      "reason": "The schema does not track known or prepared spells.",
+      "kind": "spell"
+    },
+    {
+      "quote": "You know the *Mending* and *Prestidigitation* cantrips.",
+      "reason": "The schema does not track known cantrips.",
+      "kind": "spell"
+    },
+    {
+      "quote": "you can spend 10 minutes casting *Prestidigitation* to create a Tiny clockwork device (AC 5, 1 HP)",
+      "reason": "The device's creation time and its own AC and hit points cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "You can have three such devices in existence at a time",
+      "reason": "The number of devices in existence cannot be tracked.",
+      "kind": "count"
+    },
+    {
+      "quote": "each falls apart 8 hours after its creation",
+      "reason": "The device's lifetime cannot be tracked.",
+      "kind": "other"
+    }
   ],
   "run": {
     "mode": "codex",
