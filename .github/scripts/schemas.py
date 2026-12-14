@@ -663,6 +663,16 @@ _FEATURE_ARMOR_CLASS = {"anyOf": [{"type": "null"}, {
 
 _FEATURE_LANGUAGES = {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": True}
 
+
+def _ref(resource: dict) -> dict:
+    """`{resource, slug}` of a served record (refs.py, Table#2568); optional, next to the field it repeats."""
+    return {"type": "object", "properties": {"resource": resource, "slug": {"type": "string", "minLength": 1}},
+            "required": ["resource", "slug"], "additionalProperties": False}
+
+
+def _refs(resource: str) -> dict:
+    return {"type": "array", "items": _ref({"const": resource})}
+
 _DAMAGE_BONUSES = {"type": "array", "items": {
     "type": "object",
     "properties": {
@@ -692,6 +702,7 @@ _CLASS_FEATURE = {
         "attacks": _FEATURE_ATTACKS,
         "armor_class": _FEATURE_ARMOR_CLASS,
         "languages": _FEATURE_LANGUAGES,
+        "language_refs": _refs("languages"),
         "damage_bonuses": _DAMAGE_BONUSES,
         "choices": _CHOICES,
     },
@@ -734,7 +745,8 @@ _PROF_WEAPONS = {
 # slug — названный инструмент из `equipment`; null — инструмент на выбор, его объявление в `choices` владельца.
 _PROF_TOOLS = {
     "type": ["object", "null"],
-    "properties": {"text": {"type": "string"}, "slug": {"type": ["string", "null"]}},
+    "properties": {"text": {"type": "string"}, "slug": {"type": ["string", "null"]},
+                   "ref": {"anyOf": [_ref({"const": "equipment"}), {"type": "null"}]}},
     "required": ["text", "slug"],
     "additionalProperties": False,
 }
@@ -758,6 +770,7 @@ _ALWAYS_PREPARED = {"type": "array", "items": {
     "properties": {
         "level": {"type": "integer", "minimum": 1, "maximum": 20},
         "spells": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+        "spell_refs": _refs("spells"),
         "choice": {
             "type": ["object", "null"],
             "properties": {"key": {"type": "string"}, "name": {"type": "string"}},
@@ -953,6 +966,7 @@ SUBCLASS_SCHEMA = {
         "name": {"type": "string"},
         "name_en": {"type": ["string", "null"]},
         "class": {"type": "string"},
+        "class_ref": _ref({"const": "classes"}),
         "description_md": {"type": "string"},
         "features": {"type": "array", "items": _SUBCLASS_FEATURE},
         "always_prepared": _ALWAYS_PREPARED,
@@ -991,7 +1005,9 @@ CLASS_OPTION_SCHEMA = {
         "name": {"type": "string"},
         "name_en": {"type": ["string", "null"]},
         "class": {"type": "string"},
+        "class_ref": _ref({"const": "classes"}),
         "subclass": {"type": ["string", "null"]},
+        "subclass_ref": {"anyOf": [_ref({"const": "subclasses"}), {"type": "null"}]},
         "feature": _FEATURE_REF,
         "granted_by": {"anyOf": [_FEATURE_REF, {"type": "null"}]},
         "selection": {"type": "string", "enum": ["learned", "on_use"]},
@@ -1001,6 +1017,7 @@ CLASS_OPTION_SCHEMA = {
                 "text": {"type": "string"},
                 "level": {"type": ["integer", "null"], "minimum": 1, "maximum": 20},
                 "options": {"type": "array", "items": {"type": "string"}},
+                "option_refs": {"type": "array", "items": _ref({"type": "string", "minLength": 1})},
                 "cantrip": {"enum": [None, "damage", "damage-attack-roll"]},
             },
             "required": ["text", "level", "options", "cantrip"],
@@ -1215,7 +1232,8 @@ BACKGROUND_SCHEMA = {
         },
         "feat": {
             "type": "object",
-            "properties": {"text": {"type": "string"}, "slug": {"type": "string"}, "variant": _SLUG_OR_NULL},
+            "properties": {"text": {"type": "string"}, "slug": {"type": "string"}, "variant": _SLUG_OR_NULL,
+                           "ref": _ref({"const": "feats"})},
             "required": ["text", "slug", "variant"],
             "additionalProperties": False,
         },
@@ -1228,7 +1246,8 @@ BACKGROUND_SCHEMA = {
         },
         "tool": {
             "type": "object",
-            "properties": {"text": {"type": "string"}, "slug": _SLUG_OR_NULL, "choose_from": _SLUG_OR_NULL},
+            "properties": {"text": {"type": "string"}, "slug": _SLUG_OR_NULL, "choose_from": _SLUG_OR_NULL,
+                           "ref": {"anyOf": [_ref({"const": "equipment"}), {"type": "null"}]}},
             "required": ["text", "slug", "choose_from"],
             "additionalProperties": False,
         },

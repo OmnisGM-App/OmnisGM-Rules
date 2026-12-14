@@ -43,6 +43,7 @@ import mechanics
 from choices import SCHOOLS, attach_choices, build_choice_lists
 from kits import attach_kits
 from option_lists import SOURCE as OPTION_LIST_SOURCE, build_option_lists
+from refs import attach_refs
 
 
 def load_game_config(game: str):
@@ -1469,10 +1470,11 @@ def main():
 
     option_lists: dict[str, set[str]] = {}
     if not args.site_data:
+        ref_errors = attach_refs(all_data)
         option_lists, list_errors = build_option_lists(all_data, set(RESOURCE_SCHEMAS))
-        if list_errors:
-            print("Error: class option lists (Table#2568):", file=sys.stderr)
-            for msg in list_errors:
+        if ref_errors or list_errors:
+            print("Error: record references and class option lists (Table#2568):", file=sys.stderr)
+            for msg in ref_errors + list_errors:
                 print(f"  {msg}", file=sys.stderr)
             sys.exit(1)
 
