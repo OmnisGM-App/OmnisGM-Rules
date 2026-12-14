@@ -41,6 +41,7 @@ from parsers.spell import parse_area_51
 from schemas import MECHANICS_SCHEMA, RESOURCE_SCHEMAS, SYSTEM_SCHEMA
 import mechanics
 from choices import SCHOOLS, attach_choices, build_choice_lists
+from kits import attach_kits
 
 
 def load_game_config(game: str):
@@ -1431,6 +1432,13 @@ def main():
             for msg in type_errors:
                 print(f"  {msg}", file=sys.stderr)
             sys.exit(1)
+
+    kit_errors = attach_kits(all_data)
+    if kit_errors:
+        print("Error: starting-equipment kits (Table#2568):", file=sys.stderr)
+        for msg in kit_errors:
+            print(f"  {msg}", file=sys.stderr)
+        sys.exit(1)
 
     drop_api_only(all_data, args.site_data)
 
