@@ -3,7 +3,7 @@
   "basedOn": "be2f795a78a70f4c",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -24,13 +24,13 @@
   "gaps": [
     {
       "quote": "Whenever you cast a spell with a level 1–4 spell slot, roll 1d4. If the number you roll is the same as the slot's level, the slot isn't expended.",
-      "reason": "Conditional spell slot preservation after a die roll is not supported.",
+      "reason": "The conditional die roll and preservation of the spell slot cannot be represented.",
       "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

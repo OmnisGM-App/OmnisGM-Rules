@@ -3,7 +3,7 @@
   "basedOn": "44093b0769ddf9c6",
   "contract": {
     "group": "feature",
-    "version": 17,
+    "version": 18,
     "pack": 1
   },
   "by": "codex",
@@ -17,7 +17,7 @@
           "name": "Improve Fate",
           "actionType": "other",
           "roll": "none",
-          "summary": "Apply 2d4 as a bonus or penalty to a D20 Test.",
+          "summary": "Add or subtract 2d4 from a nearby creature’s D20 Test.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -43,7 +43,7 @@
           "name": "Изменение судьбы",
           "actionType": "other",
           "roll": "none",
-          "summary": "Примените 2d4 как бонус или штраф к проверке d20.",
+          "summary": "Добавьте или вычтите 2d4 из проверки d20 находящегося поблизости существа.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -72,8 +72,8 @@
           "ru": "Изменение судьбы"
         },
         "summary": {
-          "en": "Apply 2d4 as a bonus or penalty to a D20 Test.",
-          "ru": "Примените 2d4 как бонус или штраф к проверке d20."
+          "en": "Add or subtract 2d4 from a nearby creature’s D20 Test.",
+          "ru": "Добавьте или вычтите 2d4 из проверки d20 находящегося поблизости существа."
         },
         "actionType": "other",
         "roll": "none",
@@ -94,8 +94,8 @@
       "max": 1,
       "maxFrom": null,
       "recharge": {
-        "short": "1",
-        "long": "1",
+        "short": "all",
+        "long": "all",
         "dawn": null
       }
     },
@@ -114,19 +114,19 @@
   ],
   "gaps": [
     {
-      "quote": "roll 2d4 and apply the total rolled as a bonus or penalty to the d20 roll",
-      "reason": "The bonus or penalty can be applied to another creature's D20 Test.",
+      "quote": "you can roll 2d4 and apply the total rolled as a bonus or penalty to the d20 roll",
+      "reason": "The action applies a rolled bonus or penalty to another creature’s D20 Test.",
       "kind": "other"
     },
     {
       "quote": "until you roll Initiative",
-      "reason": "Recharge on rolling Initiative is not supported.",
+      "reason": "Recharge on rolling Initiative has no supported event.",
       "kind": "recharge"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
+    "at": "2026-12-14",
     "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
