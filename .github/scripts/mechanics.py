@@ -6,14 +6,17 @@ Read and validated by generate_api.py and served inside each record of the langu
 
 import hashlib
 import json
+import math
 import re
 from datetime import date
+from decimal import Decimal
 from pathlib import Path
 
 GROUPS_FILE = Path(__file__).resolve().parent / "mechanics_groups.json"
 DEFAULT_ROOT = Path(__file__).resolve().parents[2] / "mechanics"
 
 _SLUG = re.compile(r"[a-z0-9-]+")
+_MAX_SAFE_INTEGER = 2**53 - 1
 _RULES_TEXT = re.compile(r"(^name\Z|_md\Z|^benefits\Z|^prerequisite\Z|^casting_time\Z|^duration\Z|^range\Z|^attunement\Z)")
 
 
@@ -43,12 +46,51 @@ def _check_canonical(value, path: str) -> None:
             _check_canonical(item, f"{path}[{i}]")
 
 
+def _js_number(value: int | float, path: str) -> str:
+    """`JSON.stringify` of the number JSON.parse reads from Python's spelling of `value` (ECMA-262 Number::toString)."""
+    if isinstance(value, int):
+        if abs(value) > _MAX_SAFE_INTEGER:
+            raise ValueError(f"{path}: {value} is beyond the integers a JS number holds exactly")
+        return str(value)
+    if not math.isfinite(value):
+        raise ValueError(f"{path}: {value} has no JSON spelling")
+    if value < 0:
+        return "-" + _js_number(-value, path)
+    sign, digits, exp = Decimal(repr(value)).normalize().as_tuple()
+    s = "".join(map(str, digits))
+    k, n = len(s), len(s) + exp
+    if k <= n <= 21:
+        return s + "0" * (n - k)
+    if 0 < n <= 21:
+        return f"{s[:n]}.{s[n:]}"
+    if -6 < n <= 0:
+        return "0." + "0" * -n + s
+    e = n - 1
+    return f"{s[0]}{'.' + s[1:] if k > 1 else ''}e{'+' if e > 0 else '-'}{abs(e)}"
+
+
+def _stable_json(value, path: str) -> str:
+    """Table's `stableJson` (scripts/compendium/map.mts): keys sorted by UTF-16 code units, strings as `JSON.stringify`."""
+    if isinstance(value, dict):
+        keys = sorted(value, key=lambda k: k.encode("utf-16-be"))
+        return "{" + ",".join(f"{json.dumps(k, ensure_ascii=False)}:{_stable_json(value[k], f'{path}.{k}')}" for k in keys) + "}"
+    if isinstance(value, list):
+        return "[" + ",".join(_stable_json(item, f"{path}[{i}]") for i, item in enumerate(value)) + "]"
+    if isinstance(value, (int, float)) and not isinstance(value, bool):
+        return _js_number(value, path)
+    return json.dumps(value, ensure_ascii=False)
+
+
+def hash_record(value, where: str = "?") -> str:
+    """Table's `hashRecord`: sha256 of `_stable_json`, 16 hex. Raises ValueError on a value JSON.parse would not read back as is."""
+    return hashlib.sha256(_stable_json(value, where).encode("utf-8")).hexdigest()[:16]
+
+
 def hash_rules_text(record: dict) -> str:
-    """sha256 of the rules-text keys (top-level nulls dropped), sorted keys, no spaces, non-ASCII as is; 16 hex."""
+    """`hash_record` of the rules-text keys (top-level nulls dropped); refuses floats and non-ASCII keys there."""
     text = {k: v for k, v in record.items() if _RULES_TEXT.search(k) and v is not None}
     _check_canonical(text, record.get("slug", "?"))
-    data = json.dumps(text, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
-    return hashlib.sha256(data.encode("utf-8")).hexdigest()[:16]
+    return hash_record(text, record.get("slug", "?"))
 
 
 def file_errors(item: dict, ver: str, resource: str) -> list[str]:
@@ -72,14 +114,18 @@ def file_errors(item: dict, ver: str, resource: str) -> list[str]:
     return errors
 
 
-def load_tree(root: Path, game: str, sources: list[dict]) -> dict[tuple[str, str], list[dict]]:
-    """(version, resource) → items (the file plus `slug`) for every resource with mechanics; an absent tree gives empty lists.
+def _no_constant(name: str):
+    """`NaN` and `Infinity` are not JSON: a file holding one would publish an `all.json` that `JSON.parse` refuses."""
+    raise ValueError(f"{name} is not a JSON value")
 
-    Raises ValueError on an unknown version directory, a resource without mechanics, a non-JSON entry or a file that
-    already holds `slug`.
+
+def read_tree(root: Path, game: str, sources: list[dict], allowed: list[tuple[str, str]], kind: str) -> dict[tuple[str, str], list[dict]]:
+    """(version, resource) → items (the file plus `slug`) for every allowed pair; an absent tree gives empty lists.
+
+    Raises ValueError on an unknown version directory, a resource outside `allowed`, a non-JSON entry or a file that
+    already holds `slug`; `kind` names the files in the messages.
     """
-    groups = codex_groups()
-    out = {(ver, resource): [] for ver, resources in groups.items() for resource in resources}
+    out: dict[tuple[str, str], list[dict]] = {key: [] for key in allowed}
     base = root / game
     if not base.is_dir():
         return out
@@ -90,20 +136,26 @@ def load_tree(root: Path, game: str, sources: list[dict]) -> dict[tuple[str, str
             raise ValueError(f"{ver_dir}: not a version directory of {game} ({', '.join(sorted(dirs))})")
         for res_dir in sorted(ver_dir.iterdir()):
             if (ver, res_dir.name) not in out or not res_dir.is_dir():
-                raise ValueError(f"{res_dir}: {ver} has no mechanics for «{res_dir.name}»")
+                raise ValueError(f"{res_dir}: {ver} has no {kind} for «{res_dir.name}»")
             for entry in sorted(res_dir.iterdir(), key=lambda p: p.stem):
                 if entry.suffix != ".json" or not entry.is_file():
                     raise ValueError(f"{entry}: not a .json file")
                 try:
-                    data = json.loads(entry.read_text(encoding="utf-8"))
+                    data = json.loads(entry.read_text(encoding="utf-8"), parse_constant=_no_constant)
                 except ValueError as exc:
                     raise ValueError(f"{entry}: {exc}") from exc
                 if not _SLUG.fullmatch(entry.stem):
                     raise ValueError(f"{entry}: a file name is a-z, 0-9 and -")
                 if not isinstance(data, dict) or "slug" in data:
-                    raise ValueError(f"{entry}: a mechanics file is an object without «slug» (the file name is the slug)")
+                    raise ValueError(f"{entry}: a {kind} file is an object without «slug» (the file name is the slug)")
                 out[(ver, res_dir.name)].append({**data, "slug": entry.stem})
     return out
+
+
+def load_tree(root: Path, game: str, sources: list[dict]) -> dict[tuple[str, str], list[dict]]:
+    """`read_tree` of every resource with mechanics."""
+    allowed = [(ver, resource) for ver, resources in codex_groups().items() for resource in resources]
+    return read_tree(root, game, sources, allowed, "mechanics")
 
 
 INLINE_KEYS = ("status", "basedOn", "contract", "by", "reviewed")

@@ -1,0 +1,849 @@
+[
+  {
+    "why": "srd52 en weapons",
+    "record": {
+      "slug": "mace",
+      "name": "Mace",
+      "name_en": null,
+      "category": "simple",
+      "type": "melee",
+      "damage_dice": "1d6",
+      "damage_type": "Bludgeoning",
+      "properties": [],
+      "mastery": "Sap",
+      "range_normal": null,
+      "range_long": null,
+      "weight": "4 lb.",
+      "cost": "5 GP",
+      "image": "https://rules.omnisgm.com/img/dnd/gear/mace.webp"
+    },
+    "hash": "eef8f748fc5fa42f"
+  },
+  {
+    "why": "srd52 en armor",
+    "record": {
+      "slug": "shield",
+      "name": "Shield",
+      "name_en": null,
+      "category": "shield",
+      "ac_base": 2,
+      "ac_dex_bonus": false,
+      "ac_max_dex": null,
+      "strength_req": null,
+      "stealth_disadvantage": false,
+      "weight": "6 lb.",
+      "cost": "10 GP",
+      "image": "https://rules.omnisgm.com/img/dnd/gear/shield.webp"
+    },
+    "hash": "99760dac7044134f"
+  },
+  {
+    "why": "srd52 en masteries",
+    "record": {
+      "slug": "sap",
+      "name": "Sap",
+      "name_en": null,
+      "description_md": "If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.",
+      "image": "https://rules.omnisgm.com/img/dnd/masteries/sap.webp"
+    },
+    "hash": "a2b667c4f2f674c1"
+  },
+  {
+    "why": "srd52 en weapon-properties",
+    "record": {
+      "slug": "two-handed",
+      "name": "Two-Handed",
+      "name_en": null,
+      "description_md": "A Two-Handed weapon requires two hands when you attack with it.",
+      "image": "https://rules.omnisgm.com/img/dnd/weapon-properties/two-handed.webp"
+    },
+    "hash": "73eac36b76e34261"
+  },
+  {
+    "why": "srd52 en actions",
+    "record": {
+      "slug": "disengage",
+      "name": "Disengage",
+      "name_en": null,
+      "description_md": "If you take the Disengage action, your movement doesn't provoke Opportunity Attacks for the rest of the current turn.",
+      "image": "https://rules.omnisgm.com/img/dnd/rules/disengage.webp"
+    },
+    "hash": "729bcd9fe5330773"
+  },
+  {
+    "why": "srd52 en rules-terms",
+    "record": {
+      "slug": "reach",
+      "name": "Reach",
+      "name_en": null,
+      "description_md": "A creature has a reach of 5 feet unless a rule says otherwise.",
+      "image": "https://rules.omnisgm.com/img/dnd/rules/reach.webp"
+    },
+    "hash": "f0ca5b30992b08c0"
+  },
+  {
+    "why": "srd52 en areas-of-effect",
+    "record": {
+      "slug": "sphere",
+      "name": "Sphere",
+      "name_en": null,
+      "description_md": "A Sphere is an area of effect that extends in straight lines from a point of origin outward in all directions. The effect that creates a Sphere specifies the distance it extends as the radius of the Sphere.\n\nA Sphere's point of origin is included in the Sphere's area of effect.",
+      "image": "https://rules.omnisgm.com/img/dnd/rules/sphere.webp"
+    },
+    "hash": "7eb43cefce9856a4"
+  },
+  {
+    "why": "srd52 en mounts",
+    "record": {
+      "slug": "mule",
+      "name": "Mule",
+      "name_en": null,
+      "category": "mount",
+      "carrying_capacity": "420 lb.",
+      "cost": "8 GP"
+    },
+    "hash": "2bb29048473fc50c"
+  },
+  {
+    "why": "srd52 en vehicles",
+    "record": {
+      "slug": "cart",
+      "name": "Cart",
+      "name_en": null,
+      "category": "tack-and-drawn",
+      "weight": "200 lb.",
+      "cost": "15 GP"
+    },
+    "hash": "a2f322d08276c5b3"
+  },
+  {
+    "why": "srd52 en services",
+    "record": {
+      "slug": "ale-mug",
+      "name": "Ale (mug)",
+      "name_en": null,
+      "category": "food-and-drink",
+      "cost": "4 CP"
+    },
+    "hash": "e3a0a96d53e72c8f"
+  },
+  {
+    "why": "srd52 en magic-items",
+    "record": {
+      "slug": "ring-of-swimming",
+      "name": "Ring of Swimming",
+      "name_en": null,
+      "type": "Ring",
+      "subtype": null,
+      "rarity": "uncommon",
+      "rarities": [
+        "uncommon"
+      ],
+      "attunement": {
+        "required": false,
+        "condition": null
+      },
+      "description_md": "You have a Swim Speed of 40 feet while wearing this ring.",
+      "spells": [],
+      "group": null,
+      "bonus": null,
+      "image": "https://rules.omnisgm.com/img/dnd/magic-items/ring-of-swimming.webp"
+    },
+    "hash": "53c7f058660f44f0"
+  },
+  {
+    "why": "srd52 en feats",
+    "record": {
+      "slug": "skilled",
+      "name": "Skilled",
+      "name_en": null,
+      "category": "origin",
+      "prerequisite": null,
+      "prerequisites": null,
+      "repeatable": true,
+      "benefits": [],
+      "description_md": "You gain proficiency in any combination of three skills or tools of your choice.\n\n**Repeatable.** You can take this feat more than once.",
+      "choices": [
+        {
+          "id": "proficiencies",
+          "kind": "skill-or-tool",
+          "from": {
+            "list": "skills-or-tools",
+            "values": null
+          },
+          "replace": "never",
+          "count": 3
+        }
+      ],
+      "image": "https://rules.omnisgm.com/img/dnd/feats/skilled.webp"
+    },
+    "hash": "b34edee5c7bf708f"
+  },
+  {
+    "why": "srd52 en conditions",
+    "record": {
+      "slug": "deafened",
+      "name": "Deafened",
+      "name_en": null,
+      "description_md": "While you have the Deafened condition, you experience the following effect.\n\n**_Can't Hear._** You can't hear and automatically fail any ability check that requires hearing.",
+      "image": "https://rules.omnisgm.com/img/dnd/rules/deafened.webp"
+    },
+    "hash": "e39e2b0ee22a9ebc"
+  },
+  {
+    "why": "srd52 en species",
+    "record": {
+      "slug": "human",
+      "name": "Human",
+      "name_en": null,
+      "description_md": "**Creature Type:** Humanoid\n\n**Size:** Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species\n\n**Speed:** 30 feet\n\nAs a Human, you have these special traits.\n\n**Resourceful.** You gain Heroic Inspiration whenever you finish a Long Rest.\n\n**Skillful.** You gain proficiency in one skill of your choice.\n\n**Versatile.** You gain an Origin feat of your choice (see \"Feats\"). Skilled is recommended.",
+      "creature_type": "Humanoid",
+      "size": {
+        "text": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species",
+        "options": [
+          "medium",
+          "small"
+        ]
+      },
+      "speed": 30,
+      "traits": [
+        {
+          "name": "Resourceful",
+          "description_md": "You gain Heroic Inspiration whenever you finish a Long Rest.",
+          "lineages": false,
+          "level": null,
+          "choices": []
+        },
+        {
+          "name": "Skillful",
+          "description_md": "You gain proficiency in one skill of your choice.",
+          "lineages": false,
+          "level": null,
+          "choices": [
+            {
+              "id": "skill",
+              "kind": "skill",
+              "from": {
+                "list": "skills",
+                "values": null
+              },
+              "replace": "never",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "name": "Versatile",
+          "description_md": "You gain an Origin feat of your choice (see \"Feats\"). Skilled is recommended.",
+          "lineages": false,
+          "level": null,
+          "choices": [
+            {
+              "id": "feat",
+              "kind": "feat",
+              "from": {
+                "resource": "feats",
+                "filter": {
+                  "category": "origin"
+                }
+              },
+              "replace": "never",
+              "suggest": {
+                "slug": "skilled"
+              },
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "senses": [],
+      "choices": [
+        {
+          "id": "size",
+          "kind": "size",
+          "from": {
+            "list": "sizes",
+            "values": [
+              "medium",
+              "small"
+            ]
+          },
+          "replace": "never",
+          "count": 1
+        }
+      ],
+      "image": "https://rules.omnisgm.com/img/dnd/species/human.webp"
+    },
+    "hash": "8eb93a3258e4045b"
+  },
+  {
+    "why": "srd52 en species-lineages",
+    "record": {
+      "slug": "dragonborn-red",
+      "name": "Red",
+      "name_en": null,
+      "species": "dragonborn",
+      "trait": "Draconic Ancestry",
+      "description_md": "**Damage Type:** Fire",
+      "details": [
+        {
+          "label": "Damage Type",
+          "text": "Fire"
+        }
+      ],
+      "grants": {
+        "spells": [],
+        "damage_type": "fire",
+        "resistances": [
+          "fire"
+        ],
+        "darkvision": null,
+        "speed_min": null,
+        "uses": null
+      },
+      "choices": []
+    },
+    "hash": "828c16a8be54f572"
+  },
+  {
+    "why": "srd52 en backgrounds",
+    "record": {
+      "slug": "criminal",
+      "name": "Criminal",
+      "name_en": null,
+      "description_md": "**Ability Scores:** Dexterity, Constitution, Intelligence\n\n**Feat:** Alert (see \"Feats\")\n\n**Skill Proficiencies:** Sleight of Hand and Stealth\n\n**Tool Proficiency:** Thieves' Tools\n\n**Equipment:** *Choose A or B:* (A) 2 Daggers, Thieves' Tools, Crowbar, 2 Pouches, Traveler's Clothes, 16 GP; or (B) 50 GP",
+      "ability_scores": {
+        "text": "Dexterity, Constitution, Intelligence",
+        "abilities": [
+          "dex",
+          "con",
+          "int"
+        ]
+      },
+      "feat": {
+        "text": "Alert",
+        "slug": "alert",
+        "variant": null
+      },
+      "skills": {
+        "text": "Sleight of Hand and Stealth",
+        "slugs": [
+          "sleight-of-hand",
+          "stealth"
+        ]
+      },
+      "tool": {
+        "text": "Thieves' Tools",
+        "slug": "thieves-tools",
+        "choose_from": null
+      },
+      "equipment_md": "*Choose A or B:* (A) 2 Daggers, Thieves' Tools, Crowbar, 2 Pouches, Traveler's Clothes, 16 GP; or (B) 50 GP",
+      "choices": [
+        {
+          "id": "ability-scores",
+          "kind": "ability-score",
+          "from": {
+            "list": "abilities",
+            "values": [
+              "dex",
+              "con",
+              "int"
+            ]
+          },
+          "replace": "never",
+          "increase": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "max": 20,
+          "count": 1
+        }
+      ],
+      "kits": [
+        {
+          "key": "A",
+          "letter": "A",
+          "items": [
+            {
+              "kind": "item",
+              "resource": "weapons",
+              "slug": "dagger",
+              "name": "Dagger",
+              "count": 2
+            },
+            {
+              "kind": "item",
+              "resource": "equipment",
+              "slug": "thieves-tools",
+              "name": "Thieves' Tools",
+              "count": 1
+            },
+            {
+              "kind": "item",
+              "resource": "equipment",
+              "slug": "crowbar",
+              "name": "Crowbar",
+              "count": 1
+            },
+            {
+              "kind": "item",
+              "resource": "equipment",
+              "slug": "pouch",
+              "name": "Pouch",
+              "count": 2
+            },
+            {
+              "kind": "item",
+              "resource": "equipment",
+              "slug": "clothes-traveler-s",
+              "name": "Clothes, Traveler's",
+              "count": 1
+            }
+          ],
+          "coins": {
+            "gp": 16
+          }
+        },
+        {
+          "key": "B",
+          "letter": "B",
+          "items": [],
+          "coins": {
+            "gp": 50
+          }
+        }
+      ],
+      "image": "https://rules.omnisgm.com/img/dnd/backgrounds/criminal.webp"
+    },
+    "hash": "99e00e9897cb5f5a"
+  },
+  {
+    "why": "srd52 en choice-lists",
+    "record": {
+      "slug": "lands",
+      "members": [
+        {
+          "type": "land",
+          "slug": "arid-land",
+          "name": "Arid Land"
+        },
+        {
+          "type": "land",
+          "slug": "polar-land",
+          "name": "Polar Land"
+        },
+        {
+          "type": "land",
+          "slug": "temperate-land",
+          "name": "Temperate Land"
+        },
+        {
+          "type": "land",
+          "slug": "tropical-land",
+          "name": "Tropical Land"
+        }
+      ]
+    },
+    "hash": "cc14feea68aa0020"
+  },
+  {
+    "why": "srd52 en equipment, a record of no group",
+    "record": {
+      "slug": "backpack",
+      "name": "Backpack",
+      "name_en": null,
+      "section": "adventuring_gear",
+      "cost": "2 GP",
+      "weight": null,
+      "ability": null,
+      "utilize": null,
+      "craft": [],
+      "variants": null,
+      "description_md": "A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag.",
+      "group": null,
+      "tool_type": null,
+      "quantity": null,
+      "storage": null,
+      "image": "https://rules.omnisgm.com/img/dnd/gear/backpack.webp"
+    },
+    "hash": "1682ac003f4e6952"
+  },
+  {
+    "why": "srd52 en equipment of the ammunition group (the ammunition file's record)",
+    "record": {
+      "slug": "arrows",
+      "name": "Arrows",
+      "name_en": null,
+      "section": "adventuring_gear",
+      "cost": "1 GP",
+      "weight": "1 lb.",
+      "ability": null,
+      "utilize": null,
+      "craft": [],
+      "variants": null,
+      "description_md": "Ammunition is required by a weapon that has the Ammunition property. A weapon's description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.",
+      "group": "ammunition",
+      "tool_type": null,
+      "quantity": 20,
+      "storage": "Quiver",
+      "image": "https://rules.omnisgm.com/img/dnd/gear/arrows.webp"
+    },
+    "hash": "9dc3317c84af073b"
+  },
+  {
+    "why": "srd52 en spells, an integral float 100.0",
+    "record": {
+      "slug": "identify",
+      "name": "Identify",
+      "name_en": null,
+      "level": 1,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "casting_time": {
+        "value": "1 minute",
+        "type": "minute",
+        "ritual": true,
+        "condition": null
+      },
+      "range": {
+        "value": "Touch",
+        "type": "touch",
+        "distance_ft": null,
+        "shape": null
+      },
+      "components": {
+        "verbal": true,
+        "somatic": true,
+        "material": true,
+        "material_desc": "a pearl worth 100+ GP",
+        "material_cost_gp": 100.0,
+        "material_consumed": false
+      },
+      "duration": {
+        "value": "Instantaneous",
+        "type": "instantaneous",
+        "concentration": false
+      },
+      "area": null,
+      "description_md": "You touch an object throughout the spell's casting. If the object is a magic item or some other magical object, you learn its properties and how to use them, whether it requires Attunement, and how many charges it has, if any. You learn whether any ongoing spells are affecting the item and what they are. If the item was created by a spell, you learn that spell's name.\n\nIf you instead touch a creature throughout the casting, you learn which ongoing spells, if any, are currently affecting it.",
+      "higher_levels_md": null,
+      "cantrip_upgrade_md": null,
+      "has_stat_block": false,
+      "class_slugs": [
+        "bard",
+        "wizard"
+      ],
+      "school_slug": "divination",
+      "image": "https://rules.omnisgm.com/img/dnd/spells/identify.webp"
+    },
+    "hash": "5349a27c3023d6ab"
+  },
+  {
+    "why": "srd52 en spells, a fractional float 0.01",
+    "record": {
+      "slug": "true-strike",
+      "name": "True Strike",
+      "name_en": null,
+      "level": 0,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "casting_time": {
+        "value": "Action",
+        "type": "action",
+        "ritual": false,
+        "condition": null
+      },
+      "range": {
+        "value": "Self",
+        "type": "self",
+        "distance_ft": null,
+        "shape": null
+      },
+      "components": {
+        "verbal": false,
+        "somatic": true,
+        "material": true,
+        "material_desc": "a weapon with which you have proficiency and that is worth 1+ CP",
+        "material_cost_gp": 0.01,
+        "material_consumed": false
+      },
+      "duration": {
+        "value": "Instantaneous",
+        "type": "instantaneous",
+        "concentration": false
+      },
+      "area": null,
+      "description_md": "Guided by a flash of magical insight, you make one attack with the weapon used in the spell's casting. The attack uses your spellcasting ability for the attack and damage rolls instead of using Strength or Dexterity. If the attack deals damage, it can be Radiant damage or the weapon's normal damage type (your choice).",
+      "higher_levels_md": null,
+      "cantrip_upgrade_md": "Whether you deal Radiant damage or the weapon's normal damage type, the attack deals extra Radiant damage when you reach levels 5 (1d6), 11 (2d6), and 17 (3d6).",
+      "has_stat_block": false,
+      "class_slugs": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "school_slug": "divination",
+      "image": "https://rules.omnisgm.com/img/dnd/spells/true-strike.webp"
+    },
+    "hash": "81471dc769eaafca"
+  },
+  {
+    "why": "srd52 ru spells, Cyrillic text and a float",
+    "record": {
+      "slug": "identify",
+      "name": "Опознание",
+      "name_en": "Identify",
+      "level": 1,
+      "school": "Divination",
+      "classes": [
+        "Бард",
+        "Волшебник"
+      ],
+      "casting_time": {
+        "value": "1 минута",
+        "type": "minute",
+        "ritual": true,
+        "condition": null
+      },
+      "range": {
+        "value": "Касание",
+        "type": "touch",
+        "distance_ft": null,
+        "shape": null
+      },
+      "components": {
+        "verbal": true,
+        "somatic": true,
+        "material": true,
+        "material_desc": "жемчужина стоимостью 100+ зм",
+        "material_cost_gp": 100.0,
+        "material_consumed": false
+      },
+      "duration": {
+        "value": "Мгновенная",
+        "type": "instantaneous",
+        "concentration": false
+      },
+      "area": null,
+      "description_md": "Вы касаетесь объекта на протяжении сотворения заклинания. Если объект является магическим предметом или иным магическим объектом, вы узнаёте его свойства и способ их использования, требует ли он настройки и сколько у него зарядов, если есть. Вы узнаёте, влияют ли на предмет какие-либо действующие заклинания, и какие именно. Если предмет был создан заклинанием, вы узнаёте название этого заклинания.\n\nЕсли вместо этого вы касаетесь существа на протяжении сотворения, вы узнаёте, какие действующие заклинания, если таковые имеются, в настоящее время влияют на него.",
+      "higher_levels_md": null,
+      "cantrip_upgrade_md": null,
+      "has_stat_block": false,
+      "class_slugs": [
+        "bard",
+        "wizard"
+      ],
+      "school_slug": "divination",
+      "image": "https://rules.omnisgm.com/img/dnd/spells/identify.webp"
+    },
+    "hash": "7abc51cacae9cdff"
+  },
+  {
+    "why": "srd52 ru species, Cyrillic text",
+    "record": {
+      "slug": "human",
+      "name": "Человек",
+      "name_en": "Human",
+      "description_md": "**Тип существа:** Гуманоид\n\n**Размер:** Средний (около 4–7 футов ростом) или Маленький (около 2–4 футов ростом), выбирается при выборе этого вида\n\n**Скорость:** 30 футов\n\nКак человек, вы обладаете следующими особыми чертами.\n\n**Находчивость.** Вы получаете героическое вдохновение каждый раз, когда завершаете долгий отдых.\n\n**Умелость.** Вы получаете владение одним навыком на ваш выбор.\n\n**Универсальность.** Вы получаете одну черту происхождения на ваш выбор (см. «Черты»). Рекомендуется черта «Умелый».",
+      "creature_type": "Гуманоид",
+      "size": {
+        "text": "Средний (около 4–7 футов ростом) или Маленький (около 2–4 футов ростом), выбирается при выборе этого вида",
+        "options": [
+          "medium",
+          "small"
+        ]
+      },
+      "speed": 30,
+      "traits": [
+        {
+          "name": "Находчивость",
+          "description_md": "Вы получаете героическое вдохновение каждый раз, когда завершаете долгий отдых.",
+          "lineages": false,
+          "level": null,
+          "choices": []
+        },
+        {
+          "name": "Умелость",
+          "description_md": "Вы получаете владение одним навыком на ваш выбор.",
+          "lineages": false,
+          "level": null,
+          "choices": [
+            {
+              "id": "skill",
+              "kind": "skill",
+              "from": {
+                "list": "skills",
+                "values": null
+              },
+              "replace": "never",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "name": "Универсальность",
+          "description_md": "Вы получаете одну черту происхождения на ваш выбор (см. «Черты»). Рекомендуется черта «Умелый».",
+          "lineages": false,
+          "level": null,
+          "choices": [
+            {
+              "id": "feat",
+              "kind": "feat",
+              "from": {
+                "resource": "feats",
+                "filter": {
+                  "category": "origin"
+                }
+              },
+              "replace": "never",
+              "suggest": {
+                "slug": "skilled"
+              },
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "senses": [],
+      "choices": [
+        {
+          "id": "size",
+          "kind": "size",
+          "from": {
+            "list": "sizes",
+            "values": [
+              "medium",
+              "small"
+            ]
+          },
+          "replace": "never",
+          "count": 1
+        }
+      ],
+      "image": "https://rules.omnisgm.com/img/dnd/species/human.webp"
+    },
+    "hash": "63a44a2a793a857b"
+  },
+  {
+    "why": "srd52 ru equipment of the ammunition group",
+    "record": {
+      "slug": "arrows",
+      "name": "Стрелы",
+      "name_en": "Arrows",
+      "section": "adventuring_gear",
+      "cost": "1 зм",
+      "weight": "1 фнт.",
+      "ability": null,
+      "utilize": null,
+      "craft": [],
+      "variants": null,
+      "description_md": "Боеприпасы требуются для оружия со свойством «Боеприпас». Описание оружия указывает тип используемых боеприпасов. В таблице «Боеприпасы» перечислены различные типы и количество, которое вы получаете при покупке. В таблице также указан предмет, обычно используемый для хранения каждого типа; хранилище нужно покупать отдельно.",
+      "group": "ammunition",
+      "tool_type": null,
+      "quantity": 20,
+      "storage": "Колчан",
+      "image": "https://rules.omnisgm.com/img/dnd/gear/arrows.webp"
+    },
+    "hash": "adfc565467f079c8"
+  },
+  {
+    "why": "srd51 en weapons",
+    "record": {
+      "slug": "mace",
+      "name": "Mace",
+      "name_en": null,
+      "category": "simple",
+      "type": "melee",
+      "damage_dice": "1d6",
+      "damage_type": "Bludgeoning",
+      "properties": [],
+      "mastery": null,
+      "range_normal": null,
+      "range_long": null,
+      "weight": "4 lb.",
+      "cost": "5 gp",
+      "image": "https://rules.omnisgm.com/img/dnd/gear/mace.webp"
+    },
+    "hash": "e892604610a437d6"
+  },
+  {
+    "why": "srd51 ru conditions",
+    "record": {
+      "slug": "incapacitated",
+      "name": "Недееспособный",
+      "name_en": "Incapacitated",
+      "description_md": "- Недееспособное существо не может совершать действия или реакции.",
+      "image": "https://rules.omnisgm.com/img/dnd/rules/incapacitated.webp"
+    },
+    "hash": "dba6adaa18260939"
+  },
+  {
+    "why": "numbers: JS spellings of floats and safe integers",
+    "record": {
+      "slug": "n",
+      "a": 1e+21,
+      "b": 1.5e-07,
+      "c": 1e-06,
+      "d": 123456789.125,
+      "e": -0.0,
+      "f": 2.5e+25,
+      "g": 9007199254740991,
+      "h": -3,
+      "i": 0.1,
+      "j": 100.0,
+      "k": 1e+20,
+      "l": -1.5e-10,
+      "m": 5e-324,
+      "o": 1.7976931348623157e+308
+    },
+    "hash": "d7a01b95488cf45a"
+  },
+  {
+    "why": "keys sorted by UTF-16 code units: an astral character before U+FFFF",
+    "record": {
+      "slug": "k",
+      "￿": 1,
+      "😀": 2,
+      "é": 3,
+      "z": 4,
+      "Z": 5,
+      "": 6,
+      "nested": {
+        "b": [
+          {
+            "y": null,
+            "x": true
+          }
+        ],
+        "a": false
+      }
+    },
+    "hash": "0fd1720b18c152e6"
+  },
+  {
+    "why": "strings: quote, backslash, control characters, U+2028, an emoji",
+    "record": {
+      "slug": "s",
+      "t": "He said \"go\"\\ now\nnext\tcol\u0001\u001f end 🔥 «ё»",
+      "empty": "",
+      "list": []
+    },
+    "hash": "ad45dcc37e69454f"
+  }
+]
