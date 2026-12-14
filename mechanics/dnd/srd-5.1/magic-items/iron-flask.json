@@ -3,8 +3,8 @@
   "basedOn": "4c4fd4eee9a5bbf9",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "trap-creature",
+          "key": "trap",
           "name": "Trap Creature",
           "actionType": "action",
           "roll": "save",
+          "summary": "Target a creature you can see. If it is native to another plane, it must succeed on a Wisdom saving throw or be trapped in the flask.",
           "save": {
             "ability": "wis",
             "dc": 17,
@@ -28,20 +29,22 @@
           }
         },
         {
-          "key": "release-creature",
+          "key": "release",
           "name": "Release Creature",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Remove the stopper and release the creature contained in the flask."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "trap-creature",
+          "key": "trap",
           "name": "Заточить существо",
           "actionType": "action",
           "roll": "save",
+          "summary": "Выберите видимое существо. Если оно родом с другого плана, оно должно преуспеть в спасброске Мудрости, иначе будет заточено во фляге.",
           "save": {
             "ability": "wis",
             "dc": 17,
@@ -53,10 +56,11 @@
           }
         },
         {
-          "key": "release-creature",
+          "key": "release",
           "name": "Выпустить существо",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Выньте пробку и выпустите существо, содержащееся во фляге."
         }
       ]
     }
@@ -64,12 +68,15 @@
   "answer": {
     "actions": [
       {
-        "key": "trap-creature",
+        "key": "trap",
         "name": {
           "en": "Trap Creature",
           "ru": "Заточить существо"
         },
-        "summary": null,
+        "summary": {
+          "en": "Target a creature you can see. If it is native to another plane, it must succeed on a Wisdom saving throw or be trapped in the flask.",
+          "ru": "Выберите видимое существо. Если оно родом с другого плана, оно должно преуспеть в спасброске Мудрости, иначе будет заточено во фляге."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -89,12 +96,15 @@
         "costMax": null
       },
       {
-        "key": "release-creature",
+        "key": "release",
         "name": {
           "en": "Release Creature",
           "ru": "Выпустить существо"
         },
-        "summary": null,
+        "summary": {
+          "en": "Remove the stopper and release the creature contained in the flask.",
+          "ru": "Выньте пробку и выпустите существо, содержащееся во фляге."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -119,9 +129,21 @@
       "quote": "DC 17 Wisdom saving throw"
     }
   ],
+  "gaps": [
+    {
+      "quote": "If the target has been trapped by the flask before, it has advantage on the saving throw.",
+      "reason": "The sheet cannot apply conditional advantage to another creature's saving throw.",
+      "kind": "other"
+    },
+    {
+      "quote": "The flask can hold only one creature at a time.",
+      "reason": "The sheet cannot track the flask's creature capacity.",
+      "kind": "count"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

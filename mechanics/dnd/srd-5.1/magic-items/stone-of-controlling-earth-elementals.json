@@ -3,8 +3,8 @@
   "basedOn": "e4acc91299af8ee0",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "summon-earth-elemental",
-          "name": "Summon Earth Elemental",
+          "key": "summon",
+          "name": "Summon an Earth Elemental",
           "actionType": "action",
           "roll": "none",
-          "summary": "Speak the command word while the stone is touching the ground to summon an earth elemental, as if casting conjure elemental.",
+          "summary": "While the stone touches the ground, speak its command word to summon an earth elemental as if casting conjure elemental.",
           "cost": {
             "amount": 1
           }
@@ -34,11 +34,11 @@
     "ru": {
       "actions": [
         {
-          "key": "summon-earth-elemental",
+          "key": "summon",
           "name": "Призвать земляного элементаля",
           "actionType": "action",
           "roll": "none",
-          "summary": "Произнесите командное слово, пока камень касается земли, чтобы призвать земляного элементаля, как при наложении заклинания сотворение элементаля.",
+          "summary": "Пока камень касается земли, произнесите командное слово, чтобы призвать земляного элементаля, как заклинанием сотворение элементаля.",
           "cost": {
             "amount": 1
           }
@@ -56,14 +56,14 @@
   "answer": {
     "actions": [
       {
-        "key": "summon-earth-elemental",
+        "key": "summon",
         "name": {
-          "en": "Summon Earth Elemental",
+          "en": "Summon an Earth Elemental",
           "ru": "Призвать земляного элементаля"
         },
         "summary": {
-          "en": "Speak the command word while the stone is touching the ground to summon an earth elemental, as if casting conjure elemental.",
-          "ru": "Произнесите командное слово, пока камень касается земли, чтобы призвать земляного элементаля, как при наложении заклинания сотворение элементаля."
+          "en": "While the stone touches the ground, speak its command word to summon an earth elemental as if casting conjure elemental.",
+          "ru": "Пока камень касается земли, произнесите командное слово, чтобы призвать земляного элементаля, как заклинанием сотворение элементаля."
         },
         "actionType": "action",
         "roll": "none",
@@ -82,7 +82,7 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "1"
+        "dawn": "all"
       },
       "maxDice": null,
       "manual": null
@@ -92,12 +92,19 @@
   "quotes": [
     {
       "value": "1",
-      "quote": "can't be used this way again until the next dawn"
+      "quote": "The stone can't be used this way again until the next dawn."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "summon an earth elemental, as if you had cast the *conjure elemental* spell",
+      "reason": "The item summons an elemental as if casting a spell.",
+      "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

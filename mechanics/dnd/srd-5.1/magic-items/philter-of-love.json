@@ -3,8 +3,8 @@
   "basedOn": "d70bf2840244a083",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,43 +14,23 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink",
+          "name": "Drink the philter",
           "actionType": "other",
           "roll": "none",
-          "summary": "Drink the philter."
+          "summary": "The next creature you see within 10 minutes charms you for 1 hour."
         }
-      ],
-      "status": {
-        "name": "Charmed",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Charmed"
-          }
-        ]
-      }
+      ]
     },
     "ru": {
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить",
+          "name": "Выпить зелье",
           "actionType": "other",
           "roll": "none",
-          "summary": "Выпить зелье."
+          "summary": "Следующее существо, которое вы увидите в течение 10 минут, очаровывает вас на 1 час."
         }
-      ],
-      "status": {
-        "name": "Очарован",
-        "effects": [
-          {
-            "op": "giveCondition",
-            "value": 0,
-            "condition": "Charmed"
-          }
-        ]
-      }
+      ]
     }
   },
   "answer": {
@@ -58,12 +38,12 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink",
-          "ru": "Выпить"
+          "en": "Drink the philter",
+          "ru": "Выпить зелье"
         },
         "summary": {
-          "en": "Drink the philter.",
-          "ru": "Выпить зелье."
+          "en": "The next creature you see within 10 minutes charms you for 1 hour.",
+          "ru": "Следующее существо, которое вы увидите в течение 10 минут, очаровывает вас на 1 час."
         },
         "actionType": "other",
         "roll": "none",
@@ -77,25 +57,19 @@
     ],
     "effects": [],
     "uses": null,
-    "status": {
-      "name": {
-        "en": "Charmed",
-        "ru": "Очарован"
-      },
-      "effects": [],
-      "clearsOn": null,
-      "conditions": [
-        "Charmed"
-      ],
-      "turnRoll": null,
-      "repeatSave": null,
-      "nested": null
-    }
+    "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "The next time you see a creature within 10 minutes after drinking this philter, you become charmed by that creature for 1 hour",
+      "reason": "The delayed condition depends on seeing a creature.",
+      "kind": "condition"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

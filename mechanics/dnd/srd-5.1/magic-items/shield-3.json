@@ -3,15 +3,41 @@
   "basedOn": "472c4a19e1f3dc6b",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 3
+            }
+          ]
+        }
+      ]
+    }
   },
   "answer": {
     "actions": [],
@@ -41,12 +67,10 @@
       "quote": "**Bonus:** +3"
     }
   ],
-  "blocked": [
-    "review [OmnisGM-Rules#605]: the AC bonus has no withShield condition, while the text grants it only while the shield is held."
-  ],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

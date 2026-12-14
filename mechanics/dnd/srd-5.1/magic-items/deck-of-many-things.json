@@ -3,8 +3,8 @@
   "basedOn": "9a0fcc166cfbca4c",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,266 +13,141 @@
     "en": {
       "actions": [
         {
-          "key": "the-fates",
-          "name": "The Fates",
+          "key": "use-the-fates",
+          "name": "Use The Fates",
           "actionType": "other",
           "roll": "none",
-          "summary": "Avoid or erase one event as if it never happened."
+          "summary": "Use the card's magic to avoid or erase an event."
         },
         {
-          "key": "moon",
-          "name": "Moon",
+          "key": "cast-wish",
+          "name": "Cast Wish",
           "actionType": "other",
           "roll": "none",
-          "summary": "Cast wish 1d3 times."
-        },
-        {
-          "key": "vizier",
-          "name": "Vizier",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Ask a question in meditation and receive a truthful answer."
+          "summary": "Cast wish using the ability granted by Moon."
         }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.str"
-            ]
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": -2
-            }
-          ],
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.dex"
-            ]
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": -2
-            }
-          ],
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.con"
-            ]
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": -2
-            }
-          ],
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.int"
-            ]
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": -2
-            }
-          ],
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.wis"
-            ]
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": -2
-            }
-          ],
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.cha"
-            ]
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": -2
-            }
-          ],
-          "when": "optional"
-        }
-      ],
-      "uses": {
-        "max": 2,
-        "used": 0,
-        "maxRoll": {
-          "dice": "1d3"
-        }
-      }
+      ]
     },
     "ru": {
       "actions": [
         {
-          "key": "the-fates",
-          "name": "Судьбы",
+          "key": "use-the-fates",
+          "name": "Использовать Судьбы",
           "actionType": "other",
           "roll": "none",
-          "summary": "Избежать или стереть одно событие, как будто оно никогда не происходило."
+          "summary": "Используйте магию карты, чтобы избежать или стереть событие."
         },
         {
-          "key": "moon",
-          "name": "Луна",
+          "key": "cast-wish",
+          "name": "Сотворить исполнение желаний",
           "actionType": "other",
           "roll": "none",
-          "summary": "Сотворить исполнение желаний 1к3 раза."
-        },
-        {
-          "key": "vizier",
-          "name": "Визирь",
-          "actionType": "other",
-          "roll": "none",
-          "summary": "Задать вопрос в медитации и получить правдивый ответ."
+          "summary": "Сотворите исполнение желаний с помощью способности, дарованной Луной."
         }
-      ],
-      "effects": [
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.str"
-            ]
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": -2
-            }
-          ],
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.dex"
-            ]
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": -2
-            }
-          ],
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.con"
-            ]
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": -2
-            }
-          ],
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.int"
-            ]
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": -2
-            }
-          ],
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.wis"
-            ]
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": -2
-            }
-          ],
-          "when": "optional"
-        },
-        {
-          "roll": {
-            "kind": "stat",
-            "statId": [
-              "saves.cha"
-            ]
-          },
-          "op": "add",
-          "value": 0,
-          "terms": [
-            {
-              "const": -2
-            }
-          ],
-          "when": "optional"
-        }
-      ],
-      "uses": {
-        "max": 2,
-        "used": 0,
-        "maxRoll": {
-          "dice": "1d3"
-        }
-      }
+      ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "use-the-fates",
+        "name": {
+          "en": "Use The Fates",
+          "ru": "Использовать Судьбы"
+        },
+        "summary": {
+          "en": "Use the card's magic to avoid or erase an event.",
+          "ru": "Используйте магию карты, чтобы избежать или стереть событие."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "cast-wish",
+        "name": {
+          "en": "Cast Wish",
+          "ru": "Сотворить исполнение желаний"
+        },
+        "summary": {
+          "en": "Cast wish using the ability granted by Moon.",
+          "ru": "Сотворите исполнение желаний с помощью способности, дарованной Луной."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "Most (75 percent) of these decks have only thirteen cards, but the rest have twenty-two",
+      "reason": "The deck has one of two possible sizes, and most cards return after being drawn.",
+      "kind": "charges"
+    },
+    {
+      "quote": "You take a -2 penalty on saving throws while cursed in this way",
+      "reason": "Euryale's curse is a lasting effect of a randomly drawn card.",
+      "kind": "other"
+    },
+    {
+      "quote": "Permanently reduce your Intelligence by 1d4 + 1 (to a minimum score of 1)",
+      "reason": "A permanent score change by a rolled amount cannot be represented as an item effect.",
+      "kind": "other"
+    },
+    {
+      "quote": "You are granted the ability to cast the *wish* spell 1d3 times",
+      "reason": "Moon grants a rolled number of spell castings.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Increase one of your ability scores by 2. The score can exceed 20 but can't exceed 24",
+      "reason": "The permanent increase applies to a chosen ability score.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You gain proficiency in the Persuasion skill, and you double your proficiency bonus on checks made with that skill",
+      "reason": "Throne permanently grants proficiency and doubles the proficiency bonus.",
+      "kind": "other"
+    },
+    {
+      "quote": "While your soul is trapped in this way, your body is incapacitated",
+      "reason": "The Void applies a condition following a random card draw.",
+      "kind": "condition"
+    },
+    {
+      "quote": "You lose 10,000 XP",
+      "reason": "The sheet cannot represent the card's experience-point loss.",
+      "kind": "other"
+    },
+    {
+      "quote": "You gain 10,000 XP, or you can draw two additional cards beyond your declared draws",
+      "reason": "The card grants a choice of experience or additional draws.",
+      "kind": "choice"
+    },
+    {
+      "quote": "You gain 50,000 XP",
+      "reason": "The sheet cannot represent the card's experience-point gain.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,8 +3,8 @@
   "basedOn": "314c58b0a7cd8718",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,6 +17,7 @@
           "name": "Wish",
           "actionType": "action",
           "roll": "none",
+          "summary": "Cast the wish spell from the ring.",
           "cost": {
             "amount": 1
           }
@@ -34,6 +35,7 @@
           "name": "Исполнение желаний",
           "actionType": "action",
           "roll": "none",
+          "summary": "Наложите заклинание исполнения желаний из кольца.",
           "cost": {
             "amount": 1
           }
@@ -53,7 +55,10 @@
           "en": "Wish",
           "ru": "Исполнение желаний"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast the wish spell from the ring.",
+          "ru": "Наложите заклинание исполнения желаний из кольца."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -80,17 +85,24 @@
   },
   "quotes": [
     {
-      "value": "1",
-      "quote": "expend 1 of its 3 charges"
+      "value": "3",
+      "quote": "its 3 charges"
     },
     {
-      "value": "3",
-      "quote": "3 charges"
+      "value": "1",
+      "quote": "expend 1 of its 3 charges"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast the *wish* spell from it",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

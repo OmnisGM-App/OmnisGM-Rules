@@ -3,8 +3,8 @@
   "basedOn": "be1a1f434e91c9db",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -211,16 +211,32 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "+3"
+      "quote": "+3 bonus"
+    },
+    {
+      "value": "0",
+      "quote": "roll a 20"
     },
     {
       "value": "6d8",
-      "quote": "6d8 slashing damage"
+      "quote": "extra 6d8 slashing damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "the weapon ignores resistance to slashing damage",
+      "reason": "Ignoring a target's resistance is not supported.",
+      "kind": "other"
+    },
+    {
+      "quote": "roll a 20 on the attack roll, you cut off one of the creature's heads. The creature dies if it can't survive without the lost head.",
+      "reason": "Decapitation and death on a natural 20 cannot be represented.",
+      "kind": "crit"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

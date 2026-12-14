@@ -3,8 +3,8 @@
   "basedOn": "c92eeba140da0170",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -25,10 +25,10 @@
       "actions": [
         {
           "key": "retrieve-item",
-          "name": "Извлечь предмет",
+          "name": "Извлечение предмета",
           "actionType": "action",
           "roll": "none",
-          "summary": "Извлечь предмет из рюкзака."
+          "summary": "Извлеките предмет из рюкзака."
         }
       ]
     }
@@ -39,11 +39,11 @@
         "key": "retrieve-item",
         "name": {
           "en": "Retrieve an Item",
-          "ru": "Извлечь предмет"
+          "ru": "Извлечение предмета"
         },
         "summary": {
           "en": "Retrieve an item from the haversack.",
-          "ru": "Извлечь предмет из рюкзака."
+          "ru": "Извлеките предмет из рюкзака."
         },
         "actionType": "action",
         "roll": "none",
@@ -60,9 +60,26 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "Each side pouch can hold up to 20 pounds of material, not exceeding a volume of 2 cubic feet. The large central pouch can hold up to 8 cubic feet or 80 pounds of material. The backpack always weighs 5 pounds, regardless of its contents.",
+      "reason": "The separate carrying capacities and fixed weight cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "If a breathing creature is placed within the haversack, the creature can survive for up to 10 minutes, after which time it begins to suffocate.",
+      "reason": "The breathing time limit cannot be tracked.",
+      "kind": "other"
+    },
+    {
+      "quote": "Any creature within 10 feet of the gate is sucked through it and deposited in a random location on the Astral Plane.",
+      "reason": "The gate transports creatures to another plane.",
+      "kind": "movement"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

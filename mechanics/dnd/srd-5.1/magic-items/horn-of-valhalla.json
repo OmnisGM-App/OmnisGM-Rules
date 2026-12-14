@@ -3,8 +3,8 @@
   "basedOn": "7d1d1f3331fa5019",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "summon",
-          "name": "Blow the horn",
+          "key": "summon-warriors",
+          "name": "Summon Warrior Spirits",
           "actionType": "action",
           "roll": "none",
-          "summary": "Summon warrior spirits from Valhalla.",
+          "summary": "Blow the horn to summon warrior spirits.",
           "cost": {
             "amount": 1
           }
@@ -32,11 +32,11 @@
     "ru": {
       "actions": [
         {
-          "key": "summon",
-          "name": "Протрубить в рог",
+          "key": "summon-warriors",
+          "name": "Призыв духов воинов",
           "actionType": "action",
           "roll": "none",
-          "summary": "Призвать духов воинов из Валгаллы.",
+          "summary": "Протрубите в рог, чтобы призвать духов воинов.",
           "cost": {
             "amount": 1
           }
@@ -52,14 +52,14 @@
   "answer": {
     "actions": [
       {
-        "key": "summon",
+        "key": "summon-warriors",
         "name": {
-          "en": "Blow the horn",
-          "ru": "Протрубить в рог"
+          "en": "Summon Warrior Spirits",
+          "ru": "Призыв духов воинов"
         },
         "summary": {
-          "en": "Summon warrior spirits from Valhalla.",
-          "ru": "Призвать духов воинов из Валгаллы."
+          "en": "Blow the horn to summon warrior spirits.",
+          "ru": "Протрубите в рог, чтобы призвать духов воинов."
         },
         "actionType": "action",
         "roll": "none",
@@ -94,13 +94,20 @@
       "quote": "Once you use the horn"
     },
     {
-      "value": "7",
-      "quote": "7 days"
+      "value": "7 days",
+      "quote": "until 7 days have passed"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "They use the statistics of a berserker.",
+      "reason": "The summoned creatures and their statistics are not represented by the action.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

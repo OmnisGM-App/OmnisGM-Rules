@@ -3,15 +3,35 @@
   "basedOn": "be7656b2feb1b3a0",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "detach-patch",
+          "name": "Detach a Patch",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Detach a patch, causing it to become the object or creature it represents."
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "detach-patch",
+          "name": "Отсоединить заплатку",
+          "actionType": "action",
+          "roll": "none",
+          "summary": "Отсоединить заплатку, превращая её в предмет или существо, которое она изображает."
+        }
+      ]
+    }
   },
   "answer": {
     "actions": [
@@ -22,8 +42,8 @@
           "ru": "Отсоединить заплатку"
         },
         "summary": {
-          "en": "Detach a patch to turn it into the object or creature it represents.",
-          "ru": "Отсоедините заплатку, чтобы превратить её в изображённый предмет или существо."
+          "en": "Detach a patch, causing it to become the object or creature it represents.",
+          "ru": "Отсоединить заплатку, превращая её в предмет или существо, которое она изображает."
         },
         "actionType": "action",
         "roll": "none",
@@ -31,7 +51,7 @@
         "save": null,
         "range": null,
         "damageParts": [],
-        "cost": 1,
+        "cost": null,
         "costMax": null
       }
     ],
@@ -39,18 +59,22 @@
     "uses": null,
     "status": null
   },
-  "quotes": [
+  "quotes": [],
+  "gaps": [
     {
-      "value": "1",
-      "quote": "detach one of the patches"
+      "quote": "The robe has two of each of the following patches",
+      "reason": "The item has separate limited stocks of different patches.",
+      "kind": "charges"
+    },
+    {
+      "quote": "the robe has 4d4 other patches. The GM chooses the patches or determines them randomly.",
+      "reason": "The additional patch stock and its individual choices cannot be combined with the fixed patch stocks.",
+      "kind": "choice"
     }
-  ],
-  "blocked": [
-    "review [OmnisGM-Rules#605]: an action has a cost of 1 but the sheet has no uses pool to draw it from."
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

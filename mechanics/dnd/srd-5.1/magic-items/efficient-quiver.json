@@ -3,8 +3,8 @@
   "basedOn": "71efb6aebb2ffe46",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,33 @@
     "en": {},
     "ru": {}
   },
+  "answer": {
+    "actions": [],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "The shortest compartment can hold up to sixty arrows, bolts, or similar objects.",
+      "reason": "The sheet cannot track compartment capacity.",
+      "kind": "count"
+    },
+    {
+      "quote": "The midsize compartment holds up to eighteen javelins or similar objects.",
+      "reason": "The sheet cannot track compartment capacity.",
+      "kind": "count"
+    },
+    {
+      "quote": "The longest compartment holds up to six long objects, such as bows, quarterstaffs, or spears.",
+      "reason": "The sheet cannot track compartment capacity.",
+      "kind": "count"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

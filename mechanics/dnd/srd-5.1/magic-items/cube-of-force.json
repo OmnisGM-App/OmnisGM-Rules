@@ -3,8 +3,8 @@
   "basedOn": "c2be3efe417ed3b1",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,10 +13,15 @@
     "en": {
       "actions": [
         {
-          "key": "press-face",
-          "name": "Press a Cube Face",
+          "key": "activate-barrier",
+          "name": "Activate Barrier",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Press a face to create or change the barrier; the charge cost depends on the face.",
+          "cost": {
+            "min": 1,
+            "max": 5
+          }
         }
       ],
       "uses": {
@@ -32,10 +37,15 @@
     "ru": {
       "actions": [
         {
-          "key": "press-face",
-          "name": "Нажать грань куба",
+          "key": "activate-barrier",
+          "name": "Активировать барьер",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Нажмите грань, чтобы создать или изменить барьер; стоимость зависит от выбранной грани.",
+          "cost": {
+            "min": 1,
+            "max": 5
+          }
         }
       ],
       "uses": {
@@ -49,8 +59,70 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "activate-barrier",
+        "name": {
+          "en": "Activate Barrier",
+          "ru": "Активировать барьер"
+        },
+        "summary": {
+          "en": "Press a face to create or change the barrier; the charge cost depends on the face.",
+          "ru": "Нажмите грань, чтобы создать или изменить барьер; стоимость зависит от выбранной грани."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": 5
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 36,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d20"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "36",
+      "quote": "The cube starts with 36 charges"
+    },
+    {
+      "value": "1d20",
+      "quote": "it regains 1d20 expended charges daily at dawn"
+    },
+    {
+      "value": "1",
+      "quote": "| 1    | 1       | Gases, wind, and fog can't pass through the barrier."
+    },
+    {
+      "value": "5",
+      "quote": "| 5    | 5       | Nothing can pass through the barrier."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The cube loses charges when the barrier is targeted by certain spells or comes into contact with certain spell or magic item effects, as shown in the table below.",
+      "reason": "The number of charges lost depends on the triggering spell or item and a die roll.",
+      "kind": "charges"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

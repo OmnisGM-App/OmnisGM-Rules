@@ -3,8 +3,8 @@
   "basedOn": "cdd46712c3bb602c",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "cast-web",
-          "name": "Cast Web",
+          "key": "web",
+          "name": "Web",
           "actionType": "action",
           "roll": "none",
+          "summary": "Cast web with save DC 13; its web fills twice its normal area.",
           "cost": {
             "amount": 1
           }
@@ -30,20 +31,34 @@
           },
           "op": "add",
           "value": 0
+        },
+        {
+          "target": "speed.climb",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "stat": "speed"
+            }
+          ]
         }
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     },
     "ru": {
       "actions": [
         {
-          "key": "cast-web",
-          "name": "Сотворить Паутину",
+          "key": "web",
+          "name": "Паутина",
           "actionType": "action",
           "roll": "none",
+          "summary": "Сотворить паутину со СЛ спасброска 13; она заполняет вдвое большую обычную область.",
           "cost": {
             "amount": 1
           }
@@ -57,16 +72,132 @@
           },
           "op": "add",
           "value": 0
+        },
+        {
+          "target": "speed.climb",
+          "op": "setBase",
+          "value": 0,
+          "terms": [
+            {
+              "stat": "speed"
+            }
+          ]
         }
       ],
       "uses": {
         "max": 1,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": "all"
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "web",
+        "name": {
+          "en": "Web",
+          "ru": "Паутина"
+        },
+        "summary": {
+          "en": "Cast web with save DC 13; its web fills twice its normal area.",
+          "ru": "Сотворить паутину со СЛ спасброска 13; она заполняет вдвое большую обычную область."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": null,
+        "defence": {
+          "kind": "resistance",
+          "against": "Poison",
+          "except": null
+        },
+        "op": "add",
+        "value": 0,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": "speed.climb",
+        "roll": null,
+        "defence": null,
+        "op": "setBase",
+        "value": 0,
+        "dice": null,
+        "stat": "speed",
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "all"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "Once used, this property of the cloak can't be used again until the next dawn"
+    },
+    {
+      "value": "13",
+      "quote": "save DC 13"
+    },
+    {
+      "value": "0",
+      "quote": "You have resistance to poison damage."
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You can move up, down, and across vertical surfaces and upside down along ceilings, while leaving your hands free.",
+      "reason": "The special climbing movement is not represented by a speed.",
+      "kind": "movement"
+    },
+    {
+      "quote": "You can't be caught in webs of any sort",
+      "reason": "The sheet cannot represent this immunity to webs.",
+      "kind": "immunity"
+    },
+    {
+      "quote": "cast the *web* spell (save DC 13). The web created by the spell fills twice its normal area.",
+      "reason": "The item casts a spell with a specified save DC and modified area.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

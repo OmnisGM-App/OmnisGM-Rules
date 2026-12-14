@@ -3,70 +3,22 @@
   "basedOn": "ae58654578f4c4bf",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "done",
+  "status": "blocked",
   "sheet": {
-    "en": {
-      "actions": [
-        {
-          "key": "pull-and-throw",
-          "name": "Pull and throw a fuzzy object",
-          "actionType": "action",
-          "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 20
-          },
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "command-creature",
-          "name": "Command the creature",
-          "actionType": "bonus",
-          "roll": "none"
-        }
-      ],
-      "uses": {
-        "max": 3,
-        "used": 0
-      }
-    },
-    "ru": {
-      "actions": [
-        {
-          "key": "pull-and-throw",
-          "name": "Достать и бросить пушистый предмет",
-          "actionType": "action",
-          "roll": "none",
-          "range": {
-            "kind": "distance",
-            "normal": 20
-          },
-          "cost": {
-            "amount": 1
-          }
-        },
-        {
-          "key": "command-creature",
-          "name": "Командовать существом",
-          "actionType": "bonus",
-          "roll": "none"
-        }
-      ],
-      "uses": {
-        "max": 3,
-        "used": 0
-      }
-    }
+    "en": {},
+    "ru": {}
   },
+  "blocked": [
+    "critic [unstated]: actions[0].range — The text gives the distance the object can be thrown, but does not give the action a target or an area whose creatures take damage, are healed, or roll. The range should be null. («throw it up to 20 feet»)"
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

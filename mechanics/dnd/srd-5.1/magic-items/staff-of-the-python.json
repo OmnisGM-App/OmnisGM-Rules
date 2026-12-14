@@ -3,8 +3,8 @@
   "basedOn": "32075be4c17e96ec",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "transform",
-          "name": "Transform Staff",
+          "name": "Transform the Staff",
           "actionType": "action",
           "roll": "none",
-          "summary": "Throw the staff on the ground; it becomes a giant constrictor snake under your control.",
+          "summary": "Throw the staff on the ground to transform it into a giant constrictor snake.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -32,7 +32,7 @@
           "name": "Превращение посоха",
           "actionType": "action",
           "roll": "none",
-          "summary": "Бросить посох на землю; он превращается в гигантскую удавку под вашим контролем.",
+          "summary": "Бросьте посох на землю, чтобы превратить его в гигантскую удавку.",
           "range": {
             "kind": "distance",
             "normal": 10
@@ -46,12 +46,12 @@
       {
         "key": "transform",
         "name": {
-          "en": "Transform Staff",
+          "en": "Transform the Staff",
           "ru": "Превращение посоха"
         },
         "summary": {
-          "en": "Throw the staff on the ground; it becomes a giant constrictor snake under your control.",
-          "ru": "Бросить посох на землю; он превращается в гигантскую удавку под вашим контролем."
+          "en": "Throw the staff on the ground to transform it into a giant constrictor snake.",
+          "ru": "Бросьте посох на землю, чтобы превратить его в гигантскую удавку."
         },
         "actionType": "action",
         "roll": "none",
@@ -77,9 +77,10 @@
       "quote": "within 10 feet of you"
     }
   ],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

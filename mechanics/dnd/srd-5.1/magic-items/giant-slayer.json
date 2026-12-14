@@ -3,8 +3,8 @@
   "basedOn": "978d0661d8f79035",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -216,17 +216,20 @@
       "quote": "+1 bonus"
     },
     {
-      "value": "0",
-      "quote": "an extra 2d6 damage"
-    },
-    {
       "value": "2d6",
-      "quote": "2d6 damage"
+      "quote": "extra 2d6 damage"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "must succeed on a DC 15 Strength saving throw or fall prone",
+      "reason": "The saving throw and prone condition are applied to a target on a hit.",
+      "kind": "rider"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

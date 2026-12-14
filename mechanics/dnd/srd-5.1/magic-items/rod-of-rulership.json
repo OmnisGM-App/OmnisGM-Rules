@@ -3,8 +3,8 @@
   "basedOn": "8f9ce99424d3131d",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -24,8 +24,7 @@
             "onSuccess": "none"
           },
           "range": {
-            "kind": "distance",
-            "normal": 120
+            "kind": "self"
           },
           "cost": {
             "amount": 1
@@ -47,15 +46,14 @@
           "name": "Потребовать подчинения",
           "actionType": "action",
           "roll": "save",
-          "summary": "Предъявите жезл и потребуйте подчинения от выбранных видимых существ.",
+          "summary": "Предъявите жезл и потребуйте подчинения от выбранных существ, которых вы видите.",
           "save": {
             "ability": "wis",
             "dc": 15,
             "onSuccess": "none"
           },
           "range": {
-            "kind": "distance",
-            "normal": 120
+            "kind": "self"
           },
           "cost": {
             "amount": 1
@@ -81,7 +79,7 @@
         },
         "summary": {
           "en": "Present the rod and command obedience from chosen creatures you can see.",
-          "ru": "Предъявите жезл и потребуйте подчинения от выбранных видимых существ."
+          "ru": "Предъявите жезл и потребуйте подчинения от выбранных существ, которых вы видите."
         },
         "actionType": "action",
         "roll": "save",
@@ -93,7 +91,7 @@
           "onSuccess": "none"
         },
         "range": {
-          "kind": "distance",
+          "kind": "self",
           "normal": 120,
           "max": null
         },
@@ -123,16 +121,23 @@
     },
     {
       "value": "15",
-      "quote": "DC 15 Wisdom saving throw"
+      "quote": "a DC 15 Wisdom saving throw"
     },
     {
       "value": "1",
       "quote": "The rod can't be used again until the next dawn."
     }
   ],
+  "gaps": [
+    {
+      "quote": "be charmed by you for 8 hours",
+      "reason": "The condition applies to targets that fail the saving throw.",
+      "kind": "condition"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

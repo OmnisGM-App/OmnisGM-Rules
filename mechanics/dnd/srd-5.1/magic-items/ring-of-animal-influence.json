@@ -3,8 +3,8 @@
   "basedOn": "01d855eae80dcc3b",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,6 +17,7 @@
           "name": "Animal Friendship",
           "actionType": "action",
           "roll": "none",
+          "summary": "Cast animal friendship with save DC 13.",
           "cost": {
             "amount": 1
           }
@@ -26,6 +27,7 @@
           "name": "Fear",
           "actionType": "action",
           "roll": "none",
+          "summary": "Cast fear with save DC 13, targeting only beasts with Intelligence 3 or lower.",
           "cost": {
             "amount": 1
           }
@@ -35,6 +37,7 @@
           "name": "Speak with Animals",
           "actionType": "action",
           "roll": "none",
+          "summary": "Cast speak with animals.",
           "cost": {
             "amount": 1
           }
@@ -57,6 +60,7 @@
           "name": "Дружба с животными",
           "actionType": "action",
           "roll": "none",
+          "summary": "Наложить дружбу с животными со СЛ спасброска 13.",
           "cost": {
             "amount": 1
           }
@@ -66,6 +70,7 @@
           "name": "Страх",
           "actionType": "action",
           "roll": "none",
+          "summary": "Наложить страх со СЛ спасброска 13, нацелив его только на зверей с Интеллектом 3 или ниже.",
           "cost": {
             "amount": 1
           }
@@ -75,6 +80,7 @@
           "name": "Разговор с животными",
           "actionType": "action",
           "roll": "none",
+          "summary": "Наложить разговор с животными.",
           "cost": {
             "amount": 1
           }
@@ -99,7 +105,10 @@
           "en": "Animal Friendship",
           "ru": "Дружба с животными"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast animal friendship with save DC 13.",
+          "ru": "Наложить дружбу с животными со СЛ спасброска 13."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -115,7 +124,10 @@
           "en": "Fear",
           "ru": "Страх"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast fear with save DC 13, targeting only beasts with Intelligence 3 or lower.",
+          "ru": "Наложить страх со СЛ спасброска 13, нацелив его только на зверей с Интеллектом 3 или ниже."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -131,7 +143,10 @@
           "en": "Speak with Animals",
           "ru": "Разговор с животными"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast speak with animals.",
+          "ru": "Наложить разговор с животными."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -159,20 +174,37 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "3 charges"
+      "quote": "This ring has 3 charges"
     },
     {
       "value": "1d3",
-      "quote": "1d3 expended charges daily at dawn"
+      "quote": "it regains 1d3 expended charges daily at dawn"
     },
     {
       "value": "1",
       "quote": "expend 1 of its charges"
     }
   ],
+  "gaps": [
+    {
+      "quote": "*Animal friendship* (save DC 13)",
+      "reason": "The item casts a spell and specifies its save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "*Fear* (save DC 13), targeting only beasts that have an Intelligence of 3 or lower",
+      "reason": "The item casts a spell with a specified save DC and target restriction.",
+      "kind": "spell"
+    },
+    {
+      "quote": "*Speak with animals*",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

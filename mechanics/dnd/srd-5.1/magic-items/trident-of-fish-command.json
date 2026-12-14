@@ -3,8 +3,8 @@
   "basedOn": "888b51b9a24f304f",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,7 +17,7 @@
           "name": "Dominate Beast",
           "actionType": "action",
           "roll": "none",
-          "summary": "Expend 1 charge to cast dominate beast on a beast with an innate swimming speed.",
+          "summary": "Cast dominate beast on a beast with an innate swimming speed.",
           "cost": {
             "amount": 1
           }
@@ -40,7 +40,7 @@
           "name": "Подчинение зверя",
           "actionType": "action",
           "roll": "none",
-          "summary": "Потратьте 1 заряд, чтобы наложить заклинание «подчинение зверя» на зверя с врождённой скоростью плавания.",
+          "summary": "Наложить подчинение зверя на зверя с врождённой скоростью плавания.",
           "cost": {
             "amount": 1
           }
@@ -66,8 +66,8 @@
           "ru": "Подчинение зверя"
         },
         "summary": {
-          "en": "Expend 1 charge to cast dominate beast on a beast with an innate swimming speed.",
-          "ru": "Потратьте 1 заряд, чтобы наложить заклинание «подчинение зверя» на зверя с врождённой скоростью плавания."
+          "en": "Cast dominate beast on a beast with an innate swimming speed.",
+          "ru": "Наложить подчинение зверя на зверя с врождённой скоростью плавания."
         },
         "actionType": "action",
         "roll": "none",
@@ -96,7 +96,7 @@
   "quotes": [
     {
       "value": "3",
-      "quote": "It has 3 charges."
+      "quote": "It has 3 charges"
     },
     {
       "value": "1",
@@ -107,9 +107,16 @@
       "quote": "regains 1d3 expended charges daily at dawn"
     }
   ],
+  "gaps": [
+    {
+      "quote": "cast *dominate beast* (save DC 15) from it on a beast that has an innate swimming speed",
+      "reason": "The item casts a spell with a specified save DC and target restriction.",
+      "kind": "spell"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

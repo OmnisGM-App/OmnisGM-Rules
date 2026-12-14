@@ -3,8 +3,8 @@
   "basedOn": "e113dc512cb4ea02",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,10 +14,10 @@
       "actions": [
         {
           "key": "blast",
-          "name": "Blow the horn",
+          "name": "Thunderous Blast",
           "actionType": "action",
           "roll": "save",
-          "summary": "Creatures in a 30-foot cone take thunder damage and may be deafened.",
+          "summary": "Blow the horn to emit a thunderous blast.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -39,10 +39,10 @@
       "actions": [
         {
           "key": "blast",
-          "name": "Протрубить в рог",
+          "name": "Громовой взрыв",
           "actionType": "action",
           "roll": "save",
-          "summary": "Существа в 30-футовом конусе получают урон звуком и могут быть оглушены.",
+          "summary": "Протрубите в рог, чтобы вызвать громовой взрыв.",
           "save": {
             "ability": "con",
             "dc": 15,
@@ -66,12 +66,12 @@
       {
         "key": "blast",
         "name": {
-          "en": "Blow the horn",
-          "ru": "Протрубить в рог"
+          "en": "Thunderous Blast",
+          "ru": "Громовой взрыв"
         },
         "summary": {
-          "en": "Creatures in a 30-foot cone take thunder damage and may be deafened.",
-          "ru": "Существа в 30-футовом конусе получают урон звуком и могут быть оглушены."
+          "en": "Blow the horn to emit a thunderous blast.",
+          "ru": "Протрубите в рог, чтобы вызвать громовой взрыв."
         },
         "actionType": "action",
         "roll": "save",
@@ -84,7 +84,7 @@
         },
         "range": {
           "kind": "self",
-          "normal": null,
+          "normal": 30,
           "max": null
         },
         "damageParts": [
@@ -104,6 +104,10 @@
   },
   "quotes": [
     {
+      "value": "30",
+      "quote": "30-foot cone"
+    },
+    {
       "value": "15",
       "quote": "DC 15 Constitution saving throw"
     },
@@ -112,9 +116,26 @@
       "quote": "5d6 thunder damage"
     }
   ],
+  "gaps": [
+    {
+      "quote": "On a failed save, a creature takes 5d6 thunder damage and is deafened for 1 minute.",
+      "reason": "The deafened condition applies to targets on a failed save.",
+      "kind": "condition"
+    },
+    {
+      "quote": "Creatures and objects made of glass or crystal have disadvantage on the saving throw and take 10d6 thunder damage instead of 5d6.",
+      "reason": "The special saving throw and damage against glass or crystal targets cannot be represented on the action.",
+      "kind": "other"
+    },
+    {
+      "quote": "Each use of the horn's magic has a 20 percent chance of causing the horn to explode. The explosion deals 10d6 fire damage to the blower and destroys the horn.",
+      "reason": "The chance of an explosion and its damage to the blower cannot be represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

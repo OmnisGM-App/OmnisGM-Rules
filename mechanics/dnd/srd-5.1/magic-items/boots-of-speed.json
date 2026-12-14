@@ -3,8 +3,8 @@
   "basedOn": "1700d5a3aa851426",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,18 +14,14 @@
       "actions": [
         {
           "key": "activate",
-          "name": "Activate Boots of Speed",
+          "name": "Click Heels",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Click the boots' heels together to double your walking speed."
+          "summary": "Activate the boots' speed property."
         }
       ],
-      "uses": {
-        "max": 10,
-        "used": 0
-      },
       "status": {
-        "name": "Boots of Speed Active",
+        "name": "Boots of Speed",
         "effects": [
           {
             "target": "speed",
@@ -46,26 +42,21 @@
             "value": 0,
             "when": "optional"
           }
-        ],
-        "clearsOn": "long"
+        ]
       }
     },
     "ru": {
       "actions": [
         {
           "key": "activate",
-          "name": "Активировать сапоги скорости",
+          "name": "Щёлкнуть каблуками",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Щёлкнуть каблуками вместе, чтобы удвоить скорость ходьбы."
+          "summary": "Активируйте свойство скорости сапог."
         }
       ],
-      "uses": {
-        "max": 10,
-        "used": 0
-      },
       "status": {
-        "name": "Сапоги скорости активны",
+        "name": "Сапоги скорости",
         "effects": [
           {
             "target": "speed",
@@ -86,13 +77,107 @@
             "value": 0,
             "when": "optional"
           }
-        ],
-        "clearsOn": "long"
+        ]
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "activate",
+        "name": {
+          "en": "Click Heels",
+          "ru": "Щёлкнуть каблуками"
+        },
+        "summary": {
+          "en": "Activate the boots' speed property.",
+          "ru": "Активируйте свойство скорости сапог."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Boots of Speed",
+        "ru": "Сапоги скорости"
+      },
+      "effects": [
+        {
+          "target": "speed",
+          "roll": null,
+          "defence": null,
+          "op": "multiply",
+          "value": 2,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": null,
+            "statId": null,
+            "incoming": true,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "disadvantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "2",
+      "quote": "the boots double your walking speed"
+    },
+    {
+      "value": "0",
+      "quote": "any creature that makes an opportunity attack against you has disadvantage on the attack roll"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "used for a total of 10 minutes",
+      "reason": "The sheet cannot track the cumulative duration of this property.",
+      "kind": "charges"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

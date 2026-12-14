@@ -3,23 +3,97 @@
   "basedOn": "7bd55f407631b2c2",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "apply-oil",
+          "name": "Apply Oil",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Apply the oil to a slashing or piercing weapon or up to 5 pieces of slashing or piercing ammunition. Application takes 1 minute; the coating lasts 1 hour."
+        }
+      ],
+      "status": {
+        "name": "Oil of Sharpness",
+        "effects": []
+      }
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "apply-oil",
+          "name": "Нанести масло",
+          "actionType": "other",
+          "roll": "none",
+          "summary": "Нанесите масло на рубящее или колющее оружие либо на не более чем 5 единиц рубящих или колющих боеприпасов. Нанесение занимает 1 минуту; покрытие действует 1 час."
+        }
+      ],
+      "status": {
+        "name": "Масло остроты",
+        "effects": []
+      }
+    }
   },
-  "blocked": [
-    "critic [selector]: status.effects[0].roll — The effect applies to all attack rolls, but the bonus applies only to attacks made with the coated item. («the coated item is magical and has a +3 bonus to attack and damage rolls»)",
-    "critic [selector]: status.effects[1].roll — The effect applies to damage rolls for all attacks, but the bonus applies only to damage rolls made with the coated item. («the coated item is magical and has a +3 bonus to attack and damage rolls»)"
+  "answer": {
+    "actions": [
+      {
+        "key": "apply-oil",
+        "name": {
+          "en": "Apply Oil",
+          "ru": "Нанести масло"
+        },
+        "summary": {
+          "en": "Apply the oil to a slashing or piercing weapon or up to 5 pieces of slashing or piercing ammunition. Application takes 1 minute; the coating lasts 1 hour.",
+          "ru": "Нанесите масло на рубящее или колющее оружие либо на не более чем 5 единиц рубящих или колющих боеприпасов. Нанесение занимает 1 минуту; покрытие действует 1 час."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Oil of Sharpness",
+        "ru": "Масло остроты"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "one slashing or piercing weapon or up to 5 pieces of slashing or piercing ammunition",
+      "reason": "The sheet cannot track the number of pieces of ammunition coated.",
+      "kind": "count"
+    },
+    {
+      "quote": "the coated item is magical and has a +3 bonus to attack and damage rolls",
+      "reason": "The sheet cannot restrict the bonus to attacks made with the chosen coated weapon or ammunition.",
+      "kind": "other"
+    }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

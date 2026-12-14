@@ -3,8 +3,8 @@
   "basedOn": "cc622a54d4c12de5",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,6 +17,7 @@
           "name": "Command",
           "actionType": "action",
           "roll": "none",
+          "summary": "Command another creature to flee or grovel, as with the command spell.",
           "cost": {
             "amount": 1
           }
@@ -26,6 +27,7 @@
           "name": "Cone of Fear",
           "actionType": "action",
           "roll": "save",
+          "summary": "Creatures in the cone that fail the saving throw become frightened for 1 minute and must try to move away.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -57,6 +59,7 @@
           "name": "Приказ",
           "actionType": "action",
           "roll": "none",
+          "summary": "Прикажите другому существу бежать или пасть ниц, как при заклинании приказ.",
           "cost": {
             "amount": 1
           }
@@ -66,6 +69,7 @@
           "name": "Конус страха",
           "actionType": "action",
           "roll": "save",
+          "summary": "Существа в конусе, провалившие спасбросок, становятся напуганными на 1 минуту и должны пытаться удалиться.",
           "save": {
             "ability": "wis",
             "dc": 15,
@@ -99,7 +103,10 @@
           "en": "Command",
           "ru": "Приказ"
         },
-        "summary": null,
+        "summary": {
+          "en": "Command another creature to flee or grovel, as with the command spell.",
+          "ru": "Прикажите другому существу бежать или пасть ниц, как при заклинании приказ."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -115,7 +122,10 @@
           "en": "Cone of Fear",
           "ru": "Конус страха"
         },
-        "summary": null,
+        "summary": {
+          "en": "Creatures in the cone that fail the saving throw become frightened for 1 minute and must try to move away.",
+          "ru": "Существа в конусе, провалившие спасбросок, становятся напуганными на 1 минуту и должны пытаться удалиться."
+        },
         "actionType": "action",
         "roll": "save",
         "ability": null,
@@ -127,7 +137,7 @@
         },
         "range": {
           "kind": "self",
-          "normal": null,
+          "normal": 60,
           "max": null
         },
         "damageParts": [],
@@ -152,28 +162,59 @@
   "quotes": [
     {
       "value": "7",
-      "quote": "7 charges"
+      "quote": "This wand has 7 charges"
     },
     {
       "value": "1d6+1",
-      "quote": "1d6 + 1 expended charges"
+      "quote": "regains 1d6 + 1 expended charges daily at dawn"
     },
     {
       "value": "1",
-      "quote": "1 charge"
+      "quote": "expend 1 charge"
     },
     {
       "value": "2",
-      "quote": "2 charges"
+      "quote": "expend 2 charges"
+    },
+    {
+      "value": "60",
+      "quote": "60-foot cone"
     },
     {
       "value": "15",
       "quote": "DC 15 Wisdom saving throw"
     }
   ],
+  "gaps": [
+    {
+      "quote": "command another creature to flee or grovel, as with the *command* spell (save DC 15)",
+      "reason": "The spell-like command and its save DC are not represented by the action.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Each creature in the cone must succeed on a DC 15 Wisdom saving throw or become frightened of you for 1 minute.",
+      "reason": "The condition applies to creatures that fail the save and cannot be represented as the holder's status.",
+      "kind": "condition"
+    },
+    {
+      "quote": "At the end of each of its turns, a creature can repeat the saving throw, ending the effect on itself on a success.",
+      "reason": "The affected creature's repeat save cannot be represented without a target status.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "While it is frightened in this way, a creature must spend its turns trying to move as far away from you as it can, and it can't willingly move to a space within 30 feet of you. It also can't take reactions.",
+      "reason": "The additional movement and reaction restrictions are not tracked by the status.",
+      "kind": "other"
+    },
+    {
+      "quote": "roll a d20. On a 1, the wand crumbles into ashes and is destroyed",
+      "reason": "The last-charge destruction roll is not tracked.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

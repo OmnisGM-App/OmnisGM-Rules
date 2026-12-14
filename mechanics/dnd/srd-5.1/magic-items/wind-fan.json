@@ -3,8 +3,8 @@
   "basedOn": "7cdb1312a8991d06",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,20 +13,22 @@
     "en": {
       "actions": [
         {
-          "key": "cast-gust-of-wind",
-          "name": "Cast Gust of Wind",
+          "key": "gust-of-wind",
+          "name": "Gust of Wind",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cast gust of wind from the fan (save DC 13)."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "cast-gust-of-wind",
-          "name": "Наложить «Порыв ветра»",
+          "key": "gust-of-wind",
+          "name": "Порыв ветра",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Наложите заклинание «порыв ветра» с помощью веера (СЛ спасброска 13)."
         }
       ]
     }
@@ -34,12 +36,15 @@
   "answer": {
     "actions": [
       {
-        "key": "cast-gust-of-wind",
+        "key": "gust-of-wind",
         "name": {
-          "en": "Cast Gust of Wind",
-          "ru": "Наложить «Порыв ветра»"
+          "en": "Gust of Wind",
+          "ru": "Порыв ветра"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast gust of wind from the fan (save DC 13).",
+          "ru": "Наложите заклинание «порыв ветра» с помощью веера (СЛ спасброска 13)."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -55,9 +60,21 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "cast the *gust of wind* spell (save DC 13)",
+      "reason": "The item casts a spell with a specified save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "Each time it is used again before then, it has a cumulative 20 percent chance of not working and tearing into useless, nonmagical tatters.",
+      "reason": "Uses before dawn carry a cumulative chance of failure and destruction.",
+      "kind": "charges"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

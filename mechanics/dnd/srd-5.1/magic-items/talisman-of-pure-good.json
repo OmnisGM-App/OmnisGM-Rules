@@ -3,8 +3,8 @@
   "basedOn": "cb2ee9bc1d53da9f",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "open-fissure",
-          "name": "Open Fissure",
+          "key": "fissure",
+          "name": "Flaming Fissure",
           "actionType": "action",
           "roll": "save",
-          "summary": "Choose a visible creature on the ground; an evil target must save or be destroyed.",
+          "summary": "Expend a charge to open a fissure beneath an evil creature; on a failed save, it falls in and is destroyed.",
           "save": {
             "ability": "dex",
             "dc": 20,
@@ -60,11 +60,11 @@
     "ru": {
       "actions": [
         {
-          "key": "open-fissure",
-          "name": "Открыть расщелину",
+          "key": "fissure",
+          "name": "Пылающая расщелина",
           "actionType": "action",
           "roll": "save",
-          "summary": "Выберите видимое существо на земле; злая цель должна совершить спасбросок, иначе она будет уничтожена.",
+          "summary": "Потратьте заряд, чтобы открыть расщелину под злым существом; при провале спасброска оно падает в неё и уничтожается.",
           "save": {
             "ability": "dex",
             "dc": 20,
@@ -108,14 +108,14 @@
   "answer": {
     "actions": [
       {
-        "key": "open-fissure",
+        "key": "fissure",
         "name": {
-          "en": "Open Fissure",
-          "ru": "Открыть расщелину"
+          "en": "Flaming Fissure",
+          "ru": "Пылающая расщелина"
         },
         "summary": {
-          "en": "Choose a visible creature on the ground; an evil target must save or be destroyed.",
-          "ru": "Выберите видимое существо на земле; злая цель должна совершить спасбросок, иначе она будет уничтожена."
+          "en": "Expend a charge to open a fissure beneath an evil creature; on a failed save, it falls in and is destroyed.",
+          "ru": "Потратьте заряд, чтобы открыть расщелину под злым существом; при провале спасброска оно падает в неё и уничтожается."
         },
         "actionType": "action",
         "roll": "save",
@@ -181,28 +181,45 @@
   "quotes": [
     {
       "value": "2",
-      "quote": "+2 bonus"
+      "quote": "a +2 bonus to spell attack rolls"
     },
     {
       "value": "7",
-      "quote": "7 charges"
+      "quote": "The talisman has 7 charges."
     },
     {
       "value": "1",
-      "quote": "1 charge"
+      "quote": "expend 1 charge"
     },
     {
       "value": "120",
-      "quote": "120 feet"
+      "quote": "within 120 feet of you"
     },
     {
       "value": "20",
-      "quote": "DC 20"
+      "quote": "a DC 20 Dexterity saving throw"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "A creature that is neither good nor evil in alignment takes 6d6 radiant damage upon touching the talisman. An evil creature takes 8d6 radiant damage upon touching the talisman.",
+      "reason": "Damage on touching depends on the creature's alignment.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "Either sort of creature takes the damage again each time it ends its turn holding or carrying the talisman.",
+      "reason": "Recurring damage depends on the creature's alignment.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "If the target is of evil alignment, a flaming fissure opens under it. The target must succeed on a DC 20 Dexterity saving throw or fall into the fissure and be destroyed, leaving no remains.",
+      "reason": "The destruction on a failed save cannot be represented.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

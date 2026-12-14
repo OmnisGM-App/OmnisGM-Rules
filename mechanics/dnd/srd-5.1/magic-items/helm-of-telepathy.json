@@ -3,8 +3,8 @@
   "basedOn": "0917c7186fa98f9d",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -16,20 +16,22 @@
           "key": "detect-thoughts",
           "name": "Detect Thoughts",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Cast detect thoughts from the helm."
         },
         {
           "key": "telepathic-message",
           "name": "Telepathic Message",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Send a telepathic message to a creature you are focused on."
+          "summary": "Send a telepathic message to the creature you are focused on while concentrating on detect thoughts."
         },
         {
           "key": "suggestion",
           "name": "Suggestion",
           "actionType": "action",
           "roll": "none",
+          "summary": "Cast suggestion on a creature you are focusing on with detect thoughts.",
           "cost": {
             "amount": 1
           }
@@ -49,20 +51,22 @@
           "key": "detect-thoughts",
           "name": "Обнаружение мыслей",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Сотворить обнаружение мыслей из шлема."
         },
         {
           "key": "telepathic-message",
           "name": "Телепатическое сообщение",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Отправить телепатическое сообщение существу, на которое вы сосредоточены."
+          "summary": "Отправить телепатическое сообщение существу, на которое вы сосредоточены, поддерживая концентрацию на обнаружении мыслей."
         },
         {
           "key": "suggestion",
           "name": "Внушение",
           "actionType": "action",
           "roll": "none",
+          "summary": "Сотворить внушение на существо, на котором вы сосредоточены с помощью обнаружения мыслей.",
           "cost": {
             "amount": 1
           }
@@ -85,7 +89,10 @@
           "en": "Detect Thoughts",
           "ru": "Обнаружение мыслей"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast detect thoughts from the helm.",
+          "ru": "Сотворить обнаружение мыслей из шлема."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -102,8 +109,8 @@
           "ru": "Телепатическое сообщение"
         },
         "summary": {
-          "en": "Send a telepathic message to a creature you are focused on.",
-          "ru": "Отправить телепатическое сообщение существу, на которое вы сосредоточены."
+          "en": "Send a telepathic message to the creature you are focused on while concentrating on detect thoughts.",
+          "ru": "Отправить телепатическое сообщение существу, на которое вы сосредоточены, поддерживая концентрацию на обнаружении мыслей."
         },
         "actionType": "bonus",
         "roll": "none",
@@ -120,7 +127,10 @@
           "en": "Suggestion",
           "ru": "Внушение"
         },
-        "summary": null,
+        "summary": {
+          "en": "Cast suggestion on a creature you are focusing on with detect thoughts.",
+          "ru": "Сотворить внушение на существо, на котором вы сосредоточены с помощью обнаружения мыслей."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -138,7 +148,7 @@
       "recharge": {
         "short": null,
         "long": null,
-        "dawn": "1"
+        "dawn": "all"
       },
       "maxDice": null,
       "manual": null
@@ -151,9 +161,21 @@
       "quote": "Once used, the *suggestion* property can't be used again until the next dawn."
     }
   ],
+  "gaps": [
+    {
+      "quote": "cast the *detect thoughts* spell (save DC 13)",
+      "reason": "The item casts a spell with a fixed save DC.",
+      "kind": "spell"
+    },
+    {
+      "quote": "cast the *suggestion* spell (save DC 13)",
+      "reason": "The item casts a spell with a fixed save DC.",
+      "kind": "spell"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

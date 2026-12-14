@@ -3,8 +3,8 @@
   "basedOn": "ee0e19367931020f",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -16,17 +16,19 @@
           "key": "light",
           "name": "Light the Candle",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Light the candle to activate its magic."
         },
         {
-          "key": "cast-gate",
-          "name": "Cast Gate",
+          "key": "gate",
+          "name": "Gate",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "When you light the candle for the first time, cast gate with it, destroying the candle."
         }
       ],
       "status": {
-        "name": "Lit",
+        "name": "Candle Lit",
         "effects": [
           {
             "roll": {
@@ -107,17 +109,19 @@
           "key": "light",
           "name": "Зажечь свечу",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Зажгите свечу, чтобы активировать её магию."
         },
         {
-          "key": "cast-gate",
-          "name": "Сотворить врата",
+          "key": "gate",
+          "name": "Врата",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Когда вы зажигаете свечу впервые, сотворите ею врата, уничтожив свечу."
         }
       ],
       "status": {
-        "name": "Зажжена",
+        "name": "Свеча горит",
         "effects": [
           {
             "roll": {
@@ -193,8 +197,108 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "light",
+        "name": {
+          "en": "Light the Candle",
+          "ru": "Зажечь свечу"
+        },
+        "summary": {
+          "en": "Light the candle to activate its magic.",
+          "ru": "Зажгите свечу, чтобы активировать её магию."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "gate",
+        "name": {
+          "en": "Gate",
+          "ru": "Врата"
+        },
+        "summary": {
+          "en": "When you light the candle for the first time, cast gate with it, destroying the candle.",
+          "ru": "Когда вы зажигаете свечу впервые, сотворите ею врата, уничтожив свечу."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Candle Lit",
+        "ru": "Свеча горит"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "d20",
+            "tags": null,
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "advantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": [
+            "optional"
+          ],
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "After burning for 4 hours, the candle is destroyed. You can snuff it out early for use at a later time. Deduct the time it burned in increments of 1 minute from the candle's total burn time.",
+      "reason": "The sheet cannot track a cumulative burn-time budget.",
+      "kind": "other"
+    },
+    {
+      "quote": "a cleric or druid in the light whose alignment matches the candle's can cast 1st-level spells he or she has prepared without expending spell slots",
+      "reason": "Conditional spellcasting without expending slots cannot be represented.",
+      "kind": "spell"
+    },
+    {
+      "quote": "you can cast the *gate* spell with it",
+      "reason": "The item casts a spell.",
+      "kind": "spell"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

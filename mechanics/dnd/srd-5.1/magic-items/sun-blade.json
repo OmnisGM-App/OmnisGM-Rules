@@ -3,8 +3,8 @@
   "basedOn": "50501caa5f99eb3d",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,14 +17,14 @@
           "name": "Create Blade",
           "actionType": "bonus",
           "roll": "none",
-          "summary": "Cause a blade of pure radiance to spring into existence while grasping the hilt."
+          "summary": "While grasping the hilt, cause a blade of pure radiance to spring into existence."
         },
         {
           "key": "adjust-light",
           "name": "Adjust Light",
           "actionType": "action",
           "roll": "none",
-          "summary": "Expand or reduce the radii of bright and dim light by 5 feet each, to a maximum of 30 feet or a minimum of 10 feet each."
+          "summary": "While the blade persists, expand or reduce the radii of its bright and dim light."
         }
       ],
       "effects": [
@@ -93,7 +93,11 @@
           },
           "when": "optional"
         }
-      ]
+      ],
+      "status": {
+        "name": "Blade of Radiance",
+        "effects": []
+      }
     },
     "ru": {
       "actions": [
@@ -109,7 +113,7 @@
           "name": "Изменить свет",
           "actionType": "action",
           "roll": "none",
-          "summary": "Увеличьте или уменьшите радиус яркого и тусклого света на 5 футов каждый, до максимума 30 футов или минимума 10 футов каждый."
+          "summary": "Пока клинок существует, увеличьте или уменьшите радиусы яркого и тусклого света."
         }
       ],
       "effects": [
@@ -178,7 +182,11 @@
           },
           "when": "optional"
         }
-      ]
+      ],
+      "status": {
+        "name": "Клинок из чистого сияния",
+        "effects": []
+      }
     }
   },
   "answer": {
@@ -190,7 +198,7 @@
           "ru": "Создать клинок"
         },
         "summary": {
-          "en": "Cause a blade of pure radiance to spring into existence while grasping the hilt.",
+          "en": "While grasping the hilt, cause a blade of pure radiance to spring into existence.",
           "ru": "Держа рукоять, создайте клинок из чистого сияния."
         },
         "actionType": "bonus",
@@ -209,8 +217,8 @@
           "ru": "Изменить свет"
         },
         "summary": {
-          "en": "Expand or reduce the radii of bright and dim light by 5 feet each, to a maximum of 30 feet or a minimum of 10 feet each.",
-          "ru": "Увеличьте или уменьшите радиус яркого и тусклого света на 5 футов каждый, до максимума 30 футов или минимума 10 футов каждый."
+          "en": "While the blade persists, expand or reduce the radii of its bright and dim light.",
+          "ru": "Пока клинок существует, увеличьте или уменьшите радиусы яркого и тусклого света."
         },
         "actionType": "action",
         "roll": "none",
@@ -331,21 +339,33 @@
       }
     ],
     "uses": null,
-    "status": null
+    "status": {
+      "name": {
+        "en": "Blade of Radiance",
+        "ru": "Клинок из чистого сияния"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
   },
   "quotes": [
     {
       "value": "2",
-      "quote": "+2 bonus"
+      "quote": "+2 bonus to attack and damage rolls"
     },
     {
       "value": "1d8",
-      "quote": "extra 1d8 radiant damage"
+      "quote": "an extra 1d8 radiant damage"
     }
   ],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

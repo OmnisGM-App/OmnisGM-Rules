@@ -3,8 +3,8 @@
   "basedOn": "f7c87282de572054",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -126,7 +126,7 @@
         },
         {
           "key": "move-spheres",
-          "name": "Перемещение сфер",
+          "name": "Переместить сферы",
           "actionType": "bonus",
           "roll": "none"
         },
@@ -241,7 +241,7 @@
         "key": "move-spheres",
         "name": {
           "en": "Move Spheres",
-          "ru": "Перемещение сфер"
+          "ru": "Переместить сферы"
         },
         "summary": null,
         "actionType": "bonus",
@@ -306,7 +306,7 @@
     },
     {
       "value": "1d6",
-      "quote": "regains 1d6 expended charges"
+      "quote": "regains 1d6 expended charges daily at dawn"
     },
     {
       "value": "1",
@@ -318,28 +318,55 @@
     },
     {
       "value": "120",
-      "quote": "within 120 feet of you"
-    },
-    {
-      "value": "3",
-      "quote": "1 to 3 charges"
-    },
-    {
-      "value": "60",
-      "quote": "within 60 feet of you"
+      "quote": "within 120 feet"
     },
     {
       "value": "15",
       "quote": "DC 15 Dexterity saving throw"
     },
     {
+      "value": "60",
+      "quote": "within 60 feet"
+    },
+    {
       "value": "5d4",
       "quote": "5d4 fire damage"
+    },
+    {
+      "value": "3",
+      "quote": "1 to 3 charges"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast *dancing lights* and *light* from the ring",
+      "reason": "The ring casts spells.",
+      "kind": "spell"
+    },
+    {
+      "quote": "cast *faerie fire* from the ring",
+      "reason": "The ring casts a spell.",
+      "kind": "spell"
+    },
+    {
+      "quote": "create one to four 3-foot diameter spheres of lightning",
+      "reason": "The number of spheres is chosen when used.",
+      "kind": "count"
+    },
+    {
+      "quote": "When a creature other than you comes within 5 feet of a sphere, the sphere discharges lightning at that creature and disappears. That creature must make a DC 15 Dexterity saving throw. On a failed save, the creature takes lightning damage based on the number of spheres you created.",
+      "reason": "Triggered damage to another creature depends on the number of spheres created.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "For every charge you expend, you launch a glowing mote of light from the ring at a point you can see within 60 feet of you.",
+      "reason": "The number of motes depends on charges spent.",
+      "kind": "count"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

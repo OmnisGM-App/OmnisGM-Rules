@@ -3,8 +3,8 @@
   "basedOn": "d2098acfb75dd913",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,22 +13,22 @@
     "en": {
       "actions": [
         {
-          "key": "make-ring-invisible",
-          "name": "Make the Ring Invisible",
+          "key": "make-invisible",
+          "name": "Make Ring Invisible",
           "actionType": "action",
           "roll": "none",
-          "summary": "Make the ring invisible until it is made visible, removed, or you die."
+          "summary": "Make the ring invisible until you make it visible, remove it, or die."
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "make-ring-invisible",
+          "key": "make-invisible",
           "name": "Сделать кольцо невидимым",
           "actionType": "action",
           "roll": "none",
-          "summary": "Сделать кольцо невидимым, пока оно не станет видимым, не будет снято или вы не умрёте."
+          "summary": "Сделать кольцо невидимым, пока вы не сделаете его видимым, не снимете его или не умрёте."
         }
       ]
     }
@@ -36,14 +36,14 @@
   "answer": {
     "actions": [
       {
-        "key": "make-ring-invisible",
+        "key": "make-invisible",
         "name": {
-          "en": "Make the Ring Invisible",
+          "en": "Make Ring Invisible",
           "ru": "Сделать кольцо невидимым"
         },
         "summary": {
-          "en": "Make the ring invisible until it is made visible, removed, or you die.",
-          "ru": "Сделать кольцо невидимым, пока оно не станет видимым, не будет снято или вы не умрёте."
+          "en": "Make the ring invisible until you make it visible, remove it, or die.",
+          "ru": "Сделать кольцо невидимым, пока вы не сделаете его видимым, не снимете его или не умрёте."
         },
         "actionType": "action",
         "roll": "none",
@@ -60,9 +60,16 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "you are immune to magic that allows other creatures to read your thoughts, determine whether you are lying, know your alignment, or know your creature type",
+      "reason": "Immunity to these magical effects has no defence address.",
+      "kind": "immunity"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

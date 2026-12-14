@@ -3,8 +3,8 @@
   "basedOn": "dddf36ebc2aed83c",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -45,9 +45,16 @@
       "quote": "Once you finish creating the golem, the book is consumed in eldritch flames."
     }
   ],
+  "gaps": [
+    {
+      "quote": "A creature that can't use a *manual of golems* and attempts to read it takes 6d6 psychic damage.",
+      "reason": "Damage to an ineligible reader is conditional and cannot be represented as an item effect.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

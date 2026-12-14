@@ -3,8 +3,8 @@
   "basedOn": "547b70b82c1aea96",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -35,7 +35,7 @@
           "name": "Оживить верёвку",
           "actionType": "action",
           "roll": "none",
-          "summary": "Произнесите командное слово, удерживая один конец, чтобы оживить верёвку."
+          "summary": "Произнесите командное слово, держа один конец верёвки, чтобы оживить её."
         },
         {
           "key": "command-movement",
@@ -57,7 +57,7 @@
         },
         "summary": {
           "en": "Speak the command word while holding one end to animate the rope.",
-          "ru": "Произнесите командное слово, удерживая один конец, чтобы оживить верёвку."
+          "ru": "Произнесите командное слово, держа один конец верёвки, чтобы оживить её."
         },
         "actionType": "action",
         "roll": "none",
@@ -93,9 +93,21 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "grants advantage on checks made to climb it",
+      "reason": "The benefit applies to creatures climbing the rope, not necessarily its holder.",
+      "kind": "other"
+    },
+    {
+      "quote": "The rope has AC 20 and 20 hit points. It regains 1 hit point every 5 minutes as long as it has at least 1 hit point.",
+      "reason": "The rope's own statistics and regeneration cannot be represented as holder effects.",
+      "kind": "other"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

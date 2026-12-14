@@ -3,8 +3,8 @@
   "basedOn": "abd1ce42ec6e1c74",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,11 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "enemy-detection",
-          "name": "Enemy Detection",
+          "key": "detect-enemies",
+          "name": "Detect Enemies",
           "actionType": "action",
           "roll": "none",
-          "summary": "Speak the command word to sense the direction of the nearest hostile creature within 60 feet for the next minute while holding the wand.",
+          "summary": "For the next minute, know the direction of the nearest hostile creature within 60 feet while holding the wand.",
           "cost": {
             "amount": 1
           }
@@ -37,11 +37,11 @@
     "ru": {
       "actions": [
         {
-          "key": "enemy-detection",
+          "key": "detect-enemies",
           "name": "Обнаружение врагов",
           "actionType": "action",
           "roll": "none",
-          "summary": "Произнесите командное слово, чтобы в течение следующей минуты знать направление к ближайшему враждебному существу в пределах 60 футов, пока держите палочку.",
+          "summary": "В течение следующей минуты вы знаете направление к ближайшему враждебному существу в пределах 60 футов, пока держите палочку.",
           "cost": {
             "amount": 1
           }
@@ -62,14 +62,14 @@
   "answer": {
     "actions": [
       {
-        "key": "enemy-detection",
+        "key": "detect-enemies",
         "name": {
-          "en": "Enemy Detection",
+          "en": "Detect Enemies",
           "ru": "Обнаружение врагов"
         },
         "summary": {
-          "en": "Speak the command word to sense the direction of the nearest hostile creature within 60 feet for the next minute while holding the wand.",
-          "ru": "Произнесите командное слово, чтобы в течение следующей минуты знать направление к ближайшему враждебному существу в пределах 60 футов, пока держите палочку."
+          "en": "For the next minute, know the direction of the nearest hostile creature within 60 feet while holding the wand.",
+          "ru": "В течение следующей минуты вы знаете направление к ближайшему враждебному существу в пределах 60 футов, пока держите палочку."
         },
         "actionType": "action",
         "roll": "none",
@@ -98,20 +98,32 @@
   "quotes": [
     {
       "value": "7",
-      "quote": "7 charges"
+      "quote": "This wand has 7 charges."
     },
     {
       "value": "1",
-      "quote": "1 charge"
+      "quote": "expend 1 charge"
     },
     {
       "value": "1d6+1",
-      "quote": "1d6 + 1 expended charges"
+      "quote": "regains 1d6 + 1 expended charges daily at dawn"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "know the direction of the nearest creature hostile to you within 60 feet",
+      "reason": "This situational detection sense has no sheet address.",
+      "kind": "sense"
+    },
+    {
+      "quote": "roll a d20. On a 1, the wand crumbles into ashes and is destroyed",
+      "reason": "The last-charge destruction roll is not tracked.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

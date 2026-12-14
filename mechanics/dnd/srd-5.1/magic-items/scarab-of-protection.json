@@ -3,8 +3,8 @@
   "basedOn": "58f3ffb583429632",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,8 +13,8 @@
     "en": {
       "actions": [
         {
-          "key": "turn-failed-save",
-          "name": "Turn Failed Save into Success",
+          "key": "turn-failure-to-success",
+          "name": "Turn Failure into Success",
           "actionType": "reaction",
           "roll": "none",
           "summary": "After failing a saving throw against a necromancy spell or a harmful effect originating from an undead creature, expend a charge to succeed instead.",
@@ -49,11 +49,11 @@
     "ru": {
       "actions": [
         {
-          "key": "turn-failed-save",
-          "name": "Превратить проваленный спасбросок в успешный",
+          "key": "turn-failure-to-success",
+          "name": "Превратить провал в успех",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "После провала спасброска от заклинания школы некромантии или вредоносного эффекта нежити потратьте заряд, чтобы вместо этого преуспеть.",
+          "summary": "Потратьте заряд после провала спасброска от заклинания школы некромантии или вредоносного эффекта нежити, чтобы вместо этого преуспеть.",
           "cost": {
             "amount": 1
           }
@@ -86,14 +86,14 @@
   "answer": {
     "actions": [
       {
-        "key": "turn-failed-save",
+        "key": "turn-failure-to-success",
         "name": {
-          "en": "Turn Failed Save into Success",
-          "ru": "Превратить проваленный спасбросок в успешный"
+          "en": "Turn Failure into Success",
+          "ru": "Превратить провал в успех"
         },
         "summary": {
           "en": "After failing a saving throw against a necromancy spell or a harmful effect originating from an undead creature, expend a charge to succeed instead.",
-          "ru": "После провала спасброска от заклинания школы некромантии или вредоносного эффекта нежити потратьте заряд, чтобы вместо этого преуспеть."
+          "ru": "Потратьте заряд после провала спасброска от заклинания школы некромантии или вредоносного эффекта нежити, чтобы вместо этого преуспеть."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -154,20 +154,23 @@
   "quotes": [
     {
       "value": "12",
-      "quote": "12 charges"
+      "quote": "The scarab has 12 charges."
     },
     {
       "value": "1",
       "quote": "expend 1 charge"
-    },
+    }
+  ],
+  "gaps": [
     {
-      "value": "0",
-      "quote": "advantage on saving throws against spells"
+      "quote": "turn the failed save into a successful one",
+      "reason": "The reaction changes an already failed saving throw into a success.",
+      "kind": "other"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

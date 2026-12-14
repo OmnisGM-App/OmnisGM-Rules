@@ -3,8 +3,8 @@
   "basedOn": "bdbf4b7ca5cfa753",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "become-target",
-          "name": "Become the target of the attack",
+          "key": "catch-arrow",
+          "name": "Catch Arrow",
           "actionType": "reaction",
           "roll": "none",
+          "summary": "Use your reaction to become the target of a ranged attack against a target within 5 feet of you.",
           "range": {
             "kind": "distance",
             "normal": 5
@@ -27,10 +28,11 @@
     "ru": {
       "actions": [
         {
-          "key": "become-target",
-          "name": "Стать целью атаки",
+          "key": "catch-arrow",
+          "name": "Притяжение снаряда",
           "actionType": "reaction",
           "roll": "none",
+          "summary": "Реакцией станьте целью дальнобойной атаки вместо цели в пределах 5 футов от вас.",
           "range": {
             "kind": "distance",
             "normal": 5
@@ -39,8 +41,52 @@
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "catch-arrow",
+        "name": {
+          "en": "Catch Arrow",
+          "ru": "Притяжение снаряда"
+        },
+        "summary": {
+          "en": "Use your reaction to become the target of a ranged attack against a target within 5 feet of you.",
+          "ru": "Реакцией станьте целью дальнобойной атаки вместо цели в пределах 5 футов от вас."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 5,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "5",
+      "quote": "within 5 feet of you"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "You gain a +2 bonus to AC against ranged attacks while you wield this shield.",
+      "reason": "The sheet cannot apply an AC bonus only against ranged attacks.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

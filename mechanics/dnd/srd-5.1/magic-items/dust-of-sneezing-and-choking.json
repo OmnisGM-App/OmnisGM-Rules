@@ -3,8 +3,8 @@
   "basedOn": "4e0c460695c31850",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,18 +13,18 @@
     "en": {
       "actions": [
         {
-          "key": "dust-of-sneezing-and-choking-throw",
-          "name": "Throw dust",
+          "key": "throw-dust",
+          "name": "Throw Dust",
           "actionType": "action",
           "roll": "save",
+          "summary": "You and each creature that needs to breathe within 30 feet must make a Constitution saving throw.",
           "save": {
             "ability": "con",
             "dc": 15,
             "onSuccess": "none"
           },
           "range": {
-            "kind": "distance",
-            "normal": 30
+            "kind": "self"
           },
           "cost": {
             "amount": 1
@@ -34,23 +34,43 @@
       "uses": {
         "max": 1,
         "used": 0
+      },
+      "status": {
+        "name": "Sneezing and Choking",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Incapacitated"
+          },
+          {
+            "op": "repeatSave",
+            "value": 0,
+            "repeatSave": {
+              "ability": "con",
+              "dc": 15,
+              "at": "turnEnd",
+              "notSpell": true
+            }
+          }
+        ]
       }
     },
     "ru": {
       "actions": [
         {
-          "key": "dust-of-sneezing-and-choking-throw",
+          "key": "throw-dust",
           "name": "Подбросить пыль",
           "actionType": "action",
           "roll": "save",
+          "summary": "Вы и каждое существо в пределах 30 футов, которое должно дышать, должны совершить спасбросок Телосложения.",
           "save": {
             "ability": "con",
             "dc": 15,
             "onSuccess": "none"
           },
           "range": {
-            "kind": "distance",
-            "normal": 30
+            "kind": "self"
           },
           "cost": {
             "amount": 1
@@ -60,11 +80,120 @@
       "uses": {
         "max": 1,
         "used": 0
+      },
+      "status": {
+        "name": "Чихание и удушье",
+        "effects": [
+          {
+            "op": "giveCondition",
+            "value": 0,
+            "condition": "Incapacitated"
+          },
+          {
+            "op": "repeatSave",
+            "value": 0,
+            "repeatSave": {
+              "ability": "con",
+              "dc": 15,
+              "at": "turnEnd",
+              "notSpell": true
+            }
+          }
+        ]
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "throw-dust",
+        "name": {
+          "en": "Throw Dust",
+          "ru": "Подбросить пыль"
+        },
+        "summary": {
+          "en": "You and each creature that needs to breathe within 30 feet must make a Constitution saving throw.",
+          "ru": "Вы и каждое существо в пределах 30 футов, которое должно дышать, должны совершить спасбросок Телосложения."
+        },
+        "actionType": "action",
+        "roll": "save",
+        "ability": null,
+        "save": {
+          "ability": "con",
+          "dcFrom": null,
+          "dc": 15,
+          "onSuccess": "none"
+        },
+        "range": {
+          "kind": "self",
+          "normal": 30,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 1,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": null
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": {
+      "name": {
+        "en": "Sneezing and Choking",
+        "ru": "Чихание и удушье"
+      },
+      "effects": [],
+      "clearsOn": null,
+      "conditions": [
+        "Incapacitated"
+      ],
+      "turnRoll": null,
+      "repeatSave": {
+        "ability": "con",
+        "dc": 15,
+        "at": "turnEnd"
+      },
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "There is enough of it for one use."
+    },
+    {
+      "value": "30",
+      "quote": "within 30 feet of you"
+    },
+    {
+      "value": "15",
+      "quote": "a DC 15 Constitution saving throw"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "A creature affected in this way is incapacitated and suffocating.",
+      "reason": "Suffocation cannot be represented as a status condition.",
+      "kind": "condition"
+    },
+    {
+      "quote": "As long as it is conscious, a creature can repeat the saving throw at the end of each of its turns",
+      "reason": "The repeat save is available only while the creature is conscious.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

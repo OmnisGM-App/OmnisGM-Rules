@@ -3,15 +3,33 @@
   "basedOn": "f64186553b419579",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Drink",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "drink",
+          "name": "Выпить",
+          "actionType": "other",
+          "roll": "none"
+        }
+      ]
+    }
   },
   "answer": {
     "actions": [
@@ -27,13 +45,7 @@
         "ability": null,
         "save": null,
         "range": null,
-        "damageParts": [
-          {
-            "dice": "2d4",
-            "bonus": 2,
-            "type": "Healing"
-          }
-        ],
+        "damageParts": [],
         "cost": null,
         "costMax": null
       }
@@ -42,22 +54,17 @@
     "uses": null,
     "status": null
   },
-  "quotes": [
+  "quotes": [],
+  "gaps": [
     {
-      "value": "2d4",
-      "quote": "2d4 + 2"
-    },
-    {
-      "value": "2",
-      "quote": "2d4 + 2"
+      "quote": "The number of hit points depends on the potion's rarity",
+      "reason": "The healing amount differs between variants.",
+      "kind": "choice"
     }
-  ],
-  "blocked": [
-    "review [OmnisGM-Rules#605]: one record covers four potencies (2d4 + 2 up to 10d4 + 20 by rarity), and the answer pins the Common heal for all of them."
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

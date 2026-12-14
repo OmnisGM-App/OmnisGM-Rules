@@ -3,8 +3,8 @@
   "basedOn": "3d62b815d30dc3d3",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,7 +17,7 @@
           "name": "Control the Sphere",
           "actionType": "action",
           "roll": "none",
-          "summary": "Attempt to control and move the sphere.",
+          "summary": "Make an Intelligence (Arcana) check to control and move the sphere.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -32,7 +32,7 @@
           "name": "Управлять сферой",
           "actionType": "action",
           "roll": "none",
-          "summary": "Попытаться управлять сферой и переместить её.",
+          "summary": "Совершите проверку Интеллекта (Магия), чтобы управлять сферой и переместить её.",
           "range": {
             "kind": "distance",
             "normal": 60
@@ -50,8 +50,8 @@
           "ru": "Управлять сферой"
         },
         "summary": {
-          "en": "Attempt to control and move the sphere.",
-          "ru": "Попытаться управлять сферой и переместить её."
+          "en": "Make an Intelligence (Arcana) check to control and move the sphere.",
+          "ru": "Совершите проверку Интеллекта (Магия), чтобы управлять сферой и переместить её."
         },
         "actionType": "action",
         "roll": "none",
@@ -74,12 +74,44 @@
   "quotes": [
     {
       "value": "60",
-      "quote": "within 60 feet"
+      "quote": "within 60 feet of an uncontrolled sphere"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Anything else that touches the sphere but isn't wholly engulfed and obliterated by it takes 4d10 force damage.",
+      "reason": "Damage triggered by touching the sphere cannot be represented as a passive effect.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "you can use an action to make a DC 25 Intelligence (Arcana) check.",
+      "reason": "The action's ability check cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "up to a number of feet equal to 5 × your Intelligence modifier (minimum 5 feet). On a failure, the sphere moves 10 feet toward you.",
+      "reason": "The sphere's movement depends on the check and Intelligence modifier.",
+      "kind": "movement"
+    },
+    {
+      "quote": "A creature whose space the sphere enters must succeed on a DC 13 Dexterity saving throw or be touched by it, taking 4d10 force damage.",
+      "reason": "Damage and a save triggered by the sphere entering another creature's space cannot be represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "you make an Intelligence (Arcana) check contested by the other creature's Intelligence (Arcana) check.",
+      "reason": "The contested ability check cannot be represented.",
+      "kind": "other"
+    },
+    {
+      "quote": "A spatial rift sends each creature and object within 180 feet of the sphere, including the sphere, to a random plane of existence.",
+      "reason": "The conditional planar movement cannot be represented.",
+      "kind": "movement"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

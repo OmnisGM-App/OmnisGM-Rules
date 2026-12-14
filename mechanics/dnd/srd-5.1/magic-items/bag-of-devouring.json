@@ -3,8 +3,8 @@
   "basedOn": "517782966cf2061d",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -13,38 +13,121 @@
     "en": {
       "actions": [
         {
-          "key": "escape-bag",
-          "name": "Try to escape from the bag",
+          "key": "escape",
+          "name": "Escape the Bag",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "A creature inside can attempt to escape with a DC 15 Strength check."
         },
         {
           "key": "pull-creature-out",
-          "name": "Reach into the bag to pull a creature out",
+          "name": "Pull a Creature Out",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Reach into the bag and attempt to pull a creature out with a DC 20 Strength check.",
+          "range": {
+            "kind": "touch"
+          }
         }
       ]
     },
     "ru": {
       "actions": [
         {
-          "key": "escape-bag",
-          "name": "Попытаться выбраться из сумки",
+          "key": "escape",
+          "name": "Выбраться из сумки",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Существо внутри может попытаться выбраться, совершив проверку Силы СЛ 15."
         },
         {
           "key": "pull-creature-out",
-          "name": "Засунуть руку в сумку и вытащить существо",
+          "name": "Вытащить существо",
           "actionType": "action",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Засунуть руку в сумку и попытаться вытащить существо проверкой Силы СЛ 20.",
+          "range": {
+            "kind": "touch"
+          }
         }
       ]
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "escape",
+        "name": {
+          "en": "Escape the Bag",
+          "ru": "Выбраться из сумки"
+        },
+        "summary": {
+          "en": "A creature inside can attempt to escape with a DC 15 Strength check.",
+          "ru": "Существо внутри может попытаться выбраться, совершив проверку Силы СЛ 15."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      },
+      {
+        "key": "pull-creature-out",
+        "name": {
+          "en": "Pull a Creature Out",
+          "ru": "Вытащить существо"
+        },
+        "summary": {
+          "en": "Reach into the bag and attempt to pull a creature out with a DC 20 Strength check.",
+          "ru": "Засунуть руку в сумку и попытаться вытащить существо проверкой Силы СЛ 20."
+        },
+        "actionType": "action",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "touch",
+          "normal": null,
+          "max": null
+        },
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": null
+  },
+  "quotes": [],
+  "gaps": [
+    {
+      "quote": "there is a 50 percent chance that the creature is pulled inside the bag",
+      "reason": "The chance of a creature being pulled inside is not represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "A creature inside the bag can use its action to try to escape with a successful DC 15 Strength check.",
+      "reason": "The action requires an ability check with a fixed DC.",
+      "kind": "other"
+    },
+    {
+      "quote": "Another creature can use its action to reach into the bag to pull a creature out, doing so with a successful DC 20 Strength check",
+      "reason": "The action requires an ability check with a fixed DC.",
+      "kind": "other"
+    },
+    {
+      "quote": "Any creature that starts its turn inside the bag is devoured, its body destroyed.",
+      "reason": "The turn-start consequence is not represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,12 +3,12 @@
   "basedOn": "fdf600a8491650bd",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
     "en": {},
     "ru": {}
@@ -20,12 +20,21 @@
     "status": null
   },
   "quotes": [],
-  "blocked": [
-    "review [OmnisGM-Rules#605]: the answer is empty, but the rules text states an effect that its srd-5.2 twin represents; blocked until a run represents it."
+  "gaps": [
+    {
+      "quote": "you stabilize whenever you are dying at the start of your turn",
+      "reason": "Automatic stabilization at the start of a turn is not represented.",
+      "kind": "trigger"
+    },
+    {
+      "quote": "whenever you roll a Hit Die to regain hit points, double the number of hit points it restores",
+      "reason": "The sheet cannot apply a multiplier specifically to healing from a Hit Die.",
+      "kind": "other"
+    }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

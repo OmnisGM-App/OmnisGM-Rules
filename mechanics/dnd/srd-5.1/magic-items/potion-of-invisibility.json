@@ -3,8 +3,8 @@
   "basedOn": "9cd8866367073b4d",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -20,7 +20,7 @@
         }
       ],
       "status": {
-        "name": "Invisibility",
+        "name": "Invisible",
         "effects": [
           {
             "op": "giveCondition",
@@ -74,7 +74,7 @@
     "uses": null,
     "status": {
       "name": {
-        "en": "Invisibility",
+        "en": "Invisible",
         "ru": "Невидимость"
       },
       "effects": [],
@@ -88,9 +88,16 @@
     }
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "The effect ends early if you attack or cast a spell.",
+      "reason": "The status ending on an attack or spell cast cannot be fully represented.",
+      "kind": "trigger"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

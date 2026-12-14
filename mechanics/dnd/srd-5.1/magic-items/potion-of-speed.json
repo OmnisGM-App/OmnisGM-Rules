@@ -3,8 +3,8 @@
   "basedOn": "7473c88d9e261887",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -14,9 +14,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Drink",
+          "name": "Drink Potion",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Gain the effect of the haste spell for 1 minute without concentration."
         }
       ]
     },
@@ -24,9 +25,10 @@
       "actions": [
         {
           "key": "drink",
-          "name": "Выпить",
+          "name": "Выпить зелье",
           "actionType": "other",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Получить эффект заклинания ускорение на 1 минуту без концентрации."
         }
       ]
     }
@@ -36,10 +38,13 @@
       {
         "key": "drink",
         "name": {
-          "en": "Drink",
-          "ru": "Выпить"
+          "en": "Drink Potion",
+          "ru": "Выпить зелье"
         },
-        "summary": null,
+        "summary": {
+          "en": "Gain the effect of the haste spell for 1 minute without concentration.",
+          "ru": "Получить эффект заклинания ускорение на 1 минуту без концентрации."
+        },
         "actionType": "other",
         "roll": "none",
         "ability": null,
@@ -55,9 +60,16 @@
     "status": null
   },
   "quotes": [],
+  "gaps": [
+    {
+      "quote": "you gain the effect of the *haste* spell for 1 minute",
+      "reason": "The potion grants a spell effect whose mechanics are not stated in the item.",
+      "kind": "spell"
+    }
+  ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

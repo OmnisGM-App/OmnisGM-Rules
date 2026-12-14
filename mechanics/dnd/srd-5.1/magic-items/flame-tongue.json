@@ -3,8 +3,8 @@
   "basedOn": "481afd4b7b61b30a",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -16,11 +16,12 @@
           "key": "ignite",
           "name": "Ignite",
           "actionType": "bonus",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Speak the command word to ignite the sword."
         }
       ],
       "status": {
-        "name": "Sword Ablaze",
+        "name": "Ablaze",
         "effects": [
           {
             "roll": {
@@ -45,11 +46,12 @@
           "key": "ignite",
           "name": "Зажечь",
           "actionType": "bonus",
-          "roll": "none"
+          "roll": "none",
+          "summary": "Произнесите командное слово, чтобы зажечь меч."
         }
       ],
       "status": {
-        "name": "Пылающий меч",
+        "name": "Пылающий",
         "effects": [
           {
             "roll": {
@@ -69,8 +71,84 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "ignite",
+        "name": {
+          "en": "Ignite",
+          "ru": "Зажечь"
+        },
+        "summary": {
+          "en": "Speak the command word to ignite the sword.",
+          "ru": "Произнесите командное слово, чтобы зажечь меч."
+        },
+        "actionType": "bonus",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": null,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": null,
+    "status": {
+      "name": {
+        "en": "Ablaze",
+        "ru": "Пылающий"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "statId": null,
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "addPart",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": {
+            "dice": "2d6",
+            "bonus": null,
+            "type": "Fire",
+            "save": null,
+            "on": null
+          }
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "2d6",
+      "quote": "an extra 2d6 fire damage"
+    }
+  ],
+  "gaps": [],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

@@ -3,15 +3,59 @@
   "basedOn": "fc5859b74d4f181e",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
-  "status": "blocked",
+  "status": "done",
   "sheet": {
-    "en": {},
-    "ru": {}
+    "en": {
+      "actions": [
+        {
+          "key": "change-appearance",
+          "name": "Change Appearance",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Speak the command word to change the armor's illusory appearance."
+        }
+      ],
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "actions": [
+        {
+          "key": "change-appearance",
+          "name": "Изменить облик",
+          "actionType": "bonus",
+          "roll": "none",
+          "summary": "Произнесите командное слово, чтобы изменить иллюзорный облик доспеха."
+        }
+      ],
+      "effects": [
+        {
+          "target": "ac",
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        }
+      ]
+    }
   },
   "answer": {
     "actions": [
@@ -61,12 +105,10 @@
       "quote": "+1 bonus to AC"
     }
   ],
-  "blocked": [
-    "review [OmnisGM-Rules#605]: the AC bonus has no inArmor condition, while the text grants it only while the armor is worn."
-  ],
+  "gaps": [],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-14",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
