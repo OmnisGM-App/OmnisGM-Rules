@@ -42,6 +42,7 @@ from schemas import MECHANICS_SCHEMA, RESOURCE_SCHEMAS, SYSTEM_SCHEMA, with_mech
 import mechanics
 from choices import SCHOOLS, attach_choices, build_choice_lists
 from kits import attach_kits
+from option_lists import SOURCE as OPTION_LIST_SOURCE, build_option_lists
 
 
 def load_game_config(game: str):
@@ -1169,6 +1170,17 @@ def attach_images(all_data: dict, system: str, images_root: Path, origin: str) -
     return count
 
 
+def served_option_lists(all_data: dict) -> dict[str, set[str]]:
+    """Builds the class option lists next to every served resource name; exits 1 on any list error."""
+    option_lists, list_errors = build_option_lists(all_data, set(RESOURCE_SCHEMAS))
+    if list_errors:
+        print("Error: class option lists (Table#2568):", file=sys.stderr)
+        for msg in list_errors:
+            print(f"  {msg}", file=sys.stderr)
+        sys.exit(1)
+    return option_lists
+
+
 def main():
     parser = argparse.ArgumentParser(description="Generate D&D SRD JSON API")
     parser.add_argument("--src-root", required=True, help="Root directory of SRD markdown sources")
@@ -1466,9 +1478,11 @@ def main():
                     sys.exit(1)
         mechanics.attach(all_data, mechanics_tree)
 
+    option_lists: dict[str, set[str]] = {} if args.site_data else served_option_lists(all_data)
+
     def record_schema(ver: str, resource: str) -> dict | None:
         """The schema a record of `resource` is validated and published with; a Codex resource allows `mechanics`."""
-        schema = RESOURCE_SCHEMAS.get(resource)
+        schema = RESOURCE_SCHEMAS.get(OPTION_LIST_SOURCE if resource in option_lists.get(ver, ()) else resource)
         return with_mechanics(schema) if schema and (ver, resource) in mechanics_tree else schema
 
     # Write files and collect hierarchy info
