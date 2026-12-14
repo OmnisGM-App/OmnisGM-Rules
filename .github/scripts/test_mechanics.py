@@ -193,6 +193,10 @@ with tempfile.TemporaryDirectory() as tmp:
            record("en", "feats", "alert").get("mechanics"), inline(VALID["srd-5.2/feats/quick-wits.json"], "en", "blocked"))
         eq("inline: a record without a file has no mechanics key", "mechanics" in record("en", "spells", "light"), False)
         eq("inline: a record of a resource without Codex files has none", "mechanics" in record("en", "weapons", "longsword"), False)
+        eq("inline: the schema a Codex resource page publishes allows mechanics",
+           '&quot;mechanics&quot;' in (out / "srd52/en/spells/index.html").read_text(encoding="utf-8"), True)
+        eq("inline: the schema of a resource without Codex files does not",
+           '&quot;mechanics&quot;' in (out / "srd52/en/weapons/index.html").read_text(encoding="utf-8"), False)
         index = (out / "srd52/index.html").read_text(encoding="utf-8")
         eq("generator: the version index links languages and mechanics",
            [h for h in ("en/", "ru/", "mechanics/") if f'href="{h}"' in index], ["en/", "ru/", "mechanics/"])

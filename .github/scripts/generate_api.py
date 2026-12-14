@@ -1458,6 +1458,11 @@ def main():
                     sys.exit(1)
         mechanics.attach(all_data, mechanics_tree)
 
+    def record_schema(ver: str, resource: str) -> dict | None:
+        """The schema a record of `resource` is validated and published with; a Codex resource allows `mechanics`."""
+        schema = RESOURCE_SCHEMAS.get(resource)
+        return with_mechanics(schema) if schema and (ver, resource) in mechanics_tree else schema
+
     # Write files and collect hierarchy info
     file_count = 0
 
@@ -1470,10 +1475,8 @@ def main():
         print("  Warning: jsonschema not installed — skipping validation", file=sys.stderr)
     else:
         for (ver, lang, resource), entities in all_data.items():
-            schema = RESOURCE_SCHEMAS.get(resource)
+            schema = record_schema(ver, resource)
             if schema:
-                if (ver, resource) in mechanics_tree:
-                    schema = with_mechanics(schema)
                 validate_entities(entities, schema, resource, f"{ver}/{lang}")
         for ver, descriptor in descriptors.items():
             validate_entities([descriptor], SYSTEM_SCHEMA, "system", ver)
@@ -1512,7 +1515,6 @@ def main():
     # Mechanics files (Table#2042): a resource of a Codex group without files is written as [].
     if mechanics_tree:
         for (ver, resource), items in sorted(mechanics_tree.items()):
-            label = f"{ver}/mechanics"
             res_dir = system_dir / ver / "mechanics" / resource
             write_json(res_dir / "all.json", items)
             slugs = [e["slug"] for e in items]
@@ -1562,7 +1564,7 @@ def main():
                 write_index_html(res_dir / "index.html",
                                  f"{resource} — {lang} — {VERSION_NAMES.get(ver, ver)}",
                                  links, bc,
-                                 schema=RESOURCE_SCHEMAS.get(resource))
+                                 schema=record_schema(ver, resource))
                 file_count += 1
 
     # Level 4: /dnd/{ver}/{lang}/ — available resources
