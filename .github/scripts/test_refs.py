@@ -69,7 +69,7 @@ eq("unit: background feat without a variant", bg["feat"].get("variant_ref", "abs
 sage = unit_data()
 sage[("srd52", "en", "backgrounds")][0]["feat"]["variant"] = "wizard"
 attach_refs(sage)
-eq("unit: background feat variant names its class", sage[("srd52", "en", "backgrounds")][0]["feat"]["variant_ref"],
+eq("unit: background feat variant names its class", sage[("srd52", "en", "backgrounds")][0]["feat"].get("variant_ref"),
    {"resource": "classes", "slug": "wizard"})
 eq("unit: srd51 background untouched", data[("srd51", "en", "backgrounds")][0], unit_data()[("srd51", "en", "backgrounds")][0])
 blade, thirst, trip = data[("srd52", "en", "class-options")]
