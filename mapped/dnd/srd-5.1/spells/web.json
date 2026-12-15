@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "388ac6f3958517dd",
+    "ru": "1166e9bd05774680"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 hour",
+      "level": 2,
+      "materials": "a bit of spiderweb",
+      "name": "Web",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 1 час",
+      "level": 2,
+      "materials": "кусочек паутины",
+      "name": "Паутина",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  }
+}

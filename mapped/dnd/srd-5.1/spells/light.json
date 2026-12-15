@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2ad77bb9c723d2e7",
+    "ru": "51c77d294ccbb97f"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 hour",
+      "level": 0,
+      "materials": "a firefly or phosphorescent moss",
+      "name": "Light",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 час",
+      "level": 0,
+      "materials": "светлячок или фосфоресцирующий мох",
+      "name": "Свет",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  }
+}

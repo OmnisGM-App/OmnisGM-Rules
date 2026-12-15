@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "18bef597b02ca934",
+    "ru": "e40ae09621e3893f"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "paladin",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "30 days",
+      "durationGrows": true,
+      "level": 5,
+      "name": "Geas",
+      "range": "60 feet",
+      "ritual": false,
+      "saveCondition": "Charmed",
+      "school": "Enchantment",
+      "targets": "single"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "paladin",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "30 дней",
+      "durationGrows": true,
+      "level": 5,
+      "name": "Обет",
+      "range": "60 футов",
+      "ritual": false,
+      "saveCondition": "Charmed",
+      "school": "Enchantment",
+      "targets": "single"
+    },
+    "subcategory": "Enchantment"
+  }
+}

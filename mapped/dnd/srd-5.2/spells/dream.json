@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "38fa709bef0c908d",
+    "ru": "ebfb8acd263925c3"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "8 hours",
+      "level": 5,
+      "materials": "a handful of sand",
+      "name": "Dream",
+      "range": "Special",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "single"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "8 часов",
+      "level": 5,
+      "materials": "горсть песка",
+      "name": "Сон",
+      "range": "Особая",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "single"
+    },
+    "subcategory": "Illusion"
+  }
+}

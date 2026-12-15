@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "920e2c330564f813",
+    "ru": "076d7a6fa647e544"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 1,
+      "materials": "a pinch of sand or rose petals",
+      "name": "Sleep",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "multiple"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 1,
+      "materials": "щепотка песка или лепестки розы",
+      "name": "Усыпление",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "multiple"
+    },
+    "subcategory": "Enchantment"
+  }
+}

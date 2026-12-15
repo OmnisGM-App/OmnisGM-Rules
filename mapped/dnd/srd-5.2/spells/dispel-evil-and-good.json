@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "91f346b023fef3b5",
+    "ru": "b4079a8b5f863a2d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "paladin"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 5,
+      "materials": "powdered silver and iron",
+      "name": "Dispel Evil and Good",
+      "range": "Self",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "paladin"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 5,
+      "materials": "порошковое серебро и железо",
+      "name": "Рассеивание добра и зла",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Abjuration"
+  }
+}

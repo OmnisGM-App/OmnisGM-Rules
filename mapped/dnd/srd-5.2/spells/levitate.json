@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "df369851f6c1ce0c",
+    "ru": "ac2c7885400da357"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 10 minutes",
+      "level": 2,
+      "materials": "a metal spring",
+      "name": "Levitate",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 10 минут",
+      "level": 2,
+      "materials": "металлическая пружина",
+      "name": "Левитация",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single"
+    },
+    "subcategory": "Transmutation"
+  }
+}

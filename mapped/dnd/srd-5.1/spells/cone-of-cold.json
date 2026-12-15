@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "793b6fb63a0144b8",
+    "ru": "55b845cff41ae78e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 5,
+      "materials": "a small crystal or glass cone",
+      "name": "Cone of Cold",
+      "range": "Self (60-foot cone)",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 5,
+      "materials": "маленький хрустальный или стеклянный конус",
+      "name": "Конус холода",
+      "range": "На себя (60-футовый конус)",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ea8bad752b1d3a1b",
+    "ru": "e8cc255a8572a72a"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "travel",
+    "data": {
+      "carryingCapacity": 450,
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      }
+    },
+    "subcategory": "mount"
+  },
+  "ru": {
+    "category": "travel",
+    "data": {
+      "carryingCapacity": 450,
+      "cost": {
+        "amount": 50,
+        "currency": "gp"
+      }
+    },
+    "subcategory": "mount"
+  }
+}

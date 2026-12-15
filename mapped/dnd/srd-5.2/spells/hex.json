@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "278b90374a2f338f",
+    "ru": "5d142220c1baa2ab"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "warlock"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 hour",
+      "durationGrows": true,
+      "level": 1,
+      "materials": "the petrified eye of a newt",
+      "name": "Hex",
+      "range": "90 feet",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "single"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "warlock"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 часа",
+      "durationGrows": true,
+      "level": 1,
+      "materials": "окаменевший глаз тритона",
+      "name": "Сглаз",
+      "range": "90 футов",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "single"
+    },
+    "subcategory": "Enchantment"
+  }
+}

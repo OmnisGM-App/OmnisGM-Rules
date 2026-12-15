@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "3909936c54e55df3",
+    "ru": "d2fa7cc8e5c07fdf"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "ranger"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 3,
+      "name": "Plant Growth",
+      "range": "150 feet",
+      "ritual": false,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "ranger"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 3,
+      "name": "Рост растений",
+      "range": "150 футов",
+      "ritual": false,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  }
+}

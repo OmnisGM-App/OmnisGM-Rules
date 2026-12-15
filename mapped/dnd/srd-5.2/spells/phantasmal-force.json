@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "46424e601e799875",
+    "ru": "d26ba2d7be21866b"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 2,
+      "materials": "a bit of fleece",
+      "name": "Phantasmal Force",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "multiple"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 2,
+      "materials": "кусочек овечьей шерсти",
+      "name": "Призрачная сила",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "multiple"
+    },
+    "subcategory": "Illusion"
+  }
+}

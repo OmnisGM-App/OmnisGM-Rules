@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "9747c1bcb5d01430",
+    "ru": "61d0d63bbe635642"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "polymorph"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "polymorph"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  }
+}

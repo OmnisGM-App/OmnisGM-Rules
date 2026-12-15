@@ -1,0 +1,133 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "f7eba17d13caa90e",
+    "ru": "765eab55a387d4f9"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "action",
+              "slot": "test",
+              "tags": [
+                "attack"
+              ]
+            },
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "stat",
+              "tags": [
+                "attack",
+                "spell"
+              ]
+            },
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "op": "set",
+            "target": "speed",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.fly",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.swim",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.climb",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.burrow",
+            "value": 0
+          }
+        ],
+        "id": "Grappled",
+        "slug": "grappled"
+      }
+    },
+    "subcategory": "condition"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "action",
+              "slot": "test",
+              "tags": [
+                "attack"
+              ]
+            },
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "op": "disadvantage",
+            "roll": {
+              "kind": "stat",
+              "tags": [
+                "attack",
+                "spell"
+              ]
+            },
+            "value": 0,
+            "when": "optional"
+          },
+          {
+            "op": "set",
+            "target": "speed",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.fly",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.swim",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.climb",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "target": "speed.burrow",
+            "value": 0
+          }
+        ],
+        "id": "Grappled",
+        "slug": "grappled"
+      }
+    },
+    "subcategory": "condition"
+  }
+}

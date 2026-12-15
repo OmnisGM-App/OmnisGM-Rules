@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b5e502cb24698dc7",
+    "ru": "78a0b71b1cb641a8"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "By a Bard, Cleric, or Druid",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "cure-wounds",
+        "lesser-restoration",
+        "mass-cure-wounds"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "бардом, жрецом или друидом",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "cure-wounds",
+        "lesser-restoration",
+        "mass-cure-wounds"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  }
+}

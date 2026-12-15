@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d9f3737cb5f46347",
+    "ru": "211382e58b52ba44"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 2,
+      "name": "Ray of Enfeeblement",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "single"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 2,
+      "name": "Луч ослабления",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "single"
+    },
+    "subcategory": "Necromancy"
+  }
+}

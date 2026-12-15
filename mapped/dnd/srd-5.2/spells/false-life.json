@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2c38d09ce9ab47ce",
+    "ru": "a6801e7aef152ee1"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 1,
+      "materials": "a drop of alcohol",
+      "name": "False Life",
+      "range": "Self",
+      "ritual": false,
+      "school": "Necromancy"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 1,
+      "materials": "капля алкоголя",
+      "name": "Псевдожизнь",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Necromancy"
+    },
+    "subcategory": "Necromancy"
+  }
+}

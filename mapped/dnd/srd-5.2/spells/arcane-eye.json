@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c9a3a0142e91677f",
+    "ru": "bdf822c7cc13f9d2"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 hour",
+      "level": 4,
+      "materials": "a bit of bat fur",
+      "name": "Arcane Eye",
+      "range": "30 feet",
+      "ritual": false,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 1 часа",
+      "level": 4,
+      "materials": "клочок меха летучей мыши",
+      "name": "Арканный глаз",
+      "range": "30 футов",
+      "ritual": false,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  }
+}

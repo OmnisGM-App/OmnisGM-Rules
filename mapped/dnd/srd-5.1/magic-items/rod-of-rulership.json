@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c9f5360e0a5ec540",
+    "ru": "a9a4877d1fb06b74"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  }
+}

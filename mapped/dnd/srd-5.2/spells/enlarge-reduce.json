@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c89744f03f3c70eb",
+    "ru": "3436aff76def03e7"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 2,
+      "materials": "a pinch of powdered iron",
+      "name": "Enlarge/Reduce",
+      "range": "30 feet",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 2,
+      "materials": "щепотка железного порошка",
+      "name": "Увеличение/уменьшение",
+      "range": "30 футов",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single"
+    },
+    "subcategory": "Transmutation"
+  }
+}

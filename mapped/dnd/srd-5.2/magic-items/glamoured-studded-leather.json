@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e62288b054665ca8",
+    "ru": "e24f9e8d12ba7676"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Studded Leather Armor",
+      "rarity": "Rare",
+      "type": "armor"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "клёпаный кожаный доспех",
+      "rarity": "Rare",
+      "type": "armor"
+    },
+    "subcategory": "Rare"
+  }
+}

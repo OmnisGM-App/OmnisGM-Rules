@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "0dc9388632c033f0",
+    "ru": "d3e4dc0f426be6dd"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "spells": [
+        "gaseous-form"
+      ],
+      "type": "consumable"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "spells": [
+        "gaseous-form"
+      ],
+      "type": "consumable"
+    },
+    "subcategory": "Rare"
+  }
+}

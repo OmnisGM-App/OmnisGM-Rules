@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4ffa5505afc92b0a",
+    "ru": "370809201624d94c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 reaction",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 round",
+      "level": 1,
+      "name": "Shield",
+      "range": "Self",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 reaction",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 раунд",
+      "level": 1,
+      "name": "Щит",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  }
+}

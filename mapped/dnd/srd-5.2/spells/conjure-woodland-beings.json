@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "0ef0e3ed0e35e3d8",
+    "ru": "6b6f935fc529b99d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "ranger"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 10 minutes",
+      "level": 4,
+      "name": "Conjure Woodland Beings",
+      "range": "Self",
+      "ritual": false,
+      "school": "Conjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "ranger"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 10 минут",
+      "level": 4,
+      "name": "Призыв лесных существ",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Conjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Conjuration"
+  }
+}

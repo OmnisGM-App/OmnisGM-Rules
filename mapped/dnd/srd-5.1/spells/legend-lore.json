@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4bffceaa66c2ed3b",
+    "ru": "5bcf2934869896f9"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "10 minutes",
+      "classes": [
+        "bard",
+        "cleric",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 5,
+      "materials": "incense worth at least 250 gp, which the spell consumes, and four ivory strips worth at least 50 gp each",
+      "name": "Legend Lore",
+      "range": "Self",
+      "ritual": false,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "10 minutes",
+      "classes": [
+        "bard",
+        "cleric",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 5,
+      "materials": "благовоние стоимостью не менее 250 зм, расходуемое заклинанием, и четыре полоски слоновой кости стоимостью не менее 50 зм каждая",
+      "name": "Знание легенд",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  }
+}

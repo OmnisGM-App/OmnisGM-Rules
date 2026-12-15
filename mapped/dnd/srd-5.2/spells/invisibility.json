@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c870aa6b73096a54",
+    "ru": "b4467c35265d2057"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 hour",
+      "level": 2,
+      "materials": "an eyelash in gum arabic",
+      "name": "Invisibility",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "single-grows"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 часа",
+      "level": 2,
+      "materials": "ресница в гуммиарабике",
+      "name": "Невидимость",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "single-grows"
+    },
+    "subcategory": "Illusion"
+  }
+}

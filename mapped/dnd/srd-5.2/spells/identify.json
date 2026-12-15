@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "5349a27c3023d6ab",
+    "ru": "7abc51cacae9cdff"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 1,
+      "materials": "a pearl worth 100+ GP",
+      "name": "Identify",
+      "range": "Touch",
+      "ritual": true,
+      "school": "Divination",
+      "targets": "multiple"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 1,
+      "materials": "жемчужина стоимостью 100+ зм",
+      "name": "Опознание",
+      "range": "Касание",
+      "ritual": true,
+      "school": "Divination",
+      "targets": "multiple"
+    },
+    "subcategory": "Divination"
+  }
+}

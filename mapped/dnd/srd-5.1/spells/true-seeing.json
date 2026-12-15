@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b21f5db6cc238d93",
+    "ru": "e73e85b9241b52ef"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 hour",
+      "level": 6,
+      "materials": "an ointment for the eyes that costs 25 gp; is made from mushroom powder, saffron, and fat; and is consumed by the spell",
+      "name": "True Seeing",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 час",
+      "level": 6,
+      "materials": "мазь для глаз стоимостью 25 зм, изготовленная из грибного порошка, шафрана и жира, расходуемая заклинанием",
+      "name": "Видение истины",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  }
+}

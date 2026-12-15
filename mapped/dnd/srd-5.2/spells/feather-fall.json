@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c1788ec97796302f",
+    "ru": "3a981dc6d6ca18ad"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 reaction",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 minute",
+      "level": 1,
+      "materials": "a small feather or piece of down",
+      "name": "Feather Fall",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "multiple"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 reaction",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 минута",
+      "level": 1,
+      "materials": "маленькое перо или кусочек пуха",
+      "name": "Падение пёрышком",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "multiple"
+    },
+    "subcategory": "Transmutation"
+  }
+}

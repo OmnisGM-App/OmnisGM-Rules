@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "cf2102afa6ad9765",
+    "ru": "fc126e70a8dfde60"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 2,
+      "materials": "a moonseed leaf",
+      "name": "Moonbeam",
+      "range": "120 feet",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "multiple"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 2,
+      "materials": "лист лунника",
+      "name": "Лунный луч",
+      "range": "120 футов",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "multiple"
+    },
+    "subcategory": "Evocation"
+  }
+}

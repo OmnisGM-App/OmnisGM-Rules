@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "47f65f478875fbb2",
+    "ru": "86587c200d331d76"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Light, Medium, or Heavy",
+      "bonus": 3,
+      "rarity": "Legendary",
+      "type": "armor"
+    },
+    "subcategory": "Legendary"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "лёгкий, средний или тяжёлый",
+      "bonus": 3,
+      "rarity": "Legendary",
+      "type": "armor"
+    },
+    "subcategory": "Legendary"
+  }
+}

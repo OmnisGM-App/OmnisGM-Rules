@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c28314e0bf25a5fc",
+    "ru": "1391393301895202"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Dagger",
+      "rarity": "Rare",
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "кинжал",
+      "rarity": "Rare",
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "df59ea29246abf55",
+    "ru": "a87803f5bb740b22"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {},
+    "subcategory": "term"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {},
+    "subcategory": "term"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ebca11f35a41ef9f",
+    "ru": "e7727aa51bfb3d5b"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 2,
+      "materials": "1 Copper Piece",
+      "name": "Detect Thoughts",
+      "range": "Self",
+      "ritual": false,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 2,
+      "materials": "1 медная монета",
+      "name": "Обнаружение мыслей",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  }
+}

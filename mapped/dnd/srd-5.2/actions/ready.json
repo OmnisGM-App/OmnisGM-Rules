@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "51f2ce991cf17ba8",
+    "ru": "2eceb86baef4785e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "ready",
+          "name": "Ready",
+          "roll": "none"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  },
+  "ru": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "ready",
+          "name": "Подготовка",
+          "roll": "none"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  }
+}

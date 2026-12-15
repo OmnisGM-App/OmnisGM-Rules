@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "cd553a0087d44037",
+    "ru": "0de0acd791c10a67"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid",
+        "paladin",
+        "ranger"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 10 minutes",
+      "level": 1,
+      "materials": "a yew leaf",
+      "name": "Detect Poison and Disease",
+      "range": "Self",
+      "ritual": true,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid",
+        "paladin",
+        "ranger"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 10 минут",
+      "level": 1,
+      "materials": "лист тиса",
+      "name": "Обнаружение яда и болезни",
+      "range": "На себя",
+      "ritual": true,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  }
+}

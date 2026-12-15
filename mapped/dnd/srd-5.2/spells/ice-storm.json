@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c89bff3c5290bd1a",
+    "ru": "f9ddbd2175d67d08"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 4,
+      "materials": "a mitten",
+      "name": "Ice Storm",
+      "range": "300 feet",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "multiple"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 4,
+      "materials": "варежка",
+      "name": "Град",
+      "range": "300 футов",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "multiple"
+    },
+    "subcategory": "Evocation"
+  }
+}

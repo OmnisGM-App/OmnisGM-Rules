@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "83e2eb1a66e35ed3",
+    "ru": "55a3526dbaa81c3b"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 4,
+      "materials": "incense worth 25+ GP, which the spell consumes",
+      "name": "Divination",
+      "range": "Self",
+      "ritual": true,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 4,
+      "materials": "благовония",
+      "name": "Гадание",
+      "range": "На себя",
+      "ritual": true,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ac5b670fee373fbe",
+    "ru": "d2b7cb39e5651241"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 9,
+      "name": "Power Word Kill",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Enchantment"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 9,
+      "name": "Слово силы: смерть",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Enchantment"
+    },
+    "subcategory": "Enchantment"
+  }
+}

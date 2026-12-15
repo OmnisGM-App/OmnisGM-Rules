@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a6944d49d34933da",
+    "ru": "4e6f5d8db11e9de1"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 6,
+      "name": "Eyebite",
+      "range": "Self",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "multiple"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 6,
+      "name": "Зловещий взгляд",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "multiple"
+    },
+    "subcategory": "Necromancy"
+  }
+}

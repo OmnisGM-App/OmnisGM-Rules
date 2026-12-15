@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "f3032ff599d0bd57",
+    "ru": "3419fa4d15584567"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "ranger"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 hour",
+      "level": 4,
+      "materials": "one holly berry per creature summoned",
+      "name": "Conjure Woodland Beings",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "ranger"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 1 час",
+      "level": 4,
+      "materials": "по одной ягоде падуба на каждое призванное существо",
+      "name": "Призыв лесных существ",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  }
+}

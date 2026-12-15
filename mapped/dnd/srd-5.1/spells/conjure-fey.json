@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "16d75700de7fd02d",
+    "ru": "ca2716e6ae01908c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "druid",
+        "warlock"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 hour",
+      "level": 6,
+      "name": "Conjure Fey",
+      "range": "90 feet",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "druid",
+        "warlock"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, вплоть до 1 час",
+      "level": 6,
+      "name": "Сотворение феи",
+      "range": "90 футов",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  }
+}

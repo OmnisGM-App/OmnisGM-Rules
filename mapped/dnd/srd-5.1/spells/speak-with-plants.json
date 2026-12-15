@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d49caad984a0e23b",
+    "ru": "3dd20c50dcd592d4"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "ranger"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "10 minutes",
+      "level": 3,
+      "name": "Speak with Plants",
+      "range": "Self (30-foot radius)",
+      "ritual": false,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "ranger"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "10 минут",
+      "level": 3,
+      "name": "Разговор с растениями",
+      "range": "На себя (радиус 30 футов)",
+      "ritual": false,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  }
+}

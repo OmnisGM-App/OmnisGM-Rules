@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "90a49e68ef4c1246",
+    "ru": "1e870065f3c71aa7"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 hour",
+      "level": 1,
+      "name": "Charm Person",
+      "range": "30 feet",
+      "ritual": false,
+      "saveCondition": "Charmed",
+      "school": "Enchantment",
+      "targets": "single-grows"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 час",
+      "level": 1,
+      "name": "Очарование личности",
+      "range": "30 футов",
+      "ritual": false,
+      "saveCondition": "Charmed",
+      "school": "Enchantment",
+      "targets": "single-grows"
+    },
+    "subcategory": "Enchantment"
+  }
+}

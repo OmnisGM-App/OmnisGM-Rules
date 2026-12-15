@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c497f1b328954673",
+    "ru": "2f92036b520400ed"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 1,
+      "name": "Burning Hands",
+      "range": "Self",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "multiple"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 1,
+      "name": "Огненные руки",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "multiple"
+    },
+    "subcategory": "Evocation"
+  }
+}

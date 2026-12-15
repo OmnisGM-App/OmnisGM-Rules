@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "cbb0b66138360c4b",
+    "ru": "36d024a74749935a"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": false,
+      "concentration": false,
+      "duration": "1 round",
+      "level": 0,
+      "materials": "a copper wire",
+      "name": "Message",
+      "range": "120 feet",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": false,
+      "concentration": false,
+      "duration": "1 раунд",
+      "level": 0,
+      "materials": "медная проволока",
+      "name": "Сообщение",
+      "range": "120 футов",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single"
+    },
+    "subcategory": "Transmutation"
+  }
+}

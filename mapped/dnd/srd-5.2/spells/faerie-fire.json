@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "9346d8677ff205e8",
+    "ru": "6d6179c12a2e4d37"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 1,
+      "name": "Faerie Fire",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "multiple"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 1,
+      "name": "Огонь фей",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Evocation",
+      "targets": "multiple"
+    },
+    "subcategory": "Evocation"
+  }
+}

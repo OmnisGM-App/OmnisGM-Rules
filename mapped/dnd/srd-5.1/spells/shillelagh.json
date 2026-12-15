@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "67aa350ee4f8a991",
+    "ru": "1bf0a1d16326b562"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "druid"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 minute",
+      "level": 0,
+      "materials": "mistletoe, a shamrock leaf, and a club or quarterstaff",
+      "name": "Shillelagh",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "druid"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 минуту",
+      "level": 0,
+      "materials": "омела, лист клевера и дубинка или боевой посох",
+      "name": "Дубинка",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  }
+}

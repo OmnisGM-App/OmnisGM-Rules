@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ed48c44e79875854",
+    "ru": "c1d49bcdca319783"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Scimitar",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "скимитар",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  }
+}

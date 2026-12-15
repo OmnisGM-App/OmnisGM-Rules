@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "59affb12b342a8dc",
+    "ru": "917675683acadac1"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Until dispelled",
+      "level": 2,
+      "materials": "gold dust worth 25+ GP, which the spell consumes",
+      "name": "Arcane Lock",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Пока не рассеяно",
+      "level": 2,
+      "materials": "золотая пыль стоимостью 25+ зм, которая потребляется заклинанием",
+      "name": "Арканный замок",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  }
+}

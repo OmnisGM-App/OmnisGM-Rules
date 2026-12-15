@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "aa3083ed1fa62ac0",
+    "ru": "da72f55ab232a8c5"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 0,
+      "name": "Vicious Mockery",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "single"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 0,
+      "name": "Язвительная насмешка",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "single"
+    },
+    "subcategory": "Enchantment"
+  }
+}

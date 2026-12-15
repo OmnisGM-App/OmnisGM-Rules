@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b63520bbc3eee78c",
+    "ru": "974c73d80f9a9ada"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 3,
+      "name": "Mass Healing Word",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 3,
+      "name": "Массовое целебное слово",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  }
+}

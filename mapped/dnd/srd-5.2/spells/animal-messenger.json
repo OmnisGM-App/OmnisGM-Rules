@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b350b7ca4af2bbfe",
+    "ru": "67687ddf226e6f22"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "ranger"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 hours",
+      "durationGrows": true,
+      "level": 2,
+      "materials": "a morsel of food",
+      "name": "Animal Messenger",
+      "range": "30 feet",
+      "ritual": true,
+      "school": "Enchantment",
+      "targets": "single"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid",
+        "ranger"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 часа",
+      "durationGrows": true,
+      "level": 2,
+      "materials": "кусочек еды",
+      "name": "Животный посланник",
+      "range": "30 футов",
+      "ritual": true,
+      "school": "Enchantment",
+      "targets": "single"
+    },
+    "subcategory": "Enchantment"
+  }
+}

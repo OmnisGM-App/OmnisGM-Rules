@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b820c0c4f9ac7a79",
+    "ru": "df1eb37e310e8b9d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Battleaxe, Greataxe, or Halberd",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "боевой топор, большой топор или алебарда",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  }
+}

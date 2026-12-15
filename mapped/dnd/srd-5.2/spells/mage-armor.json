@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "46119da859dd60ed",
+    "ru": "f1f41fb97c08bc73"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "8 hours",
+      "level": 1,
+      "materials": "a piece of cured leather",
+      "name": "Mage Armor",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "single"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "8 часов",
+      "level": 1,
+      "materials": "кусок выделанной кожи",
+      "name": "Доспехи мага",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "single"
+    },
+    "subcategory": "Abjuration"
+  }
+}

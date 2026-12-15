@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "fdadb0588fa24b27",
+    "ru": "00820852490a4cc9"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "8 hours",
+      "classes": [
+        "bard",
+        "druid"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 5,
+      "materials": "an agate worth at least 1,000 gp, which the spell consumes",
+      "name": "Awaken",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "8 hours",
+      "classes": [
+        "bard",
+        "druid"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 5,
+      "materials": "агат стоимостью не менее 1 000 зм, расходуемый заклинанием",
+      "name": "Пробуждение",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Transmutation"
+    },
+    "subcategory": "Transmutation"
+  }
+}

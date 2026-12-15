@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "fd5837dc2b54bee4",
+    "ru": "f3768f1e8460aafb"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "paladin",
+        "ranger",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 10 minutes",
+      "level": 1,
+      "name": "Detect Magic",
+      "range": "Self",
+      "ritual": true,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "paladin",
+        "ranger",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 10 минут",
+      "level": 1,
+      "name": "Обнаружение магии",
+      "range": "На себя",
+      "ritual": true,
+      "school": "Divination"
+    },
+    "subcategory": "Divination"
+  }
+}

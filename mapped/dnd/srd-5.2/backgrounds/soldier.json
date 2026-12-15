@@ -1,0 +1,408 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c8e5b7ea302e26d7",
+    "ru": "9fda2e5a119addb7"
+  },
+  "deps": {
+    "choice-lists/abilities": {
+      "en": "15e7a75bbf788cef",
+      "ru": "8239bc75b6a5915f"
+    },
+    "equipment/arrows": {
+      "en": "9dc3317c84af073b",
+      "ru": "adfc565467f079c8"
+    },
+    "equipment/clothes-traveler-s": {
+      "en": "bfdb43cba2a839df",
+      "ru": "0a9e58e217f28408"
+    },
+    "equipment/dice": {
+      "en": "6d32fbeb24cb3691",
+      "ru": "dd5d907cd1741ebe"
+    },
+    "equipment/dragonchess": {
+      "en": "9dbf3ea2eeb87dd8",
+      "ru": "a7752e0cbaa310e7"
+    },
+    "equipment/healer-s-kit": {
+      "en": "dcb3d773386eb686",
+      "ru": "b206049d334fbe93"
+    },
+    "equipment/playing-cards": {
+      "en": "a934b197e82e0955",
+      "ru": "4c500cafa22f4512"
+    },
+    "equipment/quiver": {
+      "en": "d9a91489ca115f95",
+      "ru": "d73558edb412f500"
+    },
+    "equipment/three-dragon-ante": {
+      "en": "517ee958798027ff",
+      "ru": "e051b3481e9a5237"
+    },
+    "weapons/shortbow": {
+      "en": "9fbefc79e212b962",
+      "ru": "abe3a69ea663ff0f"
+    },
+    "weapons/spear": {
+      "en": "4d5da27dfc8f2f0a",
+      "ru": "148d20066daec4d4"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "background",
+    "data": {
+      "background": {
+        "abilities": [
+          "str",
+          "dex",
+          "con"
+        ],
+        "equipment": "Choose A or B: (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Healer's Kit, Quiver, Traveler's Clothes, 14 GP; or (B) 50 GP",
+        "feat": {
+          "name": "Savage Attacker",
+          "slug": "savage-attacker"
+        },
+        "kits": [
+          {
+            "coins": {
+              "gp": 14
+            },
+            "items": [
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Spear",
+                "resource": "weapons",
+                "slug": "spear"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Shortbow",
+                "resource": "weapons",
+                "slug": "shortbow"
+              },
+              {
+                "count": 20,
+                "kind": "item",
+                "name": "Arrows",
+                "resource": "ammunition",
+                "slug": "arrows"
+              },
+              {
+                "count": 1,
+                "kind": "choice",
+                "name": "Gaming Set (same as above)",
+                "options": [
+                  {
+                    "name": "Dice",
+                    "resource": "equipment",
+                    "slug": "dice"
+                  },
+                  {
+                    "name": "Dragonchess",
+                    "resource": "equipment",
+                    "slug": "dragonchess"
+                  },
+                  {
+                    "name": "Playing Cards",
+                    "resource": "equipment",
+                    "slug": "playing-cards"
+                  },
+                  {
+                    "name": "Three-Dragon Ante",
+                    "resource": "equipment",
+                    "slug": "three-dragon-ante"
+                  }
+                ],
+                "tool": true
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Healer's Kit",
+                "resource": "equipment",
+                "slug": "healer-s-kit"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Quiver",
+                "resource": "equipment",
+                "slug": "quiver"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Clothes, Traveler's",
+                "resource": "equipment",
+                "slug": "clothes-traveler-s"
+              }
+            ],
+            "key": "A",
+            "letter": "A"
+          },
+          {
+            "coins": {
+              "gp": 50
+            },
+            "items": [],
+            "key": "B",
+            "letter": "B"
+          }
+        ],
+        "skillIds": [
+          "Athletics",
+          "Intimidation"
+        ],
+        "skills": "Athletics and Intimidation",
+        "tool": "Choose one kind of Gaming Set",
+        "toolGroup": "gaming-set"
+      },
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Strength",
+                "slug": "str",
+                "type": "ability"
+              },
+              {
+                "name": "Dexterity",
+                "slug": "dex",
+                "type": "ability"
+              },
+              {
+                "name": "Constitution",
+                "slug": "con",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "str",
+              "dex",
+              "con"
+            ]
+          },
+          "id": "ability-scores",
+          "increase": [
+            {
+              "amounts": [
+                2,
+                1
+              ]
+            },
+            {
+              "amounts": [
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 20,
+          "replace": "never"
+        },
+        {
+          "count": 1,
+          "from": {
+            "filter": {
+              "group": "gaming-set"
+            },
+            "resource": "equipment"
+          },
+          "id": "tool",
+          "kind": "tool",
+          "replace": "never"
+        }
+      ],
+      "kind": "background"
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "background",
+    "data": {
+      "background": {
+        "abilities": [
+          "str",
+          "dex",
+          "con"
+        ],
+        "equipment": "Выберите A или B: (A) Копьё, короткий лук, 20 стрел, игровой набор (тот же, что выше), набор целителя, колчан, дорожная одежда, 14 зм; или (B) 50 зм",
+        "feat": {
+          "name": "Дикий боец",
+          "slug": "savage-attacker"
+        },
+        "kits": [
+          {
+            "coins": {
+              "gp": 14
+            },
+            "items": [
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Копьё",
+                "resource": "weapons",
+                "slug": "spear"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Короткий лук",
+                "resource": "weapons",
+                "slug": "shortbow"
+              },
+              {
+                "count": 20,
+                "kind": "item",
+                "name": "Стрелы",
+                "resource": "ammunition",
+                "slug": "arrows"
+              },
+              {
+                "count": 1,
+                "kind": "choice",
+                "name": "Игровой набор (тот же, что выше)",
+                "options": [
+                  {
+                    "name": "Кости",
+                    "resource": "equipment",
+                    "slug": "dice"
+                  },
+                  {
+                    "name": "Драконьи шахматы",
+                    "resource": "equipment",
+                    "slug": "dragonchess"
+                  },
+                  {
+                    "name": "Игральные карты",
+                    "resource": "equipment",
+                    "slug": "playing-cards"
+                  },
+                  {
+                    "name": "Трёхдраконовое анте",
+                    "resource": "equipment",
+                    "slug": "three-dragon-ante"
+                  }
+                ],
+                "tool": true
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Набор целителя",
+                "resource": "equipment",
+                "slug": "healer-s-kit"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Колчан",
+                "resource": "equipment",
+                "slug": "quiver"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Одежда, дорожная",
+                "resource": "equipment",
+                "slug": "clothes-traveler-s"
+              }
+            ],
+            "key": "A",
+            "letter": "A"
+          },
+          {
+            "coins": {
+              "gp": 50
+            },
+            "items": [],
+            "key": "B",
+            "letter": "B"
+          }
+        ],
+        "skillIds": [
+          "Athletics",
+          "Intimidation"
+        ],
+        "skills": "Атлетика и Запугивание",
+        "tool": "Выберите один игровой набор",
+        "toolGroup": "gaming-set"
+      },
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Сила",
+                "slug": "str",
+                "type": "ability"
+              },
+              {
+                "name": "Ловкость",
+                "slug": "dex",
+                "type": "ability"
+              },
+              {
+                "name": "Телосложение",
+                "slug": "con",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "str",
+              "dex",
+              "con"
+            ]
+          },
+          "id": "ability-scores",
+          "increase": [
+            {
+              "amounts": [
+                2,
+                1
+              ]
+            },
+            {
+              "amounts": [
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 20,
+          "replace": "never"
+        },
+        {
+          "count": 1,
+          "from": {
+            "filter": {
+              "group": "gaming-set"
+            },
+            "resource": "equipment"
+          },
+          "id": "tool",
+          "kind": "tool",
+          "replace": "never"
+        }
+      ],
+      "kind": "background"
+    },
+    "subcategory": null
+  }
+}

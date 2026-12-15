@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "aad630d05a058b23",
+    "ru": "5a00452c821f3f36"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 2,
+      "materials": "a piece of iron and a flame",
+      "name": "Heat Metal",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single"
+    },
+    "subcategory": "Transmutation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "druid"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 2,
+      "materials": "кусок железа и пламя",
+      "name": "Раскалённый металл",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Transmutation",
+      "targets": "single"
+    },
+    "subcategory": "Transmutation"
+  }
+}

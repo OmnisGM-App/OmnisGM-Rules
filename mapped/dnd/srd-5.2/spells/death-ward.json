@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "1e77b6106e0aa564",
+    "ru": "a3844dc774f05527"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "paladin"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "8 hours",
+      "level": 4,
+      "name": "Death Ward",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "single"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "paladin"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "8 часов",
+      "level": 4,
+      "name": "Защита от смерти",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "single"
+    },
+    "subcategory": "Abjuration"
+  }
+}

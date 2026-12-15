@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "6d4e4bb0c57425a8",
+    "ru": "3784eda6ca12fc24"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 round",
+      "level": 5,
+      "materials": "rare chalks and inks infused with precious gems with 50 gp, which the spell consumes",
+      "name": "Teleportation Circle",
+      "range": "10 feet",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 раунд",
+      "level": 5,
+      "materials": "редкие мелки и чернила, настоянные на драгоценных камнях, стоимостью 50 зм, расходуемые заклинанием",
+      "name": "Круг телепортации",
+      "range": "10 футов",
+      "ritual": false,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "3071b405ea04f2e7",
+    "ru": "bcbb113dfc883011"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Humanoid",
+        "size": "Medium (about 6–7 feet tall)",
+        "sizes": [
+          "Medium"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "key": "adrenaline-rush",
+            "name": "Adrenaline Rush"
+          },
+          {
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "effects": [
+              {
+                "op": "setBase",
+                "target": "senses.darkvision",
+                "value": 120
+              }
+            ],
+            "key": "darkvision",
+            "name": "Darkvision"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "relentless-endurance",
+            "name": "Relentless Endurance"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Гуманоид",
+        "size": "Средний (около 6–7 футов ростом)",
+        "sizes": [
+          "Medium"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "key": "adrenaline-rush",
+            "name": "Выброс адреналина"
+          },
+          {
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "effects": [
+              {
+                "op": "setBase",
+                "target": "senses.darkvision",
+                "value": 120
+              }
+            ],
+            "key": "darkvision",
+            "name": "Тёмное зрение"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "relentless-endurance",
+            "name": "Неукротимая выносливость"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  }
+}

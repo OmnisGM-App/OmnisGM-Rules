@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "79fb6ca1109f0c64",
+    "ru": "3cd188c28069aa61"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "dash",
+          "name": "Dash",
+          "roll": "none"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  },
+  "ru": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "dash",
+          "name": "Рывок",
+          "roll": "none"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  }
+}

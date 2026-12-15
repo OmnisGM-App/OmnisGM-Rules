@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ae5aa0eecb26afbe",
+    "ru": "af22a9fde3fcbf5b"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 hour",
+      "level": 1,
+      "materials": "a drop of mercury",
+      "name": "Floating Disk",
+      "range": "30 feet",
+      "ritual": true,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 час",
+      "level": 1,
+      "materials": "капля ртути",
+      "name": "Парящий диск",
+      "range": "30 футов",
+      "ritual": true,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  }
+}

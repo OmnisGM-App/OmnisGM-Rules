@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "dd2038a5595ac219",
+    "ru": "ff43bdb8347130d1"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 3,
+      "materials": "a white feather",
+      "name": "Fear",
+      "range": "Self",
+      "ritual": false,
+      "saveCondition": "Frightened",
+      "school": "Illusion",
+      "targets": "multiple"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 3,
+      "materials": "белое перо",
+      "name": "Страх",
+      "range": "На себя",
+      "ritual": false,
+      "saveCondition": "Frightened",
+      "school": "Illusion",
+      "targets": "multiple"
+    },
+    "subcategory": "Illusion"
+  }
+}

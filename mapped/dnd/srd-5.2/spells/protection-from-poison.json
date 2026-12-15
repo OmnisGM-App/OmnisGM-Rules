@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2d2cb8161064a8d5",
+    "ru": "5c1f4da11b54891c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid",
+        "paladin",
+        "ranger"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 hour",
+      "level": 2,
+      "name": "Protection from Poison",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "single"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid",
+        "paladin",
+        "ranger"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 час",
+      "level": 2,
+      "name": "Защита от яда",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "single"
+    },
+    "subcategory": "Abjuration"
+  }
+}

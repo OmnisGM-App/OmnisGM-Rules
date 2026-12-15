@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d7bb2db19fbd64d4",
+    "ru": "8c17b89c3dc9779f"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "detect-evil-and-good",
+        "gate"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "detect-evil-and-good",
+        "gate"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  }
+}

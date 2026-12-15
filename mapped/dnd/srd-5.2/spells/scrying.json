@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b87222c910ad5d1b",
+    "ru": "67d9f6bfd8c771b8"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "10 minutes",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 10 minutes",
+      "level": 5,
+      "materials": "a focus worth 1,000+ GP, such as a crystal ball, mirror, or water-filled font",
+      "name": "Scrying",
+      "range": "Self",
+      "ritual": false,
+      "school": "Divination",
+      "targets": "single"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "10 minutes",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 10 минут",
+      "level": 5,
+      "materials": "фокус стоимостью 1000+ зм, такой как хрустальный шар, зеркало или заполненный водой сосуд",
+      "name": "Наблюдение",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Divination",
+      "targets": "single"
+    },
+    "subcategory": "Divination"
+  }
+}

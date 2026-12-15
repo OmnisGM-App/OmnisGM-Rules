@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "19b28db057520c9b",
+    "ru": "6efaa1c65af9ac09"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 1,
+      "materials": "10 gp worth of charcoal, incense, and herbs that must be consumed by fire in a brass brazier",
+      "name": "Find Familiar",
+      "range": "10 feet",
+      "ritual": true,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 1,
+      "materials": "древесный уголь, благовоние и травы стоимостью 10 зм, которые должны быть сожжены в медной жаровне",
+      "name": "Поиск фамильяра",
+      "range": "10 футов",
+      "ritual": true,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  }
+}

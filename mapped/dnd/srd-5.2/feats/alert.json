@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "6bc87ca4c44a7817",
+    "ru": "0104bfae2d81b125"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "feat",
+    "data": {
+      "kind": "feat"
+    },
+    "subcategory": "origin"
+  },
+  "ru": {
+    "category": "feat",
+    "data": {
+      "kind": "feat"
+    },
+    "subcategory": "origin"
+  }
+}

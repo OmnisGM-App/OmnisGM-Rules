@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "010a3f5344aa87b1",
+    "ru": "13c434460229fb85"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "24 hours",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Until dispelled",
+      "level": 5,
+      "materials": "herbs, oils, and incense worth at least 1,000 gp, which the spell consumes",
+      "name": "Hallow",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "24 hours",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Пока не будет рассеяно",
+      "level": 5,
+      "materials": "травы, масла и благовоние стоимостью не менее 1 000 зм, расходуемые заклинанием",
+      "name": "Освящение",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Evocation"
+    },
+    "subcategory": "Evocation"
+  }
+}

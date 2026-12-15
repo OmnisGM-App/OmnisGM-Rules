@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "cd2c49827f45244e",
+    "ru": "2e01ae9f0e0d457a"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "daylight",
+        "fireball",
+        "prismatic-spray",
+        "wall-of-fire"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "daylight",
+        "fireball",
+        "prismatic-spray",
+        "wall-of-fire"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  }
+}

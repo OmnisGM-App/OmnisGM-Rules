@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "3f5d8942b601e41c",
+    "ru": "d174beee59002dee"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "spells": [
+        "dominate-monster",
+        "chain-lightning",
+        "gust-of-wind",
+        "wind-wall",
+        "stone-shape",
+        "stoneskin",
+        "wall-of-stone",
+        "burning-hands",
+        "fireball",
+        "wall-of-fire",
+        "create-or-destroy-water",
+        "control-water",
+        "ice-storm",
+        "wall-of-ice"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Legendary"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "spells": [
+        "dominate-monster",
+        "chain-lightning",
+        "gust-of-wind",
+        "wind-wall",
+        "stone-shape",
+        "stoneskin",
+        "wall-of-stone",
+        "burning-hands",
+        "fireball",
+        "wall-of-fire",
+        "create-or-destroy-water",
+        "control-water",
+        "ice-storm",
+        "wall-of-ice"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Legendary"
+  }
+}

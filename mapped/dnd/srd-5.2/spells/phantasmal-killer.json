@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "07c5add64eba34be",
+    "ru": "13dc704688ec9fc8"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 4,
+      "name": "Phantasmal Killer",
+      "range": "120 feet",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "single"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 4,
+      "name": "Призрачный убийца",
+      "range": "120 футов",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "single"
+    },
+    "subcategory": "Illusion"
+  }
+}

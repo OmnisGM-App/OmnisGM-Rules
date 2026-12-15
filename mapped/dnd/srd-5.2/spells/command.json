@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d150f1e49d9cd96c",
+    "ru": "72a084b9d38024f2"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "paladin"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 1,
+      "name": "Command",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "single-grows"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "paladin"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 1,
+      "name": "Приказ",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "single-grows"
+    },
+    "subcategory": "Enchantment"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "11e5ae59516ac300",
+    "ru": "dc658f909de4888d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 hours",
+      "level": 8,
+      "name": "Mind Blank",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "single"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 часа",
+      "level": 8,
+      "name": "Пустой разум",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "single"
+    },
+    "subcategory": "Abjuration"
+  }
+}

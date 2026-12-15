@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "813ec281e6f43cc7",
+    "ru": "fef88d1e588e6c8e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "By a Dwarf",
+      "baseItem": "Warhammer",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "дварфом",
+      "baseItem": "боевой молот",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Very Rare"
+  }
+}

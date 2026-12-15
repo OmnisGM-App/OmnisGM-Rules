@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ec7d2e72a2b9a16d",
+    "ru": "0878b6623775ce21"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "24 hours",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Until dispelled",
+      "level": 5,
+      "materials": "incense worth 1,000+ GP, which the spell consumes",
+      "name": "Hallow",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "24 hours",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Пока не рассеяно",
+      "level": 5,
+      "materials": "благовония стоимостью 1000+ зм, которые заклинание поглощает",
+      "name": "Освящение",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Abjuration"
+  }
+}

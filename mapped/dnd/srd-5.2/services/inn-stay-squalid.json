@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "944e2b3e32bba5b1",
+    "ru": "2b3b152b2acf22db"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "travel",
+    "data": {
+      "cost": {
+        "amount": 7,
+        "currency": "cp"
+      },
+      "costPer": "day"
+    },
+    "subcategory": "lodging"
+  },
+  "ru": {
+    "category": "travel",
+    "data": {
+      "cost": {
+        "amount": 7,
+        "currency": "cp"
+      },
+      "costPer": "day"
+    },
+    "subcategory": "lodging"
+  }
+}

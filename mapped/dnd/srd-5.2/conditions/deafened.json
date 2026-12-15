@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e39e2b0ee22a9ebc",
+    "ru": "ee6b54403c4c3d0d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [],
+        "id": "Deafened",
+        "slug": "deafened"
+      }
+    },
+    "subcategory": "condition"
+  },
+  "ru": {
+    "category": "rule",
+    "data": {
+      "definition": {
+        "effects": [],
+        "id": "Deafened",
+        "slug": "deafened"
+      }
+    },
+    "subcategory": "condition"
+  }
+}

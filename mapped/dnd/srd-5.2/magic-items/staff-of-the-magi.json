@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e7cb25ff29d6816c",
+    "ru": "1785da25112611b0"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "by a Sorcerer, Warlock, or Wizard",
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "type": "gear"
+    },
+    "subcategory": "Legendary"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "Чародеем, Колдуном или Волшебником",
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "type": "gear"
+    },
+    "subcategory": "Legendary"
+  }
+}

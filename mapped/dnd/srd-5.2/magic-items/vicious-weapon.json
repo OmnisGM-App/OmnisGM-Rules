@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "5f521dd9d33b439e",
+    "ru": "30a8675e3927a0be"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Any Simple or Martial",
+      "rarity": "Rare",
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "любое простое или боевое",
+      "rarity": "Rare",
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  }
+}

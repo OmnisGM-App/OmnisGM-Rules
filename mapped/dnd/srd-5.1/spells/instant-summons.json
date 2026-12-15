@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "3b03f7138e4eb999",
+    "ru": "c3c2fe2a7e468650"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Until dispelled",
+      "level": 6,
+      "materials": "a sapphire worth 1,000 gp",
+      "name": "Instant Summons",
+      "range": "Touch",
+      "ritual": true,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Пока не будет рассеяно",
+      "level": 6,
+      "materials": "сапфир стоимостью 1 000 зм",
+      "name": "Мгновенный призыв",
+      "range": "Касание",
+      "ritual": true,
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "f8ac9b4cabf50d0e",
+    "ru": "7696c660a126ac36"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Until dispelled",
+      "level": 6,
+      "materials": "a gem, crystal, or reliquary worth 500+ GP",
+      "name": "Magic Jar",
+      "range": "Self",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "multiple"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Пока не рассеяно",
+      "level": 6,
+      "materials": "самоцвет, кристалл или реликварий стоимостью 500+ зм",
+      "name": "Волшебный сосуд",
+      "range": "На себя",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "multiple"
+    },
+    "subcategory": "Necromancy"
+  }
+}

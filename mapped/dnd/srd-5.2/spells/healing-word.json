@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a937522069965151",
+    "ru": "a696641e70a578f2"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 1,
+      "name": "Healing Word",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "single"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "bard",
+        "cleric",
+        "druid"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 1,
+      "name": "Целебное слово",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "single"
+    },
+    "subcategory": "Abjuration"
+  }
+}

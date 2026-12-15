@@ -1,0 +1,131 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "6f0d323cda279261",
+    "ru": "0ee5bef1f851e6da"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "",
+              "terms": [
+                {
+                  "const": 1
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "damage",
+          "name": "Unarmed Strike",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "actionType": "action",
+          "key": "grapple",
+          "name": "Unarmed Strike (Grapple)",
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "save",
+          "save": {
+            "ability": "str",
+            "dcFrom": "str"
+          }
+        },
+        {
+          "actionType": "action",
+          "key": "shove",
+          "name": "Unarmed Strike (Shove)",
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "save",
+          "save": {
+            "ability": "str",
+            "dcFrom": "str"
+          }
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  },
+  "ru": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "ability": "str",
+          "actionType": "action",
+          "damageParts": [
+            {
+              "dice": "",
+              "terms": [
+                {
+                  "const": 1
+                },
+                {
+                  "stat": "abilities.str.mod"
+                }
+              ],
+              "type": "Bludgeoning"
+            }
+          ],
+          "key": "damage",
+          "name": "Безоружный удар",
+          "proficiency": 1,
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "attack"
+        },
+        {
+          "actionType": "action",
+          "key": "grapple",
+          "name": "Безоружный удар (захват)",
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "save",
+          "save": {
+            "ability": "str",
+            "dcFrom": "str"
+          }
+        },
+        {
+          "actionType": "action",
+          "key": "shove",
+          "name": "Безоружный удар (толчок)",
+          "range": {
+            "kind": "touch"
+          },
+          "roll": "save",
+          "save": {
+            "ability": "str",
+            "dcFrom": "str"
+          }
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "62d4ae08b06d6bed",
+    "ru": "81b68b92a59c8986"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "cleric",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 6,
+      "materials": "one 150+ GP black onyx stone for each corpse",
+      "name": "Create Undead",
+      "range": "10 feet",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "multiple"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "cleric",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 6,
+      "materials": "один чёрный оникс стоимостью 150+ зм за каждый труп",
+      "name": "Создание нежити",
+      "range": "10 футов",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "multiple"
+    },
+    "subcategory": "Necromancy"
+  }
+}

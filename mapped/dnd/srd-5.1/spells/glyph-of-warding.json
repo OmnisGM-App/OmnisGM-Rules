@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "1c287e6956f101d2",
+    "ru": "efcc2c73241fcd0c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "bard",
+        "cleric",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Until dispelled or triggered",
+      "level": 3,
+      "materials": "incense and powdered diamond worth at least 200 gp, which the spell consumes",
+      "name": "Glyph of Warding",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "bard",
+        "cleric",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Пока не будет рассеяно или активировано",
+      "level": 3,
+      "materials": "благовоние и алмазный порошок стоимостью не менее 200 зм, расходуемые заклинанием",
+      "name": "Охранные руны",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  }
+}

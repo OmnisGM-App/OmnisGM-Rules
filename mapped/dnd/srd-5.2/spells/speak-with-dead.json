@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "5af8737a9c8ef80f",
+    "ru": "4d65f31ab46a7a8c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "10 minutes",
+      "level": 3,
+      "materials": "burning incense",
+      "name": "Speak with Dead",
+      "range": "10 feet",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "single"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "10 минут",
+      "level": 3,
+      "materials": "горящие благовония",
+      "name": "Разговор с мёртвыми",
+      "range": "10 футов",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "single"
+    },
+    "subcategory": "Necromancy"
+  }
+}

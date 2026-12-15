@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "6be26e06e6bb17ff",
+    "ru": "d0f17a75c5ac625c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "dodge",
+          "name": "Dodge",
+          "roll": "none"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  },
+  "ru": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "dodge",
+          "name": "Уклонение",
+          "roll": "none"
+        }
+      ]
+    },
+    "mechanics": true,
+    "subcategory": null
+  }
+}

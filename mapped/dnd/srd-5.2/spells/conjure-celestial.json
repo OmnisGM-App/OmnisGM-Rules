@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "978d7d52091e5f9c",
+    "ru": "3fda736aaaf06fa2"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 10 minutes",
+      "level": 7,
+      "name": "Conjure Celestial",
+      "range": "90 feet",
+      "ritual": false,
+      "school": "Conjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 10 минут",
+      "level": 7,
+      "name": "Призыв небожителя",
+      "range": "90 футов",
+      "ritual": false,
+      "school": "Conjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Conjuration"
+  }
+}

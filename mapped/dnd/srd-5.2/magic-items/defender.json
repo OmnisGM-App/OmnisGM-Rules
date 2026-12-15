@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "578ae9e74d7ff92c",
+    "ru": "37d0007be9818d3a"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Any Melee Weapon",
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Legendary"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "любое оружие ближнего боя",
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Legendary"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "9e77fee777c9bda0",
+    "ru": "68a2b00fccd99063"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Common",
+      "type": "consumable"
+    },
+    "subcategory": "Common"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Common",
+      "type": "consumable"
+    },
+    "subcategory": "Common"
+  }
+}

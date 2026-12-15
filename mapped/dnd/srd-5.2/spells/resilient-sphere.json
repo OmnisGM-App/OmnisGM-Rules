@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "74d5f55c37856f9e",
+    "ru": "a0ce6e1d3d72cf85"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 4,
+      "materials": "a glass sphere",
+      "name": "Resilient Sphere",
+      "range": "30 feet",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 4,
+      "materials": "стеклянная сфера",
+      "name": "Упругая сфера",
+      "range": "30 футов",
+      "ritual": false,
+      "school": "Abjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Abjuration"
+  }
+}

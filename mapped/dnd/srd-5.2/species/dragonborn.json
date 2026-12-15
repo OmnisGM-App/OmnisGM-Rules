@@ -1,0 +1,504 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "6f70c0593353cc41",
+    "ru": "52de5e222869f5ff"
+  },
+  "deps": {
+    "species-lineages/dragonborn-black": {
+      "en": "02c90be1e1b1d66c",
+      "ru": "be53a7eb229d7913"
+    },
+    "species-lineages/dragonborn-blue": {
+      "en": "113ff13eaf700fc8",
+      "ru": "bab7de502b59377e"
+    },
+    "species-lineages/dragonborn-brass": {
+      "en": "f643d61acca38c75",
+      "ru": "dd5c193241982df4"
+    },
+    "species-lineages/dragonborn-bronze": {
+      "en": "3f8acfe35c9ae8c9",
+      "ru": "b7aaeca5b82c98ca"
+    },
+    "species-lineages/dragonborn-copper": {
+      "en": "cb7c3df1a0152115",
+      "ru": "59e5a6dcbce7940a"
+    },
+    "species-lineages/dragonborn-gold": {
+      "en": "d0a56345b006c2d3",
+      "ru": "67b4122dfef009b6"
+    },
+    "species-lineages/dragonborn-green": {
+      "en": "630d1eb455b7e377",
+      "ru": "a73166e1e5f261a7"
+    },
+    "species-lineages/dragonborn-red": {
+      "en": "828c16a8be54f572",
+      "ru": "b441dd3109902576"
+    },
+    "species-lineages/dragonborn-silver": {
+      "en": "396a6e845c262810",
+      "ru": "99f75943b27e91b6"
+    },
+    "species-lineages/dragonborn-white": {
+      "en": "6e3d576ec0612dba",
+      "ru": "5367200d4117d8d2"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Humanoid",
+        "lineages": [
+          {
+            "description": {
+              "$text": "/lineage_records/0/description_md"
+            },
+            "grants": {
+              "damageType": "acid",
+              "resistances": [
+                "acid"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-black",
+            "name": "Black",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/1/description_md"
+            },
+            "grants": {
+              "damageType": "lightning",
+              "resistances": [
+                "lightning"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-blue",
+            "name": "Blue",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/2/description_md"
+            },
+            "grants": {
+              "damageType": "fire",
+              "resistances": [
+                "fire"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-brass",
+            "name": "Brass",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/3/description_md"
+            },
+            "grants": {
+              "damageType": "lightning",
+              "resistances": [
+                "lightning"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-bronze",
+            "name": "Bronze",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/4/description_md"
+            },
+            "grants": {
+              "damageType": "acid",
+              "resistances": [
+                "acid"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-copper",
+            "name": "Copper",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/5/description_md"
+            },
+            "grants": {
+              "damageType": "fire",
+              "resistances": [
+                "fire"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-gold",
+            "name": "Gold",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/6/description_md"
+            },
+            "grants": {
+              "damageType": "poison",
+              "resistances": [
+                "poison"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-green",
+            "name": "Green",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/7/description_md"
+            },
+            "grants": {
+              "damageType": "fire",
+              "resistances": [
+                "fire"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-red",
+            "name": "Red",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/8/description_md"
+            },
+            "grants": {
+              "damageType": "cold",
+              "resistances": [
+                "cold"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-silver",
+            "name": "Silver",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/9/description_md"
+            },
+            "grants": {
+              "damageType": "cold",
+              "resistances": [
+                "cold"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-white",
+            "name": "White",
+            "trait": "draconic-ancestry"
+          }
+        ],
+        "size": "Medium (about 5–7 feet tall)",
+        "sizes": [
+          "Medium"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "species": "dragonborn"
+                  },
+                  "resource": "species-lineages"
+                },
+                "id": "lineage",
+                "kind": "lineage",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "key": "draconic-ancestry",
+            "name": "Draconic Ancestry"
+          },
+          {
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "breath-weapon",
+            "name": "Breath Weapon"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "damage-resistance",
+            "name": "Damage Resistance"
+          },
+          {
+            "description": {
+              "$text": "/traits/3/description_md"
+            },
+            "effects": [
+              {
+                "op": "setBase",
+                "target": "senses.darkvision",
+                "value": 60
+              }
+            ],
+            "key": "darkvision",
+            "name": "Darkvision"
+          },
+          {
+            "description": {
+              "$text": "/traits/4/description_md"
+            },
+            "key": "draconic-flight",
+            "name": "Draconic Flight"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Гуманоид",
+        "lineages": [
+          {
+            "description": {
+              "$text": "/lineage_records/0/description_md"
+            },
+            "grants": {
+              "damageType": "acid",
+              "resistances": [
+                "acid"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-black",
+            "name": "Чёрный",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/1/description_md"
+            },
+            "grants": {
+              "damageType": "lightning",
+              "resistances": [
+                "lightning"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-blue",
+            "name": "Синий",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/2/description_md"
+            },
+            "grants": {
+              "damageType": "fire",
+              "resistances": [
+                "fire"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-brass",
+            "name": "Латунный",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/3/description_md"
+            },
+            "grants": {
+              "damageType": "lightning",
+              "resistances": [
+                "lightning"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-bronze",
+            "name": "Бронзовый",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/4/description_md"
+            },
+            "grants": {
+              "damageType": "acid",
+              "resistances": [
+                "acid"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-copper",
+            "name": "Медный",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/5/description_md"
+            },
+            "grants": {
+              "damageType": "fire",
+              "resistances": [
+                "fire"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-gold",
+            "name": "Золотой",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/6/description_md"
+            },
+            "grants": {
+              "damageType": "poison",
+              "resistances": [
+                "poison"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-green",
+            "name": "Зелёный",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/7/description_md"
+            },
+            "grants": {
+              "damageType": "fire",
+              "resistances": [
+                "fire"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-red",
+            "name": "Красный",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/8/description_md"
+            },
+            "grants": {
+              "damageType": "cold",
+              "resistances": [
+                "cold"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-silver",
+            "name": "Серебряный",
+            "trait": "draconic-ancestry"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/9/description_md"
+            },
+            "grants": {
+              "damageType": "cold",
+              "resistances": [
+                "cold"
+              ],
+              "spells": []
+            },
+            "key": "dragonborn-white",
+            "name": "Белый",
+            "trait": "draconic-ancestry"
+          }
+        ],
+        "size": "Средний (около 5–7 футов ростом)",
+        "sizes": [
+          "Medium"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "species": "dragonborn"
+                  },
+                  "resource": "species-lineages"
+                },
+                "id": "lineage",
+                "kind": "lineage",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "key": "draconic-ancestry",
+            "name": "Драконье происхождение"
+          },
+          {
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "breath-weapon",
+            "name": "Драконье дыхание"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "damage-resistance",
+            "name": "Сопротивление урону"
+          },
+          {
+            "description": {
+              "$text": "/traits/3/description_md"
+            },
+            "effects": [
+              {
+                "op": "setBase",
+                "target": "senses.darkvision",
+                "value": 60
+              }
+            ],
+            "key": "darkvision",
+            "name": "Тёмное зрение"
+          },
+          {
+            "description": {
+              "$text": "/traits/4/description_md"
+            },
+            "key": "draconic-flight",
+            "name": "Драконий полёт"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4a0ffeee1cddb4fa",
+    "ru": "e762a3c7cbc4aa72"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 hours",
+      "level": 6,
+      "materials": "a snake's tongue and either a bit of honeycomb or a drop of sweet oil",
+      "name": "Mass Suggestion",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Enchantment"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "24 часов",
+      "level": 6,
+      "materials": "змеиный язык и либо кусочек медовых сот, либо капля сладкого масла",
+      "name": "Массовое внушение",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Enchantment"
+    },
+    "subcategory": "Enchantment"
+  }
+}

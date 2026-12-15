@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ece7a656ec75e008",
+    "ru": "8ecee2fec6d78412"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Uncommon",
+      "requiresAttunement": true,
+      "spells": [
+        "cloudkill",
+        "stinking-cloud"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Uncommon"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Uncommon",
+      "requiresAttunement": true,
+      "spells": [
+        "cloudkill",
+        "stinking-cloud"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Uncommon"
+  }
+}

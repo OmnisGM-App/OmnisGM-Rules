@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "183f17963159a4bb",
+    "ru": "a08a3e80a7943fe6"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "druid",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "10 days",
+      "level": 8,
+      "materials": "either a lump of alum soaked in vinegar for the *antipathy* effect or a drop of honey for the *sympathy* effect",
+      "name": "Antipathy/Sympathy",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Enchantment"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "druid",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "10 дней",
+      "level": 8,
+      "materials": "либо кусок квасцов, вымоченных в уксусе, для эффекта *антипатии*, либо капля мёда для эффекта *симпатии*",
+      "name": "Антипатия/Симпатия",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Enchantment"
+    },
+    "subcategory": "Enchantment"
+  }
+}

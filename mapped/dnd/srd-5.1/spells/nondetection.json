@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c58e0759b72eb959",
+    "ru": "4351e3bc6ecb3b0c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "ranger",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "8 hours",
+      "level": 3,
+      "materials": "a pinch of diamond dust worth 25 gp sprinkled over the target, which the spell consumes",
+      "name": "Nondetection",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "ranger",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "8 часов",
+      "level": 3,
+      "materials": "щепотка алмазной пыли стоимостью 25 зм, посыпанная на цель, расходуемая заклинанием",
+      "name": "Необнаружимость",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  }
+}

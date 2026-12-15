@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d04987a93f64b830",
+    "ru": "3b988822c0bd8e57"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 day",
+      "level": 7,
+      "materials": "a statuette of yourself worth 5+ GP",
+      "name": "Project Image",
+      "range": "500 miles",
+      "ritual": false,
+      "school": "Illusion"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 дня",
+      "level": 7,
+      "materials": "статуэтка вас самих стоимостью 5+ зм",
+      "name": "Проецирование образа",
+      "range": "500 миль",
+      "ritual": false,
+      "school": "Illusion"
+    },
+    "subcategory": "Illusion"
+  }
+}

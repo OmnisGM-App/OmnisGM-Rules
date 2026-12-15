@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "45550603f300feb0",
+    "ru": "0a4cf466f1651ddc"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 3,
+      "materials": "a miniature umbrella",
+      "name": "Sleet Storm",
+      "range": "150 feet",
+      "ritual": false,
+      "school": "Conjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 3,
+      "materials": "миниатюрный зонтик",
+      "name": "Слякотный дождь",
+      "range": "150 футов",
+      "ritual": false,
+      "school": "Conjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Conjuration"
+  }
+}

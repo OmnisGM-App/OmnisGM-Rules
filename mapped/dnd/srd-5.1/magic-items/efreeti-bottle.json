@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "63580fa0ac9191b8",
+    "ru": "9b0cf2ff32b46762"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "spells": [
+        "wish"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "spells": [
+        "wish"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  }
+}

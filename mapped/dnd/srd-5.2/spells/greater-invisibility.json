@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "7d7dc2679b5c6d60",
+    "ru": "32fee6a27a4c8790"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 4,
+      "name": "Greater Invisibility",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "single"
+    },
+    "subcategory": "Illusion"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 4,
+      "name": "Высшая невидимость",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Illusion",
+      "targets": "single"
+    },
+    "subcategory": "Illusion"
+  }
+}

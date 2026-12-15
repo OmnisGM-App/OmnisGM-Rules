@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e2ff66bfdb96d117",
+    "ru": "d5f05b7a49c219f0"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "darkness",
+        "faerie-fire",
+        "fireball",
+        "slow",
+        "stinking-cloud",
+        "gust-of-wind",
+        "lightning-bolt",
+        "enlarge-reduce",
+        "invisibility",
+        "polymorph",
+        "greater-restoration"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "darkness",
+        "faerie-fire",
+        "fireball",
+        "slow",
+        "stinking-cloud",
+        "gust-of-wind",
+        "lightning-bolt",
+        "enlarge-reduce",
+        "invisibility",
+        "polymorph",
+        "greater-restoration"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "61e939412add1825",
+    "ru": "8bf6bb0f7807112a"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "spells": [
+        "animal-friendship",
+        "fear",
+        "speak-with-animals"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Rare",
+      "spells": [
+        "animal-friendship",
+        "fear",
+        "speak-with-animals"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "287455e60d43368b",
+    "ru": "0fcb855447299c53"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "travel",
+    "data": {
+      "cost": {
+        "amount": 2,
+        "currency": "sp"
+      },
+      "costPer": "day"
+    },
+    "subcategory": "hireling"
+  },
+  "ru": {
+    "category": "travel",
+    "data": {
+      "cost": {
+        "amount": 2,
+        "currency": "sp"
+      },
+      "costPer": "day"
+    },
+    "subcategory": "hireling"
+  }
+}

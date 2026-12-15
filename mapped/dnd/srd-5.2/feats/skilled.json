@@ -1,0 +1,608 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b34edee5c7bf708f",
+    "ru": "0a073f6e57e0d00b"
+  },
+  "deps": {
+    "choice-lists/skills-or-tools": {
+      "en": "9fc9154a30430f39",
+      "ru": "d893b20c160a9677"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 3,
+          "from": {
+            "list": "skills-or-tools",
+            "members": [
+              {
+                "name": "Acrobatics",
+                "slug": "acrobatics",
+                "type": "skill"
+              },
+              {
+                "name": "Animal Handling",
+                "slug": "animal-handling",
+                "type": "skill"
+              },
+              {
+                "name": "Arcana",
+                "slug": "arcana",
+                "type": "skill"
+              },
+              {
+                "name": "Athletics",
+                "slug": "athletics",
+                "type": "skill"
+              },
+              {
+                "name": "Deception",
+                "slug": "deception",
+                "type": "skill"
+              },
+              {
+                "name": "History",
+                "slug": "history",
+                "type": "skill"
+              },
+              {
+                "name": "Insight",
+                "slug": "insight",
+                "type": "skill"
+              },
+              {
+                "name": "Intimidation",
+                "slug": "intimidation",
+                "type": "skill"
+              },
+              {
+                "name": "Investigation",
+                "slug": "investigation",
+                "type": "skill"
+              },
+              {
+                "name": "Medicine",
+                "slug": "medicine",
+                "type": "skill"
+              },
+              {
+                "name": "Nature",
+                "slug": "nature",
+                "type": "skill"
+              },
+              {
+                "name": "Perception",
+                "slug": "perception",
+                "type": "skill"
+              },
+              {
+                "name": "Performance",
+                "slug": "performance",
+                "type": "skill"
+              },
+              {
+                "name": "Persuasion",
+                "slug": "persuasion",
+                "type": "skill"
+              },
+              {
+                "name": "Religion",
+                "slug": "religion",
+                "type": "skill"
+              },
+              {
+                "name": "Sleight of Hand",
+                "slug": "sleight-of-hand",
+                "type": "skill"
+              },
+              {
+                "name": "Stealth",
+                "slug": "stealth",
+                "type": "skill"
+              },
+              {
+                "name": "Survival",
+                "slug": "survival",
+                "type": "skill"
+              },
+              {
+                "name": "Alchemist's Supplies",
+                "slug": "alchemist-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Brewer's Supplies",
+                "slug": "brewer-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Calligrapher's Supplies",
+                "slug": "calligrapher-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Carpenter's Tools",
+                "slug": "carpenter-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Cartographer's Tools",
+                "slug": "cartographer-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Cobbler's Tools",
+                "slug": "cobbler-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Cook's Utensils",
+                "slug": "cook-s-utensils",
+                "type": "tool"
+              },
+              {
+                "name": "Glassblower's Tools",
+                "slug": "glassblower-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Jeweler's Tools",
+                "slug": "jeweler-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Leatherworker's Tools",
+                "slug": "leatherworker-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Mason's Tools",
+                "slug": "mason-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Painter's Supplies",
+                "slug": "painter-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Potter's Tools",
+                "slug": "potter-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Smith's Tools",
+                "slug": "smith-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Tinker's Tools",
+                "slug": "tinker-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Weaver's Tools",
+                "slug": "weaver-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Woodcarver's Tools",
+                "slug": "woodcarver-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Disguise Kit",
+                "slug": "disguise-kit",
+                "type": "tool"
+              },
+              {
+                "name": "Forgery Kit",
+                "slug": "forgery-kit",
+                "type": "tool"
+              },
+              {
+                "name": "Dice",
+                "slug": "dice",
+                "type": "tool"
+              },
+              {
+                "name": "Dragonchess",
+                "slug": "dragonchess",
+                "type": "tool"
+              },
+              {
+                "name": "Playing Cards",
+                "slug": "playing-cards",
+                "type": "tool"
+              },
+              {
+                "name": "Three-Dragon Ante",
+                "slug": "three-dragon-ante",
+                "type": "tool"
+              },
+              {
+                "name": "Herbalism Kit",
+                "slug": "herbalism-kit",
+                "type": "tool"
+              },
+              {
+                "name": "Bagpipes",
+                "slug": "bagpipes",
+                "type": "tool"
+              },
+              {
+                "name": "Drum",
+                "slug": "drum",
+                "type": "tool"
+              },
+              {
+                "name": "Dulcimer",
+                "slug": "dulcimer",
+                "type": "tool"
+              },
+              {
+                "name": "Flute",
+                "slug": "flute",
+                "type": "tool"
+              },
+              {
+                "name": "Horn",
+                "slug": "horn",
+                "type": "tool"
+              },
+              {
+                "name": "Lute",
+                "slug": "lute",
+                "type": "tool"
+              },
+              {
+                "name": "Lyre",
+                "slug": "lyre",
+                "type": "tool"
+              },
+              {
+                "name": "Pan Flute",
+                "slug": "pan-flute",
+                "type": "tool"
+              },
+              {
+                "name": "Shawm",
+                "slug": "shawm",
+                "type": "tool"
+              },
+              {
+                "name": "Viol",
+                "slug": "viol",
+                "type": "tool"
+              },
+              {
+                "name": "Navigator's Tools",
+                "slug": "navigator-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Poisoner's Kit",
+                "slug": "poisoner-s-kit",
+                "type": "tool"
+              },
+              {
+                "name": "Thieves' Tools",
+                "slug": "thieves-tools",
+                "type": "tool"
+              }
+            ]
+          },
+          "id": "proficiencies",
+          "kind": "skill-or-tool",
+          "replace": "never"
+        }
+      ],
+      "kind": "feat",
+      "repeatable": true
+    },
+    "subcategory": "origin"
+  },
+  "ru": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 3,
+          "from": {
+            "list": "skills-or-tools",
+            "members": [
+              {
+                "name": "Акробатика",
+                "slug": "acrobatics",
+                "type": "skill"
+              },
+              {
+                "name": "Уход за животными",
+                "slug": "animal-handling",
+                "type": "skill"
+              },
+              {
+                "name": "Магия",
+                "slug": "arcana",
+                "type": "skill"
+              },
+              {
+                "name": "Атлетика",
+                "slug": "athletics",
+                "type": "skill"
+              },
+              {
+                "name": "Обман",
+                "slug": "deception",
+                "type": "skill"
+              },
+              {
+                "name": "История",
+                "slug": "history",
+                "type": "skill"
+              },
+              {
+                "name": "Проницательность",
+                "slug": "insight",
+                "type": "skill"
+              },
+              {
+                "name": "Запугивание",
+                "slug": "intimidation",
+                "type": "skill"
+              },
+              {
+                "name": "Анализ",
+                "slug": "investigation",
+                "type": "skill"
+              },
+              {
+                "name": "Медицина",
+                "slug": "medicine",
+                "type": "skill"
+              },
+              {
+                "name": "Природа",
+                "slug": "nature",
+                "type": "skill"
+              },
+              {
+                "name": "Внимательность",
+                "slug": "perception",
+                "type": "skill"
+              },
+              {
+                "name": "Выступление",
+                "slug": "performance",
+                "type": "skill"
+              },
+              {
+                "name": "Убеждение",
+                "slug": "persuasion",
+                "type": "skill"
+              },
+              {
+                "name": "Религия",
+                "slug": "religion",
+                "type": "skill"
+              },
+              {
+                "name": "Ловкость рук",
+                "slug": "sleight-of-hand",
+                "type": "skill"
+              },
+              {
+                "name": "Скрытность",
+                "slug": "stealth",
+                "type": "skill"
+              },
+              {
+                "name": "Выживание",
+                "slug": "survival",
+                "type": "skill"
+              },
+              {
+                "name": "Алхимические принадлежности",
+                "slug": "alchemist-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Пивоваренные принадлежности",
+                "slug": "brewer-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Каллиграфические принадлежности",
+                "slug": "calligrapher-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Плотницкие инструменты",
+                "slug": "carpenter-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Картографические инструменты",
+                "slug": "cartographer-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Сапожные инструменты",
+                "slug": "cobbler-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Кухонная утварь",
+                "slug": "cook-s-utensils",
+                "type": "tool"
+              },
+              {
+                "name": "Стеклодувные инструменты",
+                "slug": "glassblower-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Ювелирные инструменты",
+                "slug": "jeweler-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Кожевенные инструменты",
+                "slug": "leatherworker-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Каменщицкие инструменты",
+                "slug": "mason-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Принадлежности художника",
+                "slug": "painter-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Гончарные инструменты",
+                "slug": "potter-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Кузнечные инструменты",
+                "slug": "smith-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Инструменты жестянщика",
+                "slug": "tinker-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Ткацкие инструменты",
+                "slug": "weaver-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Инструменты резчика по дереву",
+                "slug": "woodcarver-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Набор для грима",
+                "slug": "disguise-kit",
+                "type": "tool"
+              },
+              {
+                "name": "Набор для подделок",
+                "slug": "forgery-kit",
+                "type": "tool"
+              },
+              {
+                "name": "Кости",
+                "slug": "dice",
+                "type": "tool"
+              },
+              {
+                "name": "Драконьи шахматы",
+                "slug": "dragonchess",
+                "type": "tool"
+              },
+              {
+                "name": "Игральные карты",
+                "slug": "playing-cards",
+                "type": "tool"
+              },
+              {
+                "name": "Трёхдраконовое анте",
+                "slug": "three-dragon-ante",
+                "type": "tool"
+              },
+              {
+                "name": "Набор травника",
+                "slug": "herbalism-kit",
+                "type": "tool"
+              },
+              {
+                "name": "Волынка",
+                "slug": "bagpipes",
+                "type": "tool"
+              },
+              {
+                "name": "Барабан",
+                "slug": "drum",
+                "type": "tool"
+              },
+              {
+                "name": "Цимбалы",
+                "slug": "dulcimer",
+                "type": "tool"
+              },
+              {
+                "name": "Флейта",
+                "slug": "flute",
+                "type": "tool"
+              },
+              {
+                "name": "Рожок",
+                "slug": "horn",
+                "type": "tool"
+              },
+              {
+                "name": "Лютня",
+                "slug": "lute",
+                "type": "tool"
+              },
+              {
+                "name": "Лира",
+                "slug": "lyre",
+                "type": "tool"
+              },
+              {
+                "name": "Свирель",
+                "slug": "pan-flute",
+                "type": "tool"
+              },
+              {
+                "name": "Шалмей",
+                "slug": "shawm",
+                "type": "tool"
+              },
+              {
+                "name": "Виола",
+                "slug": "viol",
+                "type": "tool"
+              },
+              {
+                "name": "Навигационные инструменты",
+                "slug": "navigator-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Набор отравителя",
+                "slug": "poisoner-s-kit",
+                "type": "tool"
+              },
+              {
+                "name": "Воровские инструменты",
+                "slug": "thieves-tools",
+                "type": "tool"
+              }
+            ]
+          },
+          "id": "proficiencies",
+          "kind": "skill-or-tool",
+          "replace": "never"
+        }
+      ],
+      "kind": "feat",
+      "repeatable": true
+    },
+    "subcategory": "origin"
+  }
+}

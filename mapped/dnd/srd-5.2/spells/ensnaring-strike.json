@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e7a6cde94edd32b6",
+    "ru": "274cfa6dd965d13c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "ranger"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 1,
+      "name": "Ensnaring Strike",
+      "range": "Self",
+      "ritual": false,
+      "saveCondition": "Restrained",
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 bonus action",
+      "classes": [
+        "ranger"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 1,
+      "name": "Опутывающий удар",
+      "range": "На себя",
+      "ritual": false,
+      "saveCondition": "Restrained",
+      "school": "Conjuration"
+    },
+    "subcategory": "Conjuration"
+  }
+}

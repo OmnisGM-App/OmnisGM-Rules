@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "54cfc9043548cc42",
+    "ru": "b9438c9150a44b52"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "bard",
+        "cleric",
+        "paladin"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 5,
+      "materials": "a diamond worth 500+ GP, which the spell consumes",
+      "name": "Raise Dead",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "multiple"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "bard",
+        "cleric",
+        "paladin"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 5,
+      "materials": "алмаз стоимостью 500+ зм, который заклинание расходует",
+      "name": "Воскрешение мёртвых",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "multiple"
+    },
+    "subcategory": "Necromancy"
+  }
+}

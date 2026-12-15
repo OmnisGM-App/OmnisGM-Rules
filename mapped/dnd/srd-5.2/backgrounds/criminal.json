@@ -1,0 +1,292 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "29fe576376ed7a82",
+    "ru": "b17f4cb2640a1158"
+  },
+  "deps": {
+    "choice-lists/abilities": {
+      "en": "15e7a75bbf788cef",
+      "ru": "8239bc75b6a5915f"
+    },
+    "equipment/clothes-traveler-s": {
+      "en": "bfdb43cba2a839df",
+      "ru": "0a9e58e217f28408"
+    },
+    "equipment/crowbar": {
+      "en": "97ebcc82d73e1499",
+      "ru": "9fd538e31ff980be"
+    },
+    "equipment/pouch": {
+      "en": "599edce78e438a75",
+      "ru": "6cf30dd315a7b5b5"
+    },
+    "equipment/thieves-tools": {
+      "en": "d4e3c1335847b366",
+      "ru": "2d1bb36672f49a07"
+    },
+    "weapons/dagger": {
+      "en": "bc78c29f8f41d04b",
+      "ru": "53b93c41aac9012e"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "background",
+    "data": {
+      "background": {
+        "abilities": [
+          "dex",
+          "con",
+          "int"
+        ],
+        "equipment": "Choose A or B: (A) 2 Daggers, Thieves' Tools, Crowbar, 2 Pouches, Traveler's Clothes, 16 GP; or (B) 50 GP",
+        "feat": {
+          "name": "Alert",
+          "slug": "alert"
+        },
+        "kits": [
+          {
+            "coins": {
+              "gp": 16
+            },
+            "items": [
+              {
+                "count": 2,
+                "kind": "item",
+                "name": "Dagger",
+                "resource": "weapons",
+                "slug": "dagger"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Thieves' Tools",
+                "resource": "equipment",
+                "slug": "thieves-tools"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Crowbar",
+                "resource": "equipment",
+                "slug": "crowbar"
+              },
+              {
+                "count": 2,
+                "kind": "item",
+                "name": "Pouch",
+                "resource": "equipment",
+                "slug": "pouch"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Clothes, Traveler's",
+                "resource": "equipment",
+                "slug": "clothes-traveler-s"
+              }
+            ],
+            "key": "A",
+            "letter": "A"
+          },
+          {
+            "coins": {
+              "gp": 50
+            },
+            "items": [],
+            "key": "B",
+            "letter": "B"
+          }
+        ],
+        "skillIds": [
+          "Sleight of Hand",
+          "Stealth"
+        ],
+        "skills": "Sleight of Hand and Stealth",
+        "tool": "Thieves' Tools"
+      },
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Dexterity",
+                "slug": "dex",
+                "type": "ability"
+              },
+              {
+                "name": "Constitution",
+                "slug": "con",
+                "type": "ability"
+              },
+              {
+                "name": "Intelligence",
+                "slug": "int",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "dex",
+              "con",
+              "int"
+            ]
+          },
+          "id": "ability-scores",
+          "increase": [
+            {
+              "amounts": [
+                2,
+                1
+              ]
+            },
+            {
+              "amounts": [
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 20,
+          "replace": "never"
+        }
+      ],
+      "kind": "background"
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "background",
+    "data": {
+      "background": {
+        "abilities": [
+          "dex",
+          "con",
+          "int"
+        ],
+        "equipment": "Выберите A или B: (A) 2 кинжала, воровские инструменты, ломик, 2 кошеля, дорожная одежда, 16 зм; или (B) 50 зм",
+        "feat": {
+          "name": "Бдительность",
+          "slug": "alert"
+        },
+        "kits": [
+          {
+            "coins": {
+              "gp": 16
+            },
+            "items": [
+              {
+                "count": 2,
+                "kind": "item",
+                "name": "Кинжал",
+                "resource": "weapons",
+                "slug": "dagger"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Воровские инструменты",
+                "resource": "equipment",
+                "slug": "thieves-tools"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Ломик",
+                "resource": "equipment",
+                "slug": "crowbar"
+              },
+              {
+                "count": 2,
+                "kind": "item",
+                "name": "Кошель",
+                "resource": "equipment",
+                "slug": "pouch"
+              },
+              {
+                "count": 1,
+                "kind": "item",
+                "name": "Одежда, дорожная",
+                "resource": "equipment",
+                "slug": "clothes-traveler-s"
+              }
+            ],
+            "key": "A",
+            "letter": "A"
+          },
+          {
+            "coins": {
+              "gp": 50
+            },
+            "items": [],
+            "key": "B",
+            "letter": "B"
+          }
+        ],
+        "skillIds": [
+          "Sleight of Hand",
+          "Stealth"
+        ],
+        "skills": "Ловкость рук и Скрытность",
+        "tool": "Воровские инструменты"
+      },
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Ловкость",
+                "slug": "dex",
+                "type": "ability"
+              },
+              {
+                "name": "Телосложение",
+                "slug": "con",
+                "type": "ability"
+              },
+              {
+                "name": "Интеллект",
+                "slug": "int",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "dex",
+              "con",
+              "int"
+            ]
+          },
+          "id": "ability-scores",
+          "increase": [
+            {
+              "amounts": [
+                2,
+                1
+              ]
+            },
+            {
+              "amounts": [
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 20,
+          "replace": "never"
+        }
+      ],
+      "kind": "background"
+    },
+    "subcategory": null
+  }
+}

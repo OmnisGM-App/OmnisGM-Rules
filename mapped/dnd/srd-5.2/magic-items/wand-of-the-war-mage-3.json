@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "0408dc945e9e2ae1",
+    "ru": "cd0d339fdaff0429"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "by a Spellcaster",
+      "bonus": 3,
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "заклинателем",
+      "bonus": 3,
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  }
+}

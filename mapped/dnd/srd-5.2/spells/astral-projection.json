@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "5b9da85b5848a368",
+    "ru": "94ef5824f372610f"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "cleric",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Until dispelled",
+      "level": 9,
+      "materials": "for each of the spell's targets, one jacinth worth 1,000+ GP and one silver bar worth 100+ GP, all of which the spell consumes",
+      "name": "Astral Projection",
+      "range": "10 feet",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "multiple"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 hour",
+      "classes": [
+        "cleric",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "Пока не рассеяно",
+      "level": 9,
+      "materials": "для каждой цели заклинания один гиацинт стоимостью 1000+ зм и один серебряный слиток стоимостью 100+ зм, все они потребляются заклинанием",
+      "name": "Астральная проекция",
+      "range": "10 футов",
+      "ritual": false,
+      "school": "Necromancy",
+      "targets": "multiple"
+    },
+    "subcategory": "Necromancy"
+  }
+}

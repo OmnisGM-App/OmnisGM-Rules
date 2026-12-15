@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a2abef6b1a7b332d",
+    "ru": "da3d17529f2e9ecd"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "By a Sorcerer, Warlock, or Wizard",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "cone-of-cold",
+        "fireball",
+        "globe-of-invulnerability",
+        "hold-monster",
+        "levitate",
+        "lightning-bolt",
+        "magic-missile",
+        "ray-of-enfeeblement",
+        "wall-of-force"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "чародеем, колдуном или волшебником",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "cone-of-cold",
+        "fireball",
+        "globe-of-invulnerability",
+        "hold-monster",
+        "levitate",
+        "lightning-bolt",
+        "magic-missile",
+        "ray-of-enfeeblement",
+        "wall-of-force"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  }
+}

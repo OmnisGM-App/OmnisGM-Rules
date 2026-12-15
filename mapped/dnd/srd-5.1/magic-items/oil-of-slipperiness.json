@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "99bf339b07ad5a1e",
+    "ru": "5ae56f5d1d5d2c9e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Uncommon",
+      "spells": [
+        "freedom-of-movement",
+        "grease"
+      ],
+      "type": "consumable"
+    },
+    "subcategory": "Uncommon"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Uncommon",
+      "spells": [
+        "freedom-of-movement",
+        "grease"
+      ],
+      "type": "consumable"
+    },
+    "subcategory": "Uncommon"
+  }
+}

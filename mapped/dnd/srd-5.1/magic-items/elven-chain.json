@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "298790bbf84de05d",
+    "ru": "b4a1eac2fa5f44df"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Chain Shirt",
+      "rarity": "Rare",
+      "type": "armor"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "кольчужная рубаха",
+      "rarity": "Rare",
+      "type": "armor"
+    },
+    "subcategory": "Rare"
+  }
+}

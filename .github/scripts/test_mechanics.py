@@ -159,9 +159,11 @@ with tempfile.TemporaryDirectory() as tmp:
     bad_schema = {"srd-5.2/spells/broken.json": {**first, "format": 2}}
     wrong_group = {"srd-5.2/feats/odd.json": read("valid/srd52-spells-ember-burst.json")}
     (tmp / "gen-dh" / "daggerheart" / "srd-1.0" / "cards").mkdir(parents=True)
+    (tmp / "no-mapped").mkdir()
+    no_mapped = ["--mapped-root", str(tmp / "no-mapped")]  # the repo's mapper files are test_mapped.py's
     runs = {
-        "tree": (["--mechanics-root", str(tree(tmp / "gen-ok", VALID))], "src/dnd"),
-        "site": (["--mechanics-root", str(tmp / "gen-ok"), "--site-data"], "src/dnd"),
+        "tree": (["--mechanics-root", str(tree(tmp / "gen-ok", VALID)), *no_mapped], "src/dnd"),
+        "site": (["--mechanics-root", str(tmp / "gen-ok"), "--site-data", *no_mapped], "src/dnd"),
         "schema": (["--mechanics-root", str(tree(tmp / "gen-schema", bad_schema))], "src/dnd"),
         "group": (["--mechanics-root", str(tree(tmp / "gen-group", wrong_group))], "src/dnd"),
         "layout": (["--mechanics-root", str(tree(tmp / "gen-layout", {"srd-6.0/spells/a.json": first}))], "src/dnd"),

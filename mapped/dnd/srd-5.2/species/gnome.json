@@ -1,0 +1,302 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "9ebdc02e6f0b93cb",
+    "ru": "3124f312ebb061a9"
+  },
+  "deps": {
+    "choice-lists/abilities": {
+      "en": "15e7a75bbf788cef",
+      "ru": "8239bc75b6a5915f"
+    },
+    "species-lineages/gnome-forest-gnome": {
+      "en": "fda4f8265016b11a",
+      "ru": "4298e5bc5aa66f07"
+    },
+    "species-lineages/gnome-rock-gnome": {
+      "en": "8915d23e8656a52c",
+      "ru": "82774e852dfbdf84"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Humanoid",
+        "lineages": [
+          {
+            "description": {
+              "$text": "/lineage_records/0/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "minor-illusion"
+                },
+                {
+                  "level": 1,
+                  "slug": "speak-with-animals",
+                  "uses": {
+                    "count": "proficiency-bonus",
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "gnome-forest-gnome",
+            "name": "Forest Gnome",
+            "trait": "gnomish-lineage"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/1/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "mending"
+                },
+                {
+                  "level": 1,
+                  "slug": "prestidigitation"
+                }
+              ]
+            },
+            "key": "gnome-rock-gnome",
+            "name": "Rock Gnome",
+            "trait": "gnomish-lineage"
+          }
+        ],
+        "size": "Small (about 3–4 feet tall)",
+        "sizes": [
+          "Small"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "effects": [
+              {
+                "op": "setBase",
+                "target": "senses.darkvision",
+                "value": 60
+              }
+            ],
+            "key": "darkvision",
+            "name": "Darkvision"
+          },
+          {
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "gnomish-cunning",
+            "name": "Gnomish Cunning"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "species": "gnome"
+                  },
+                  "resource": "species-lineages"
+                },
+                "id": "lineage",
+                "kind": "lineage",
+                "replace": "never"
+              },
+              {
+                "count": 1,
+                "from": {
+                  "list": "abilities",
+                  "members": [
+                    {
+                      "name": "Intelligence",
+                      "slug": "int",
+                      "type": "ability"
+                    },
+                    {
+                      "name": "Wisdom",
+                      "slug": "wis",
+                      "type": "ability"
+                    },
+                    {
+                      "name": "Charisma",
+                      "slug": "cha",
+                      "type": "ability"
+                    }
+                  ],
+                  "values": [
+                    "int",
+                    "wis",
+                    "cha"
+                  ]
+                },
+                "id": "spellcasting-ability",
+                "kind": "spellcasting-ability",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "gnomish-lineage",
+            "name": "Gnomish Lineage"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Гуманоид",
+        "lineages": [
+          {
+            "description": {
+              "$text": "/lineage_records/0/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "minor-illusion"
+                },
+                {
+                  "level": 1,
+                  "slug": "speak-with-animals",
+                  "uses": {
+                    "count": "proficiency-bonus",
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "gnome-forest-gnome",
+            "name": "Лесной гном",
+            "trait": "gnomish-lineage"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/1/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "mending"
+                },
+                {
+                  "level": 1,
+                  "slug": "prestidigitation"
+                }
+              ]
+            },
+            "key": "gnome-rock-gnome",
+            "name": "Скальный гном",
+            "trait": "gnomish-lineage"
+          }
+        ],
+        "size": "Маленький (около 3–4 футов ростом)",
+        "sizes": [
+          "Small"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "effects": [
+              {
+                "op": "setBase",
+                "target": "senses.darkvision",
+                "value": 60
+              }
+            ],
+            "key": "darkvision",
+            "name": "Тёмное зрение"
+          },
+          {
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "gnomish-cunning",
+            "name": "Гномья хитрость"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "species": "gnome"
+                  },
+                  "resource": "species-lineages"
+                },
+                "id": "lineage",
+                "kind": "lineage",
+                "replace": "never"
+              },
+              {
+                "count": 1,
+                "from": {
+                  "list": "abilities",
+                  "members": [
+                    {
+                      "name": "Интеллект",
+                      "slug": "int",
+                      "type": "ability"
+                    },
+                    {
+                      "name": "Мудрость",
+                      "slug": "wis",
+                      "type": "ability"
+                    },
+                    {
+                      "name": "Харизма",
+                      "slug": "cha",
+                      "type": "ability"
+                    }
+                  ],
+                  "values": [
+                    "int",
+                    "wis",
+                    "cha"
+                  ]
+                },
+                "id": "spellcasting-ability",
+                "kind": "spellcasting-ability",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "gnomish-lineage",
+            "name": "Гномья родословная"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  }
+}

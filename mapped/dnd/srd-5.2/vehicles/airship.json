@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d810dc2acc5dd687",
+    "ru": "f6062c4f027c03c5"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "travel",
+    "data": {
+      "ac": 13,
+      "cargoTons": 1,
+      "cost": {
+        "amount": 40000,
+        "currency": "gp"
+      },
+      "crew": 10,
+      "hp": 300,
+      "passengers": 20,
+      "speed": "8 mph"
+    },
+    "subcategory": "ship"
+  },
+  "ru": {
+    "category": "travel",
+    "data": {
+      "ac": 13,
+      "cargoTons": 1,
+      "cost": {
+        "amount": 40000,
+        "currency": "gp"
+      },
+      "crew": 10,
+      "hp": 300,
+      "passengers": 20,
+      "speed": "8 миль/ч"
+    },
+    "subcategory": "ship"
+  }
+}

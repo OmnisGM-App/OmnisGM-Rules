@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "25a68ca7fcee50cb",
+    "ru": "8dd225bf39c5beab"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Any Medium or Heavy, Except Hide Armor",
+      "rarity": "Uncommon",
+      "type": "armor"
+    },
+    "subcategory": "Uncommon"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "любой Средний или Тяжёлый, кроме шкурного доспеха",
+      "rarity": "Uncommon",
+      "type": "armor"
+    },
+    "subcategory": "Uncommon"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "708694295f85f785",
+    "ru": "4993af5e5da96c4d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": false,
+      "concentration": false,
+      "duration": "Instantaneous",
+      "level": 1,
+      "materials": "a drop of water or a piece of ice",
+      "name": "Ice Knife",
+      "range": "60 feet",
+      "ritual": false,
+      "school": "Conjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Conjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "druid",
+        "sorcerer",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": false,
+      "concentration": false,
+      "duration": "Мгновенная",
+      "level": 1,
+      "materials": "капля воды или кусочек льда",
+      "name": "Ледяной нож",
+      "range": "60 футов",
+      "ritual": false,
+      "school": "Conjuration",
+      "targets": "multiple"
+    },
+    "subcategory": "Conjuration"
+  }
+}

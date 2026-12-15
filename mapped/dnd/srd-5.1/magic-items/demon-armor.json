@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "cdb778550f06f354",
+    "ru": "16a2c3ce1e8c5696"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Plate",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "remove-curse"
+      ],
+      "type": "armor"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "латный доспех",
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "remove-curse"
+      ],
+      "type": "armor"
+    },
+    "subcategory": "Very Rare"
+  }
+}

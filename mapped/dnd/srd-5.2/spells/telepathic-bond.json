@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "605a6d23d6affce1",
+    "ru": "97b9fab201c20050"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 hour",
+      "level": 5,
+      "materials": "two eggs",
+      "name": "Telepathic Bond",
+      "range": "30 feet",
+      "ritual": true,
+      "school": "Divination",
+      "targets": "multiple"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 час",
+      "level": 5,
+      "materials": "два яйца",
+      "name": "Телепатическая связь",
+      "range": "30 футов",
+      "ritual": true,
+      "school": "Divination",
+      "targets": "multiple"
+    },
+    "subcategory": "Divination"
+  }
+}

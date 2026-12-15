@@ -1,0 +1,118 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "da9c803af59caa8e",
+    "ru": "a8e7345c204515b1"
+  },
+  "deps": {
+    "choice-lists/abilities": {
+      "en": "15e7a75bbf788cef",
+      "ru": "8239bc75b6a5915f"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Intelligence",
+                "slug": "int",
+                "type": "ability"
+              },
+              {
+                "name": "Wisdom",
+                "slug": "wis",
+                "type": "ability"
+              },
+              {
+                "name": "Charisma",
+                "slug": "cha",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "int",
+              "wis",
+              "cha"
+            ]
+          },
+          "id": "ability-score",
+          "increase": [
+            {
+              "amounts": [
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 30,
+          "replace": "never"
+        }
+      ],
+      "kind": "feat",
+      "prerequisite": "Level 19+, Spellcasting Feature",
+      "prerequisiteFeature": "spellcasting",
+      "prerequisiteLevel": 19
+    },
+    "subcategory": "epic-boon"
+  },
+  "ru": {
+    "category": "feat",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "abilities",
+            "members": [
+              {
+                "name": "Интеллект",
+                "slug": "int",
+                "type": "ability"
+              },
+              {
+                "name": "Мудрость",
+                "slug": "wis",
+                "type": "ability"
+              },
+              {
+                "name": "Харизма",
+                "slug": "cha",
+                "type": "ability"
+              }
+            ],
+            "values": [
+              "int",
+              "wis",
+              "cha"
+            ]
+          },
+          "id": "ability-score",
+          "increase": [
+            {
+              "amounts": [
+                1
+              ]
+            }
+          ],
+          "kind": "ability-score",
+          "max": 30,
+          "replace": "never"
+        }
+      ],
+      "kind": "feat",
+      "prerequisite": "Уровень 19+, умение «Сотворение заклинаний»",
+      "prerequisiteFeature": "spellcasting",
+      "prerequisiteLevel": 19
+    },
+    "subcategory": "epic-boon"
+  }
+}

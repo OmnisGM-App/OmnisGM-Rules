@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "407fe4f63c0afc0b",
+    "ru": "f1a6247c21dc59f7"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "ranger",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "8 hours",
+      "level": 1,
+      "materials": "a tiny bell and a piece of fine silver wire",
+      "name": "Alarm",
+      "range": "30 feet",
+      "ritual": true,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 minute",
+      "classes": [
+        "ranger",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "8 часов",
+      "level": 1,
+      "materials": "крошечный колокольчик и кусочек тонкой серебряной проволоки",
+      "name": "Тревога",
+      "range": "30 футов",
+      "ritual": true,
+      "school": "Abjuration"
+    },
+    "subcategory": "Abjuration"
+  }
+}

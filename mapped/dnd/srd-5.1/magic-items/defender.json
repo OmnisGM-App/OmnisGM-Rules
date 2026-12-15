@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ccc41c15c650c908",
+    "ru": "73da49f7e07d4f73"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Any Sword",
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Legendary"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "любой меч",
+      "rarity": "Legendary",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Legendary"
+  }
+}

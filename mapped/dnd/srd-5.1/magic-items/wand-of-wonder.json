@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c8cc569421ed4aec",
+    "ru": "e88879dacbc03b41"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "By a Spellcaster",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "slow",
+        "faerie-fire",
+        "gust-of-wind",
+        "detect-thoughts",
+        "stinking-cloud",
+        "lightning-bolt",
+        "enlarge-reduce",
+        "darkness",
+        "fireball",
+        "invisibility"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "заклинателем",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "slow",
+        "faerie-fire",
+        "gust-of-wind",
+        "detect-thoughts",
+        "stinking-cloud",
+        "lightning-bolt",
+        "enlarge-reduce",
+        "darkness",
+        "fireball",
+        "invisibility"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  }
+}

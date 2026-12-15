@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "abe38f63b22ac39f",
+    "ru": "0dde51134b0bfaf6"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 0,
+      "name": "Guidance",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Divination",
+      "targets": "single"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 0,
+      "name": "Указание",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Divination",
+      "targets": "single"
+    },
+    "subcategory": "Divination"
+  }
+}

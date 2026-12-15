@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "887c9987c3bce8ab",
+    "ru": "8887d1f4e399256f"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Javelin",
+      "rarity": "Uncommon",
+      "type": "weapon"
+    },
+    "subcategory": "Uncommon"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "копьё",
+      "rarity": "Uncommon",
+      "type": "weapon"
+    },
+    "subcategory": "Uncommon"
+  }
+}

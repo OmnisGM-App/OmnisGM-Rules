@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c4846abe18ae307a",
+    "ru": "978be704824c49f2"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "spells": [
+        "haste"
+      ],
+      "type": "consumable"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "spells": [
+        "haste"
+      ],
+      "type": "consumable"
+    },
+    "subcategory": "Very Rare"
+  }
+}

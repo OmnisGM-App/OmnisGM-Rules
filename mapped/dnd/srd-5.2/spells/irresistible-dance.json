@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2a74c4c687f820de",
+    "ru": "7b6fd0bebf60bf22"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Concentration, up to 1 minute",
+      "level": 6,
+      "name": "Irresistible Dance",
+      "range": "30 feet",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "multiple"
+    },
+    "subcategory": "Enchantment"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "wizard"
+      ],
+      "componentM": false,
+      "componentS": false,
+      "componentV": true,
+      "concentration": true,
+      "duration": "Концентрация, до 1 минуты",
+      "level": 6,
+      "name": "Непреодолимый танец",
+      "range": "30 футов",
+      "ritual": false,
+      "school": "Enchantment",
+      "targets": "multiple"
+    },
+    "subcategory": "Enchantment"
+  }
+}

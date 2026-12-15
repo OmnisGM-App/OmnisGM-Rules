@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "039e5971eaeb52fd",
+    "ru": "8177e380bb8333e2"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Any Simple or Martial",
+      "rarity": "Uncommon",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Uncommon"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "любое простое или боевое",
+      "rarity": "Uncommon",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Uncommon"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "dd9301a6fcd28364",
+    "ru": "2cda0ad14be7e7a7"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 hour",
+      "level": 3,
+      "materials": "a miniature ziggurat",
+      "name": "Tongues",
+      "range": "Touch",
+      "ritual": false,
+      "school": "Divination",
+      "targets": "multiple"
+    },
+    "subcategory": "Divination"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "bard",
+        "cleric",
+        "sorcerer",
+        "warlock",
+        "wizard"
+      ],
+      "componentM": true,
+      "componentS": false,
+      "componentV": true,
+      "concentration": false,
+      "duration": "1 час",
+      "level": 3,
+      "materials": "миниатюрный зиккурат",
+      "name": "Языки",
+      "range": "Касание",
+      "ritual": false,
+      "school": "Divination",
+      "targets": "multiple"
+    },
+    "subcategory": "Divination"
+  }
+}

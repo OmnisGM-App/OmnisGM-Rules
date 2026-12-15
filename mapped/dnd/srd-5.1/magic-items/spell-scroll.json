@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "06ce46e49fbbb33d",
+    "ru": "062aacee418567f2"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarities": [
+        "Common",
+        "Uncommon",
+        "Rare",
+        "Very Rare",
+        "Legendary"
+      ],
+      "type": "consumable"
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarities": [
+        "Common",
+        "Uncommon",
+        "Rare",
+        "Very Rare",
+        "Legendary"
+      ],
+      "type": "consumable"
+    },
+    "subcategory": null
+  }
+}

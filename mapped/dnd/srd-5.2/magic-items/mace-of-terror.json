@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "293993bb0c1e9b58",
+    "ru": "ea5544d36546cfa8"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "Mace",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "baseItem": "булава",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "type": "weapon"
+    },
+    "subcategory": "Rare"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "dcec32ac0d37502c",
+    "ru": "c06f0e7ea73a326d"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "detect-evil-and-good",
+        "detect-magic",
+        "detect-poison-and-disease",
+        "see-invisibility"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "rarity": "Very Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "detect-evil-and-good",
+        "detect-magic",
+        "detect-poison-and-disease",
+        "see-invisibility"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Very Rare"
+  }
+}

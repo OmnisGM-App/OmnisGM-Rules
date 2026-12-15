@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "138f968426fe4ebc",
+    "ru": "8d01ebcd90b352cc"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "travel",
+    "data": {
+      "cost": {
+        "amount": 2,
+        "currency": "cp"
+      }
+    },
+    "subcategory": "food-and-drink"
+  },
+  "ru": {
+    "category": "travel",
+    "data": {
+      "cost": {
+        "amount": 2,
+        "currency": "cp"
+      }
+    },
+    "subcategory": "food-and-drink"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d0c5b5dafb15f554",
+    "ru": "60129f2ff08f795c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "magic",
+          "name": "Magic",
+          "roll": "none"
+        }
+      ],
+      "reference": true
+    },
+    "mechanics": true,
+    "subcategory": null
+  },
+  "ru": {
+    "category": "action",
+    "data": {
+      "actions": [
+        {
+          "actionType": "action",
+          "key": "magic",
+          "name": "Магия",
+          "roll": "none"
+        }
+      ],
+      "reference": true
+    },
+    "mechanics": true,
+    "subcategory": null
+  }
+}

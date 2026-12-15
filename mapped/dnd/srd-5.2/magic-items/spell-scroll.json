@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c5a35f6e15ebeac5",
+    "ru": "247adb391a23c475"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "type": "consumable"
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "type": "consumable"
+    },
+    "subcategory": null
+  }
+}

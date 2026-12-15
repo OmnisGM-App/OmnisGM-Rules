@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4cde097a3d04a6ab",
+    "ru": "00b39be4417c7e1a"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "7 days",
+      "level": 5,
+      "name": "Contagion",
+      "range": "Touch",
+      "ritual": false,
+      "saveCondition": "Poisoned",
+      "school": "Necromancy"
+    },
+    "subcategory": "Necromancy"
+  },
+  "ru": {
+    "category": "spell",
+    "data": {
+      "castingTime": "1 action",
+      "classes": [
+        "cleric",
+        "druid"
+      ],
+      "componentM": false,
+      "componentS": true,
+      "componentV": true,
+      "concentration": false,
+      "duration": "7 дней",
+      "level": 5,
+      "name": "Заражение",
+      "range": "Касание",
+      "ritual": false,
+      "saveCondition": "Poisoned",
+      "school": "Necromancy"
+    },
+    "subcategory": "Necromancy"
+  }
+}

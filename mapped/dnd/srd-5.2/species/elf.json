@@ -1,0 +1,552 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "f06f1e9cf36b3cf7",
+    "ru": "b136c364175d73cd"
+  },
+  "deps": {
+    "choice-lists/abilities": {
+      "en": "15e7a75bbf788cef",
+      "ru": "8239bc75b6a5915f"
+    },
+    "choice-lists/skills": {
+      "en": "80bad9a749f9cbf6",
+      "ru": "7d53c86b5db41f29"
+    },
+    "species-lineages/elf-drow": {
+      "en": "074f81e1ce33d710",
+      "ru": "9b053dc945ca7550"
+    },
+    "species-lineages/elf-high-elf": {
+      "en": "684cb9a29070d134",
+      "ru": "54c138b54efd024e"
+    },
+    "species-lineages/elf-wood-elf": {
+      "en": "b92817778cacd5b7",
+      "ru": "cf7de824e9dbec63"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Humanoid",
+        "lineages": [
+          {
+            "description": {
+              "$text": "/lineage_records/0/description_md"
+            },
+            "grants": {
+              "darkvision": 120,
+              "resistances": [],
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "dancing-lights"
+                },
+                {
+                  "level": 3,
+                  "slug": "faerie-fire",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                },
+                {
+                  "level": 5,
+                  "slug": "darkness",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "elf-drow",
+            "name": "Drow",
+            "trait": "elven-lineage"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "class": "wizard",
+                    "level": 0
+                  },
+                  "resource": "spells"
+                },
+                "id": "cantrip",
+                "kind": "spell",
+                "replace": "long-rest",
+                "suggest": {
+                  "slug": "prestidigitation"
+                }
+              }
+            ],
+            "description": {
+              "$text": "/lineage_records/1/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "spells": [
+                {
+                  "choice": "cantrip",
+                  "level": 1,
+                  "slug": "prestidigitation"
+                },
+                {
+                  "level": 3,
+                  "slug": "detect-magic",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                },
+                {
+                  "level": 5,
+                  "slug": "misty-step",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "elf-high-elf",
+            "name": "High Elf",
+            "trait": "elven-lineage"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/2/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "speedMin": 35,
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "druidcraft"
+                },
+                {
+                  "level": 3,
+                  "slug": "longstrider",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                },
+                {
+                  "level": 5,
+                  "slug": "pass-without-trace",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "elf-wood-elf",
+            "name": "Wood Elf",
+            "trait": "elven-lineage"
+          }
+        ],
+        "size": "Medium (about 5–6 feet tall)",
+        "sizes": [
+          "Medium"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "effects": [
+              {
+                "op": "setBase",
+                "target": "senses.darkvision",
+                "value": 60
+              }
+            ],
+            "key": "darkvision",
+            "name": "Darkvision"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "species": "elf"
+                  },
+                  "resource": "species-lineages"
+                },
+                "id": "lineage",
+                "kind": "lineage",
+                "replace": "never"
+              },
+              {
+                "count": 1,
+                "from": {
+                  "list": "abilities",
+                  "members": [
+                    {
+                      "name": "Intelligence",
+                      "slug": "int",
+                      "type": "ability"
+                    },
+                    {
+                      "name": "Wisdom",
+                      "slug": "wis",
+                      "type": "ability"
+                    },
+                    {
+                      "name": "Charisma",
+                      "slug": "cha",
+                      "type": "ability"
+                    }
+                  ],
+                  "values": [
+                    "int",
+                    "wis",
+                    "cha"
+                  ]
+                },
+                "id": "spellcasting-ability",
+                "kind": "spellcasting-ability",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "elven-lineage",
+            "name": "Elven Lineage"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "fey-ancestry",
+            "name": "Fey Ancestry"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "list": "skills",
+                  "members": [
+                    {
+                      "name": "Insight",
+                      "slug": "insight",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Perception",
+                      "slug": "perception",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Survival",
+                      "slug": "survival",
+                      "type": "skill"
+                    }
+                  ],
+                  "values": [
+                    "insight",
+                    "perception",
+                    "survival"
+                  ]
+                },
+                "id": "skill",
+                "kind": "skill",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/3/description_md"
+            },
+            "key": "keen-senses",
+            "name": "Keen Senses"
+          },
+          {
+            "description": {
+              "$text": "/traits/4/description_md"
+            },
+            "key": "trance",
+            "name": "Trance"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  },
+  "ru": {
+    "category": "species",
+    "data": {
+      "kind": "species",
+      "species": {
+        "creatureType": "Гуманоид",
+        "lineages": [
+          {
+            "description": {
+              "$text": "/lineage_records/0/description_md"
+            },
+            "grants": {
+              "darkvision": 120,
+              "resistances": [],
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "dancing-lights"
+                },
+                {
+                  "level": 3,
+                  "slug": "faerie-fire",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                },
+                {
+                  "level": 5,
+                  "slug": "darkness",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "elf-drow",
+            "name": "Дроу",
+            "trait": "elven-lineage"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "class": "wizard",
+                    "level": 0
+                  },
+                  "resource": "spells"
+                },
+                "id": "cantrip",
+                "kind": "spell",
+                "replace": "long-rest",
+                "suggest": {
+                  "slug": "prestidigitation"
+                }
+              }
+            ],
+            "description": {
+              "$text": "/lineage_records/1/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "spells": [
+                {
+                  "choice": "cantrip",
+                  "level": 1,
+                  "slug": "prestidigitation"
+                },
+                {
+                  "level": 3,
+                  "slug": "detect-magic",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                },
+                {
+                  "level": 5,
+                  "slug": "misty-step",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "elf-high-elf",
+            "name": "Высший эльф",
+            "trait": "elven-lineage"
+          },
+          {
+            "description": {
+              "$text": "/lineage_records/2/description_md"
+            },
+            "grants": {
+              "resistances": [],
+              "speedMin": 35,
+              "spells": [
+                {
+                  "level": 1,
+                  "slug": "druidcraft"
+                },
+                {
+                  "level": 3,
+                  "slug": "longstrider",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                },
+                {
+                  "level": 5,
+                  "slug": "pass-without-trace",
+                  "uses": {
+                    "count": 1,
+                    "recharge": "long-rest"
+                  }
+                }
+              ]
+            },
+            "key": "elf-wood-elf",
+            "name": "Лесной эльф",
+            "trait": "elven-lineage"
+          }
+        ],
+        "size": "Средний (около 5–6 футов ростом)",
+        "sizes": [
+          "Medium"
+        ],
+        "speed": 30,
+        "traits": [
+          {
+            "description": {
+              "$text": "/traits/0/description_md"
+            },
+            "effects": [
+              {
+                "op": "setBase",
+                "target": "senses.darkvision",
+                "value": 60
+              }
+            ],
+            "key": "darkvision",
+            "name": "Тёмное зрение"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "filter": {
+                    "species": "elf"
+                  },
+                  "resource": "species-lineages"
+                },
+                "id": "lineage",
+                "kind": "lineage",
+                "replace": "never"
+              },
+              {
+                "count": 1,
+                "from": {
+                  "list": "abilities",
+                  "members": [
+                    {
+                      "name": "Интеллект",
+                      "slug": "int",
+                      "type": "ability"
+                    },
+                    {
+                      "name": "Мудрость",
+                      "slug": "wis",
+                      "type": "ability"
+                    },
+                    {
+                      "name": "Харизма",
+                      "slug": "cha",
+                      "type": "ability"
+                    }
+                  ],
+                  "values": [
+                    "int",
+                    "wis",
+                    "cha"
+                  ]
+                },
+                "id": "spellcasting-ability",
+                "kind": "spellcasting-ability",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/1/description_md"
+            },
+            "key": "elven-lineage",
+            "name": "Эльфийская родословная"
+          },
+          {
+            "description": {
+              "$text": "/traits/2/description_md"
+            },
+            "key": "fey-ancestry",
+            "name": "Наследие фей"
+          },
+          {
+            "declaredChoices": [
+              {
+                "count": 1,
+                "from": {
+                  "list": "skills",
+                  "members": [
+                    {
+                      "name": "Проницательность",
+                      "slug": "insight",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Внимательность",
+                      "slug": "perception",
+                      "type": "skill"
+                    },
+                    {
+                      "name": "Выживание",
+                      "slug": "survival",
+                      "type": "skill"
+                    }
+                  ],
+                  "values": [
+                    "insight",
+                    "perception",
+                    "survival"
+                  ]
+                },
+                "id": "skill",
+                "kind": "skill",
+                "replace": "never"
+              }
+            ],
+            "description": {
+              "$text": "/traits/3/description_md"
+            },
+            "key": "keen-senses",
+            "name": "Острые чувства"
+          },
+          {
+            "description": {
+              "$text": "/traits/4/description_md"
+            },
+            "key": "trance",
+            "name": "Транс"
+          }
+        ],
+        "type": "Humanoid"
+      }
+    },
+    "subcategory": null
+  }
+}

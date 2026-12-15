@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "59a4a9fac37b768c",
+    "ru": "4313e3215bf47d07"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "by a Bard, Cleric, Druid, Sorcerer, Warlock, or Wizard",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "charm-person",
+        "command",
+        "comprehend-languages"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  },
+  "ru": {
+    "category": "magic-item",
+    "data": {
+      "attunementCondition": "Бардом, Жрецом, Друидом, Чародеем, Колдуном или Волшебником",
+      "rarity": "Rare",
+      "requiresAttunement": true,
+      "spells": [
+        "charm-person",
+        "command",
+        "comprehend-languages"
+      ],
+      "type": "gear"
+    },
+    "subcategory": "Rare"
+  }
+}
