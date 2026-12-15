@@ -117,10 +117,6 @@ jobs:
       - name: Unit — starting-equipment kits JSON API
         run: python3 .github/scripts/test_kits.py
 
-      # Class option lists (Table#2568): one resource per class-options feature key, each record in exactly one list.
-      - name: Unit — class option lists JSON API
-        run: python3 .github/scripts/test_option_lists.py
-
       # Record references (Table#2568): a {resource, slug} resolves to a served record and repeats its old field.
       - name: Unit — record references JSON API
         run: python3 .github/scripts/test_refs.py

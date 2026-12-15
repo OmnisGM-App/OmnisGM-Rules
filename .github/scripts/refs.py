@@ -1,9 +1,8 @@
 """`{resource, slug}` references next to the fields that name a record by slug (Table#2568, S6).
 
-Classes, subclasses, srd52 backgrounds and class options; the old fields stay. An option names its prerequisite
-options in the list resource of their feature key (option_lists.py), so references are attached before the lists.
+Classes, subclasses, srd52 backgrounds and class options; the old fields stay.
 """
-from option_lists import SOURCE as OPTIONS
+OPTIONS = "class-options"
 
 
 def ref(resource: str, slug: str | None) -> dict | None:
@@ -42,15 +41,15 @@ def attach_refs(all_data: dict) -> list[str]:
                 record["feat"]["variant_ref"] = ref("classes", record["feat"]["variant"])
                 record["tool"]["ref"] = ref("equipment", record["tool"]["slug"])
         elif resource == OPTIONS:
-            lists = {r["slug"]: r["feature"]["key"] for r in records}
+            slugs = {r["slug"] for r in records}
             for record in records:
                 record["class_ref"] = ref("classes", record["class"])
                 record["subclass_ref"] = ref("subclasses", record["subclass"])
                 prereq = record["prerequisites"]
                 if not prereq:
                     continue
-                missing = [slug for slug in prereq["options"] if slug not in lists]
+                missing = [slug for slug in prereq["options"] if slug not in slugs]
                 errors += [f"{ver}/{lang}/{OPTIONS}/{record['slug']}: prerequisite option «{slug}» is not an option"
                            for slug in missing]
-                prereq["option_refs"] = [ref(lists[slug], slug) for slug in prereq["options"] if slug in lists]
+                prereq["option_refs"] = [ref(OPTIONS, slug) for slug in prereq["options"] if slug in slugs]
     return errors
