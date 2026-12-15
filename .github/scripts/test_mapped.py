@@ -180,7 +180,9 @@ with tempfile.TemporaryDirectory() as tmp:
         "text": ["--mapped-root", str(tree(tmp / "gen-text", {"srd-5.2/weapons/club.json": mapper_file(en={**part(), "data": {"a": {"$text": "a"}}})}))],
         "noval": ["--no-validate", "--mapped-root", str(tree(tmp / "gen-noval", {"srd-5.2/weapons/club.json": {k: v for k, v in mapper_file().items() if k != "mapper"}}))],
         "layout": ["--mapped-root", str(tree(tmp / "gen-layout", {"srd-5.2/monsters/a.json": mapper_file()}))],
-        "option": ["--mapped-root", str(tree(tmp / "gen-option", {"srd-5.2/class-options/careful-spell.json": mapper_file()}))],
+        "option": ["--mapped-root", str(tree(tmp / "gen-option", {"srd-5.2/class-options/careful-spell.json": mapper_file(),
+                                                                 "srd-5.2/classes/druid.json": mapper_file(),
+                                                                 "srd-5.2/subclasses/draconic-sorcery.json": mapper_file()}))],
     }
     procs = {key: subprocess.Popen([sys.executable, str(SCRIPTS / "generate_api.py"), "--src-root", str(ROOT / "src/dnd"),
                                     "--output-dir", str(tmp / f"out-{key}"), *flags],
@@ -241,15 +243,16 @@ with tempfile.TemporaryDirectory() as tmp:
     eq("generator: a bad $text fails the run", (done["text"], "'club'" in errs["text"]), (1, True))
     eq("generator --no-validate: a file without mapper fails the run", (done["noval"], "no mapper" in errs["noval"]), (1, True))
     eq("generator: a bad layout fails the run", (done["layout"], "has no mapper for «monsters»" in errs["layout"]), (1, True))
-    eq("generator: a class option file passes validation in class-options and in its option list",
+    eq("generator: class, subclass and class option files pass validation, the option list included",
        (done["option"], errs["option"][-300:] if done["option"] else ""), (0, ""))
     if done["option"] == 0:
         opt = tmp / "out-option"
         for lang in ("en", "ru"):
-            for resource in ("class-options", "metamagic"):
+            for resource, slug in (("class-options", "careful-spell"), ("metamagic", "careful-spell"),
+                                   ("classes", "druid"), ("subclasses", "draconic-sorcery")):
                 served = {r["slug"]: r for r in json.loads((opt / "dnd" / "srd52" / lang / resource / "all.json").read_text(encoding="utf-8"))}
-                eq(f"inline: careful-spell in {resource} carries its file's {lang} part",
-                   served["careful-spell"].get("mapped"), served_key(mapper_file(), lang))
+                eq(f"inline: {slug} in {resource} carries its file's {lang} part",
+                   served[slug].get("mapped"), served_key(mapper_file(), lang))
         eq("generator: an option list's schema page allows mapped once class-options carries files",
            "&quot;mapped&quot;" in (opt / "dnd/srd52/en/eldritch-invocations/index.html").read_text(encoding="utf-8"), True)
 
