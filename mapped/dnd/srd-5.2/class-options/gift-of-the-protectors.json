@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e1384bdcf326037d",
+    "ru": "94ab7cc414d1a211"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "warlock",
+      "feature": {
+        "key": "eldritch-invocations",
+        "level": 1,
+        "name": "Eldritch Invocations"
+      },
+      "prerequisite": {
+        "level": 9,
+        "options": [
+          "pact-of-the-tome"
+        ],
+        "text": "Level 9+ Warlock, Pact of the Tome Invocation"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "warlock/eldritch-invocations"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "warlock",
+      "feature": {
+        "key": "eldritch-invocations",
+        "level": 1,
+        "name": "Таинственные воззвания"
+      },
+      "prerequisite": {
+        "level": 9,
+        "options": [
+          "pact-of-the-tome"
+        ],
+        "text": "Колдун 9-го уровня или выше, воззвание Договор гримуара"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "warlock/eldritch-invocations"
+  }
+}

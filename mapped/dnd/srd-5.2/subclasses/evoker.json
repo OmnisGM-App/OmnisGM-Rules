@@ -1,0 +1,155 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c3322a1f489eef8b",
+    "ru": "e940c4f9ce5001f5"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [],
+      "class": "wizard",
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "from": {
+                "filter": {
+                  "class": "wizard",
+                  "max_level": 2,
+                  "school": "evocation"
+                },
+                "resource": "spells"
+              },
+              "id": "spells",
+              "kind": "spell",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Evocation Savant"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Potent Cantrip"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 6,
+          "name": "Sculpt Spells"
+        },
+        {
+          "damageBonuses": [
+            {
+              "ability": "int",
+              "appliesTo": "spell",
+              "rolls": "one",
+              "spells": {
+                "class": "wizard",
+                "school": "evocation"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 10,
+          "name": "Empowered Evocation"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 14,
+          "name": "Overchannel"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [],
+      "class": "wizard",
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "from": {
+                "filter": {
+                  "class": "wizard",
+                  "max_level": 2,
+                  "school": "evocation"
+                },
+                "resource": "spells"
+              },
+              "id": "spells",
+              "kind": "spell",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Знаток воплощения"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Мощный заговор"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 6,
+          "name": "Формирование заклинаний"
+        },
+        {
+          "damageBonuses": [
+            {
+              "ability": "int",
+              "appliesTo": "spell",
+              "rolls": "one",
+              "spells": {
+                "class": "wizard",
+                "school": "evocation"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 10,
+          "name": "Усиленное воплощение"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 14,
+          "name": "Перенаполнение"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  }
+}

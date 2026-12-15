@@ -1,0 +1,344 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "b58a34f1ab7d465f",
+    "ru": "075bd56109f3a41d"
+  },
+  "deps": {
+    "choice-lists/damage-types": {
+      "en": "cce418d0734cbd1c",
+      "ru": "9c8dfb11b9d213f3"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "level": 3,
+          "spells": [
+            "burning-hands",
+            "command",
+            "scorching-ray",
+            "suggestion"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "fireball",
+            "stinking-cloud"
+          ]
+        },
+        {
+          "level": 7,
+          "spells": [
+            "fire-shield",
+            "wall-of-fire"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "geas",
+            "insect-plague"
+          ]
+        }
+      ],
+      "class": "warlock",
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Dark One's Blessing"
+        },
+        {
+          "alwaysPrepared": true,
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Fiend Spells"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 6,
+          "name": "Dark One's Own Luck"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "list": "damage-types",
+                "members": [
+                  {
+                    "name": "Acid",
+                    "slug": "acid",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Bludgeoning",
+                    "slug": "bludgeoning",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Cold",
+                    "slug": "cold",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Fire",
+                    "slug": "fire",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Lightning",
+                    "slug": "lightning",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Necrotic",
+                    "slug": "necrotic",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Piercing",
+                    "slug": "piercing",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Poison",
+                    "slug": "poison",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Psychic",
+                    "slug": "psychic",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Radiant",
+                    "slug": "radiant",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Slashing",
+                    "slug": "slashing",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Thunder",
+                    "slug": "thunder",
+                    "type": "damage-type"
+                  }
+                ],
+                "values": [
+                  "acid",
+                  "bludgeoning",
+                  "cold",
+                  "fire",
+                  "lightning",
+                  "necrotic",
+                  "piercing",
+                  "poison",
+                  "psychic",
+                  "radiant",
+                  "slashing",
+                  "thunder"
+                ]
+              },
+              "id": "damage-type",
+              "kind": "damage-type",
+              "replace": "short-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 10,
+          "name": "Fiendish Resilience"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 14,
+          "name": "Hurl Through Hell"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "level": 3,
+          "spells": [
+            "burning-hands",
+            "command",
+            "scorching-ray",
+            "suggestion"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "fireball",
+            "stinking-cloud"
+          ]
+        },
+        {
+          "level": 7,
+          "spells": [
+            "fire-shield",
+            "wall-of-fire"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "geas",
+            "insect-plague"
+          ]
+        }
+      ],
+      "class": "warlock",
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Благословение тёмного"
+        },
+        {
+          "alwaysPrepared": true,
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Заклинания исчадия"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 6,
+          "name": "Собственная удача тёмного"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "list": "damage-types",
+                "members": [
+                  {
+                    "name": "Кислота",
+                    "slug": "acid",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Дробящий",
+                    "slug": "bludgeoning",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Холод",
+                    "slug": "cold",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Огонь",
+                    "slug": "fire",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Электричество",
+                    "slug": "lightning",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Некротический",
+                    "slug": "necrotic",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Колющий",
+                    "slug": "piercing",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Яд",
+                    "slug": "poison",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Психический",
+                    "slug": "psychic",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Излучение",
+                    "slug": "radiant",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Рубящий",
+                    "slug": "slashing",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Гром",
+                    "slug": "thunder",
+                    "type": "damage-type"
+                  }
+                ],
+                "values": [
+                  "acid",
+                  "bludgeoning",
+                  "cold",
+                  "fire",
+                  "lightning",
+                  "necrotic",
+                  "piercing",
+                  "poison",
+                  "psychic",
+                  "radiant",
+                  "slashing",
+                  "thunder"
+                ]
+              },
+              "id": "damage-type",
+              "kind": "damage-type",
+              "replace": "short-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 10,
+          "name": "Дьявольская стойкость"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 14,
+          "name": "Низвержение в ад"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  }
+}

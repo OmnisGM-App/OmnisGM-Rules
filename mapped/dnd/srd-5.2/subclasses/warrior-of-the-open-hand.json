@@ -1,0 +1,87 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "1db6e134ec736af9",
+    "ru": "ad98d000f5f1f38f"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [],
+      "class": "monk",
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Open Hand Technique"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 6,
+          "name": "Wholeness of Body"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 11,
+          "name": "Fleet Step"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 17,
+          "name": "Quivering Palm"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [],
+      "class": "monk",
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Техника открытой ладони"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 6,
+          "name": "Целостность тела"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 11,
+          "name": "Стремительный шаг"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 17,
+          "name": "Длань дрожи"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  }
+}

@@ -1,0 +1,1346 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "5625f3595021e489",
+    "ru": "5ca1af03b9b09eda"
+  },
+  "deps": {
+    "armor/chain-mail": {
+      "en": "971f67b00e10f3ec",
+      "ru": "d998595855b7eb2d"
+    },
+    "armor/studded-leather-armor": {
+      "en": "32c9ceda2de9596e",
+      "ru": "a19bddffba91c32d"
+    },
+    "equipment/arrows": {
+      "en": "9dc3317c84af073b",
+      "ru": "adfc565467f079c8"
+    },
+    "equipment/dungeoneer-s-pack": {
+      "en": "12e410664a04358f",
+      "ru": "38fa9dd222d591a5"
+    },
+    "equipment/quiver": {
+      "en": "d9a91489ca115f95",
+      "ru": "d73558edb412f500"
+    },
+    "weapons/flail": {
+      "en": "4acf18367212d520",
+      "ru": "098f84d887a0adec"
+    },
+    "weapons/greatsword": {
+      "en": "ad8e8a9d918159e3",
+      "ru": "b5a7ccb09ffd9068"
+    },
+    "weapons/javelin": {
+      "en": "dfdb39a42117dfc8",
+      "ru": "1654000329ccad75"
+    },
+    "weapons/longbow": {
+      "en": "ce19c2cf1bf4f3d0",
+      "ru": "6fd84c8b998708e5"
+    },
+    "weapons/scimitar": {
+      "en": "afd5aafed8ae1fbf",
+      "ru": "39be58543eb4b661"
+    },
+    "weapons/shortsword": {
+      "en": "fdf00d94708e3dd9",
+      "ru": "f60c14c6839a9c1b"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "category": "fighting_style"
+                },
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "level",
+              "suggest": {
+                "slug": "defense"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Fighting Style"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Second Wind"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 3,
+              "counts": [
+                {
+                  "count": 3,
+                  "level": 1
+                },
+                {
+                  "count": 4,
+                  "level": 4
+                },
+                {
+                  "count": 5,
+                  "level": 10
+                },
+                {
+                  "count": 6,
+                  "level": 16
+                }
+              ],
+              "from": {
+                "filter": {},
+                "resource": "weapons"
+              },
+              "id": "weapons",
+              "kind": "weapon-mastery",
+              "replace": "long-rest",
+              "replaceCount": "one"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 1,
+          "name": "Weapon Mastery"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Action Surge"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Tactical Mind"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "fighter"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Fighter Subclass"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                6,
+                8,
+                12,
+                14,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 4,
+          "name": "Ability Score Improvement"
+        },
+        {
+          "attacks": {
+            "count": 2,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 5,
+          "name": "Extra Attack"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 5,
+          "name": "Tactical Shift"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 9,
+          "name": "Indomitable"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 9,
+          "name": "Tactical Master"
+        },
+        {
+          "attacks": {
+            "count": 3,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 11,
+          "name": "Two Extra Attacks"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 13,
+          "name": "Studied Attacks"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-combat-prowess"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/13/description_md"
+          },
+          "level": 19,
+          "name": "Epic Boon"
+        },
+        {
+          "attacks": {
+            "count": 4,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/14/description_md"
+          },
+          "level": 20,
+          "name": "Three Extra Attacks"
+        }
+      ],
+      "hitDie": 10,
+      "kits": [
+        {
+          "coins": {
+            "gp": 4
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Chain Mail",
+              "resource": "armor",
+              "slug": "chain-mail"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Greatsword",
+              "resource": "weapons",
+              "slug": "greatsword"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Flail",
+              "resource": "weapons",
+              "slug": "flail"
+            },
+            {
+              "count": 8,
+              "kind": "item",
+              "name": "Javelin",
+              "resource": "weapons",
+              "slug": "javelin"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Dungeoneer's Pack",
+              "resource": "equipment",
+              "slug": "dungeoneer-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "A"
+        },
+        {
+          "coins": {
+            "gp": 11
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Studded Leather Armor",
+              "resource": "armor",
+              "slug": "studded-leather-armor"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Scimitar",
+              "resource": "weapons",
+              "slug": "scimitar"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Shortsword",
+              "resource": "weapons",
+              "slug": "shortsword"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Longbow",
+              "resource": "weapons",
+              "slug": "longbow"
+            },
+            {
+              "count": 20,
+              "kind": "item",
+              "name": "Arrows",
+              "resource": "ammunition",
+              "slug": "arrows"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Quiver",
+              "resource": "equipment",
+              "slug": "quiver"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Dungeoneer's Pack",
+              "resource": "equipment",
+              "slug": "dungeoneer-s-pack"
+            }
+          ],
+          "key": "B",
+          "letter": "B"
+        },
+        {
+          "coins": {
+            "gp": 155
+          },
+          "items": [],
+          "key": "C",
+          "letter": "C"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "training with Light and Medium armor and Shields"
+        },
+        "weapons": {
+          "categories": [
+            "martial"
+          ],
+          "other": "",
+          "text": "proficiency with Martial weapons"
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "str",
+          "dex"
+        ],
+        "require": "any",
+        "text": "Strength or Dexterity"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "heavy",
+            "shield"
+          ],
+          "other": "",
+          "text": "Light, Medium, and Heavy armor and Shields"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "acrobatics",
+            "animal-handling",
+            "athletics",
+            "history",
+            "insight",
+            "intimidation",
+            "persuasion",
+            "perception",
+            "survival"
+          ],
+          "text": "Choose 2: Acrobatics, Animal Handling, Athletics, History, Insight, Intimidation, Persuasion, Perception, or Survival"
+        },
+        "weapons": {
+          "categories": [
+            "simple",
+            "martial"
+          ],
+          "other": "",
+          "text": "Simple and Martial weapons"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "second-wind",
+            "name": "Second Wind"
+          },
+          {
+            "key": "weapon-mastery",
+            "name": "Weapon Mastery"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Fighting Style",
+              "Second Wind",
+              "Weapon Mastery"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "values": {
+              "second-wind": "2",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Action Surge (one use)",
+              "Tactical Mind"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "values": {
+              "second-wind": "2",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Fighter Subclass"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "values": {
+              "second-wind": "2",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "values": {
+              "second-wind": "3",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Extra Attack",
+              "Tactical Shift"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "values": {
+              "second-wind": "3",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "values": {
+              "second-wind": "3",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "values": {
+              "second-wind": "3",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "values": {
+              "second-wind": "3",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Indomitable (one use)",
+              "Tactical Master"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "values": {
+              "second-wind": "3",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "5"
+            }
+          },
+          {
+            "features": [
+              "Two Extra Attacks"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "5"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "5"
+            }
+          },
+          {
+            "features": [
+              "Indomitable (two uses)",
+              "Studied Attacks"
+            ],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "5"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "5"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "5"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "6"
+            }
+          },
+          {
+            "features": [
+              "Action Surge (two uses)",
+              "Indomitable (three uses)"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "6"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "6"
+            }
+          },
+          {
+            "features": [
+              "Epic Boon"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "6"
+            }
+          },
+          {
+            "features": [
+              "Three Extra Attacks"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "6"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "str",
+        "con"
+      ],
+      "startingEquipment": "Choose A, B, or C: (A) Chain Mail, Greatsword, Flail, 8 Javelins, Dungeoneer's Pack, and 4 GP; (B) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Dungeoneer's Pack, and 11 GP; or (C) 155 GP"
+    },
+    "subcategory": "base-class"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "category": "fighting_style"
+                },
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "level",
+              "suggest": {
+                "slug": "defense"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Боевой стиль"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Второе дыхание"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 3,
+              "counts": [
+                {
+                  "count": 3,
+                  "level": 1
+                },
+                {
+                  "count": 4,
+                  "level": 4
+                },
+                {
+                  "count": 5,
+                  "level": 10
+                },
+                {
+                  "count": 6,
+                  "level": 16
+                }
+              ],
+              "from": {
+                "filter": {},
+                "resource": "weapons"
+              },
+              "id": "weapons",
+              "kind": "weapon-mastery",
+              "replace": "long-rest",
+              "replaceCount": "one"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 1,
+          "name": "Мастерство оружия"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Всплеск действий"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Тактический ум"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "fighter"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Подкласс воина"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                6,
+                8,
+                12,
+                14,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 4,
+          "name": "Увеличение характеристики"
+        },
+        {
+          "attacks": {
+            "count": 2,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 5,
+          "name": "Дополнительная атака"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 5,
+          "name": "Тактический манёвр"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 9,
+          "name": "Несгибаемый"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 9,
+          "name": "Тактическое мастерство"
+        },
+        {
+          "attacks": {
+            "count": 3,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 11,
+          "name": "Две дополнительные атаки"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 13,
+          "name": "Изученные атаки"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-combat-prowess"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/13/description_md"
+          },
+          "level": 19,
+          "name": "Эпический дар"
+        },
+        {
+          "attacks": {
+            "count": 4,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/14/description_md"
+          },
+          "level": 20,
+          "name": "Три дополнительные атаки"
+        }
+      ],
+      "hitDie": 10,
+      "kits": [
+        {
+          "coins": {
+            "gp": 4
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Кольчуга",
+              "resource": "armor",
+              "slug": "chain-mail"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Двуручный меч",
+              "resource": "weapons",
+              "slug": "greatsword"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Цеп",
+              "resource": "weapons",
+              "slug": "flail"
+            },
+            {
+              "count": 8,
+              "kind": "item",
+              "name": "Метательное копьё",
+              "resource": "weapons",
+              "slug": "javelin"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор исследователя подземелий",
+              "resource": "equipment",
+              "slug": "dungeoneer-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "А"
+        },
+        {
+          "coins": {
+            "gp": 11
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Проклёпанный кожаный доспех",
+              "resource": "armor",
+              "slug": "studded-leather-armor"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Скимитар",
+              "resource": "weapons",
+              "slug": "scimitar"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Короткий меч",
+              "resource": "weapons",
+              "slug": "shortsword"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Длинный лук",
+              "resource": "weapons",
+              "slug": "longbow"
+            },
+            {
+              "count": 20,
+              "kind": "item",
+              "name": "Стрелы",
+              "resource": "ammunition",
+              "slug": "arrows"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Колчан",
+              "resource": "equipment",
+              "slug": "quiver"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор исследователя подземелий",
+              "resource": "equipment",
+              "slug": "dungeoneer-s-pack"
+            }
+          ],
+          "key": "B",
+          "letter": "Б"
+        },
+        {
+          "coins": {
+            "gp": 155
+          },
+          "items": [],
+          "key": "C",
+          "letter": "В"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "владение Лёгкими и Средними доспехами, а также щитами"
+        },
+        "weapons": {
+          "categories": [
+            "martial"
+          ],
+          "other": "",
+          "text": "владение воинским оружием"
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "str",
+          "dex"
+        ],
+        "require": "any",
+        "text": "Сила или Ловкость"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "heavy",
+            "shield"
+          ],
+          "other": "",
+          "text": "Лёгкие, Средние и Тяжёлые доспехи, щиты"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "acrobatics",
+            "animal-handling",
+            "athletics",
+            "history",
+            "insight",
+            "intimidation",
+            "persuasion",
+            "perception",
+            "survival"
+          ],
+          "text": "Выберите 2: Акробатика, Уход за животными, Атлетика, История, Проницательность, Запугивание, Убеждение, Внимательность или Выживание"
+        },
+        "weapons": {
+          "categories": [
+            "simple",
+            "martial"
+          ],
+          "other": "",
+          "text": "Простое и воинское оружие"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "second-wind",
+            "name": "Второе дыхание"
+          },
+          {
+            "key": "weapon-mastery",
+            "name": "Мастерство оружия"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Боевой стиль",
+              "Второе дыхание",
+              "Мастерство оружия"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "values": {
+              "second-wind": "2",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Всплеск действий (одно использование)",
+              "Тактический ум"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "values": {
+              "second-wind": "2",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Подкласс воина"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "values": {
+              "second-wind": "2",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "values": {
+              "second-wind": "3",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Дополнительная атака",
+              "Тактический манёвр"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "values": {
+              "second-wind": "3",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "values": {
+              "second-wind": "3",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "values": {
+              "second-wind": "3",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "values": {
+              "second-wind": "3",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Несгибаемый (одно использование)",
+              "Тактическое мастерство"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "values": {
+              "second-wind": "3",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "5"
+            }
+          },
+          {
+            "features": [
+              "Две дополнительные атаки"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "5"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "5"
+            }
+          },
+          {
+            "features": [
+              "Несгибаемый (два использования)",
+              "Изученные атаки"
+            ],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "5"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "5"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "5"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "6"
+            }
+          },
+          {
+            "features": [
+              "Всплеск действий (два использования)",
+              "Несгибаемый (три)"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "6"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "6"
+            }
+          },
+          {
+            "features": [
+              "Эпический дар"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "6"
+            }
+          },
+          {
+            "features": [
+              "Три дополнительные атаки"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "values": {
+              "second-wind": "4",
+              "weapon-mastery": "6"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "str",
+        "con"
+      ],
+      "startingEquipment": "Выберите А, Б или В: (А) Кольчуга, двуручный меч, цеп, 8 дротиков, набор исследователя подземелий и 4 зм; (Б) Проклёпанный кожаный доспех, скимитар, короткий меч, длинный лук, 20 стрел, колчан, набор исследователя подземелий и 11 зм; или (В) 155 зм"
+    },
+    "subcategory": "base-class"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "d07468823e15683d",
+    "ru": "6dba7e66f56f3ba9"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "cleric",
+      "feature": {
+        "key": "blessed-strikes",
+        "level": 7,
+        "name": "Blessed Strikes"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "cleric/blessed-strikes"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "cleric",
+      "feature": {
+        "key": "blessed-strikes",
+        "level": 7,
+        "name": "Благословенные удары"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "cleric/blessed-strikes"
+  }
+}

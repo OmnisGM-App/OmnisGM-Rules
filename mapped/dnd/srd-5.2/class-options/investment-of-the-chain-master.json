@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ee4b2c859c8a2671",
+    "ru": "975ad04040453b2f"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "warlock",
+      "feature": {
+        "key": "eldritch-invocations",
+        "level": 1,
+        "name": "Eldritch Invocations"
+      },
+      "prerequisite": {
+        "level": 5,
+        "options": [
+          "pact-of-the-chain"
+        ],
+        "text": "Level 5+ Warlock, Pact of the Chain Invocation"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "warlock/eldritch-invocations"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "warlock",
+      "feature": {
+        "key": "eldritch-invocations",
+        "level": 1,
+        "name": "Таинственные воззвания"
+      },
+      "prerequisite": {
+        "level": 5,
+        "options": [
+          "pact-of-the-chain"
+        ],
+        "text": "Колдун 5-го уровня или выше, воззвание Договор цепи"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "warlock/eldritch-invocations"
+  }
+}

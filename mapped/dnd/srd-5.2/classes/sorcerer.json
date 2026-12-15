@@ -1,0 +1,1736 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "5e7808bc16269d99",
+    "ru": "3d8bf801d9b8bb9e"
+  },
+  "deps": {
+    "equipment/crystal": {
+      "en": "17df2599c7ca1770",
+      "ru": "515bf45cd3ffe640"
+    },
+    "equipment/dungeoneer-s-pack": {
+      "en": "12e410664a04358f",
+      "ru": "38fa9dd222d591a5"
+    },
+    "weapons/dagger": {
+      "en": "bc78c29f8f41d04b",
+      "ru": "53b93c41aac9012e"
+    },
+    "weapons/spear": {
+      "en": "4d5da27dfc8f2f0a",
+      "ru": "148d20066daec4d4"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 4,
+              "counts": [
+                {
+                  "count": 4,
+                  "level": 1
+                },
+                {
+                  "count": 5,
+                  "level": 4
+                },
+                {
+                  "count": 6,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "sorcerer",
+                  "level": 0
+                },
+                "resource": "spells"
+              },
+              "id": "cantrips",
+              "kind": "spell",
+              "replace": "level"
+            },
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 4,
+                  "level": 2
+                },
+                {
+                  "count": 6,
+                  "level": 3
+                },
+                {
+                  "count": 7,
+                  "level": 4
+                },
+                {
+                  "count": 9,
+                  "level": 5
+                },
+                {
+                  "count": 10,
+                  "level": 6
+                },
+                {
+                  "count": 11,
+                  "level": 7
+                },
+                {
+                  "count": 12,
+                  "level": 8
+                },
+                {
+                  "count": 14,
+                  "level": 9
+                },
+                {
+                  "count": 15,
+                  "level": 10
+                },
+                {
+                  "count": 16,
+                  "level": 11
+                },
+                {
+                  "count": 17,
+                  "level": 13
+                },
+                {
+                  "count": 18,
+                  "level": 15
+                },
+                {
+                  "count": 19,
+                  "level": 17
+                },
+                {
+                  "count": 20,
+                  "level": 18
+                },
+                {
+                  "count": 21,
+                  "level": 19
+                },
+                {
+                  "count": 22,
+                  "level": 20
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "sorcerer",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "level"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Spellcasting"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Innate Sorcery"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 2,
+          "name": "Font of Magic",
+          "uses": {
+            "column": "sorcery-points",
+            "count": 2,
+            "recharge": "long-rest"
+          }
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 2
+                },
+                {
+                  "count": 4,
+                  "level": 10
+                },
+                {
+                  "count": 6,
+                  "level": 17
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "sorcerer",
+                  "feature": "metamagic"
+                },
+                "resource": "class-options"
+              },
+              "id": "options",
+              "kind": "option",
+              "replace": "level"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Metamagic"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "sorcerer"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 3,
+          "name": "Sorcerer Subclass"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 4,
+          "name": "Ability Score Improvement"
+        },
+        {
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 5,
+          "name": "Sorcerous Restoration"
+        },
+        {
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 7,
+          "name": "Sorcery Incarnate"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-dimensional-travel"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 19,
+          "name": "Epic Boon"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 20,
+          "name": "Arcane Apotheosis"
+        }
+      ],
+      "hitDie": 6,
+      "kits": [
+        {
+          "coins": {
+            "gp": 28
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Spear",
+              "resource": "weapons",
+              "slug": "spear"
+            },
+            {
+              "count": 2,
+              "kind": "item",
+              "name": "Dagger",
+              "resource": "weapons",
+              "slug": "dagger"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Crystal",
+              "resource": "equipment",
+              "slug": "crystal"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Dungeoneer's Pack",
+              "resource": "equipment",
+              "slug": "dungeoneer-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "A"
+        },
+        {
+          "coins": {
+            "gp": 50
+          },
+          "items": [],
+          "key": "B",
+          "letter": "B"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        },
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "cha"
+        ],
+        "require": "all",
+        "text": "Charisma"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [],
+          "other": "",
+          "text": "None"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "arcana",
+            "deception",
+            "insight",
+            "intimidation",
+            "persuasion",
+            "religion"
+          ],
+          "text": "Choose 2: Arcana, Deception, Insight, Intimidation, Persuasion, or Religion"
+        },
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "",
+          "text": "Simple weapons"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "sorcery-points",
+            "name": "Sorcery Points"
+          },
+          {
+            "key": "cantrips",
+            "name": "Cantrips"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Prepared Spells"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Spellcasting",
+              "Innate Sorcery"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "2",
+              "sorcery-points": "—"
+            }
+          },
+          {
+            "features": [
+              "Font of Magic",
+              "Metamagic"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "4",
+              "sorcery-points": "2"
+            }
+          },
+          {
+            "features": [
+              "Sorcerer Subclass"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "6",
+              "sorcery-points": "3"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "7",
+              "sorcery-points": "4"
+            }
+          },
+          {
+            "features": [
+              "Sorcerous Restoration"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "9",
+              "sorcery-points": "5"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "10",
+              "sorcery-points": "6"
+            }
+          },
+          {
+            "features": [
+              "Sorcery Incarnate"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "11",
+              "sorcery-points": "7"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "12",
+              "sorcery-points": "8"
+            }
+          },
+          {
+            "features": [],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "14",
+              "sorcery-points": "9"
+            }
+          },
+          {
+            "features": [
+              "Metamagic"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "15",
+              "sorcery-points": "10"
+            }
+          },
+          {
+            "features": [],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "16",
+              "sorcery-points": "11"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "16",
+              "sorcery-points": "12"
+            }
+          },
+          {
+            "features": [],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "17",
+              "sorcery-points": "13"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "17",
+              "sorcery-points": "14"
+            }
+          },
+          {
+            "features": [],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "18",
+              "sorcery-points": "15"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "18",
+              "sorcery-points": "16"
+            }
+          },
+          {
+            "features": [
+              "Metamagic"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "19",
+              "sorcery-points": "17"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "20",
+              "sorcery-points": "18"
+            }
+          },
+          {
+            "features": [
+              "Epic Boon"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "21",
+              "sorcery-points": "19"
+            }
+          },
+          {
+            "features": [
+              "Arcane Apotheosis"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "22",
+              "sorcery-points": "20"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "con",
+        "cha"
+      ],
+      "spellcasting": {
+        "ability": "cha",
+        "caster": "full",
+        "changeCount": "one",
+        "changeOn": "level_up",
+        "feature": "Spellcasting",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "standard"
+      },
+      "startingEquipment": "Choose A or B: (A) Spear, 2 Daggers, Arcane Focus (crystal), Dungeoneer's Pack, and 28 GP; or (B) 50 GP"
+    },
+    "subcategory": "base-class"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 4,
+              "counts": [
+                {
+                  "count": 4,
+                  "level": 1
+                },
+                {
+                  "count": 5,
+                  "level": 4
+                },
+                {
+                  "count": 6,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "sorcerer",
+                  "level": 0
+                },
+                "resource": "spells"
+              },
+              "id": "cantrips",
+              "kind": "spell",
+              "replace": "level"
+            },
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 4,
+                  "level": 2
+                },
+                {
+                  "count": 6,
+                  "level": 3
+                },
+                {
+                  "count": 7,
+                  "level": 4
+                },
+                {
+                  "count": 9,
+                  "level": 5
+                },
+                {
+                  "count": 10,
+                  "level": 6
+                },
+                {
+                  "count": 11,
+                  "level": 7
+                },
+                {
+                  "count": 12,
+                  "level": 8
+                },
+                {
+                  "count": 14,
+                  "level": 9
+                },
+                {
+                  "count": 15,
+                  "level": 10
+                },
+                {
+                  "count": 16,
+                  "level": 11
+                },
+                {
+                  "count": 17,
+                  "level": 13
+                },
+                {
+                  "count": 18,
+                  "level": 15
+                },
+                {
+                  "count": 19,
+                  "level": 17
+                },
+                {
+                  "count": 20,
+                  "level": 18
+                },
+                {
+                  "count": 21,
+                  "level": 19
+                },
+                {
+                  "count": 22,
+                  "level": 20
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "sorcerer",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "level"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Сотворение заклинаний"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Врождённое чародейство"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 2,
+          "name": "Источник магии",
+          "uses": {
+            "column": "sorcery-points",
+            "count": 2,
+            "recharge": "long-rest"
+          }
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 2
+                },
+                {
+                  "count": 4,
+                  "level": 10
+                },
+                {
+                  "count": 6,
+                  "level": 17
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "sorcerer",
+                  "feature": "metamagic"
+                },
+                "resource": "class-options"
+              },
+              "id": "options",
+              "kind": "option",
+              "replace": "level"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Метамагия"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "sorcerer"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 3,
+          "name": "Подкласс чародея"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 4,
+          "name": "Увеличение характеристики"
+        },
+        {
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 5,
+          "name": "Чародейское восстановление"
+        },
+        {
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 7,
+          "name": "Воплощение чародейства"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-dimensional-travel"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 19,
+          "name": "Эпический дар"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 20,
+          "name": "Магический апофеоз"
+        }
+      ],
+      "hitDie": 6,
+      "kits": [
+        {
+          "coins": {
+            "gp": 28
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Копьё",
+              "resource": "weapons",
+              "slug": "spear"
+            },
+            {
+              "count": 2,
+              "kind": "item",
+              "name": "Кинжал",
+              "resource": "weapons",
+              "slug": "dagger"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Кристалл",
+              "resource": "equipment",
+              "slug": "crystal"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор исследователя подземелий",
+              "resource": "equipment",
+              "slug": "dungeoneer-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "А"
+        },
+        {
+          "coins": {
+            "gp": 50
+          },
+          "items": [],
+          "key": "B",
+          "letter": "Б"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        },
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "cha"
+        ],
+        "require": "all",
+        "text": "Харизма"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [],
+          "other": "",
+          "text": "Нет"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "arcana",
+            "deception",
+            "insight",
+            "intimidation",
+            "persuasion",
+            "religion"
+          ],
+          "text": "Выберите 2: Магия, Обман, Проницательность, Запугивание, Убеждение или Религия"
+        },
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "",
+          "text": "Простое оружие"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "sorcery-points",
+            "name": "Очки чародейства"
+          },
+          {
+            "key": "cantrips",
+            "name": "Заговоры"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Подготовленные заклинания"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Сотворение заклинаний",
+              "Врождённое чародейство"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "2",
+              "sorcery-points": "—"
+            }
+          },
+          {
+            "features": [
+              "Источник магии",
+              "Метамагия"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "4",
+              "sorcery-points": "2"
+            }
+          },
+          {
+            "features": [
+              "Подкласс чародея"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "6",
+              "sorcery-points": "3"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "7",
+              "sorcery-points": "4"
+            }
+          },
+          {
+            "features": [
+              "Чародейское восстановление"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "9",
+              "sorcery-points": "5"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "10",
+              "sorcery-points": "6"
+            }
+          },
+          {
+            "features": [
+              "Воплощение чародейства"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "11",
+              "sorcery-points": "7"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "12",
+              "sorcery-points": "8"
+            }
+          },
+          {
+            "features": [],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "14",
+              "sorcery-points": "9"
+            }
+          },
+          {
+            "features": [
+              "Метамагия"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "15",
+              "sorcery-points": "10"
+            }
+          },
+          {
+            "features": [],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "16",
+              "sorcery-points": "11"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "16",
+              "sorcery-points": "12"
+            }
+          },
+          {
+            "features": [],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "17",
+              "sorcery-points": "13"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "17",
+              "sorcery-points": "14"
+            }
+          },
+          {
+            "features": [],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "18",
+              "sorcery-points": "15"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "18",
+              "sorcery-points": "16"
+            }
+          },
+          {
+            "features": [
+              "Метамагия"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "19",
+              "sorcery-points": "17"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "20",
+              "sorcery-points": "18"
+            }
+          },
+          {
+            "features": [
+              "Эпический дар"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "21",
+              "sorcery-points": "19"
+            }
+          },
+          {
+            "features": [
+              "Магический апофеоз"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "6",
+              "prepared-spells": "22",
+              "sorcery-points": "20"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "con",
+        "cha"
+      ],
+      "spellcasting": {
+        "ability": "cha",
+        "caster": "full",
+        "changeCount": "one",
+        "changeOn": "level_up",
+        "feature": "Сотворение заклинаний",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "standard"
+      },
+      "startingEquipment": "Выберите А или Б: (А) Копьё, 2 кинжала, магический фокус (кристалл), набор исследователя подземелий и 28 зм; или (Б) 50 зм"
+    },
+    "subcategory": "base-class"
+  }
+}

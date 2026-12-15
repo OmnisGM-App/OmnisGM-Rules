@@ -1,0 +1,2138 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "64add227ac4126af",
+    "ru": "38e8937c96749652"
+  },
+  "deps": {
+    "armor/studded-leather-armor": {
+      "en": "32c9ceda2de9596e",
+      "ru": "a19bddffba91c32d"
+    },
+    "choice-lists/languages": {
+      "en": "fa2419fbd3ec2bd5",
+      "ru": "56cdd74300941b98"
+    },
+    "equipment/arrows": {
+      "en": "9dc3317c84af073b",
+      "ru": "adfc565467f079c8"
+    },
+    "equipment/explorer-s-pack": {
+      "en": "e94d199e1da415a9",
+      "ru": "be45fea4fb78e676"
+    },
+    "equipment/quiver": {
+      "en": "d9a91489ca115f95",
+      "ru": "d73558edb412f500"
+    },
+    "equipment/sprig-of-mistletoe": {
+      "en": "d10087fe7ab6ce9d",
+      "ru": "ea783671d8ccd9df"
+    },
+    "weapons/longbow": {
+      "en": "ce19c2cf1bf4f3d0",
+      "ru": "6fd84c8b998708e5"
+    },
+    "weapons/scimitar": {
+      "en": "afd5aafed8ae1fbf",
+      "ru": "39be58543eb4b661"
+    },
+    "weapons/shortsword": {
+      "en": "fdf00d94708e3dd9",
+      "ru": "f60c14c6839a9c1b"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "feature": "Favored Enemy",
+          "level": 1,
+          "spells": [
+            "hunter-s-mark"
+          ],
+          "uses": {
+            "column": "favored-enemy",
+            "count": 2,
+            "recharge": "long-rest"
+          }
+        }
+      ],
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 2
+                },
+                {
+                  "count": 4,
+                  "level": 3
+                },
+                {
+                  "count": 5,
+                  "level": 4
+                },
+                {
+                  "count": 6,
+                  "level": 5
+                },
+                {
+                  "count": 7,
+                  "level": 7
+                },
+                {
+                  "count": 9,
+                  "level": 9
+                },
+                {
+                  "count": 10,
+                  "level": 11
+                },
+                {
+                  "count": 11,
+                  "level": 13
+                },
+                {
+                  "count": 12,
+                  "level": 15
+                },
+                {
+                  "count": 14,
+                  "level": 17
+                },
+                {
+                  "count": 15,
+                  "level": 19
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "ranger",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Spellcasting"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Favored Enemy"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "from": {
+                "character": "weapon-proficiencies",
+                "filter": {}
+              },
+              "id": "weapons",
+              "kind": "weapon-mastery",
+              "replace": "long-rest",
+              "replaceCount": "any"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 1,
+          "name": "Weapon Mastery"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "character": "skill-proficiencies",
+                "filter": {}
+              },
+              "id": "skill",
+              "kind": "expertise",
+              "replace": "never"
+            },
+            {
+              "count": 2,
+              "from": {
+                "list": "languages",
+                "members": [
+                  {
+                    "name": "Common",
+                    "slug": "common",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Common Sign Language",
+                    "slug": "common-sign-language",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Draconic",
+                    "slug": "draconic",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Dwarvish",
+                    "slug": "dwarvish",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Elvish",
+                    "slug": "elvish",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Giant",
+                    "slug": "giant",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Gnomish",
+                    "slug": "gnomish",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Goblin",
+                    "slug": "goblin",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Halfling",
+                    "slug": "halfling",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Orc",
+                    "slug": "orc",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Abyssal",
+                    "slug": "abyssal",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Celestial",
+                    "slug": "celestial",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Deep Speech",
+                    "slug": "deep-speech",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Druidic",
+                    "slug": "druidic",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Infernal",
+                    "slug": "infernal",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Primordial",
+                    "slug": "primordial",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Sylvan",
+                    "slug": "sylvan",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Thieves' Cant",
+                    "slug": "thieves-cant",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Undercommon",
+                    "slug": "undercommon",
+                    "type": "language"
+                  }
+                ]
+              },
+              "id": "languages",
+              "kind": "language",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Deft Explorer"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "category": "fighting_style"
+                },
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "or": {
+                "filter": {
+                  "class": "ranger",
+                  "feature": "fighting-style"
+                },
+                "resource": "class-options"
+              },
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Fighting Style"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "ranger"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Ranger Subclass"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 4,
+          "name": "Ability Score Improvement"
+        },
+        {
+          "attacks": {
+            "count": 2,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 5,
+          "name": "Extra Attack"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 6,
+          "name": "Roving"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "from": {
+                "character": "skill-proficiencies",
+                "filter": {}
+              },
+              "id": "skills",
+              "kind": "expertise",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 9,
+          "name": "Expertise"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 10,
+          "name": "Tireless"
+        },
+        {
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 13,
+          "name": "Relentless Hunter"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 14,
+          "name": "Nature's Veil"
+        },
+        {
+          "description": {
+            "$text": "/features/13/description_md"
+          },
+          "level": 17,
+          "name": "Precise Hunter"
+        },
+        {
+          "description": {
+            "$text": "/features/14/description_md"
+          },
+          "level": 18,
+          "name": "Feral Senses"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-dimensional-travel"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/15/description_md"
+          },
+          "level": 19,
+          "name": "Epic Boon"
+        },
+        {
+          "description": {
+            "$text": "/features/16/description_md"
+          },
+          "level": 20,
+          "name": "Foe Slayer"
+        }
+      ],
+      "hitDie": 10,
+      "kits": [
+        {
+          "coins": {
+            "gp": 7
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Studded Leather Armor",
+              "resource": "armor",
+              "slug": "studded-leather-armor"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Scimitar",
+              "resource": "weapons",
+              "slug": "scimitar"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Shortsword",
+              "resource": "weapons",
+              "slug": "shortsword"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Longbow",
+              "resource": "weapons",
+              "slug": "longbow"
+            },
+            {
+              "count": 20,
+              "kind": "item",
+              "name": "Arrows",
+              "resource": "ammunition",
+              "slug": "arrows"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Quiver",
+              "resource": "equipment",
+              "slug": "quiver"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Sprig of Mistletoe",
+              "resource": "equipment",
+              "slug": "sprig-of-mistletoe"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Explorer's Pack",
+              "resource": "equipment",
+              "slug": "explorer-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "A"
+        },
+        {
+          "coins": {
+            "gp": 150
+          },
+          "items": [],
+          "key": "B",
+          "letter": "B"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "training with Light and Medium armor and Shields"
+        },
+        "skills": {
+          "choose": 1,
+          "options": [
+            "animal-handling",
+            "athletics",
+            "insight",
+            "investigation",
+            "nature",
+            "perception",
+            "stealth",
+            "survival"
+          ],
+          "text": "proficiency in one skill of your choice from the Ranger's skill list"
+        },
+        "weapons": {
+          "categories": [
+            "martial"
+          ],
+          "other": "",
+          "text": "proficiency with Martial weapons"
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "dex",
+          "wis"
+        ],
+        "require": "all",
+        "text": "Dexterity and Wisdom"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "Light and Medium armor and Shields"
+        },
+        "skills": {
+          "choose": 3,
+          "options": [
+            "animal-handling",
+            "athletics",
+            "insight",
+            "investigation",
+            "nature",
+            "perception",
+            "stealth",
+            "survival"
+          ],
+          "text": "Choose 3: Animal Handling, Athletics, Insight, Investigation, Nature, Perception, Stealth, or Survival"
+        },
+        "weapons": {
+          "categories": [
+            "simple",
+            "martial"
+          ],
+          "other": "",
+          "text": "Simple and Martial weapons"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "favored-enemy",
+            "name": "Favored Enemy"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Prepared Spells"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Spellcasting",
+              "Favored Enemy",
+              "Weapon Mastery"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "2",
+              "prepared-spells": "2"
+            }
+          },
+          {
+            "features": [
+              "Deft Explorer",
+              "Fighting Style"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "2",
+              "prepared-spells": "3"
+            }
+          },
+          {
+            "features": [
+              "Ranger Subclass"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "2",
+              "prepared-spells": "4"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "2",
+              "prepared-spells": "5"
+            }
+          },
+          {
+            "features": [
+              "Extra Attack"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "3",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Roving"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "3",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "3",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "3",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Expertise"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "4",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Tireless"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "4",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "4",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "4",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [
+              "Relentless Hunter"
+            ],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "5",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Nature's Veil"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "5",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "5",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "5",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [
+              "Precise Hunter"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "6",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Feral Senses"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "6",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Epic Boon"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "6",
+              "prepared-spells": "15"
+            }
+          },
+          {
+            "features": [
+              "Foe Slayer"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "6",
+              "prepared-spells": "15"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "str",
+        "dex"
+      ],
+      "spellcasting": {
+        "ability": "wis",
+        "caster": "half",
+        "changeCount": "one",
+        "changeOn": "long_rest",
+        "feature": "Spellcasting",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "standard"
+      },
+      "startingEquipment": "Choose A or B: (A) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Druidic Focus (sprig of mistletoe), Explorer's Pack, and 7 GP; or (B) 150 GP"
+    },
+    "subcategory": "base-class"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "feature": "Избранный враг",
+          "level": 1,
+          "spells": [
+            "hunter-s-mark"
+          ],
+          "uses": {
+            "column": "favored-enemy",
+            "count": 2,
+            "recharge": "long-rest"
+          }
+        }
+      ],
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 2
+                },
+                {
+                  "count": 4,
+                  "level": 3
+                },
+                {
+                  "count": 5,
+                  "level": 4
+                },
+                {
+                  "count": 6,
+                  "level": 5
+                },
+                {
+                  "count": 7,
+                  "level": 7
+                },
+                {
+                  "count": 9,
+                  "level": 9
+                },
+                {
+                  "count": 10,
+                  "level": 11
+                },
+                {
+                  "count": 11,
+                  "level": 13
+                },
+                {
+                  "count": 12,
+                  "level": 15
+                },
+                {
+                  "count": 14,
+                  "level": 17
+                },
+                {
+                  "count": 15,
+                  "level": 19
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "ranger",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Сотворение заклинаний"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Избранный враг"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "from": {
+                "character": "weapon-proficiencies",
+                "filter": {}
+              },
+              "id": "weapons",
+              "kind": "weapon-mastery",
+              "replace": "long-rest",
+              "replaceCount": "any"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 1,
+          "name": "Мастерство оружия"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "character": "skill-proficiencies",
+                "filter": {}
+              },
+              "id": "skill",
+              "kind": "expertise",
+              "replace": "never"
+            },
+            {
+              "count": 2,
+              "from": {
+                "list": "languages",
+                "members": [
+                  {
+                    "name": "Общий",
+                    "slug": "common",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Общий язык жестов",
+                    "slug": "common-sign-language",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Драконий",
+                    "slug": "draconic",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Дварфский",
+                    "slug": "dwarvish",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Эльфийский",
+                    "slug": "elvish",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Великаний",
+                    "slug": "giant",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Гномий",
+                    "slug": "gnomish",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Гоблинский",
+                    "slug": "goblin",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Полуросликов",
+                    "slug": "halfling",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Оркский",
+                    "slug": "orc",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Бездны",
+                    "slug": "abyssal",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Небесный",
+                    "slug": "celestial",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Глубинная речь",
+                    "slug": "deep-speech",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Друидический",
+                    "slug": "druidic",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Инфернальный",
+                    "slug": "infernal",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Первичный",
+                    "slug": "primordial",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Сильван",
+                    "slug": "sylvan",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Воровской жаргон",
+                    "slug": "thieves-cant",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Подземный",
+                    "slug": "undercommon",
+                    "type": "language"
+                  }
+                ]
+              },
+              "id": "languages",
+              "kind": "language",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Умелый исследователь"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "category": "fighting_style"
+                },
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "or": {
+                "filter": {
+                  "class": "ranger",
+                  "feature": "fighting-style"
+                },
+                "resource": "class-options"
+              },
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Боевой стиль"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "ranger"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Подкласс следопыта"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 4,
+          "name": "Увеличение характеристики"
+        },
+        {
+          "attacks": {
+            "count": 2,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 5,
+          "name": "Дополнительная атака"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 6,
+          "name": "Странник"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "from": {
+                "character": "skill-proficiencies",
+                "filter": {}
+              },
+              "id": "skills",
+              "kind": "expertise",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 9,
+          "name": "Экспертиза"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 10,
+          "name": "Неутомимый"
+        },
+        {
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 13,
+          "name": "Неумолимый охотник"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 14,
+          "name": "Покров природы"
+        },
+        {
+          "description": {
+            "$text": "/features/13/description_md"
+          },
+          "level": 17,
+          "name": "Точный охотник"
+        },
+        {
+          "description": {
+            "$text": "/features/14/description_md"
+          },
+          "level": 18,
+          "name": "Дикие чувства"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-dimensional-travel"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/15/description_md"
+          },
+          "level": 19,
+          "name": "Эпический дар"
+        },
+        {
+          "description": {
+            "$text": "/features/16/description_md"
+          },
+          "level": 20,
+          "name": "Убийца врагов"
+        }
+      ],
+      "hitDie": 10,
+      "kits": [
+        {
+          "coins": {
+            "gp": 7
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Проклёпанный кожаный доспех",
+              "resource": "armor",
+              "slug": "studded-leather-armor"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Скимитар",
+              "resource": "weapons",
+              "slug": "scimitar"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Короткий меч",
+              "resource": "weapons",
+              "slug": "shortsword"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Длинный лук",
+              "resource": "weapons",
+              "slug": "longbow"
+            },
+            {
+              "count": 20,
+              "kind": "item",
+              "name": "Стрелы",
+              "resource": "ammunition",
+              "slug": "arrows"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Колчан",
+              "resource": "equipment",
+              "slug": "quiver"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Веточка омелы",
+              "resource": "equipment",
+              "slug": "sprig-of-mistletoe"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор путешественника",
+              "resource": "equipment",
+              "slug": "explorer-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "А"
+        },
+        {
+          "coins": {
+            "gp": 150
+          },
+          "items": [],
+          "key": "B",
+          "letter": "Б"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "владение Лёгкими и Средними доспехами, а также щитами"
+        },
+        "skills": {
+          "choose": 1,
+          "options": [
+            "animal-handling",
+            "athletics",
+            "insight",
+            "investigation",
+            "nature",
+            "perception",
+            "stealth",
+            "survival"
+          ],
+          "text": "владение одним навыком на ваш выбор из списка навыков следопыта"
+        },
+        "weapons": {
+          "categories": [
+            "martial"
+          ],
+          "other": "",
+          "text": "владение воинским оружием"
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "dex",
+          "wis"
+        ],
+        "require": "all",
+        "text": "Ловкость и Мудрость"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "Лёгкие и Средние доспехи, щиты"
+        },
+        "skills": {
+          "choose": 3,
+          "options": [
+            "animal-handling",
+            "athletics",
+            "insight",
+            "investigation",
+            "nature",
+            "perception",
+            "stealth",
+            "survival"
+          ],
+          "text": "Выберите 3: Уход за животными, Атлетика, Проницательность, Анализ, Природа, Внимательность, Скрытность или Выживание"
+        },
+        "weapons": {
+          "categories": [
+            "simple",
+            "martial"
+          ],
+          "other": "",
+          "text": "Простое и воинское оружие"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "favored-enemy",
+            "name": "Избранный враг"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Подготовленные заклинания"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Сотворение заклинаний",
+              "Избранный враг",
+              "Мастерство оружия"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "2",
+              "prepared-spells": "2"
+            }
+          },
+          {
+            "features": [
+              "Умелый исследователь",
+              "Боевой стиль"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "2",
+              "prepared-spells": "3"
+            }
+          },
+          {
+            "features": [
+              "Подкласс следопыта"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "2",
+              "prepared-spells": "4"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "2",
+              "prepared-spells": "5"
+            }
+          },
+          {
+            "features": [
+              "Дополнительная атака"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "3",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Странник"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "3",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "3",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "3",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Экспертиза"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "4",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Неутомимый"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "4",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "4",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "4",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [
+              "Неумолимый охотник"
+            ],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "5",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Покров природы"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "5",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "5",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "5",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [
+              "Точный охотник"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "6",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Дикие чувства"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "6",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Эпический дар"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "6",
+              "prepared-spells": "15"
+            }
+          },
+          {
+            "features": [
+              "Убийца врагов"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "favored-enemy": "6",
+              "prepared-spells": "15"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "str",
+        "dex"
+      ],
+      "spellcasting": {
+        "ability": "wis",
+        "caster": "half",
+        "changeCount": "one",
+        "changeOn": "long_rest",
+        "feature": "Сотворение заклинаний",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "standard"
+      },
+      "startingEquipment": "Выберите А или Б: (А) Проклёпанный кожаный доспех, скимитар, короткий меч, длинный лук, 20 стрел, колчан, друидический фокус (веточка омелы), набор путешественника и 7 зм; или (Б) 150 зм"
+    },
+    "subcategory": "base-class"
+  }
+}

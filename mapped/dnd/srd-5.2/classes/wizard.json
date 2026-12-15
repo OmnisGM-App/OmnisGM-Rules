@@ -1,0 +1,1758 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "91ac3bb8958772df",
+    "ru": "4271f2e8d1a8d661"
+  },
+  "deps": {
+    "equipment/robe": {
+      "en": "adb9e97829f410f8",
+      "ru": "43af8f04a4564de3"
+    },
+    "equipment/scholar-s-pack": {
+      "en": "630d2fedf991e4de",
+      "ru": "cc967cec219103f0"
+    },
+    "weapons/dagger": {
+      "en": "bc78c29f8f41d04b",
+      "ru": "53b93c41aac9012e"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 3,
+              "counts": [
+                {
+                  "count": 3,
+                  "level": 1
+                },
+                {
+                  "count": 4,
+                  "level": 4
+                },
+                {
+                  "count": 5,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "wizard",
+                  "level": 0
+                },
+                "resource": "spells"
+              },
+              "id": "cantrips",
+              "kind": "spell",
+              "replace": "long-rest"
+            },
+            {
+              "count": 4,
+              "counts": [
+                {
+                  "count": 4,
+                  "level": 1
+                },
+                {
+                  "count": 5,
+                  "level": 2
+                },
+                {
+                  "count": 6,
+                  "level": 3
+                },
+                {
+                  "count": 7,
+                  "level": 4
+                },
+                {
+                  "count": 9,
+                  "level": 5
+                },
+                {
+                  "count": 10,
+                  "level": 6
+                },
+                {
+                  "count": 11,
+                  "level": 7
+                },
+                {
+                  "count": 12,
+                  "level": 8
+                },
+                {
+                  "count": 14,
+                  "level": 9
+                },
+                {
+                  "count": 15,
+                  "level": 10
+                },
+                {
+                  "count": 16,
+                  "level": 11
+                },
+                {
+                  "count": 17,
+                  "level": 13
+                },
+                {
+                  "count": 18,
+                  "level": 14
+                },
+                {
+                  "count": 19,
+                  "level": 15
+                },
+                {
+                  "count": 21,
+                  "level": 16
+                },
+                {
+                  "count": 22,
+                  "level": 17
+                },
+                {
+                  "count": 23,
+                  "level": 18
+                },
+                {
+                  "count": 24,
+                  "level": 19
+                },
+                {
+                  "count": 25,
+                  "level": 20
+                }
+              ],
+              "from": {
+                "character": "spellbook",
+                "filter": {}
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Spellcasting"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Ritual Adept"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 1,
+          "name": "Arcane Recovery"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "character": "skill-proficiencies",
+                "filter": {
+                  "values": [
+                    "arcana",
+                    "history",
+                    "investigation",
+                    "medicine",
+                    "nature",
+                    "religion"
+                  ]
+                }
+              },
+              "id": "skill",
+              "kind": "expertise",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Scholar"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "wizard"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 3,
+          "name": "Wizard Subclass"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 4,
+          "name": "Ability Score Improvement"
+        },
+        {
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 5,
+          "name": "Memorize Spell"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "character": "spellbook",
+                "filter": {
+                  "casting_time": "action",
+                  "level": 1
+                }
+              },
+              "id": "level-1",
+              "kind": "spell",
+              "replace": "long-rest"
+            },
+            {
+              "count": 1,
+              "from": {
+                "character": "spellbook",
+                "filter": {
+                  "casting_time": "action",
+                  "level": 2
+                }
+              },
+              "id": "level-2",
+              "kind": "spell",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 18,
+          "name": "Spell Mastery"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-spell-recall"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 19,
+          "name": "Epic Boon"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "from": {
+                "character": "spellbook",
+                "filter": {
+                  "level": 3
+                }
+              },
+              "id": "spells",
+              "kind": "spell",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 20,
+          "name": "Signature Spells"
+        }
+      ],
+      "hitDie": 6,
+      "kits": [
+        {
+          "coins": {
+            "gp": 5
+          },
+          "items": [
+            {
+              "count": 2,
+              "kind": "item",
+              "name": "Dagger",
+              "resource": "weapons",
+              "slug": "dagger"
+            },
+            {
+              "count": 1,
+              "kind": "named",
+              "name": "Arcane Focus (Quarterstaff)"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Robe",
+              "resource": "equipment",
+              "slug": "robe"
+            },
+            {
+              "count": 1,
+              "kind": "named",
+              "name": "Spellbook"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Scholar's Pack",
+              "resource": "equipment",
+              "slug": "scholar-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "A"
+        },
+        {
+          "coins": {
+            "gp": 55
+          },
+          "items": [],
+          "key": "B",
+          "letter": "B"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        },
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "int"
+        ],
+        "require": "all",
+        "text": "Intelligence"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [],
+          "other": "",
+          "text": "None"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "arcana",
+            "history",
+            "insight",
+            "investigation",
+            "medicine",
+            "nature",
+            "religion"
+          ],
+          "text": "Choose 2: Arcana, History, Insight, Investigation, Medicine, Nature, or Religion"
+        },
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "",
+          "text": "Simple weapons"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "cantrips",
+            "name": "Cantrips"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Prepared Spells"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Spellcasting",
+              "Ritual Adept",
+              "Arcane Recovery"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "4"
+            }
+          },
+          {
+            "features": [
+              "Scholar"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "5"
+            }
+          },
+          {
+            "features": [
+              "Wizard Subclass"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Memorize Spell"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "15"
+            }
+          },
+          {
+            "features": [],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "16"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "16"
+            }
+          },
+          {
+            "features": [],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "17"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "18"
+            }
+          },
+          {
+            "features": [],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "19"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "21"
+            }
+          },
+          {
+            "features": [],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "22"
+            }
+          },
+          {
+            "features": [
+              "Spell Mastery"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "23"
+            }
+          },
+          {
+            "features": [
+              "Epic Boon"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "24"
+            }
+          },
+          {
+            "features": [
+              "Signature Spells"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "25"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "int",
+        "wis"
+      ],
+      "spellcasting": {
+        "ability": "int",
+        "caster": "full",
+        "changeCount": "any",
+        "changeOn": "long_rest",
+        "feature": "Spellcasting",
+        "level": 1,
+        "prepareFrom": "spellbook",
+        "shortRestSwap": {
+          "level": 5
+        },
+        "slots": "standard"
+      },
+      "startingEquipment": "Choose A or B: (A) 2 Daggers, Arcane Focus (Quarterstaff), Robe, Spellbook, Scholar's Pack, and 5 GP; or (B) 55 GP"
+    },
+    "subcategory": "base-class"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 3,
+              "counts": [
+                {
+                  "count": 3,
+                  "level": 1
+                },
+                {
+                  "count": 4,
+                  "level": 4
+                },
+                {
+                  "count": 5,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "wizard",
+                  "level": 0
+                },
+                "resource": "spells"
+              },
+              "id": "cantrips",
+              "kind": "spell",
+              "replace": "long-rest"
+            },
+            {
+              "count": 4,
+              "counts": [
+                {
+                  "count": 4,
+                  "level": 1
+                },
+                {
+                  "count": 5,
+                  "level": 2
+                },
+                {
+                  "count": 6,
+                  "level": 3
+                },
+                {
+                  "count": 7,
+                  "level": 4
+                },
+                {
+                  "count": 9,
+                  "level": 5
+                },
+                {
+                  "count": 10,
+                  "level": 6
+                },
+                {
+                  "count": 11,
+                  "level": 7
+                },
+                {
+                  "count": 12,
+                  "level": 8
+                },
+                {
+                  "count": 14,
+                  "level": 9
+                },
+                {
+                  "count": 15,
+                  "level": 10
+                },
+                {
+                  "count": 16,
+                  "level": 11
+                },
+                {
+                  "count": 17,
+                  "level": 13
+                },
+                {
+                  "count": 18,
+                  "level": 14
+                },
+                {
+                  "count": 19,
+                  "level": 15
+                },
+                {
+                  "count": 21,
+                  "level": 16
+                },
+                {
+                  "count": 22,
+                  "level": 17
+                },
+                {
+                  "count": 23,
+                  "level": 18
+                },
+                {
+                  "count": 24,
+                  "level": 19
+                },
+                {
+                  "count": 25,
+                  "level": 20
+                }
+              ],
+              "from": {
+                "character": "spellbook",
+                "filter": {}
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Сотворение заклинаний"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Мастер ритуалов"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 1,
+          "name": "Магическое восстановление"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "character": "skill-proficiencies",
+                "filter": {
+                  "values": [
+                    "arcana",
+                    "history",
+                    "investigation",
+                    "medicine",
+                    "nature",
+                    "religion"
+                  ]
+                }
+              },
+              "id": "skill",
+              "kind": "expertise",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Учёный"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "wizard"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 3,
+          "name": "Подкласс волшебника"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 4,
+          "name": "Увеличение характеристики"
+        },
+        {
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 5,
+          "name": "Запоминание заклинания"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "character": "spellbook",
+                "filter": {
+                  "casting_time": "action",
+                  "level": 1
+                }
+              },
+              "id": "level-1",
+              "kind": "spell",
+              "replace": "long-rest"
+            },
+            {
+              "count": 1,
+              "from": {
+                "character": "spellbook",
+                "filter": {
+                  "casting_time": "action",
+                  "level": 2
+                }
+              },
+              "id": "level-2",
+              "kind": "spell",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 18,
+          "name": "Мастерство заклинаний"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-spell-recall"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 19,
+          "name": "Эпический дар"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "from": {
+                "character": "spellbook",
+                "filter": {
+                  "level": 3
+                }
+              },
+              "id": "spells",
+              "kind": "spell",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 20,
+          "name": "Коронные заклинания"
+        }
+      ],
+      "hitDie": 6,
+      "kits": [
+        {
+          "coins": {
+            "gp": 5
+          },
+          "items": [
+            {
+              "count": 2,
+              "kind": "item",
+              "name": "Кинжал",
+              "resource": "weapons",
+              "slug": "dagger"
+            },
+            {
+              "count": 1,
+              "kind": "named",
+              "name": "Магический фокус (посох)"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Ряса",
+              "resource": "equipment",
+              "slug": "robe"
+            },
+            {
+              "count": 1,
+              "kind": "named",
+              "name": "Книга заклинаний"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор учёного",
+              "resource": "equipment",
+              "slug": "scholar-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "А"
+        },
+        {
+          "coins": {
+            "gp": 55
+          },
+          "items": [],
+          "key": "B",
+          "letter": "Б"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        },
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "int"
+        ],
+        "require": "all",
+        "text": "Интеллект"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [],
+          "other": "",
+          "text": "Нет"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "arcana",
+            "history",
+            "insight",
+            "investigation",
+            "medicine",
+            "nature",
+            "religion"
+          ],
+          "text": "Выберите 2: Магия, История, Проницательность, Анализ, Медицина, Природа или Религия"
+        },
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "",
+          "text": "Простое оружие"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "cantrips",
+            "name": "Заговоры"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Подготовленные заклинания"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Сотворение заклинаний",
+              "Мастер ритуалов",
+              "Магическое восстановление"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "4"
+            }
+          },
+          {
+            "features": [
+              "Учёный"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "5"
+            }
+          },
+          {
+            "features": [
+              "Подкласс волшебника"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Запоминание заклинания"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "15"
+            }
+          },
+          {
+            "features": [],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "16"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "16"
+            }
+          },
+          {
+            "features": [],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "17"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "18"
+            }
+          },
+          {
+            "features": [],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "19"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "21"
+            }
+          },
+          {
+            "features": [],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "22"
+            }
+          },
+          {
+            "features": [
+              "Мастерство заклинаний"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "23"
+            }
+          },
+          {
+            "features": [
+              "Эпический дар"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "24"
+            }
+          },
+          {
+            "features": [
+              "Коронные заклинания"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "prepared-spells": "25"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "int",
+        "wis"
+      ],
+      "spellcasting": {
+        "ability": "int",
+        "caster": "full",
+        "changeCount": "any",
+        "changeOn": "long_rest",
+        "feature": "Сотворение заклинаний",
+        "level": 1,
+        "prepareFrom": "spellbook",
+        "shortRestSwap": {
+          "level": 5
+        },
+        "slots": "standard"
+      },
+      "startingEquipment": "Выберите А или Б: (А) 2 кинжала, магический фокус (посох), мантия, книга заклинаний, набор учёного и 5 зм; или (Б) 55 зм"
+    },
+    "subcategory": "base-class"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "271e424e0b8370b0",
+    "ru": "9ba6b3c4d2a3b770"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "monk",
+      "feature": {
+        "key": "open-hand-technique",
+        "level": 3,
+        "name": "Open Hand Technique"
+      },
+      "selection": "on-use",
+      "subclass": "warrior-of-the-open-hand"
+    },
+    "subcategory": "monk/open-hand-technique"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "monk",
+      "feature": {
+        "key": "open-hand-technique",
+        "level": 3,
+        "name": "Техника открытой ладони"
+      },
+      "selection": "on-use",
+      "subclass": "warrior-of-the-open-hand"
+    },
+    "subcategory": "monk/open-hand-technique"
+  }
+}

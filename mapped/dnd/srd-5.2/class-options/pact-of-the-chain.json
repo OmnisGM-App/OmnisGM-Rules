@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a439692c0f2cf9a8",
+    "ru": "d93bd41e8be643a0"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "warlock",
+      "feature": {
+        "key": "eldritch-invocations",
+        "level": 1,
+        "name": "Eldritch Invocations"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "warlock/eldritch-invocations"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "warlock",
+      "feature": {
+        "key": "eldritch-invocations",
+        "level": 1,
+        "name": "Таинственные воззвания"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "warlock/eldritch-invocations"
+  }
+}

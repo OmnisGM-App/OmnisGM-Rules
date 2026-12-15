@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "4a2843c49c506738",
+    "ru": "4fed6bf31700ffc8"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "druid",
+      "feature": {
+        "key": "elemental-fury",
+        "level": 7,
+        "name": "Elemental Fury"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "druid/elemental-fury"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "druid",
+      "feature": {
+        "key": "elemental-fury",
+        "level": 7,
+        "name": "Стихийная ярость"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "druid/elemental-fury"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "174f29c1c180ffe9",
+    "ru": "48f9e1e99b78beac"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "warlock",
+      "feature": {
+        "key": "eldritch-invocations",
+        "level": 1,
+        "name": "Eldritch Invocations"
+      },
+      "prerequisite": {
+        "level": 5,
+        "options": [
+          "pact-of-the-blade"
+        ],
+        "text": "Level 5+ Warlock, Pact of the Blade Invocation"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "warlock/eldritch-invocations"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "warlock",
+      "feature": {
+        "key": "eldritch-invocations",
+        "level": 1,
+        "name": "Таинственные воззвания"
+      },
+      "prerequisite": {
+        "level": 5,
+        "options": [
+          "pact-of-the-blade"
+        ],
+        "text": "Колдун 5-го уровня или выше, воззвание Договор клинка"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "warlock/eldritch-invocations"
+  }
+}

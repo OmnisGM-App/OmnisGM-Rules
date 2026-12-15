@@ -1,0 +1,1836 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "989068d5835fe3ac",
+    "ru": "d493f448d64e192b"
+  },
+  "deps": {
+    "armor/chain-shirt": {
+      "en": "026539cb0e5f1926",
+      "ru": "86ede0f433ee54e9"
+    },
+    "armor/shield": {
+      "en": "99760dac7044134f",
+      "ru": "e9c214a7e03ac554"
+    },
+    "equipment/amulet": {
+      "en": "caa9d0d00ed93036",
+      "ru": "7e824f55e0bb6ef3"
+    },
+    "equipment/emblem": {
+      "en": "16e5411138fac6c7",
+      "ru": "2ed07c2c285e640a"
+    },
+    "equipment/priest-s-pack": {
+      "en": "9ba40ce003fa7aff",
+      "ru": "80ee8d8e598b4b30"
+    },
+    "equipment/reliquary": {
+      "en": "31416442b0c6e3ea",
+      "ru": "86412e96f9a588a3"
+    },
+    "weapons/mace": {
+      "en": "eef8f748fc5fa42f",
+      "ru": "7867ca81cb4c42d4"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 3,
+              "counts": [
+                {
+                  "count": 3,
+                  "level": 1
+                },
+                {
+                  "count": 4,
+                  "level": 4
+                },
+                {
+                  "count": 5,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "cleric",
+                  "level": 0
+                },
+                "resource": "spells"
+              },
+              "id": "cantrips",
+              "kind": "spell",
+              "replace": "level"
+            },
+            {
+              "count": 4,
+              "counts": [
+                {
+                  "count": 4,
+                  "level": 1
+                },
+                {
+                  "count": 5,
+                  "level": 2
+                },
+                {
+                  "count": 6,
+                  "level": 3
+                },
+                {
+                  "count": 7,
+                  "level": 4
+                },
+                {
+                  "count": 9,
+                  "level": 5
+                },
+                {
+                  "count": 10,
+                  "level": 6
+                },
+                {
+                  "count": 11,
+                  "level": 7
+                },
+                {
+                  "count": 12,
+                  "level": 8
+                },
+                {
+                  "count": 14,
+                  "level": 9
+                },
+                {
+                  "count": 15,
+                  "level": 10
+                },
+                {
+                  "count": 16,
+                  "level": 11
+                },
+                {
+                  "count": 17,
+                  "level": 13
+                },
+                {
+                  "count": 18,
+                  "level": 15
+                },
+                {
+                  "count": 19,
+                  "level": 17
+                },
+                {
+                  "count": 20,
+                  "level": 18
+                },
+                {
+                  "count": 21,
+                  "level": 19
+                },
+                {
+                  "count": 22,
+                  "level": 20
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "cleric",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Spellcasting"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "cleric",
+                  "feature": "divine-order"
+                },
+                "resource": "class-options"
+              },
+              "id": "option",
+              "kind": "option",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Divine Order"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 2,
+          "name": "Channel Divinity"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "cleric"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 3,
+          "name": "Cleric Subclass"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 4,
+          "name": "Ability Score Improvement"
+        },
+        {
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 5,
+          "name": "Sear Undead"
+        },
+        {
+          "damageBonuses": [
+            {
+              "ability": "wis",
+              "appliesTo": "spell",
+              "rolls": "once",
+              "spells": {
+                "class": "cleric",
+                "level": 0
+              },
+              "when": {
+                "choice": "option",
+                "value": "cleric-potent-spellcasting"
+              }
+            }
+          ],
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "cleric",
+                  "feature": "blessed-strikes"
+                },
+                "resource": "class-options"
+              },
+              "id": "option",
+              "kind": "option",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 7,
+          "name": "Blessed Strikes"
+        },
+        {
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 10,
+          "name": "Divine Intervention"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 14,
+          "name": "Improved Blessed Strikes"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-fate"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 19,
+          "name": "Epic Boon"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 20,
+          "name": "Greater Divine Intervention"
+        }
+      ],
+      "hitDie": 8,
+      "kits": [
+        {
+          "coins": {
+            "gp": 7
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Chain Shirt",
+              "resource": "armor",
+              "slug": "chain-shirt"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Shield",
+              "resource": "armor",
+              "slug": "shield"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Mace",
+              "resource": "weapons",
+              "slug": "mace"
+            },
+            {
+              "count": 1,
+              "kind": "choice",
+              "name": "Holy Symbol",
+              "options": [
+                {
+                  "name": "Amulet",
+                  "resource": "equipment",
+                  "slug": "amulet"
+                },
+                {
+                  "name": "Emblem",
+                  "resource": "equipment",
+                  "slug": "emblem"
+                },
+                {
+                  "name": "Reliquary",
+                  "resource": "equipment",
+                  "slug": "reliquary"
+                }
+              ]
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Priest's Pack",
+              "resource": "equipment",
+              "slug": "priest-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "A"
+        },
+        {
+          "coins": {
+            "gp": 110
+          },
+          "items": [],
+          "key": "B",
+          "letter": "B"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "training with Light and Medium armor and Shields"
+        },
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "wis"
+        ],
+        "require": "all",
+        "text": "Wisdom"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "Light and Medium armor and Shields"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "history",
+            "insight",
+            "medicine",
+            "persuasion",
+            "religion"
+          ],
+          "text": "Choose 2: History, Insight, Medicine, Persuasion, or Religion"
+        },
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "",
+          "text": "Simple weapons"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "channel-divinity",
+            "name": "Channel Divinity"
+          },
+          {
+            "key": "cantrips",
+            "name": "Cantrips"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Prepared Spells"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Spellcasting",
+              "Divine Order"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "channel-divinity": "—",
+              "prepared-spells": "4"
+            }
+          },
+          {
+            "features": [
+              "Channel Divinity"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "channel-divinity": "2",
+              "prepared-spells": "5"
+            }
+          },
+          {
+            "features": [
+              "Cleric Subclass"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "channel-divinity": "2",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "channel-divinity": "2",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Sear Undead"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "channel-divinity": "2",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "channel-divinity": "3",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [
+              "Blessed Strikes"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "channel-divinity": "3",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "channel-divinity": "3",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "channel-divinity": "3",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Divine Intervention"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "15"
+            }
+          },
+          {
+            "features": [],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "16"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "16"
+            }
+          },
+          {
+            "features": [],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "17"
+            }
+          },
+          {
+            "features": [
+              "Improved Blessed Strikes"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "17"
+            }
+          },
+          {
+            "features": [],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "18"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "18"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "19"
+            }
+          },
+          {
+            "features": [],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "4",
+              "prepared-spells": "20"
+            }
+          },
+          {
+            "features": [
+              "Epic Boon"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "4",
+              "prepared-spells": "21"
+            }
+          },
+          {
+            "features": [
+              "Greater Divine Intervention"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "4",
+              "prepared-spells": "22"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "wis",
+        "cha"
+      ],
+      "spellcasting": {
+        "ability": "wis",
+        "caster": "full",
+        "changeCount": "any",
+        "changeOn": "long_rest",
+        "feature": "Spellcasting",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "standard"
+      },
+      "startingEquipment": "Choose A or B: (A) Chain Shirt, Shield, Mace, Holy Symbol, Priest's Pack, and 7 GP; or (B) 110 GP"
+    },
+    "subcategory": "base-class"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 3,
+              "counts": [
+                {
+                  "count": 3,
+                  "level": 1
+                },
+                {
+                  "count": 4,
+                  "level": 4
+                },
+                {
+                  "count": 5,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "cleric",
+                  "level": 0
+                },
+                "resource": "spells"
+              },
+              "id": "cantrips",
+              "kind": "spell",
+              "replace": "level"
+            },
+            {
+              "count": 4,
+              "counts": [
+                {
+                  "count": 4,
+                  "level": 1
+                },
+                {
+                  "count": 5,
+                  "level": 2
+                },
+                {
+                  "count": 6,
+                  "level": 3
+                },
+                {
+                  "count": 7,
+                  "level": 4
+                },
+                {
+                  "count": 9,
+                  "level": 5
+                },
+                {
+                  "count": 10,
+                  "level": 6
+                },
+                {
+                  "count": 11,
+                  "level": 7
+                },
+                {
+                  "count": 12,
+                  "level": 8
+                },
+                {
+                  "count": 14,
+                  "level": 9
+                },
+                {
+                  "count": 15,
+                  "level": 10
+                },
+                {
+                  "count": 16,
+                  "level": 11
+                },
+                {
+                  "count": 17,
+                  "level": 13
+                },
+                {
+                  "count": 18,
+                  "level": 15
+                },
+                {
+                  "count": 19,
+                  "level": 17
+                },
+                {
+                  "count": 20,
+                  "level": 18
+                },
+                {
+                  "count": 21,
+                  "level": 19
+                },
+                {
+                  "count": 22,
+                  "level": 20
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "cleric",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Сотворение заклинаний"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "cleric",
+                  "feature": "divine-order"
+                },
+                "resource": "class-options"
+              },
+              "id": "option",
+              "kind": "option",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Божественный орден"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 2,
+          "name": "Божественный канал"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "cleric"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 3,
+          "name": "Подкласс жреца"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 4,
+          "name": "Увеличение характеристики"
+        },
+        {
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 5,
+          "name": "Испепеление нежити"
+        },
+        {
+          "damageBonuses": [
+            {
+              "ability": "wis",
+              "appliesTo": "spell",
+              "rolls": "once",
+              "spells": {
+                "class": "cleric",
+                "level": 0
+              },
+              "when": {
+                "choice": "option",
+                "value": "cleric-potent-spellcasting"
+              }
+            }
+          ],
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "cleric",
+                  "feature": "blessed-strikes"
+                },
+                "resource": "class-options"
+              },
+              "id": "option",
+              "kind": "option",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 7,
+          "name": "Благословенные удары"
+        },
+        {
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 10,
+          "name": "Божественное вмешательство"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 14,
+          "name": "Улучшенные благословенные удары"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-fate"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 19,
+          "name": "Эпический дар"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 20,
+          "name": "Великое божественное вмешательство"
+        }
+      ],
+      "hitDie": 8,
+      "kits": [
+        {
+          "coins": {
+            "gp": 7
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Кольчужная рубаха",
+              "resource": "armor",
+              "slug": "chain-shirt"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Щит",
+              "resource": "armor",
+              "slug": "shield"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Булава",
+              "resource": "weapons",
+              "slug": "mace"
+            },
+            {
+              "count": 1,
+              "kind": "choice",
+              "name": "Священный символ",
+              "options": [
+                {
+                  "name": "Амулет",
+                  "resource": "equipment",
+                  "slug": "amulet"
+                },
+                {
+                  "name": "Эмблема",
+                  "resource": "equipment",
+                  "slug": "emblem"
+                },
+                {
+                  "name": "Реликварий",
+                  "resource": "equipment",
+                  "slug": "reliquary"
+                }
+              ]
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор жреца",
+              "resource": "equipment",
+              "slug": "priest-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "А"
+        },
+        {
+          "coins": {
+            "gp": 110
+          },
+          "items": [],
+          "key": "B",
+          "letter": "Б"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "владение Лёгкими и Средними доспехами, а также щитами"
+        },
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "wis"
+        ],
+        "require": "all",
+        "text": "Мудрость"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "Лёгкие и Средние доспехи, щиты"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "history",
+            "insight",
+            "medicine",
+            "persuasion",
+            "religion"
+          ],
+          "text": "Выберите 2: История, Проницательность, Медицина, Убеждение или Религия"
+        },
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "",
+          "text": "Простое оружие"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "channel-divinity",
+            "name": "Божественный канал"
+          },
+          {
+            "key": "cantrips",
+            "name": "Заговоры"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Подготовленные заклинания"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Сотворение заклинаний",
+              "Божественный орден"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "channel-divinity": "—",
+              "prepared-spells": "4"
+            }
+          },
+          {
+            "features": [
+              "Божественный канал"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "channel-divinity": "2",
+              "prepared-spells": "5"
+            }
+          },
+          {
+            "features": [
+              "Подкласс жреца"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "channel-divinity": "2",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "channel-divinity": "2",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Испепеление нежити"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "channel-divinity": "2",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "channel-divinity": "3",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [
+              "Благословенные удары"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "channel-divinity": "3",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "channel-divinity": "3",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "channel-divinity": "3",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Божественное вмешательство"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "15"
+            }
+          },
+          {
+            "features": [],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "16"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "16"
+            }
+          },
+          {
+            "features": [],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "17"
+            }
+          },
+          {
+            "features": [
+              "Улучшенные благословенные удары"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "17"
+            }
+          },
+          {
+            "features": [],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "18"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "18"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "3",
+              "prepared-spells": "19"
+            }
+          },
+          {
+            "features": [],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "4",
+              "prepared-spells": "20"
+            }
+          },
+          {
+            "features": [
+              "Эпический дар"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "4",
+              "prepared-spells": "21"
+            }
+          },
+          {
+            "features": [
+              "Великое божественное вмешательство"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "5",
+              "channel-divinity": "4",
+              "prepared-spells": "22"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "wis",
+        "cha"
+      ],
+      "spellcasting": {
+        "ability": "wis",
+        "caster": "full",
+        "changeCount": "any",
+        "changeOn": "long_rest",
+        "feature": "Сотворение заклинаний",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "standard"
+      },
+      "startingEquipment": "Выберите А или Б: (А) Кольчужная рубаха, щит, булава, священный символ, набор священника и 7 зм; или (Б) 110 зм"
+    },
+    "subcategory": "base-class"
+  }
+}

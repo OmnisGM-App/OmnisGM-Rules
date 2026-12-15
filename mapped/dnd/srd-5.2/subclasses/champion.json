@@ -1,0 +1,143 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "8e775b061aa17928",
+    "ru": "8110b1a6995e5797"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [],
+      "class": "fighter",
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Improved Critical"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Remarkable Athlete"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "category": "fighting_style"
+                },
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 7,
+          "name": "Additional Fighting Style"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 10,
+          "name": "Heroic Warrior"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 15,
+          "name": "Superior Critical"
+        },
+        {
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 18,
+          "name": "Survivor"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [],
+      "class": "fighter",
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Улучшенный критический удар"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Выдающийся атлет"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "category": "fighting_style"
+                },
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 7,
+          "name": "Дополнительный боевой стиль"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 10,
+          "name": "Героический воин"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 15,
+          "name": "Превосходный критический удар"
+        },
+        {
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 18,
+          "name": "Выживший"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  }
+}

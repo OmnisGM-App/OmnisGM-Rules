@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "1bd16e62bc44cc29",
+    "ru": "11fecaeab0e23e92"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "ranger",
+      "feature": {
+        "key": "hunter-s-prey",
+        "level": 3,
+        "name": "Hunter's Prey"
+      },
+      "selection": "learned",
+      "subclass": "hunter"
+    },
+    "subcategory": "ranger/hunter-s-prey"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "ranger",
+      "feature": {
+        "key": "hunter-s-prey",
+        "level": 3,
+        "name": "Добыча охотника"
+      },
+      "selection": "learned",
+      "subclass": "hunter"
+    },
+    "subcategory": "ranger/hunter-s-prey"
+  }
+}

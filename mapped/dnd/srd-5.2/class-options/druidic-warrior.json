@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "3e415543c101ec29",
+    "ru": "59ce7b733bd82264"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "ranger",
+      "declaredChoices": [
+        {
+          "count": 2,
+          "from": {
+            "filter": {
+              "class": "druid",
+              "level": 0
+            },
+            "resource": "spells"
+          },
+          "id": "cantrips",
+          "kind": "spell",
+          "replace": "level"
+        }
+      ],
+      "feature": {
+        "key": "fighting-style",
+        "level": 2,
+        "name": "Fighting Style"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "ranger/fighting-style"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "ranger",
+      "declaredChoices": [
+        {
+          "count": 2,
+          "from": {
+            "filter": {
+              "class": "druid",
+              "level": 0
+            },
+            "resource": "spells"
+          },
+          "id": "cantrips",
+          "kind": "spell",
+          "replace": "level"
+        }
+      ],
+      "feature": {
+        "key": "fighting-style",
+        "level": 2,
+        "name": "Боевой стиль"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "ranger/fighting-style"
+  }
+}

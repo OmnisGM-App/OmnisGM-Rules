@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "033d5f3f202dcebd",
+    "ru": "a8ecd6137e62ea1b"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "rogue",
+      "cost": {
+        "amount": 1,
+        "text": "1d6",
+        "unit": "sneak-attack-die"
+      },
+      "feature": {
+        "key": "cunning-strike",
+        "level": 5,
+        "name": "Cunning Strike"
+      },
+      "selection": "on-use"
+    },
+    "subcategory": "rogue/cunning-strike"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "rogue",
+      "cost": {
+        "amount": 1,
+        "text": "1d6",
+        "unit": "sneak-attack-die"
+      },
+      "feature": {
+        "key": "cunning-strike",
+        "level": 5,
+        "name": "Хитрый удар"
+      },
+      "selection": "on-use"
+    },
+    "subcategory": "rogue/cunning-strike"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "0d9bc3e7080c9e4a",
+    "ru": "dfaf6d90927ec746"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "paladin",
+      "declaredChoices": [
+        {
+          "count": 2,
+          "from": {
+            "filter": {
+              "class": "cleric",
+              "level": 0
+            },
+            "resource": "spells"
+          },
+          "id": "cantrips",
+          "kind": "spell",
+          "replace": "level"
+        }
+      ],
+      "feature": {
+        "key": "fighting-style",
+        "level": 2,
+        "name": "Fighting Style"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "paladin/fighting-style"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "paladin",
+      "declaredChoices": [
+        {
+          "count": 2,
+          "from": {
+            "filter": {
+              "class": "cleric",
+              "level": 0
+            },
+            "resource": "spells"
+          },
+          "id": "cantrips",
+          "kind": "spell",
+          "replace": "level"
+        }
+      ],
+      "feature": {
+        "key": "fighting-style",
+        "level": 2,
+        "name": "Боевой стиль"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "paladin/fighting-style"
+  }
+}

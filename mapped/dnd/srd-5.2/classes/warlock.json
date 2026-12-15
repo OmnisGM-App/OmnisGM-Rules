@@ -1,0 +1,1576 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "08315cb857be83df",
+    "ru": "372802b343653d1b"
+  },
+  "deps": {
+    "armor/leather-armor": {
+      "en": "a39a4c10357d28dd",
+      "ru": "262ca389d4c33adb"
+    },
+    "equipment/book": {
+      "en": "8648b87e21bfba24",
+      "ru": "f344b85c03ed62d3"
+    },
+    "equipment/orb": {
+      "en": "ccce5e51b1ebe404",
+      "ru": "6acc61be273051e1"
+    },
+    "equipment/scholar-s-pack": {
+      "en": "630d2fedf991e4de",
+      "ru": "cc967cec219103f0"
+    },
+    "weapons/dagger": {
+      "en": "bc78c29f8f41d04b",
+      "ru": "53b93c41aac9012e"
+    },
+    "weapons/sickle": {
+      "en": "fa9b50e3a3601d2b",
+      "ru": "1b06dde85bd50a59"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "feature": "Contact Patron",
+          "level": 9,
+          "spells": [
+            "contact-other-plane"
+          ],
+          "uses": {
+            "count": 1,
+            "recharge": "long-rest"
+          }
+        }
+      ],
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "counts": [
+                {
+                  "count": 1,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 2
+                },
+                {
+                  "count": 5,
+                  "level": 5
+                },
+                {
+                  "count": 6,
+                  "level": 7
+                },
+                {
+                  "count": 7,
+                  "level": 9
+                },
+                {
+                  "count": 8,
+                  "level": 12
+                },
+                {
+                  "count": 9,
+                  "level": 15
+                },
+                {
+                  "count": 10,
+                  "level": 18
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "feature": "eldritch-invocations"
+                },
+                "resource": "class-options"
+              },
+              "id": "invocations",
+              "kind": "option",
+              "replace": "level"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Eldritch Invocations"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 4
+                },
+                {
+                  "count": 4,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "level": 0
+                },
+                "resource": "spells"
+              },
+              "id": "cantrips",
+              "kind": "spell",
+              "replace": "level"
+            },
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 2
+                },
+                {
+                  "count": 4,
+                  "level": 3
+                },
+                {
+                  "count": 5,
+                  "level": 4
+                },
+                {
+                  "count": 6,
+                  "level": 5
+                },
+                {
+                  "count": 7,
+                  "level": 6
+                },
+                {
+                  "count": 8,
+                  "level": 7
+                },
+                {
+                  "count": 9,
+                  "level": 8
+                },
+                {
+                  "count": 10,
+                  "level": 9
+                },
+                {
+                  "count": 11,
+                  "level": 11
+                },
+                {
+                  "count": 12,
+                  "level": 13
+                },
+                {
+                  "count": 13,
+                  "level": 15
+                },
+                {
+                  "count": 14,
+                  "level": 17
+                },
+                {
+                  "count": 15,
+                  "level": 19
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "level"
+            }
+          ],
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Pact Magic"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 2,
+          "name": "Magical Cunning"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "warlock"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 3,
+          "name": "Warlock Subclass"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 4,
+          "name": "Ability Score Improvement"
+        },
+        {
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 9,
+          "name": "Contact Patron"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "level": 6
+                },
+                "resource": "spells"
+              },
+              "id": "arcanum-6",
+              "kind": "spell",
+              "level": 11,
+              "replace": "level"
+            },
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "level": 7
+                },
+                "resource": "spells"
+              },
+              "id": "arcanum-7",
+              "kind": "spell",
+              "level": 13,
+              "replace": "level"
+            },
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "level": 8
+                },
+                "resource": "spells"
+              },
+              "id": "arcanum-8",
+              "kind": "spell",
+              "level": 15,
+              "replace": "level"
+            },
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "level": 9
+                },
+                "resource": "spells"
+              },
+              "id": "arcanum-9",
+              "kind": "spell",
+              "level": 17,
+              "replace": "level"
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 11,
+          "name": "Mystic Arcanum"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-fate"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 19,
+          "name": "Epic Boon"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 20,
+          "name": "Eldritch Master"
+        }
+      ],
+      "hitDie": 8,
+      "kits": [
+        {
+          "coins": {
+            "gp": 15
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Leather Armor",
+              "resource": "armor",
+              "slug": "leather-armor"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Sickle",
+              "resource": "weapons",
+              "slug": "sickle"
+            },
+            {
+              "count": 2,
+              "kind": "item",
+              "name": "Dagger",
+              "resource": "weapons",
+              "slug": "dagger"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Orb",
+              "resource": "equipment",
+              "slug": "orb"
+            },
+            {
+              "count": 1,
+              "detail": "occult lore",
+              "kind": "item",
+              "name": "Book",
+              "resource": "equipment",
+              "slug": "book"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Scholar's Pack",
+              "resource": "equipment",
+              "slug": "scholar-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "A"
+        },
+        {
+          "coins": {
+            "gp": 100
+          },
+          "items": [],
+          "key": "B",
+          "letter": "B"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light"
+          ],
+          "other": "",
+          "text": "training with Light armor"
+        },
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "cha"
+        ],
+        "require": "all",
+        "text": "Charisma"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light"
+          ],
+          "other": "",
+          "text": "Light armor"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "arcana",
+            "deception",
+            "history",
+            "intimidation",
+            "investigation",
+            "nature",
+            "religion"
+          ],
+          "text": "Choose 2: Arcana, Deception, History, Intimidation, Investigation, Nature, or Religion"
+        },
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "",
+          "text": "Simple weapons"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "eldritch-invocations",
+            "name": "Eldritch Invocations"
+          },
+          {
+            "key": "cantrips",
+            "name": "Cantrips"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Prepared Spells"
+          },
+          {
+            "key": "spell-slots",
+            "name": "Spell Slots"
+          },
+          {
+            "key": "slot-level",
+            "name": "Slot Level"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Eldritch Invocations",
+              "Pact Magic"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "values": {
+              "cantrips": "2",
+              "eldritch-invocations": "1",
+              "prepared-spells": "2",
+              "slot-level": "1",
+              "spell-slots": "1"
+            }
+          },
+          {
+            "features": [
+              "Magical Cunning"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "values": {
+              "cantrips": "2",
+              "eldritch-invocations": "3",
+              "prepared-spells": "3",
+              "slot-level": "1",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Warlock Subclass"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "values": {
+              "cantrips": "2",
+              "eldritch-invocations": "3",
+              "prepared-spells": "4",
+              "slot-level": "2",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "values": {
+              "cantrips": "3",
+              "eldritch-invocations": "3",
+              "prepared-spells": "5",
+              "slot-level": "2",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "values": {
+              "cantrips": "3",
+              "eldritch-invocations": "5",
+              "prepared-spells": "6",
+              "slot-level": "3",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "values": {
+              "cantrips": "3",
+              "eldritch-invocations": "5",
+              "prepared-spells": "7",
+              "slot-level": "3",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "values": {
+              "cantrips": "3",
+              "eldritch-invocations": "6",
+              "prepared-spells": "8",
+              "slot-level": "4",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "values": {
+              "cantrips": "3",
+              "eldritch-invocations": "6",
+              "prepared-spells": "9",
+              "slot-level": "4",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Contact Patron"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "values": {
+              "cantrips": "3",
+              "eldritch-invocations": "7",
+              "prepared-spells": "10",
+              "slot-level": "5",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "7",
+              "prepared-spells": "10",
+              "slot-level": "5",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Mystic Arcanum (level 6 spell)"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "7",
+              "prepared-spells": "11",
+              "slot-level": "5",
+              "spell-slots": "3"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "8",
+              "prepared-spells": "11",
+              "slot-level": "5",
+              "spell-slots": "3"
+            }
+          },
+          {
+            "features": [
+              "Mystic Arcanum (level 7 spell)"
+            ],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "8",
+              "prepared-spells": "12",
+              "slot-level": "5",
+              "spell-slots": "3"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "8",
+              "prepared-spells": "12",
+              "slot-level": "5",
+              "spell-slots": "3"
+            }
+          },
+          {
+            "features": [
+              "Mystic Arcanum (level 8 spell)"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "9",
+              "prepared-spells": "13",
+              "slot-level": "5",
+              "spell-slots": "3"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "9",
+              "prepared-spells": "13",
+              "slot-level": "5",
+              "spell-slots": "3"
+            }
+          },
+          {
+            "features": [
+              "Mystic Arcanum (level 9 spell)"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "9",
+              "prepared-spells": "14",
+              "slot-level": "5",
+              "spell-slots": "4"
+            }
+          },
+          {
+            "features": [],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "10",
+              "prepared-spells": "14",
+              "slot-level": "5",
+              "spell-slots": "4"
+            }
+          },
+          {
+            "features": [
+              "Epic Boon"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "10",
+              "prepared-spells": "15",
+              "slot-level": "5",
+              "spell-slots": "4"
+            }
+          },
+          {
+            "features": [
+              "Eldritch Master"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "10",
+              "prepared-spells": "15",
+              "slot-level": "5",
+              "spell-slots": "4"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "wis",
+        "cha"
+      ],
+      "spellcasting": {
+        "ability": "cha",
+        "caster": "pact",
+        "changeCount": "one",
+        "changeOn": "level_up",
+        "feature": "Pact Magic",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "pact"
+      },
+      "startingEquipment": "Choose A or B: (A) Leather Armor, Sickle, 2 Daggers, Arcane Focus (orb), Book (occult lore), Scholar's Pack, and 15 GP; or (B) 100 GP"
+    },
+    "subcategory": "base-class"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "feature": "Связь с покровителем",
+          "level": 9,
+          "spells": [
+            "contact-other-plane"
+          ],
+          "uses": {
+            "count": 1,
+            "recharge": "long-rest"
+          }
+        }
+      ],
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "counts": [
+                {
+                  "count": 1,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 2
+                },
+                {
+                  "count": 5,
+                  "level": 5
+                },
+                {
+                  "count": 6,
+                  "level": 7
+                },
+                {
+                  "count": 7,
+                  "level": 9
+                },
+                {
+                  "count": 8,
+                  "level": 12
+                },
+                {
+                  "count": 9,
+                  "level": 15
+                },
+                {
+                  "count": 10,
+                  "level": 18
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "feature": "eldritch-invocations"
+                },
+                "resource": "class-options"
+              },
+              "id": "invocations",
+              "kind": "option",
+              "replace": "level"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Таинственные воззвания"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 4
+                },
+                {
+                  "count": 4,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "level": 0
+                },
+                "resource": "spells"
+              },
+              "id": "cantrips",
+              "kind": "spell",
+              "replace": "level"
+            },
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 2
+                },
+                {
+                  "count": 4,
+                  "level": 3
+                },
+                {
+                  "count": 5,
+                  "level": 4
+                },
+                {
+                  "count": 6,
+                  "level": 5
+                },
+                {
+                  "count": 7,
+                  "level": 6
+                },
+                {
+                  "count": 8,
+                  "level": 7
+                },
+                {
+                  "count": 9,
+                  "level": 8
+                },
+                {
+                  "count": 10,
+                  "level": 9
+                },
+                {
+                  "count": 11,
+                  "level": 11
+                },
+                {
+                  "count": 12,
+                  "level": 13
+                },
+                {
+                  "count": 13,
+                  "level": 15
+                },
+                {
+                  "count": 14,
+                  "level": 17
+                },
+                {
+                  "count": 15,
+                  "level": 19
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "level"
+            }
+          ],
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Магия договора"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 2,
+          "name": "Магическая хитрость"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "warlock"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 3,
+          "name": "Подкласс колдуна"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 4,
+          "name": "Увеличение характеристики"
+        },
+        {
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 9,
+          "name": "Связь с покровителем"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "level": 6
+                },
+                "resource": "spells"
+              },
+              "id": "arcanum-6",
+              "kind": "spell",
+              "level": 11,
+              "replace": "level"
+            },
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "level": 7
+                },
+                "resource": "spells"
+              },
+              "id": "arcanum-7",
+              "kind": "spell",
+              "level": 13,
+              "replace": "level"
+            },
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "level": 8
+                },
+                "resource": "spells"
+              },
+              "id": "arcanum-8",
+              "kind": "spell",
+              "level": 15,
+              "replace": "level"
+            },
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "warlock",
+                  "level": 9
+                },
+                "resource": "spells"
+              },
+              "id": "arcanum-9",
+              "kind": "spell",
+              "level": 17,
+              "replace": "level"
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 11,
+          "name": "Мистический секрет"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-fate"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 19,
+          "name": "Эпический дар"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 20,
+          "name": "Таинственный мастер"
+        }
+      ],
+      "hitDie": 8,
+      "kits": [
+        {
+          "coins": {
+            "gp": 15
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Кожаный доспех",
+              "resource": "armor",
+              "slug": "leather-armor"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Серп",
+              "resource": "weapons",
+              "slug": "sickle"
+            },
+            {
+              "count": 2,
+              "kind": "item",
+              "name": "Кинжал",
+              "resource": "weapons",
+              "slug": "dagger"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Сфера",
+              "resource": "equipment",
+              "slug": "orb"
+            },
+            {
+              "count": 1,
+              "detail": "оккультные знания",
+              "kind": "item",
+              "name": "Книга",
+              "resource": "equipment",
+              "slug": "book"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор учёного",
+              "resource": "equipment",
+              "slug": "scholar-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "А"
+        },
+        {
+          "coins": {
+            "gp": 100
+          },
+          "items": [],
+          "key": "B",
+          "letter": "Б"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light"
+          ],
+          "other": "",
+          "text": "владение Лёгкими доспехами"
+        },
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "cha"
+        ],
+        "require": "all",
+        "text": "Харизма"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light"
+          ],
+          "other": "",
+          "text": "Лёгкие доспехи"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "arcana",
+            "deception",
+            "history",
+            "intimidation",
+            "investigation",
+            "nature",
+            "religion"
+          ],
+          "text": "Выберите 2: Магия, Обман, История, Запугивание, Анализ, Природа или Религия"
+        },
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "",
+          "text": "Простое оружие"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "eldritch-invocations",
+            "name": "Таинственные воззвания"
+          },
+          {
+            "key": "cantrips",
+            "name": "Заговоры"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Подготовленные заклинания"
+          },
+          {
+            "key": "spell-slots",
+            "name": "Ячейки"
+          },
+          {
+            "key": "slot-level",
+            "name": "Уровень ячеек"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Таинственные воззвания",
+              "Магия договора"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "values": {
+              "cantrips": "2",
+              "eldritch-invocations": "1",
+              "prepared-spells": "2",
+              "slot-level": "1",
+              "spell-slots": "1"
+            }
+          },
+          {
+            "features": [
+              "Магическая хитрость"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "values": {
+              "cantrips": "2",
+              "eldritch-invocations": "3",
+              "prepared-spells": "3",
+              "slot-level": "1",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Подкласс колдуна"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "values": {
+              "cantrips": "2",
+              "eldritch-invocations": "3",
+              "prepared-spells": "4",
+              "slot-level": "2",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "values": {
+              "cantrips": "3",
+              "eldritch-invocations": "3",
+              "prepared-spells": "5",
+              "slot-level": "2",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "values": {
+              "cantrips": "3",
+              "eldritch-invocations": "5",
+              "prepared-spells": "6",
+              "slot-level": "3",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "values": {
+              "cantrips": "3",
+              "eldritch-invocations": "5",
+              "prepared-spells": "7",
+              "slot-level": "3",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "values": {
+              "cantrips": "3",
+              "eldritch-invocations": "6",
+              "prepared-spells": "8",
+              "slot-level": "4",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "values": {
+              "cantrips": "3",
+              "eldritch-invocations": "6",
+              "prepared-spells": "9",
+              "slot-level": "4",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Связь с покровителем"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "values": {
+              "cantrips": "3",
+              "eldritch-invocations": "7",
+              "prepared-spells": "10",
+              "slot-level": "5",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "7",
+              "prepared-spells": "10",
+              "slot-level": "5",
+              "spell-slots": "2"
+            }
+          },
+          {
+            "features": [
+              "Мистический секрет (заклинание 6 ур.)"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "7",
+              "prepared-spells": "11",
+              "slot-level": "5",
+              "spell-slots": "3"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "8",
+              "prepared-spells": "11",
+              "slot-level": "5",
+              "spell-slots": "3"
+            }
+          },
+          {
+            "features": [
+              "Мистический секрет (заклинание 7 ур.)"
+            ],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "8",
+              "prepared-spells": "12",
+              "slot-level": "5",
+              "spell-slots": "3"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "8",
+              "prepared-spells": "12",
+              "slot-level": "5",
+              "spell-slots": "3"
+            }
+          },
+          {
+            "features": [
+              "Мистический секрет (заклинание 8 ур.)"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "9",
+              "prepared-spells": "13",
+              "slot-level": "5",
+              "spell-slots": "3"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "9",
+              "prepared-spells": "13",
+              "slot-level": "5",
+              "spell-slots": "3"
+            }
+          },
+          {
+            "features": [
+              "Мистический секрет (заклинание 9 ур.)"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "9",
+              "prepared-spells": "14",
+              "slot-level": "5",
+              "spell-slots": "4"
+            }
+          },
+          {
+            "features": [],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "10",
+              "prepared-spells": "14",
+              "slot-level": "5",
+              "spell-slots": "4"
+            }
+          },
+          {
+            "features": [
+              "Эпический дар"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "10",
+              "prepared-spells": "15",
+              "slot-level": "5",
+              "spell-slots": "4"
+            }
+          },
+          {
+            "features": [
+              "Таинственный мастер"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "values": {
+              "cantrips": "4",
+              "eldritch-invocations": "10",
+              "prepared-spells": "15",
+              "slot-level": "5",
+              "spell-slots": "4"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "wis",
+        "cha"
+      ],
+      "spellcasting": {
+        "ability": "cha",
+        "caster": "pact",
+        "changeCount": "one",
+        "changeOn": "level_up",
+        "feature": "Магия договора",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "pact"
+      },
+      "startingEquipment": "Выберите А или Б: (А) Кожаные доспехи, серп, 2 кинжала, магический фокус (сфера), книга (оккультные знания), набор учёного и 15 зм; или (Б) 100 зм"
+    },
+    "subcategory": "base-class"
+  }
+}
