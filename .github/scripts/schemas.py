@@ -1017,7 +1017,7 @@ CLASS_OPTION_SCHEMA = {
                 "text": {"type": "string"},
                 "level": {"type": ["integer", "null"], "minimum": 1, "maximum": 20},
                 "options": {"type": "array", "items": {"type": "string"}},
-                "option_refs": {"type": "array", "items": _ref({"type": "string", "minLength": 1, "not": {"const": "class-options"}})},
+                "option_refs": {"type": "array", "items": _ref({"const": "class-options"})},
                 "cantrip": {"enum": [None, "damage", "damage-attack-roll"]},
             },
             "required": ["text", "level", "options", "cantrip"],

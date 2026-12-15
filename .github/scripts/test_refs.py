@@ -76,8 +76,8 @@ blade, thirst, trip = data[("srd52", "en", "class-options")]
 eq("unit: option class and no subclass", (blade["class_ref"], blade["subclass_ref"]),
    ({"resource": "classes", "slug": "warlock"}, None))
 eq("unit: option subclass", trip["subclass_ref"], {"resource": "subclasses", "slug": "thief"})
-eq("unit: prerequisite option in the list of its feature key", thirst["prerequisites"]["option_refs"],
-   [{"resource": "eldritch-invocations", "slug": "pact-of-the-blade"}])
+eq("unit: prerequisite option in class-options", thirst["prerequisites"]["option_refs"],
+   [{"resource": "class-options", "slug": "pact-of-the-blade"}])
 eq("unit: option without prerequisites", blade["prerequisites"], None)
 
 orphan = unit_data()
@@ -112,9 +112,9 @@ for name, schema, record in (
         ("class tools ref", CLASS_SCHEMA["properties"]["proficiencies"]["properties"]["tools"],
          {"text": "t", "slug": "x", "ref": {"resource": "items", "slug": "x"}}),
         ("option class_ref", CLASS_OPTION_SCHEMA["properties"]["class_ref"], {"resource": "class", "slug": "rogue"}),
-        ("option prerequisite option_refs naming class-options",
+        ("option prerequisite option_refs naming a feature key",
          CLASS_OPTION_SCHEMA["properties"]["prerequisites"]["anyOf"][1]["properties"]["option_refs"],
-         [{"resource": "class-options", "slug": "pact-of-the-blade"}]),
+         [{"resource": "eldritch-invocations", "slug": "pact-of-the-blade"}]),
         ("background tool ref", BACKGROUND_SCHEMA["oneOf"][0]["properties"]["tool"]["properties"]["ref"],
          {"resource": "tools", "slug": "x"}),
         ("background feat variant_ref", BACKGROUND_SCHEMA["oneOf"][0]["properties"]["feat"]["properties"]["variant_ref"],
@@ -187,20 +187,19 @@ for lang_dir in sorted(api.glob("*/*")):
         pair(f"{where}/backgrounds/{b['slug']}.tool", [b["tool"]["slug"]], [b["tool"].get("ref", "absent")], "equipment")
         pair(f"{where}/backgrounds/{b['slug']}.feat.variant", [b["feat"]["variant"]], [b["feat"].get("variant_ref", "absent")],
              "classes")
-    lists = {o["feature"]["key"] for o in records.get("class-options", [])}
-    for name in ["class-options", *sorted(lists)]:
-        for o in records.get(name, []):
-            at = f"{where}/{name}/{o['slug']}"
-            pair(f"{at}.class", [o["class"]], [o.get("class_ref")], "classes")
-            pair(f"{at}.subclass", [o["subclass"]], [o.get("subclass_ref", "absent")], "subclasses")
-            if o["prerequisites"]:
-                refs = o["prerequisites"].get("option_refs", [])
-                eq(f"{at}.prerequisites: references repeat the old field", [r["slug"] for r in refs],
-                   o["prerequisites"]["options"])
-                eq(f"{at}.prerequisites: each names the list that holds the option",
-                   [r["slug"] in served.get(r["resource"], ()) and r["resource"] in lists for r in refs], [True] * len(refs))
+    for o in records.get("class-options", []):
+        at = f"{where}/class-options/{o['slug']}"
+        pair(f"{at}.class", [o["class"]], [o.get("class_ref")], "classes")
+        pair(f"{at}.subclass", [o["subclass"]], [o.get("subclass_ref", "absent")], "subclasses")
+        if o["prerequisites"]:
+            refs = o["prerequisites"].get("option_refs", [])
+            eq(f"{at}.prerequisites: references repeat the old field", [r["slug"] for r in refs],
+               o["prerequisites"]["options"])
+            eq(f"{at}.prerequisites: each names a served class option",
+               [r["resource"] == "class-options" and r["slug"] in served.get("class-options", ()) for r in refs],
+               [True] * len(refs))
 
-for name in ("classes", "subclasses", "backgrounds", "class-options", "eldritch-invocations"):
+for name in ("classes", "subclasses", "backgrounds", "class-options"):
     if not kinds[name]:
         failures.append(f"live: no reference in {name}")
 

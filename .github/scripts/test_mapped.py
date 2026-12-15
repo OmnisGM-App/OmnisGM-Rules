@@ -243,18 +243,17 @@ with tempfile.TemporaryDirectory() as tmp:
     eq("generator: a bad $text fails the run", (done["text"], "'club'" in errs["text"]), (1, True))
     eq("generator --no-validate: a file without mapper fails the run", (done["noval"], "no mapper" in errs["noval"]), (1, True))
     eq("generator: a bad layout fails the run", (done["layout"], "has no mapper for «monsters»" in errs["layout"]), (1, True))
-    eq("generator: class, subclass and class option files pass validation, the option list included",
+    eq("generator: class, subclass and class option files pass validation",
        (done["option"], errs["option"][-300:] if done["option"] else ""), (0, ""))
     if done["option"] == 0:
         opt = tmp / "out-option"
         for lang in ("en", "ru"):
-            for resource, slug in (("class-options", "careful-spell"), ("metamagic", "careful-spell"),
-                                   ("classes", "druid"), ("subclasses", "draconic-sorcery")):
+            for resource, slug in (("class-options", "careful-spell"), ("classes", "druid"), ("subclasses", "draconic-sorcery")):
                 served = {r["slug"]: r for r in json.loads((opt / "dnd" / "srd52" / lang / resource / "all.json").read_text(encoding="utf-8"))}
                 eq(f"inline: {slug} in {resource} carries its file's {lang} part",
                    served[slug].get("mapped"), served_key(mapper_file(), lang))
-        eq("generator: an option list's schema page allows mapped once class-options carries files",
-           "&quot;mapped&quot;" in (opt / "dnd/srd52/en/eldritch-invocations/index.html").read_text(encoding="utf-8"), True)
+        eq("generator: class options are served once, in class-options, with no resource per feature key (Table#2568)",
+           [k for k in ("metamagic", "eldritch-invocations", "fighting-style") if (opt / "dnd/srd52/en" / k).exists()], [])
 
 if failures:
     print(f"❌ mapped ({len(failures)}):")
