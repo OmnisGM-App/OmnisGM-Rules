@@ -252,8 +252,11 @@ with tempfile.TemporaryDirectory() as tmp:
                 served = {r["slug"]: r for r in json.loads((opt / "dnd" / "srd52" / lang / resource / "all.json").read_text(encoding="utf-8"))}
                 eq(f"inline: {slug} in {resource} carries its file's {lang} part",
                    served[slug].get("mapped"), served_key(mapper_file(), lang))
+        keys = {lang: sorted({o["feature"]["key"] for o in json.loads((opt / "dnd/srd52" / lang / "class-options/all.json").read_text(encoding="utf-8"))})
+                for lang in ("en", "ru")}
+        eq("generator: the served class options name feature keys in both languages", all(keys.values()), True)
         eq("generator: class options are served once, in class-options, with no resource per feature key (Table#2568)",
-           [k for k in ("metamagic", "eldritch-invocations", "fighting-style") if (opt / "dnd/srd52/en" / k).exists()], [])
+           [f"{lang}/{k}" for lang, ks in keys.items() for k in ks if (opt / "dnd/srd52" / lang / k).exists()], [])
 
 if failures:
     print(f"❌ mapped ({len(failures)}):")
