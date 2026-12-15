@@ -1516,10 +1516,12 @@ def main():
 
     def record_schema(ver: str, resource: str) -> dict | None:
         """The schema a record of `resource` is validated and published with: `mechanics` for a Codex resource, `mapped` for a resource whose records carry a mapper file."""
-        schema = RESOURCE_SCHEMAS.get(OPTION_LIST_SOURCE if resource in option_lists.get(ver, ()) else resource)
-        if schema and (ver, resource) in mechanics_tree:
+        # An option list holds copies of `class-options` records, served keys included.
+        source = OPTION_LIST_SOURCE if resource in option_lists.get(ver, ()) else resource
+        schema = RESOURCE_SCHEMAS.get(source)
+        if schema and (ver, source) in mechanics_tree:
             schema = with_mechanics(schema)
-        return with_mapped(schema) if schema and (ver, resource) in mapped_carriers else schema
+        return with_mapped(schema) if schema and (ver, source) in mapped_carriers else schema
 
     # Write files and collect hierarchy info
     file_count = 0

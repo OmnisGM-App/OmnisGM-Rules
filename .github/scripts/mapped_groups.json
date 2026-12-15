@@ -5,6 +5,8 @@
     "areas-of-effect": "areas-of-effect",
     "armor": "armor",
     "backgrounds": "backgrounds",
+    "class-options": "class-options",
+    "classes": "classes",
     "conditions": "conditions",
     "equipment": "equipment",
     "feats": "feats",
@@ -15,6 +17,7 @@
     "services": "services",
     "species": "species",
     "spells": "spells",
+    "subclasses": "subclasses",
     "vehicles": "vehicles",
     "weapon-properties": "weapon-properties",
     "weapons": "weapons"
