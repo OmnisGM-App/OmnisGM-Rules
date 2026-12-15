@@ -1,7 +1,7 @@
 {
   "format": 1,
   "basedOn": {
-    "en": "a498424df3767678",
+    "en": "7d18a0e27c7cb16e",
     "ru": "0bc2d182252efd96"
   },
   "deps": {},
@@ -16,12 +16,13 @@
         "druid",
         "ranger"
       ],
-      "componentM": false,
-      "componentS": false,
-      "componentV": false,
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
       "concentration": false,
       "duration": "1 hour",
       "level": 2,
+      "materials": "a handful of bark",
       "name": "Barkskin",
       "range": "Touch",
       "ritual": false,
@@ -38,12 +39,13 @@
         "druid",
         "ranger"
       ],
-      "componentM": false,
-      "componentS": false,
-      "componentV": false,
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
       "concentration": false,
       "duration": "1 час",
       "level": 2,
+      "materials": "горсть коры",
       "name": "Кора",
       "range": "Касание",
       "ritual": false,

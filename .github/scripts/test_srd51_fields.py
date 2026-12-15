@@ -193,6 +193,18 @@ check(parse_area_51("Any 5-foot cube of webs burns. Later a 30-foot cone.")["sha
 check(parse_area_51("First a 15-foot cone, then a 20-foot radius sphere.")["shape"] == "cone", "область взята не из первого упоминания")
 check(parse_area_51("") is None and parse_area_51(None) is None, "пустое описание дало область")
 
+# Компоненты (Rules#628): EN 5.2 и 5.1 местами пишут метку «**Component:**» в единственном числе.
+for ver, chapter in (("5.1", "10_Spells.md"), ("5.2", "07_Spells.md")):
+    for lang in ("en", "ru"):
+        text = (ROOT / f"srd-{ver}" / lang / chapter).read_text(encoding="utf-8")
+        bare = [s["slug"] for s in parse_spells(text, 3, lang, None, SKIP_HEADINGS_SPELL)
+                if not any(s["components"][k] for k in ("verbal", "somatic", "material"))]
+        check(not bare, f"{ver} {lang}: заклинания без компонентов: {bare}")
+bark = {s["slug"]: s for s in parse_spells((ROOT / "srd-5.2" / "en" / "07_Spells.md").read_text(encoding="utf-8"),
+                                           3, "en", None, SKIP_HEADINGS_SPELL)}["barkskin"]["components"]
+check((bark["verbal"], bark["somatic"], bark["material"], bark["material_desc"]) == (True, True, True, "a handful of bark"),
+      f"компоненты Barkskin: {bark}")
+
 # Действия боя 5.1 (#582): заголовки ### раздела «## Actions in Combat»; RU идёт в том же порядке.
 from config import SOURCES  # noqa: E402
 

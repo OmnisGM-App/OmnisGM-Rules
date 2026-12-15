@@ -1,7 +1,7 @@
 {
   "format": 1,
   "basedOn": {
-    "en": "56d5bf64e3dc8072",
+    "en": "d2476ac86d2ba415",
     "ru": "f2f1d73440e1612d"
   },
   "deps": {},
@@ -16,8 +16,8 @@
         "paladin"
       ],
       "componentM": false,
-      "componentS": false,
-      "componentV": false,
+      "componentS": true,
+      "componentV": true,
       "concentration": false,
       "duration": "Instantaneous",
       "level": 2,
@@ -36,8 +36,8 @@
         "paladin"
       ],
       "componentM": false,
-      "componentS": false,
-      "componentV": false,
+      "componentS": true,
+      "componentV": true,
       "concentration": false,
       "duration": "Мгновенная",
       "level": 2,

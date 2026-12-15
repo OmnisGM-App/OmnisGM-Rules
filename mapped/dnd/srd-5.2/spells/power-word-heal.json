@@ -1,7 +1,7 @@
 {
   "format": 1,
   "basedOn": {
-    "en": "181ed2a84f9e4d1e",
+    "en": "5e9eef8f34d38f86",
     "ru": "00d056aa69302ca3"
   },
   "deps": {},
@@ -18,7 +18,7 @@
       ],
       "componentM": false,
       "componentS": false,
-      "componentV": false,
+      "componentV": true,
       "concentration": false,
       "duration": "Instantaneous",
       "level": 9,
@@ -40,7 +40,7 @@
       ],
       "componentM": false,
       "componentS": false,
-      "componentV": false,
+      "componentV": true,
       "concentration": false,
       "duration": "Мгновенная",
       "level": 9,

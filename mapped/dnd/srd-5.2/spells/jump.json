@@ -1,7 +1,7 @@
 {
   "format": 1,
   "basedOn": {
-    "en": "ce53399a89737b29",
+    "en": "b649be752a902bd9",
     "ru": "05626d802771d3b5"
   },
   "deps": {},
@@ -18,12 +18,13 @@
         "sorcerer",
         "wizard"
       ],
-      "componentM": false,
-      "componentS": false,
-      "componentV": false,
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
       "concentration": false,
       "duration": "1 minute",
       "level": 1,
+      "materials": "a grasshopper's hind leg",
       "name": "Jump",
       "range": "Touch",
       "ritual": false,
@@ -42,12 +43,13 @@
         "sorcerer",
         "wizard"
       ],
-      "componentM": false,
-      "componentS": false,
-      "componentV": false,
+      "componentM": true,
+      "componentS": true,
+      "componentV": true,
       "concentration": false,
       "duration": "1 минута",
       "level": 1,
+      "materials": "задняя нога кузнечика",
       "name": "Прыжок",
       "range": "Касание",
       "ritual": false,

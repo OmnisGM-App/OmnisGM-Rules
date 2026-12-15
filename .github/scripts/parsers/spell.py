@@ -400,7 +400,7 @@ def parse_spells(text: str, heading_level: int, lang: str,
         # Extract properties
         ct_labels = ["Casting Time", "Время сотворения", "Время накладывания"]
         range_labels = ["Range", "Дистанция"]
-        comp_labels = ["Components", "Компоненты"]
+        comp_labels = ["Components", "Component", "Компоненты"]
         dur_labels = ["Duration", "Длительность"]
 
         ct_raw = get_prop(body, ct_labels) or ""

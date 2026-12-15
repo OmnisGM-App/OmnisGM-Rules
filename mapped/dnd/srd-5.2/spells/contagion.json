@@ -1,7 +1,7 @@
 {
   "format": 1,
   "basedOn": {
-    "en": "55500dbc7c88cae6",
+    "en": "4cde097a3d04a6ab",
     "ru": "00b39be4417c7e1a"
   },
   "deps": {},
@@ -17,8 +17,8 @@
         "druid"
       ],
       "componentM": false,
-      "componentS": false,
-      "componentV": false,
+      "componentS": true,
+      "componentV": true,
       "concentration": false,
       "duration": "7 days",
       "level": 5,
@@ -39,8 +39,8 @@
         "druid"
       ],
       "componentM": false,
-      "componentS": false,
-      "componentV": false,
+      "componentS": true,
+      "componentV": true,
       "concentration": false,
       "duration": "7 дней",
       "level": 5,

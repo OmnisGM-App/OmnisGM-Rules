@@ -1,7 +1,7 @@
 {
   "format": 1,
   "basedOn": {
-    "en": "9c4389547c353208",
+    "en": "354fc4f34d33bc25",
     "ru": "da1944300c13943d"
   },
   "deps": {},
@@ -17,8 +17,8 @@
         "druid"
       ],
       "componentM": false,
-      "componentS": false,
-      "componentV": false,
+      "componentS": true,
+      "componentV": true,
       "concentration": true,
       "duration": "Concentration, up to 1 minute",
       "level": 0,
@@ -39,8 +39,8 @@
         "druid"
       ],
       "componentM": false,
-      "componentS": false,
-      "componentV": false,
+      "componentS": true,
+      "componentV": true,
       "concentration": true,
       "duration": "Концентрация, до 1 минуты",
       "level": 0,

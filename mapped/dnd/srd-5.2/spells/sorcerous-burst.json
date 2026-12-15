@@ -1,7 +1,7 @@
 {
   "format": 1,
   "basedOn": {
-    "en": "a9deb96dd477f54b",
+    "en": "e75a74b8b721e0b2",
     "ru": "56bb6f74b6baa273"
   },
   "deps": {},
@@ -16,8 +16,8 @@
         "sorcerer"
       ],
       "componentM": false,
-      "componentS": false,
-      "componentV": false,
+      "componentS": true,
+      "componentV": true,
       "concentration": false,
       "duration": "Instantaneous",
       "level": 0,
@@ -37,8 +37,8 @@
         "sorcerer"
       ],
       "componentM": false,
-      "componentS": false,
-      "componentV": false,
+      "componentS": true,
+      "componentV": true,
       "concentration": false,
       "duration": "Мгновенная",
       "level": 0,
