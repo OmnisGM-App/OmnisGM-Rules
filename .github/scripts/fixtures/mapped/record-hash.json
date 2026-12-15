@@ -454,6 +454,1254 @@
     "hash": "cc14feea68aa0020"
   },
   {
+    "why": "srd52 en classes",
+    "record": {
+      "slug": "druid",
+      "name": "Druid",
+      "name_en": null,
+      "hit_die": 8,
+      "primary_ability": {
+        "text": "Wisdom",
+        "abilities": [
+          "wis"
+        ],
+        "require": "all"
+      },
+      "saving_throws": [
+        "int",
+        "wis"
+      ],
+      "proficiencies": {
+        "armor": {
+          "text": "Light armor and Shields",
+          "categories": [
+            "light",
+            "shield"
+          ],
+          "other": ""
+        },
+        "weapons": {
+          "text": "Simple weapons",
+          "categories": [
+            "simple"
+          ],
+          "other": ""
+        },
+        "tools": {
+          "text": "Herbalism Kit",
+          "slug": "herbalism-kit",
+          "ref": {
+            "resource": "equipment",
+            "slug": "herbalism-kit"
+          }
+        },
+        "skills": {
+          "text": "Choose 2: Animal Handling, Arcana, Insight, Medicine, Nature, Perception, Religion, or Survival",
+          "choose": 2,
+          "options": [
+            "animal-handling",
+            "arcana",
+            "insight",
+            "medicine",
+            "nature",
+            "perception",
+            "religion",
+            "survival"
+          ]
+        }
+      },
+      "multiclass": {
+        "armor": {
+          "text": "training with Light armor and Shields",
+          "categories": [
+            "light",
+            "shield"
+          ],
+          "other": ""
+        },
+        "weapons": {
+          "text": "",
+          "categories": [],
+          "other": ""
+        },
+        "tools": null,
+        "skills": null,
+        "choices": []
+      },
+      "starting_equipment": "Choose A or B: (A) Leather Armor, Shield, Sickle, Druidic Focus (Quarterstaff), Explorer's Pack, Herbalism Kit, and 9 GP; or (B) 50 GP",
+      "progression": {
+        "columns": [
+          {
+            "key": "wild-shape",
+            "name": "Wild Shape"
+          },
+          {
+            "key": "cantrips",
+            "name": "Cantrips"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Prepared Spells"
+          }
+        ],
+        "rows": [
+          {
+            "level": 1,
+            "proficiency_bonus": 2,
+            "features": [
+              "Spellcasting",
+              "Druidic",
+              "Primal Order"
+            ],
+            "values": {
+              "wild-shape": "—",
+              "cantrips": "2",
+              "prepared-spells": "4"
+            },
+            "spell_slots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 2,
+            "proficiency_bonus": 2,
+            "features": [
+              "Wild Shape",
+              "Wild Companion"
+            ],
+            "values": {
+              "wild-shape": "2",
+              "cantrips": "2",
+              "prepared-spells": "5"
+            },
+            "spell_slots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 3,
+            "proficiency_bonus": 2,
+            "features": [
+              "Druid Subclass"
+            ],
+            "values": {
+              "wild-shape": "2",
+              "cantrips": "2",
+              "prepared-spells": "6"
+            },
+            "spell_slots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 4,
+            "proficiency_bonus": 2,
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "values": {
+              "wild-shape": "2",
+              "cantrips": "3",
+              "prepared-spells": "7"
+            },
+            "spell_slots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 5,
+            "proficiency_bonus": 3,
+            "features": [
+              "Wild Resurgence"
+            ],
+            "values": {
+              "wild-shape": "2",
+              "cantrips": "3",
+              "prepared-spells": "9"
+            },
+            "spell_slots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 6,
+            "proficiency_bonus": 3,
+            "features": [
+              "Subclass feature"
+            ],
+            "values": {
+              "wild-shape": "3",
+              "cantrips": "3",
+              "prepared-spells": "10"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 7,
+            "proficiency_bonus": 3,
+            "features": [
+              "Elemental Fury"
+            ],
+            "values": {
+              "wild-shape": "3",
+              "cantrips": "3",
+              "prepared-spells": "11"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 8,
+            "proficiency_bonus": 3,
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "values": {
+              "wild-shape": "3",
+              "cantrips": "3",
+              "prepared-spells": "12"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 9,
+            "proficiency_bonus": 4,
+            "features": [],
+            "values": {
+              "wild-shape": "3",
+              "cantrips": "3",
+              "prepared-spells": "14"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 10,
+            "proficiency_bonus": 4,
+            "features": [
+              "Subclass feature"
+            ],
+            "values": {
+              "wild-shape": "3",
+              "cantrips": "4",
+              "prepared-spells": "15"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 11,
+            "proficiency_bonus": 4,
+            "features": [],
+            "values": {
+              "wild-shape": "3",
+              "cantrips": "4",
+              "prepared-spells": "16"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 12,
+            "proficiency_bonus": 4,
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "values": {
+              "wild-shape": "3",
+              "cantrips": "4",
+              "prepared-spells": "16"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 13,
+            "proficiency_bonus": 5,
+            "features": [],
+            "values": {
+              "wild-shape": "3",
+              "cantrips": "4",
+              "prepared-spells": "17"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 14,
+            "proficiency_bonus": 5,
+            "features": [
+              "Subclass feature"
+            ],
+            "values": {
+              "wild-shape": "3",
+              "cantrips": "4",
+              "prepared-spells": "17"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "level": 15,
+            "proficiency_bonus": 5,
+            "features": [
+              "Improved Elemental Fury"
+            ],
+            "values": {
+              "wild-shape": "3",
+              "cantrips": "4",
+              "prepared-spells": "18"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "level": 16,
+            "proficiency_bonus": 5,
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "values": {
+              "wild-shape": "3",
+              "cantrips": "4",
+              "prepared-spells": "18"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "level": 17,
+            "proficiency_bonus": 6,
+            "features": [],
+            "values": {
+              "wild-shape": "4",
+              "cantrips": "4",
+              "prepared-spells": "19"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "level": 18,
+            "proficiency_bonus": 6,
+            "features": [
+              "Beast Spells"
+            ],
+            "values": {
+              "wild-shape": "4",
+              "cantrips": "4",
+              "prepared-spells": "20"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "level": 19,
+            "proficiency_bonus": 6,
+            "features": [
+              "Epic Boon"
+            ],
+            "values": {
+              "wild-shape": "4",
+              "cantrips": "4",
+              "prepared-spells": "21"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "level": 20,
+            "proficiency_bonus": 6,
+            "features": [
+              "Archdruid"
+            ],
+            "values": {
+              "wild-shape": "4",
+              "cantrips": "4",
+              "prepared-spells": "22"
+            },
+            "spell_slots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "features": [
+        {
+          "level": 1,
+          "name": "Spellcasting",
+          "description_md": "You have learned to cast spells through studying the mystical forces of nature. See \"Spells\" for the rules on spellcasting. The information below details how you use those rules with Druid spells, which appear on the Druid spell list later in the class's description.\n\n**Cantrips.** You know two cantrips of your choice from the Druid spell list. *Druidcraft* and *Produce Flame* are recommended.\n\nWhenever you gain a Druid level, you can replace one of your cantrips with another cantrip of your choice from the Druid spell list.\n\nWhen you reach Druid levels 4 and 10, you learn another cantrip of your choice from the Druid spell list, as shown in the Cantrips column of the Druid Features table.\n\n**Spell Slots.** The Druid Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.\n\n**Prepared Spells of Level 1+.** You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose four level 1 spells from the Druid spell list. *Animal Friendship*, *Cure Wounds*, *Faerie Fire*, and *Thunderwave* are recommended.\n\nThe number of spells on your list increases as you gain Druid levels, as shown in the Prepared Spells column of the Druid Features table. Whenever that number increases, choose additional spells from the Druid spell list until the number of spells on your list matches the number on the table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 3 Druid, your list of prepared spells can include six spells of levels 1 and 2 in any combination.\n\nIf another Druid feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Druid spells for you.\n\n**Changing Your Prepared Spells.** Whenever you finish a Long Rest, you can change your list of prepared spells, replacing any of the spells with other Druid spells for which you have spell slots.\n\n**Spellcasting Ability.** Wisdom is your spellcasting ability for your Druid spells.\n\n**Spellcasting Focus.** You can use a Druidic Focus as a Spellcasting Focus for your Druid spells.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [
+            {
+              "id": "cantrips",
+              "kind": "spell",
+              "from": {
+                "resource": "spells",
+                "filter": {
+                  "class": "druid",
+                  "level": 0
+                }
+              },
+              "replace": "level",
+              "count": [
+                {
+                  "level": 1,
+                  "count": 2
+                },
+                {
+                  "level": 4,
+                  "count": 3
+                },
+                {
+                  "level": 10,
+                  "count": 4
+                }
+              ]
+            },
+            {
+              "id": "prepared",
+              "kind": "spell",
+              "from": {
+                "resource": "spells",
+                "filter": {
+                  "class": "druid",
+                  "level": "slots"
+                }
+              },
+              "replace": "long-rest",
+              "count": [
+                {
+                  "level": 1,
+                  "count": 4
+                },
+                {
+                  "level": 2,
+                  "count": 5
+                },
+                {
+                  "level": 3,
+                  "count": 6
+                },
+                {
+                  "level": 4,
+                  "count": 7
+                },
+                {
+                  "level": 5,
+                  "count": 9
+                },
+                {
+                  "level": 6,
+                  "count": 10
+                },
+                {
+                  "level": 7,
+                  "count": 11
+                },
+                {
+                  "level": 8,
+                  "count": 12
+                },
+                {
+                  "level": 9,
+                  "count": 14
+                },
+                {
+                  "level": 10,
+                  "count": 15
+                },
+                {
+                  "level": 11,
+                  "count": 16
+                },
+                {
+                  "level": 13,
+                  "count": 17
+                },
+                {
+                  "level": 15,
+                  "count": 18
+                },
+                {
+                  "level": 17,
+                  "count": 19
+                },
+                {
+                  "level": 18,
+                  "count": 20
+                },
+                {
+                  "level": 19,
+                  "count": 21
+                },
+                {
+                  "level": 20,
+                  "count": 22
+                }
+              ]
+            }
+          ],
+          "languages": [],
+          "damage_bonuses": [],
+          "language_refs": []
+        },
+        {
+          "level": 1,
+          "name": "Druidic",
+          "description_md": "You know Druidic, the secret language of Druids. While learning this ancient tongue, you also unlocked the magic of communicating with animals; you always have the *Speak with Animals* spell prepared.\n\nYou can use Druidic to leave hidden messages. You and others who know Druidic automatically spot such a message. Others spot the message's presence with a successful DC 15 Intelligence (Investigation) check but can't decipher it without magic.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [],
+          "languages": [
+            "druidic"
+          ],
+          "damage_bonuses": [],
+          "language_refs": [
+            {
+              "resource": "languages",
+              "slug": "druidic"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "name": "Primal Order",
+          "description_md": "You have dedicated yourself to one of the following sacred roles of your choice.\n\n**Magician.** You know one extra cantrip from the Druid spell list. In addition, your mystical connection to nature gives you a bonus to your Intelligence (Arcana or Nature) checks. The bonus equals your Wisdom modifier (minimum bonus of +1).\n\n**Warden.** Trained for battle, you gain proficiency with Martial weapons and training with Medium armor.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [
+            {
+              "id": "option",
+              "kind": "option",
+              "from": {
+                "resource": "class-options",
+                "filter": {
+                  "class": "druid",
+                  "feature": "primal-order"
+                }
+              },
+              "replace": "never",
+              "count": 1
+            }
+          ],
+          "languages": [],
+          "damage_bonuses": [],
+          "language_refs": []
+        },
+        {
+          "level": 2,
+          "name": "Wild Shape",
+          "description_md": "The power of nature allows you to assume the form of an animal. As a Bonus Action, you shape-shift into a Beast form that you have learned for this feature (see \"Known Forms\" below). You stay in that form for a number of hours equal to half your Druid level or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action.\n\n**Number of Uses.** You can use Wild Shape twice. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.\n\nYou gain additional uses when you reach certain Druid levels, as shown in the Wild Shape column of the Druid Features table.\n\n**Known Forms.** You know four Beast forms for this feature, chosen from among Beast stat blocks that have a maximum Challenge Rating of 1/4 and that lack a Fly Speed (see \"Animals\" in \"Monsters\" for stat block options). The **Rat**, **Riding Horse**, **Spider**, and **Wolf** are recommended. Whenever you finish a Long Rest, you can replace one of your known forms with another eligible form.\n\nWhen you reach certain Druid levels, your number of known forms and the maximum Challenge Rating for those forms increases, as shown in the Beast Shapes table. In addition, starting at level 8, you can adopt a form that has a Fly Speed.\n\nWhen choosing known forms, you may look in other sources for eligible Beasts if the Game Master permits you to do so.\n\nTable: Beast Shapes\n\n| Druid Level    | Known Forms    | Max CR    | Fly Speed |\n|---|---|---|---|\n| 2              | 4              | 1/4       | No        |\n| 4              | 6              | 1/2       | No        |\n| 8              | 8              | 1         | Yes       |\n\n**Rules While Shape-Shifted.** While in a form, you retain your personality, memories, and ability to speak, and the following rules apply:\n\n- **Temporary Hit Points.** When you assume a Wild Shape form, you gain a number of Temporary Hit Points equal to your Druid level.\n- **Game Statistics.** Your game statistics are replaced by the Beast's stat block, but you retain your creature type; Hit Points; Hit Point Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. If a skill or saving throw modifier in the Beast's stat block is higher than yours, use the one in the stat block.\n- **No Spellcasting.** You can't cast spells, but shapeshifting doesn't break your Concentration or otherwise interfere with a spell you've already cast.\n- **Objects.** Your ability to handle objects is determined by the form's limbs rather than your own. In addition, you choose whether your equipment falls in your space, merges into your new form, or is worn by it. Worn equipment functions as normal, but the GM decides whether it's practical for the new form to wear a piece of equipment based on the creature's size and shape. Your equipment doesn't change size or shape to match the new form, and any equipment that the new form can't wear must either fall to the ground or merge with the form. Equipment that merges with the form has no effect while you're in that form.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [],
+          "languages": [],
+          "damage_bonuses": [],
+          "language_refs": []
+        },
+        {
+          "level": 2,
+          "name": "Wild Companion",
+          "description_md": "You can summon a nature spirit that assumes an animal form to aid you. As a Magic action, you can expend a spell slot or a use of Wild Shape to cast the *Find Familiar* spell without Material components.\n\nWhen you cast the spell in this way, the familiar is Fey and disappears when you finish a Long Rest.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [],
+          "languages": [],
+          "damage_bonuses": [],
+          "language_refs": []
+        },
+        {
+          "level": 3,
+          "name": "Druid Subclass",
+          "description_md": "You gain a Druid subclass of your choice. The Circle of the Land subclass is detailed after this class's description. A subclass is a specialization that grants you features at certain Druid levels. For the rest of your career, you gain each of your subclass's features that are of your Druid level or lower.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [
+            {
+              "id": "subclass",
+              "kind": "subclass",
+              "from": {
+                "resource": "subclasses",
+                "filter": {
+                  "class": "druid"
+                }
+              },
+              "replace": "never",
+              "count": 1
+            }
+          ],
+          "languages": [],
+          "damage_bonuses": [],
+          "language_refs": []
+        },
+        {
+          "level": 4,
+          "name": "Ability Score Improvement",
+          "description_md": "You gain the Ability Score Improvement feat (see \"Feats\") or another feat of your choice for which you qualify. You gain this feature again at Druid levels 8, 12, and 16.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [
+            {
+              "id": "feat",
+              "kind": "feat",
+              "from": {
+                "resource": "feats",
+                "filter": {}
+              },
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              },
+              "count": 1,
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ]
+            }
+          ],
+          "languages": [],
+          "damage_bonuses": [],
+          "language_refs": []
+        },
+        {
+          "level": 5,
+          "name": "Wild Resurgence",
+          "description_md": "Once on each of your turns, if you have no uses of Wild Shape left, you can give yourself one use by expending a spell slot (no action required).\n\nIn addition, you can expend one use of Wild Shape (no action required) to give yourself a level 1 spell slot, but you can't do so again until you finish a Long Rest.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [],
+          "languages": [],
+          "damage_bonuses": [],
+          "language_refs": []
+        },
+        {
+          "level": 7,
+          "name": "Elemental Fury",
+          "description_md": "The might of the elements flows through you. You gain one of the following options of your choice.\n\n**Potent Spellcasting.** Add your Wisdom modifier to the damage you deal with any Druid cantrip.\n\n**Primal Strike.** Once on each of your turns when you hit a creature with an attack roll using a weapon or a Beast form's attack in Wild Shape, you can cause the target to take an extra 1d8 Cold, Fire, Lightning, or Thunder damage (choose when you hit).",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [
+            {
+              "id": "option",
+              "kind": "option",
+              "from": {
+                "resource": "class-options",
+                "filter": {
+                  "class": "druid",
+                  "feature": "elemental-fury"
+                }
+              },
+              "replace": "never",
+              "count": 1
+            }
+          ],
+          "languages": [],
+          "damage_bonuses": [
+            {
+              "ability": "wis",
+              "applies_to": "spell",
+              "rolls": "once",
+              "spells": {
+                "class": "druid",
+                "level": 0
+              },
+              "when": {
+                "choice": "option",
+                "value": "druid-potent-spellcasting"
+              }
+            }
+          ],
+          "language_refs": []
+        },
+        {
+          "level": 15,
+          "name": "Improved Elemental Fury",
+          "description_md": "The option you chose for Elemental Fury grows more powerful, as detailed below.\n\n**Potent Spellcasting.** When you cast a Druid cantrip with a range of 10 feet or greater, the spell's range increases by 300 feet.\n\n**Primal Strike.** The extra damage of your Primal Strike increases to 2d8.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [],
+          "languages": [],
+          "damage_bonuses": [],
+          "language_refs": []
+        },
+        {
+          "level": 18,
+          "name": "Beast Spells",
+          "description_md": "While using Wild Shape, you can cast spells in Beast form, except for any spell that has a Material component with a cost specified or that consumes its Material component.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [],
+          "languages": [],
+          "damage_bonuses": [],
+          "language_refs": []
+        },
+        {
+          "level": 19,
+          "name": "Epic Boon",
+          "description_md": "You gain an Epic Boon feat (see \"Feats\") or another feat of your choice for which you qualify. Boon of Dimensional Travel is recommended.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [
+            {
+              "id": "feat",
+              "kind": "feat",
+              "from": {
+                "resource": "feats",
+                "filter": {}
+              },
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-dimensional-travel"
+              },
+              "count": 1
+            }
+          ],
+          "languages": [],
+          "damage_bonuses": [],
+          "language_refs": []
+        },
+        {
+          "level": 20,
+          "name": "Archdruid",
+          "description_md": "The vitality of nature constantly blooms within you, granting you the following benefits.\n\n**Evergreen Wild Shape.** Whenever you roll Initiative and have no uses of Wild Shape left, you regain one expended use of it.\n\n**Nature Magician.** You can convert uses of Wild Shape into a spell slot (no action required). Choose a number of your unexpended uses of Wild Shape and convert them into a single spell slot, with each use contributing 2 spell levels. For example, if you convert two uses of Wild Shape, you produce a level 4 spell slot. Once you use this benefit, you can't do so again until you finish a Long Rest.\n\n**Longevity.** The primal magic that you wield causes you to age more slowly. For every ten years that pass, your body ages only one year.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [],
+          "languages": [],
+          "damage_bonuses": [],
+          "language_refs": []
+        }
+      ],
+      "always_prepared": [
+        {
+          "level": 1,
+          "spells": [
+            "speak-with-animals"
+          ],
+          "choice": null,
+          "feature": "Druidic",
+          "uses": null,
+          "spell_refs": [
+            {
+              "resource": "spells",
+              "slug": "speak-with-animals"
+            }
+          ]
+        }
+      ],
+      "spellcasting": {
+        "feature": "Spellcasting",
+        "level": 1,
+        "ability": "wis",
+        "change_on": "long_rest",
+        "change_count": "any",
+        "prepare_from": "class_list",
+        "slots": "standard",
+        "short_rest_swap": null,
+        "caster": "full"
+      },
+      "standard_array": {
+        "str": 8,
+        "dex": 12,
+        "con": 14,
+        "int": 13,
+        "wis": 15,
+        "cha": 10
+      },
+      "choices": [],
+      "kits": [
+        {
+          "key": "A",
+          "letter": "A",
+          "items": [
+            {
+              "kind": "item",
+              "resource": "armor",
+              "slug": "leather-armor",
+              "name": "Leather Armor",
+              "count": 1
+            },
+            {
+              "kind": "item",
+              "resource": "armor",
+              "slug": "shield",
+              "name": "Shield",
+              "count": 1
+            },
+            {
+              "kind": "item",
+              "resource": "weapons",
+              "slug": "sickle",
+              "name": "Sickle",
+              "count": 1
+            },
+            {
+              "kind": "named",
+              "name": "Druidic Focus (Quarterstaff)",
+              "count": 1
+            },
+            {
+              "kind": "item",
+              "resource": "equipment",
+              "slug": "explorer-s-pack",
+              "name": "Explorer's Pack",
+              "count": 1
+            },
+            {
+              "kind": "item",
+              "resource": "equipment",
+              "slug": "herbalism-kit",
+              "name": "Herbalism Kit",
+              "count": 1
+            }
+          ],
+          "coins": {
+            "gp": 9
+          }
+        },
+        {
+          "key": "B",
+          "letter": "B",
+          "items": [],
+          "coins": {
+            "gp": 50
+          }
+        }
+      ]
+    },
+    "hash": "af51370c1225a4f1"
+  },
+  {
+    "why": "srd52 en subclasses",
+    "record": {
+      "slug": "draconic-sorcery",
+      "name": "Draconic Sorcery",
+      "name_en": null,
+      "class": "sorcerer",
+      "description_md": "*Breathe the Magic of Dragons*\n\nYour innate magic comes from the gift of a dragon. Perhaps an ancient dragon facing death bequeathed some of its magical power to you or your ancestor. You might have absorbed magic from a site infused with dragons' power. Or perhaps you handled a treasure taken from a dragon's hoard that was steeped in draconic power. Or you might have a dragon for an ancestor.",
+      "features": [
+        {
+          "level": 3,
+          "name": "Draconic Resilience",
+          "description_md": "The magic in your body manifests physical traits of your draconic gift. Your Hit Point maximum increases by 3, and it increases by 1 whenever you gain another Sorcerer level.\n\nParts of you are also covered by dragon-like scales. While you aren't wearing armor, your base Armor Class equals 10 plus your Dexterity and Charisma modifiers.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": {
+            "group": "base-formula",
+            "base": 10,
+            "abilities": [
+              "dex",
+              "cha"
+            ],
+            "shield": true,
+            "armor": false
+          },
+          "choices": [],
+          "languages": [],
+          "damage_bonuses": [],
+          "always_prepared": false,
+          "language_refs": []
+        },
+        {
+          "level": 3,
+          "name": "Draconic Spells",
+          "description_md": "When you reach a Sorcerer level specified in the Draconic Spells table, you thereafter always have the listed spells prepared.\n\nTable: Draconic Spells\n\n| Sorcerer Level    | Spells                                                 |\n|---|---|\n| 3                 | Alter Self, Chromatic Orb, Command, Dragon's Breath    |\n| 5                 | Fear, Fly                                              |\n| 7                 | Arcane Eye, Charm Monster                              |\n| 9                 | Legend Lore, Summon Dragon                             |",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [],
+          "languages": [],
+          "damage_bonuses": [],
+          "always_prepared": true,
+          "language_refs": []
+        },
+        {
+          "level": 6,
+          "name": "Elemental Affinity",
+          "description_md": "Your draconic magic has an affinity with a damage type associated with dragons. Choose one of those types: Acid, Cold, Fire, Lightning, or Poison.\n\nYou have Resistance to that damage type, and when you cast a spell that deals damage of that type, you can add your Charisma modifier to one damage roll of that spell.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [
+            {
+              "id": "damage-type",
+              "kind": "damage-type",
+              "from": {
+                "list": "damage-types",
+                "values": [
+                  "acid",
+                  "cold",
+                  "fire",
+                  "lightning",
+                  "poison"
+                ]
+              },
+              "replace": "never",
+              "count": 1
+            }
+          ],
+          "languages": [],
+          "damage_bonuses": [
+            {
+              "ability": "cha",
+              "applies_to": "spell",
+              "rolls": "one",
+              "damage_type": {
+                "choice": "damage-type"
+              }
+            }
+          ],
+          "always_prepared": false,
+          "language_refs": []
+        },
+        {
+          "level": 14,
+          "name": "Dragon Wings",
+          "description_md": "As a Bonus Action, you can cause draconic wings to appear on your back. The wings last for 1 hour or until you dismiss them (no action required). For the duration, you have a Fly Speed of 60 feet.\n\nOnce you use this feature, you can't use it again until you finish a Long Rest unless you spend 3 Sorcery Points (no action required) to restore your use of it.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [],
+          "languages": [],
+          "damage_bonuses": [],
+          "always_prepared": false,
+          "language_refs": []
+        },
+        {
+          "level": 18,
+          "name": "Dragon Companion",
+          "description_md": "You can cast *Summon Dragon* without a Material component. You can also cast it once without a spell slot, and you regain the ability to cast it in this way when you finish a Long Rest.\n\nWhenever you start casting the spell, you can modify it so that it doesn't require Concentration. If you do so, the spell's duration becomes 1 minute for that casting.",
+          "ability_increases": [],
+          "attacks": null,
+          "armor_class": null,
+          "choices": [],
+          "languages": [],
+          "damage_bonuses": [],
+          "always_prepared": false,
+          "language_refs": []
+        }
+      ],
+      "always_prepared": [
+        {
+          "level": 3,
+          "spells": [
+            "alter-self",
+            "chromatic-orb",
+            "command",
+            "dragon-s-breath"
+          ],
+          "choice": null,
+          "spell_refs": [
+            {
+              "resource": "spells",
+              "slug": "alter-self"
+            },
+            {
+              "resource": "spells",
+              "slug": "chromatic-orb"
+            },
+            {
+              "resource": "spells",
+              "slug": "command"
+            },
+            {
+              "resource": "spells",
+              "slug": "dragon-s-breath"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "fear",
+            "fly"
+          ],
+          "choice": null,
+          "spell_refs": [
+            {
+              "resource": "spells",
+              "slug": "fear"
+            },
+            {
+              "resource": "spells",
+              "slug": "fly"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "spells": [
+            "arcane-eye",
+            "charm-monster"
+          ],
+          "choice": null,
+          "spell_refs": [
+            {
+              "resource": "spells",
+              "slug": "arcane-eye"
+            },
+            {
+              "resource": "spells",
+              "slug": "charm-monster"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "legend-lore",
+            "summon-dragon"
+          ],
+          "choice": null,
+          "spell_refs": [
+            {
+              "resource": "spells",
+              "slug": "legend-lore"
+            },
+            {
+              "resource": "spells",
+              "slug": "summon-dragon"
+            }
+          ]
+        }
+      ],
+      "spellcasting": null,
+      "class_ref": {
+        "resource": "classes",
+        "slug": "sorcerer"
+      }
+    },
+    "hash": "e233e37c97701db2"
+  },
+  {
+    "why": "srd52 en class-options",
+    "record": {
+      "slug": "careful-spell",
+      "name": "Careful Spell",
+      "name_en": null,
+      "class": "sorcerer",
+      "subclass": null,
+      "feature": {
+        "key": "metamagic",
+        "name": "Metamagic",
+        "level": 2
+      },
+      "granted_by": null,
+      "selection": "learned",
+      "prerequisites": null,
+      "cost": {
+        "text": "1 Sorcery Point",
+        "amount": 1,
+        "unit": "sorcery-point"
+      },
+      "repeatable": false,
+      "description_md": "When you cast a spell that forces other creatures to make a saving throw, you can protect some of those creatures from the spell's full force. To do so, spend 1 Sorcery Point and choose a number of those creatures up to your Charisma modifier (minimum of one creature). A chosen creature automatically succeeds on its saving throw against the spell, and it takes no damage if it would normally take half damage on a successful save.",
+      "attacks": null,
+      "choices": [],
+      "damage_bonuses": [],
+      "image": "https://rules.omnisgm.com/img/dnd/class-options/careful-spell.webp",
+      "class_ref": {
+        "resource": "classes",
+        "slug": "sorcerer"
+      },
+      "subclass_ref": null
+    },
+    "hash": "e22ca234d089043b"
+  },
+  {
     "why": "srd52 en equipment, a record of no group",
     "record": {
       "slug": "backpack",

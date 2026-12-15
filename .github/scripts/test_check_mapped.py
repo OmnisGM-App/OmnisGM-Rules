@@ -146,7 +146,7 @@ eq("ammunition: stale against its equipment record",
 code, lines = run({"weapons/sword.json": SWORD_FILE}, skip={("srd52", "ru", "weapons")})
 eq("an API dir without a resource the tree needs: exit 1", code, 1)
 eq("an API dir without a resource the tree needs: named", lines, ["❌ dnd/srd52/ru/weapons/all.json: not in the API dir (run generate_api.py into it first)"])
-code, lines = run({"classes/a.json": SWORD_FILE})
+code, lines = run({"monsters/a.json": SWORD_FILE})
 eq("a broken tree: exit 1", (code, lines[0].startswith("❌ mapper tree:")), (1, True))
 with tempfile.TemporaryDirectory() as tmp:
     tmp = Path(tmp)

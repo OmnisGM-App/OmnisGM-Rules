@@ -53,7 +53,7 @@ def served_key(file, lang):
 
 # --- hash ---
 vectors = json.loads((SCRIPTS / "fixtures" / "mapped" / "record-hash.json").read_text(encoding="utf-8"))
-eq("record hash vectors: count", len(vectors), 29)
+eq("record hash vectors: count", len(vectors), 32)
 for v in vectors:
     eq(f"record hash vector «{v['why']}»", mechanics.hash_record(v["record"]), v["hash"])
 kinds = {v["why"].split(",")[0].split(" ")[2] for v in vectors if v["why"].startswith("srd5")}
@@ -122,15 +122,15 @@ eq("file_errors: a file without mapper and with a list as ru",
 groups = mapped.mapped_groups()
 eq("groups: srd51 is what Table imports from it", sorted(groups["srd51"]),
    ["ammunition", "armor", "conditions", "equipment", "magic-items", "spells", "weapon-properties", "weapons"])
-eq("groups: srd52 is the 18 resources of the plan", groups["srd52"],
-   {**{r: r for r in ("actions", "areas-of-effect", "armor", "backgrounds", "conditions", "equipment", "feats",
-                      "magic-items", "masteries", "mounts", "rules-terms", "services", "species", "spells",
-                      "vehicles", "weapon-properties", "weapons")}, "ammunition": "equipment"})
+eq("groups: srd52 is the 21 resources of the plan, classes and their options included (Table#2607)", groups["srd52"],
+   {**{r: r for r in ("actions", "areas-of-effect", "armor", "backgrounds", "class-options", "classes", "conditions", "equipment",
+                      "feats", "magic-items", "masteries", "mounts", "rules-terms", "services", "species", "spells",
+                      "subclasses", "vehicles", "weapon-properties", "weapons")}, "ammunition": "equipment"})
 eq("groups: ammunition lands on equipment", (groups["srd52"]["ammunition"], groups["srd51"]["ammunition"]), ("equipment", "equipment"))
 eq("file_resource: an ammunition bundle", mapped.file_resource(groups["srd52"], "equipment", {"group": "ammunition"}), "ammunition")
 eq("file_resource: other equipment", mapped.file_resource(groups["srd52"], "equipment", {"group": "arcane-focus"}), "equipment")
 eq("file_resource: a weapon whose group names a derived resource", mapped.file_resource(groups["srd52"], "weapons", {"group": "ammunition"}), "weapons")
-eq("file_resource: a resource without mapper files", mapped.file_resource(groups["srd52"], "classes", {}), None)
+eq("file_resource: a resource without mapper files", mapped.file_resource(groups["srd52"], "monsters", {}), None)
 
 
 def tree(base: Path, files: dict[str, object]) -> Path:
@@ -158,7 +158,7 @@ with tempfile.TemporaryDirectory() as tmp:
     eq("load_tree: slug from the file name", [i["slug"] for i in loaded[("srd52", "equipment")]], ["arrows", "backpack"])
     for name, files, want in (
         ("srd51 resource without mapper files", {"srd-5.1/species/a.json": mapper_file()}, "srd51 has no mapper for «species»"),
-        ("resource without mapper files", {"srd-5.2/classes/a.json": mapper_file()}, "has no mapper for «classes»"),
+        ("resource without mapper files", {"srd-5.2/monsters/a.json": mapper_file()}, "has no mapper for «monsters»"),
         ("file with slug", {"srd-5.2/weapons/a.json": {**mapper_file(), "slug": "a"}}, "a mapper file is an object without «slug»"),
         ("NaN in data", {"srd-5.2/weapons/a.json": json.dumps(mapper_file()).replace('"weight": 1.5', '"weight": NaN', 1)},
          "NaN is not a JSON value"),
@@ -179,7 +179,8 @@ with tempfile.TemporaryDirectory() as tmp:
         "schema": ["--mapped-root", str(tree(tmp / "gen-schema", {"srd-5.2/weapons/club.json": {**mapper_file(), "description": "x"}}))],
         "text": ["--mapped-root", str(tree(tmp / "gen-text", {"srd-5.2/weapons/club.json": mapper_file(en={**part(), "data": {"a": {"$text": "a"}}})}))],
         "noval": ["--no-validate", "--mapped-root", str(tree(tmp / "gen-noval", {"srd-5.2/weapons/club.json": {k: v for k, v in mapper_file().items() if k != "mapper"}}))],
-        "layout": ["--mapped-root", str(tree(tmp / "gen-layout", {"srd-5.2/classes/a.json": mapper_file()}))],
+        "layout": ["--mapped-root", str(tree(tmp / "gen-layout", {"srd-5.2/monsters/a.json": mapper_file()}))],
+        "option": ["--mapped-root", str(tree(tmp / "gen-option", {"srd-5.2/class-options/careful-spell.json": mapper_file()}))],
     }
     procs = {key: subprocess.Popen([sys.executable, str(SCRIPTS / "generate_api.py"), "--src-root", str(ROOT / "src/dnd"),
                                     "--output-dir", str(tmp / f"out-{key}"), *flags],
@@ -239,7 +240,18 @@ with tempfile.TemporaryDirectory() as tmp:
     eq("generator: the schema error names the file", "'club'" in errs["schema"], True)
     eq("generator: a bad $text fails the run", (done["text"], "'club'" in errs["text"]), (1, True))
     eq("generator --no-validate: a file without mapper fails the run", (done["noval"], "no mapper" in errs["noval"]), (1, True))
-    eq("generator: a bad layout fails the run", (done["layout"], "has no mapper for «classes»" in errs["layout"]), (1, True))
+    eq("generator: a bad layout fails the run", (done["layout"], "has no mapper for «monsters»" in errs["layout"]), (1, True))
+    eq("generator: a class option file passes validation in class-options and in its option list",
+       (done["option"], errs["option"][-300:] if done["option"] else ""), (0, ""))
+    if done["option"] == 0:
+        opt = tmp / "out-option"
+        for lang in ("en", "ru"):
+            for resource in ("class-options", "metamagic"):
+                served = {r["slug"]: r for r in json.loads((opt / "dnd" / "srd52" / lang / resource / "all.json").read_text(encoding="utf-8"))}
+                eq(f"inline: careful-spell in {resource} carries its file's {lang} part",
+                   served["careful-spell"].get("mapped"), served_key(mapper_file(), lang))
+        eq("generator: an option list's schema page allows mapped once class-options carries files",
+           "&quot;mapped&quot;" in (opt / "dnd/srd52/en/eldritch-invocations/index.html").read_text(encoding="utf-8"), True)
 
 if failures:
     print(f"❌ mapped ({len(failures)}):")
