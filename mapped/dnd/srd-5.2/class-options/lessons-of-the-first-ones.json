@@ -1,0 +1,77 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "c52eb50228337cec",
+    "ru": "66ce9c29d3aee77c"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "warlock",
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "filter": {
+              "category": "origin"
+            },
+            "resource": "feats"
+          },
+          "id": "feat",
+          "kind": "feat",
+          "replace": "never"
+        }
+      ],
+      "feature": {
+        "key": "eldritch-invocations",
+        "level": 1,
+        "name": "Eldritch Invocations"
+      },
+      "prerequisite": {
+        "level": 2,
+        "options": [],
+        "text": "Level 2+ Warlock"
+      },
+      "repeatable": true,
+      "selection": "learned"
+    },
+    "subcategory": "warlock/eldritch-invocations"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "warlock",
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "filter": {
+              "category": "origin"
+            },
+            "resource": "feats"
+          },
+          "id": "feat",
+          "kind": "feat",
+          "replace": "never"
+        }
+      ],
+      "feature": {
+        "key": "eldritch-invocations",
+        "level": 1,
+        "name": "Таинственные воззвания"
+      },
+      "prerequisite": {
+        "level": 2,
+        "options": [],
+        "text": "Колдун 2-го уровня или выше"
+      },
+      "repeatable": true,
+      "selection": "learned"
+    },
+    "subcategory": "warlock/eldritch-invocations"
+  }
+}

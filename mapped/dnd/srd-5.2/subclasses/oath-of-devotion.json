@@ -1,0 +1,175 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "dccd0f943fe7bf34",
+    "ru": "ec639adbb6d8e435"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "level": 3,
+          "spells": [
+            "protection-from-evil-and-good",
+            "shield-of-faith"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "aid",
+            "zone-of-truth"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "beacon-of-hope",
+            "dispel-magic"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "freedom-of-movement",
+            "guardian-of-faith"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "commune",
+            "flame-strike"
+          ]
+        }
+      ],
+      "class": "paladin",
+      "features": [
+        {
+          "alwaysPrepared": true,
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Oath of Devotion Spells"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Sacred Weapon"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 7,
+          "name": "Aura of Devotion"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 15,
+          "name": "Smite of Protection"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 20,
+          "name": "Holy Nimbus"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "level": 3,
+          "spells": [
+            "protection-from-evil-and-good",
+            "shield-of-faith"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "aid",
+            "zone-of-truth"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "beacon-of-hope",
+            "dispel-magic"
+          ]
+        },
+        {
+          "level": 13,
+          "spells": [
+            "freedom-of-movement",
+            "guardian-of-faith"
+          ]
+        },
+        {
+          "level": 17,
+          "spells": [
+            "commune",
+            "flame-strike"
+          ]
+        }
+      ],
+      "class": "paladin",
+      "features": [
+        {
+          "alwaysPrepared": true,
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Заклинания Клятвы преданности"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Священное оружие"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 7,
+          "name": "Аура преданности"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 15,
+          "name": "Кара защиты"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 20,
+          "name": "Святой нимб"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a034c0c2cbca8d78",
+    "ru": "03d3e08e785d8ad9"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [],
+      "class": "ranger",
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Hunter's Lore"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "ranger",
+                  "feature": "hunter-s-prey"
+                },
+                "resource": "class-options"
+              },
+              "id": "option",
+              "kind": "option",
+              "replace": "short-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Hunter's Prey"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "ranger",
+                  "feature": "defensive-tactics"
+                },
+                "resource": "class-options"
+              },
+              "id": "option",
+              "kind": "option",
+              "replace": "short-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 7,
+          "name": "Defensive Tactics"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 11,
+          "name": "Superior Hunter's Prey"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 15,
+          "name": "Superior Hunter's Defense"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [],
+      "class": "ranger",
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Знания охотника"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "ranger",
+                  "feature": "hunter-s-prey"
+                },
+                "resource": "class-options"
+              },
+              "id": "option",
+              "kind": "option",
+              "replace": "short-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Добыча охотника"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "ranger",
+                  "feature": "defensive-tactics"
+                },
+                "resource": "class-options"
+              },
+              "id": "option",
+              "kind": "option",
+              "replace": "short-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 7,
+          "name": "Защитная тактика"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 11,
+          "name": "Превосходная добыча охотника"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 15,
+          "name": "Превосходная защита охотника"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  }
+}

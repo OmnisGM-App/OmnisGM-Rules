@@ -1,0 +1,1906 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "49c7ac46cc2da085",
+    "ru": "565b982ac9fa2987"
+  },
+  "deps": {
+    "choice-lists/artisan-tools-or-musical-instruments": {
+      "en": "b917d1e78badcc65",
+      "ru": "ce0cbc278330056b"
+    },
+    "equipment/alchemist-s-supplies": {
+      "en": "1e85aad0eed859c8",
+      "ru": "bc39a60da1640831"
+    },
+    "equipment/bagpipes": {
+      "en": "7fa66a28f85c1604",
+      "ru": "343d11eb2a085d43"
+    },
+    "equipment/brewer-s-supplies": {
+      "en": "8f0ad877a61fb254",
+      "ru": "66e5382bc2f2d9d9"
+    },
+    "equipment/calligrapher-s-supplies": {
+      "en": "0946378fe201cf65",
+      "ru": "06eb38d754dfedc6"
+    },
+    "equipment/carpenter-s-tools": {
+      "en": "1074981d6b99d052",
+      "ru": "d89db6848241ba36"
+    },
+    "equipment/cartographer-s-tools": {
+      "en": "242dbaa9bc89f99b",
+      "ru": "519bf0ebb8d20035"
+    },
+    "equipment/cobbler-s-tools": {
+      "en": "a6d66d77b86a3cc0",
+      "ru": "42cfd3a79fcfdaf5"
+    },
+    "equipment/cook-s-utensils": {
+      "en": "b7d8018b6557ee0a",
+      "ru": "3a33a1ce99d6f8e8"
+    },
+    "equipment/drum": {
+      "en": "8d50598389fc5bc0",
+      "ru": "d2f6db46ffbdef42"
+    },
+    "equipment/dulcimer": {
+      "en": "af55f9ced5ad3f94",
+      "ru": "423009060ca4b556"
+    },
+    "equipment/explorer-s-pack": {
+      "en": "e94d199e1da415a9",
+      "ru": "be45fea4fb78e676"
+    },
+    "equipment/flute": {
+      "en": "7f7dd1c050e889e7",
+      "ru": "4411eef410eab04b"
+    },
+    "equipment/glassblower-s-tools": {
+      "en": "4bc9ecc6f0dd4acc",
+      "ru": "5288b80c8c995a3e"
+    },
+    "equipment/horn": {
+      "en": "beab10a781eae195",
+      "ru": "36e816339ac8d09e"
+    },
+    "equipment/jeweler-s-tools": {
+      "en": "8b238571d625db72",
+      "ru": "e7690d2858217cd0"
+    },
+    "equipment/leatherworker-s-tools": {
+      "en": "1eb96d7a837a19e9",
+      "ru": "61b40c594ad96b68"
+    },
+    "equipment/lute": {
+      "en": "5db54710f5e43ae4",
+      "ru": "e6a766164e168b08"
+    },
+    "equipment/lyre": {
+      "en": "ad81d34eae886657",
+      "ru": "5976fb29017859e7"
+    },
+    "equipment/mason-s-tools": {
+      "en": "91e6deb6a89fe908",
+      "ru": "eba74e797d5866d0"
+    },
+    "equipment/painter-s-supplies": {
+      "en": "cc82dd2a585acadd",
+      "ru": "fe39e063083ade3e"
+    },
+    "equipment/pan-flute": {
+      "en": "073238800bc74b34",
+      "ru": "60abc1b09eab05e5"
+    },
+    "equipment/potter-s-tools": {
+      "en": "4ba5707420f91c00",
+      "ru": "749ca6cf6e6e9fb6"
+    },
+    "equipment/shawm": {
+      "en": "92b1b4af6235fc27",
+      "ru": "8a715598d924fc23"
+    },
+    "equipment/smith-s-tools": {
+      "en": "eee7d041a64873ba",
+      "ru": "25bc4ac82f60f353"
+    },
+    "equipment/tinker-s-tools": {
+      "en": "2ee073875f3daf15",
+      "ru": "ca48f67ec0c0716d"
+    },
+    "equipment/viol": {
+      "en": "dc842503a54e7070",
+      "ru": "2b457d5389b8a9b4"
+    },
+    "equipment/weaver-s-tools": {
+      "en": "33d3d666c953ef93",
+      "ru": "f802c6210da20bb8"
+    },
+    "equipment/woodcarver-s-tools": {
+      "en": "111f2062e69a0622",
+      "ru": "90bcdc139f7f0347"
+    },
+    "weapons/dagger": {
+      "en": "bc78c29f8f41d04b",
+      "ru": "53b93c41aac9012e"
+    },
+    "weapons/spear": {
+      "en": "4d5da27dfc8f2f0a",
+      "ru": "148d20066daec4d4"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "artisan-tools-or-musical-instruments",
+            "members": [
+              {
+                "name": "Alchemist's Supplies",
+                "slug": "alchemist-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Brewer's Supplies",
+                "slug": "brewer-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Calligrapher's Supplies",
+                "slug": "calligrapher-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Carpenter's Tools",
+                "slug": "carpenter-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Cartographer's Tools",
+                "slug": "cartographer-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Cobbler's Tools",
+                "slug": "cobbler-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Cook's Utensils",
+                "slug": "cook-s-utensils",
+                "type": "tool"
+              },
+              {
+                "name": "Glassblower's Tools",
+                "slug": "glassblower-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Jeweler's Tools",
+                "slug": "jeweler-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Leatherworker's Tools",
+                "slug": "leatherworker-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Mason's Tools",
+                "slug": "mason-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Painter's Supplies",
+                "slug": "painter-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Potter's Tools",
+                "slug": "potter-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Smith's Tools",
+                "slug": "smith-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Tinker's Tools",
+                "slug": "tinker-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Weaver's Tools",
+                "slug": "weaver-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Woodcarver's Tools",
+                "slug": "woodcarver-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Bagpipes",
+                "slug": "bagpipes",
+                "type": "tool"
+              },
+              {
+                "name": "Drum",
+                "slug": "drum",
+                "type": "tool"
+              },
+              {
+                "name": "Dulcimer",
+                "slug": "dulcimer",
+                "type": "tool"
+              },
+              {
+                "name": "Flute",
+                "slug": "flute",
+                "type": "tool"
+              },
+              {
+                "name": "Horn",
+                "slug": "horn",
+                "type": "tool"
+              },
+              {
+                "name": "Lute",
+                "slug": "lute",
+                "type": "tool"
+              },
+              {
+                "name": "Lyre",
+                "slug": "lyre",
+                "type": "tool"
+              },
+              {
+                "name": "Pan Flute",
+                "slug": "pan-flute",
+                "type": "tool"
+              },
+              {
+                "name": "Shawm",
+                "slug": "shawm",
+                "type": "tool"
+              },
+              {
+                "name": "Viol",
+                "slug": "viol",
+                "type": "tool"
+              }
+            ]
+          },
+          "id": "tool",
+          "kind": "tool",
+          "replace": "never"
+        }
+      ],
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Martial Arts"
+        },
+        {
+          "armorClass": {
+            "abilities": [
+              "dex",
+              "wis"
+            ],
+            "armor": false,
+            "base": 10,
+            "shield": false
+          },
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Unarmored Defense"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 2,
+          "name": "Monk's Focus"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Unarmored Movement"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Uncanny Metabolism"
+        },
+        {
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Deflect Attacks"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "monk"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 3,
+          "name": "Monk Subclass"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 4,
+          "name": "Ability Score Improvement"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 4,
+          "name": "Slow Fall"
+        },
+        {
+          "attacks": {
+            "count": 2,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 5,
+          "name": "Extra Attack"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 5,
+          "name": "Stunning Strike"
+        },
+        {
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 6,
+          "name": "Empowered Strikes"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 7,
+          "name": "Evasion"
+        },
+        {
+          "description": {
+            "$text": "/features/13/description_md"
+          },
+          "level": 9,
+          "name": "Acrobatic Movement"
+        },
+        {
+          "description": {
+            "$text": "/features/14/description_md"
+          },
+          "level": 10,
+          "name": "Heightened Focus"
+        },
+        {
+          "description": {
+            "$text": "/features/15/description_md"
+          },
+          "level": 10,
+          "name": "Self-Restoration"
+        },
+        {
+          "description": {
+            "$text": "/features/16/description_md"
+          },
+          "level": 13,
+          "name": "Deflect Energy"
+        },
+        {
+          "description": {
+            "$text": "/features/17/description_md"
+          },
+          "level": 14,
+          "name": "Disciplined Survivor"
+        },
+        {
+          "description": {
+            "$text": "/features/18/description_md"
+          },
+          "level": 15,
+          "name": "Perfect Focus"
+        },
+        {
+          "description": {
+            "$text": "/features/19/description_md"
+          },
+          "level": 18,
+          "name": "Superior Defense"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-irresistible-offense"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/20/description_md"
+          },
+          "level": 19,
+          "name": "Epic Boon"
+        },
+        {
+          "abilityIncreases": [
+            {
+              "abilities": [
+                "dex",
+                "wis"
+              ],
+              "amount": 4,
+              "max": 25
+            }
+          ],
+          "description": {
+            "$text": "/features/21/description_md"
+          },
+          "level": 20,
+          "name": "Body and Mind"
+        }
+      ],
+      "hitDie": 8,
+      "kits": [
+        {
+          "coins": {
+            "gp": 11
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Spear",
+              "resource": "weapons",
+              "slug": "spear"
+            },
+            {
+              "count": 5,
+              "kind": "item",
+              "name": "Dagger",
+              "resource": "weapons",
+              "slug": "dagger"
+            },
+            {
+              "count": 1,
+              "kind": "choice",
+              "name": "Artisan's Tools or Musical Instrument chosen for the tool proficiency above",
+              "options": [
+                {
+                  "name": "Alchemist's Supplies",
+                  "resource": "equipment",
+                  "slug": "alchemist-s-supplies"
+                },
+                {
+                  "name": "Brewer's Supplies",
+                  "resource": "equipment",
+                  "slug": "brewer-s-supplies"
+                },
+                {
+                  "name": "Calligrapher's Supplies",
+                  "resource": "equipment",
+                  "slug": "calligrapher-s-supplies"
+                },
+                {
+                  "name": "Carpenter's Tools",
+                  "resource": "equipment",
+                  "slug": "carpenter-s-tools"
+                },
+                {
+                  "name": "Cartographer's Tools",
+                  "resource": "equipment",
+                  "slug": "cartographer-s-tools"
+                },
+                {
+                  "name": "Cobbler's Tools",
+                  "resource": "equipment",
+                  "slug": "cobbler-s-tools"
+                },
+                {
+                  "name": "Cook's Utensils",
+                  "resource": "equipment",
+                  "slug": "cook-s-utensils"
+                },
+                {
+                  "name": "Glassblower's Tools",
+                  "resource": "equipment",
+                  "slug": "glassblower-s-tools"
+                },
+                {
+                  "name": "Jeweler's Tools",
+                  "resource": "equipment",
+                  "slug": "jeweler-s-tools"
+                },
+                {
+                  "name": "Leatherworker's Tools",
+                  "resource": "equipment",
+                  "slug": "leatherworker-s-tools"
+                },
+                {
+                  "name": "Mason's Tools",
+                  "resource": "equipment",
+                  "slug": "mason-s-tools"
+                },
+                {
+                  "name": "Painter's Supplies",
+                  "resource": "equipment",
+                  "slug": "painter-s-supplies"
+                },
+                {
+                  "name": "Potter's Tools",
+                  "resource": "equipment",
+                  "slug": "potter-s-tools"
+                },
+                {
+                  "name": "Smith's Tools",
+                  "resource": "equipment",
+                  "slug": "smith-s-tools"
+                },
+                {
+                  "name": "Tinker's Tools",
+                  "resource": "equipment",
+                  "slug": "tinker-s-tools"
+                },
+                {
+                  "name": "Weaver's Tools",
+                  "resource": "equipment",
+                  "slug": "weaver-s-tools"
+                },
+                {
+                  "name": "Woodcarver's Tools",
+                  "resource": "equipment",
+                  "slug": "woodcarver-s-tools"
+                },
+                {
+                  "name": "Bagpipes",
+                  "resource": "equipment",
+                  "slug": "bagpipes"
+                },
+                {
+                  "name": "Drum",
+                  "resource": "equipment",
+                  "slug": "drum"
+                },
+                {
+                  "name": "Dulcimer",
+                  "resource": "equipment",
+                  "slug": "dulcimer"
+                },
+                {
+                  "name": "Flute",
+                  "resource": "equipment",
+                  "slug": "flute"
+                },
+                {
+                  "name": "Horn",
+                  "resource": "equipment",
+                  "slug": "horn"
+                },
+                {
+                  "name": "Lute",
+                  "resource": "equipment",
+                  "slug": "lute"
+                },
+                {
+                  "name": "Lyre",
+                  "resource": "equipment",
+                  "slug": "lyre"
+                },
+                {
+                  "name": "Pan Flute",
+                  "resource": "equipment",
+                  "slug": "pan-flute"
+                },
+                {
+                  "name": "Shawm",
+                  "resource": "equipment",
+                  "slug": "shawm"
+                },
+                {
+                  "name": "Viol",
+                  "resource": "equipment",
+                  "slug": "viol"
+                }
+              ],
+              "tool": true
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Explorer's Pack",
+              "resource": "equipment",
+              "slug": "explorer-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "A"
+        },
+        {
+          "coins": {
+            "gp": 50
+          },
+          "items": [],
+          "key": "B",
+          "letter": "B"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        },
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "dex",
+          "wis"
+        ],
+        "require": "all",
+        "text": "Dexterity and Wisdom"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [],
+          "other": "",
+          "text": "None"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "acrobatics",
+            "athletics",
+            "history",
+            "insight",
+            "religion",
+            "stealth"
+          ],
+          "text": "Choose 2: Acrobatics, Athletics, History, Insight, Religion, or Stealth"
+        },
+        "tools": "Choose one type of Artisan's Tools or Musical Instrument (see \"Equipment\")",
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "Martial weapons that have the Light property",
+          "text": "Simple weapons and Martial weapons that have the Light property"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "martial-arts",
+            "name": "Martial Arts"
+          },
+          {
+            "key": "focus-points",
+            "name": "Focus Points"
+          },
+          {
+            "key": "unarmored-movement",
+            "name": "Unarmored Movement"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Martial Arts",
+              "Unarmored Defense"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "values": {
+              "focus-points": "—",
+              "martial-arts": "1d6",
+              "unarmored-movement": "—"
+            }
+          },
+          {
+            "features": [
+              "Monk's Focus",
+              "Unarmored Movement",
+              "Uncanny Metabolism"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "values": {
+              "focus-points": "2",
+              "martial-arts": "1d6",
+              "unarmored-movement": "+10 ft."
+            }
+          },
+          {
+            "features": [
+              "Deflect Attacks",
+              "Monk Subclass"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "values": {
+              "focus-points": "3",
+              "martial-arts": "1d6",
+              "unarmored-movement": "+10 ft."
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement",
+              "Slow Fall"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "values": {
+              "focus-points": "4",
+              "martial-arts": "1d6",
+              "unarmored-movement": "+10 ft."
+            }
+          },
+          {
+            "features": [
+              "Extra Attack",
+              "Stunning Strike"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "values": {
+              "focus-points": "5",
+              "martial-arts": "1d8",
+              "unarmored-movement": "+10 ft."
+            }
+          },
+          {
+            "features": [
+              "Empowered Strikes",
+              "Subclass feature"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "values": {
+              "focus-points": "6",
+              "martial-arts": "1d8",
+              "unarmored-movement": "+15 ft."
+            }
+          },
+          {
+            "features": [
+              "Evasion"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "values": {
+              "focus-points": "7",
+              "martial-arts": "1d8",
+              "unarmored-movement": "+15 ft."
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "values": {
+              "focus-points": "8",
+              "martial-arts": "1d8",
+              "unarmored-movement": "+15 ft."
+            }
+          },
+          {
+            "features": [
+              "Acrobatic Movement"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "values": {
+              "focus-points": "9",
+              "martial-arts": "1d8",
+              "unarmored-movement": "+15 ft."
+            }
+          },
+          {
+            "features": [
+              "Heightened Focus",
+              "Self-Restoration"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "values": {
+              "focus-points": "10",
+              "martial-arts": "1d8",
+              "unarmored-movement": "+20 ft."
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "values": {
+              "focus-points": "11",
+              "martial-arts": "1d10",
+              "unarmored-movement": "+20 ft."
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "values": {
+              "focus-points": "12",
+              "martial-arts": "1d10",
+              "unarmored-movement": "+20 ft."
+            }
+          },
+          {
+            "features": [
+              "Deflect Energy"
+            ],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "values": {
+              "focus-points": "13",
+              "martial-arts": "1d10",
+              "unarmored-movement": "+20 ft."
+            }
+          },
+          {
+            "features": [
+              "Disciplined Survivor"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "values": {
+              "focus-points": "14",
+              "martial-arts": "1d10",
+              "unarmored-movement": "+25 ft."
+            }
+          },
+          {
+            "features": [
+              "Perfect Focus"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "values": {
+              "focus-points": "15",
+              "martial-arts": "1d10",
+              "unarmored-movement": "+25 ft."
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "values": {
+              "focus-points": "16",
+              "martial-arts": "1d10",
+              "unarmored-movement": "+25 ft."
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "values": {
+              "focus-points": "17",
+              "martial-arts": "1d12",
+              "unarmored-movement": "+25 ft."
+            }
+          },
+          {
+            "features": [
+              "Superior Defense"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "values": {
+              "focus-points": "18",
+              "martial-arts": "1d12",
+              "unarmored-movement": "+30 ft."
+            }
+          },
+          {
+            "features": [
+              "Epic Boon"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "values": {
+              "focus-points": "19",
+              "martial-arts": "1d12",
+              "unarmored-movement": "+30 ft."
+            }
+          },
+          {
+            "features": [
+              "Body and Mind"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "values": {
+              "focus-points": "20",
+              "martial-arts": "1d12",
+              "unarmored-movement": "+30 ft."
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "str",
+        "dex"
+      ],
+      "startingEquipment": "Choose A or B: (A) Spear, 5 Daggers, Artisan's Tools or Musical Instrument chosen for the tool proficiency above, Explorer's Pack, and 11 GP; or (B) 50 GP"
+    },
+    "subcategory": "base-class"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "list": "artisan-tools-or-musical-instruments",
+            "members": [
+              {
+                "name": "Алхимические принадлежности",
+                "slug": "alchemist-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Пивоваренные принадлежности",
+                "slug": "brewer-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Каллиграфические принадлежности",
+                "slug": "calligrapher-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Плотницкие инструменты",
+                "slug": "carpenter-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Картографические инструменты",
+                "slug": "cartographer-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Сапожные инструменты",
+                "slug": "cobbler-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Кухонная утварь",
+                "slug": "cook-s-utensils",
+                "type": "tool"
+              },
+              {
+                "name": "Стеклодувные инструменты",
+                "slug": "glassblower-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Ювелирные инструменты",
+                "slug": "jeweler-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Кожевенные инструменты",
+                "slug": "leatherworker-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Каменщицкие инструменты",
+                "slug": "mason-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Принадлежности художника",
+                "slug": "painter-s-supplies",
+                "type": "tool"
+              },
+              {
+                "name": "Гончарные инструменты",
+                "slug": "potter-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Кузнечные инструменты",
+                "slug": "smith-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Инструменты жестянщика",
+                "slug": "tinker-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Ткацкие инструменты",
+                "slug": "weaver-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Инструменты резчика по дереву",
+                "slug": "woodcarver-s-tools",
+                "type": "tool"
+              },
+              {
+                "name": "Волынка",
+                "slug": "bagpipes",
+                "type": "tool"
+              },
+              {
+                "name": "Барабан",
+                "slug": "drum",
+                "type": "tool"
+              },
+              {
+                "name": "Цимбалы",
+                "slug": "dulcimer",
+                "type": "tool"
+              },
+              {
+                "name": "Флейта",
+                "slug": "flute",
+                "type": "tool"
+              },
+              {
+                "name": "Рожок",
+                "slug": "horn",
+                "type": "tool"
+              },
+              {
+                "name": "Лютня",
+                "slug": "lute",
+                "type": "tool"
+              },
+              {
+                "name": "Лира",
+                "slug": "lyre",
+                "type": "tool"
+              },
+              {
+                "name": "Свирель",
+                "slug": "pan-flute",
+                "type": "tool"
+              },
+              {
+                "name": "Шалмей",
+                "slug": "shawm",
+                "type": "tool"
+              },
+              {
+                "name": "Виола",
+                "slug": "viol",
+                "type": "tool"
+              }
+            ]
+          },
+          "id": "tool",
+          "kind": "tool",
+          "replace": "never"
+        }
+      ],
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Боевые искусства"
+        },
+        {
+          "armorClass": {
+            "abilities": [
+              "dex",
+              "wis"
+            ],
+            "armor": false,
+            "base": 10,
+            "shield": false
+          },
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Защита без доспехов"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 2,
+          "name": "Сосредоточение монаха"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Движение без доспехов"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Необычный метаболизм"
+        },
+        {
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Отражение атак"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "monk"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 3,
+          "name": "Подкласс монаха"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 4,
+          "name": "Увеличение характеристики"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 4,
+          "name": "Замедление падения"
+        },
+        {
+          "attacks": {
+            "count": 2,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 5,
+          "name": "Дополнительная атака"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 5,
+          "name": "Оглушающий удар"
+        },
+        {
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 6,
+          "name": "Усиленные удары"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 7,
+          "name": "Уклонение"
+        },
+        {
+          "description": {
+            "$text": "/features/13/description_md"
+          },
+          "level": 9,
+          "name": "Акробатическое движение"
+        },
+        {
+          "description": {
+            "$text": "/features/14/description_md"
+          },
+          "level": 10,
+          "name": "Усиленное сосредоточение"
+        },
+        {
+          "description": {
+            "$text": "/features/15/description_md"
+          },
+          "level": 10,
+          "name": "Самовосстановление"
+        },
+        {
+          "description": {
+            "$text": "/features/16/description_md"
+          },
+          "level": 13,
+          "name": "Отражение энергии"
+        },
+        {
+          "description": {
+            "$text": "/features/17/description_md"
+          },
+          "level": 14,
+          "name": "Закалённый выживший"
+        },
+        {
+          "description": {
+            "$text": "/features/18/description_md"
+          },
+          "level": 15,
+          "name": "Совершенное сосредоточение"
+        },
+        {
+          "description": {
+            "$text": "/features/19/description_md"
+          },
+          "level": 18,
+          "name": "Превосходная защита"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-irresistible-offense"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/20/description_md"
+          },
+          "level": 19,
+          "name": "Эпический дар"
+        },
+        {
+          "abilityIncreases": [
+            {
+              "abilities": [
+                "dex",
+                "wis"
+              ],
+              "amount": 4,
+              "max": 25
+            }
+          ],
+          "description": {
+            "$text": "/features/21/description_md"
+          },
+          "level": 20,
+          "name": "Тело и разум"
+        }
+      ],
+      "hitDie": 8,
+      "kits": [
+        {
+          "coins": {
+            "gp": 11
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Копьё",
+              "resource": "weapons",
+              "slug": "spear"
+            },
+            {
+              "count": 5,
+              "kind": "item",
+              "name": "Кинжал",
+              "resource": "weapons",
+              "slug": "dagger"
+            },
+            {
+              "count": 1,
+              "kind": "choice",
+              "name": "Инструменты ремесленника или музыкальный инструмент, выбранные выше",
+              "options": [
+                {
+                  "name": "Алхимические принадлежности",
+                  "resource": "equipment",
+                  "slug": "alchemist-s-supplies"
+                },
+                {
+                  "name": "Пивоваренные принадлежности",
+                  "resource": "equipment",
+                  "slug": "brewer-s-supplies"
+                },
+                {
+                  "name": "Каллиграфические принадлежности",
+                  "resource": "equipment",
+                  "slug": "calligrapher-s-supplies"
+                },
+                {
+                  "name": "Плотницкие инструменты",
+                  "resource": "equipment",
+                  "slug": "carpenter-s-tools"
+                },
+                {
+                  "name": "Картографические инструменты",
+                  "resource": "equipment",
+                  "slug": "cartographer-s-tools"
+                },
+                {
+                  "name": "Сапожные инструменты",
+                  "resource": "equipment",
+                  "slug": "cobbler-s-tools"
+                },
+                {
+                  "name": "Кухонная утварь",
+                  "resource": "equipment",
+                  "slug": "cook-s-utensils"
+                },
+                {
+                  "name": "Стеклодувные инструменты",
+                  "resource": "equipment",
+                  "slug": "glassblower-s-tools"
+                },
+                {
+                  "name": "Ювелирные инструменты",
+                  "resource": "equipment",
+                  "slug": "jeweler-s-tools"
+                },
+                {
+                  "name": "Кожевенные инструменты",
+                  "resource": "equipment",
+                  "slug": "leatherworker-s-tools"
+                },
+                {
+                  "name": "Каменщицкие инструменты",
+                  "resource": "equipment",
+                  "slug": "mason-s-tools"
+                },
+                {
+                  "name": "Принадлежности художника",
+                  "resource": "equipment",
+                  "slug": "painter-s-supplies"
+                },
+                {
+                  "name": "Гончарные инструменты",
+                  "resource": "equipment",
+                  "slug": "potter-s-tools"
+                },
+                {
+                  "name": "Кузнечные инструменты",
+                  "resource": "equipment",
+                  "slug": "smith-s-tools"
+                },
+                {
+                  "name": "Инструменты жестянщика",
+                  "resource": "equipment",
+                  "slug": "tinker-s-tools"
+                },
+                {
+                  "name": "Ткацкие инструменты",
+                  "resource": "equipment",
+                  "slug": "weaver-s-tools"
+                },
+                {
+                  "name": "Инструменты резчика по дереву",
+                  "resource": "equipment",
+                  "slug": "woodcarver-s-tools"
+                },
+                {
+                  "name": "Волынка",
+                  "resource": "equipment",
+                  "slug": "bagpipes"
+                },
+                {
+                  "name": "Барабан",
+                  "resource": "equipment",
+                  "slug": "drum"
+                },
+                {
+                  "name": "Цимбалы",
+                  "resource": "equipment",
+                  "slug": "dulcimer"
+                },
+                {
+                  "name": "Флейта",
+                  "resource": "equipment",
+                  "slug": "flute"
+                },
+                {
+                  "name": "Рожок",
+                  "resource": "equipment",
+                  "slug": "horn"
+                },
+                {
+                  "name": "Лютня",
+                  "resource": "equipment",
+                  "slug": "lute"
+                },
+                {
+                  "name": "Лира",
+                  "resource": "equipment",
+                  "slug": "lyre"
+                },
+                {
+                  "name": "Свирель",
+                  "resource": "equipment",
+                  "slug": "pan-flute"
+                },
+                {
+                  "name": "Шалмей",
+                  "resource": "equipment",
+                  "slug": "shawm"
+                },
+                {
+                  "name": "Виола",
+                  "resource": "equipment",
+                  "slug": "viol"
+                }
+              ],
+              "tool": true
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор путешественника",
+              "resource": "equipment",
+              "slug": "explorer-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "А"
+        },
+        {
+          "coins": {
+            "gp": 50
+          },
+          "items": [],
+          "key": "B",
+          "letter": "Б"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        },
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "dex",
+          "wis"
+        ],
+        "require": "all",
+        "text": "Ловкость и Мудрость"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [],
+          "other": "",
+          "text": "Нет"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "acrobatics",
+            "athletics",
+            "history",
+            "insight",
+            "religion",
+            "stealth"
+          ],
+          "text": "Выберите 2: Акробатика, Атлетика, История, Проницательность, Религия или Скрытность"
+        },
+        "tools": "Выберите один вид инструментов ремесленника или музыкальный инструмент (смотрите «Снаряжение»)",
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "воинское оружие со свойством Лёгкое",
+          "text": "Простое оружие и воинское оружие со свойством Лёгкое"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "martial-arts",
+            "name": "Боевые искусства"
+          },
+          {
+            "key": "focus-points",
+            "name": "Очки сосредоточения"
+          },
+          {
+            "key": "unarmored-movement",
+            "name": "Движение без доспехов"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Боевые искусства",
+              "Защита без доспехов"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "values": {
+              "focus-points": "—",
+              "martial-arts": "1d6",
+              "unarmored-movement": "—"
+            }
+          },
+          {
+            "features": [
+              "Сосредоточение монаха",
+              "Движение без доспехов",
+              "Необычный метаболизм"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "values": {
+              "focus-points": "2",
+              "martial-arts": "1d6",
+              "unarmored-movement": "+10 фт."
+            }
+          },
+          {
+            "features": [
+              "Отражение атак",
+              "Подкласс монаха"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "values": {
+              "focus-points": "3",
+              "martial-arts": "1d6",
+              "unarmored-movement": "+10 фт."
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики",
+              "Замедление падения"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "values": {
+              "focus-points": "4",
+              "martial-arts": "1d6",
+              "unarmored-movement": "+10 фт."
+            }
+          },
+          {
+            "features": [
+              "Дополнительная атака",
+              "Оглушающий удар"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "values": {
+              "focus-points": "5",
+              "martial-arts": "1d8",
+              "unarmored-movement": "+10 фт."
+            }
+          },
+          {
+            "features": [
+              "Усиленные удары",
+              "Умение подкласса"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "values": {
+              "focus-points": "6",
+              "martial-arts": "1d8",
+              "unarmored-movement": "+15 фт."
+            }
+          },
+          {
+            "features": [
+              "Уклонение"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "values": {
+              "focus-points": "7",
+              "martial-arts": "1d8",
+              "unarmored-movement": "+15 фт."
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "values": {
+              "focus-points": "8",
+              "martial-arts": "1d8",
+              "unarmored-movement": "+15 фт."
+            }
+          },
+          {
+            "features": [
+              "Акробатическое движение"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "values": {
+              "focus-points": "9",
+              "martial-arts": "1d8",
+              "unarmored-movement": "+15 фт."
+            }
+          },
+          {
+            "features": [
+              "Усиленное сосредоточение",
+              "Самовосстановление"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "values": {
+              "focus-points": "10",
+              "martial-arts": "1d8",
+              "unarmored-movement": "+20 фт."
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "values": {
+              "focus-points": "11",
+              "martial-arts": "1d10",
+              "unarmored-movement": "+20 фт."
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "values": {
+              "focus-points": "12",
+              "martial-arts": "1d10",
+              "unarmored-movement": "+20 фт."
+            }
+          },
+          {
+            "features": [
+              "Отражение энергии"
+            ],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "values": {
+              "focus-points": "13",
+              "martial-arts": "1d10",
+              "unarmored-movement": "+20 фт."
+            }
+          },
+          {
+            "features": [
+              "Закалённый выживший"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "values": {
+              "focus-points": "14",
+              "martial-arts": "1d10",
+              "unarmored-movement": "+25 фт."
+            }
+          },
+          {
+            "features": [
+              "Совершенное сосредоточение"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "values": {
+              "focus-points": "15",
+              "martial-arts": "1d10",
+              "unarmored-movement": "+25 фт."
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "values": {
+              "focus-points": "16",
+              "martial-arts": "1d10",
+              "unarmored-movement": "+25 фт."
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "values": {
+              "focus-points": "17",
+              "martial-arts": "1d12",
+              "unarmored-movement": "+25 фт."
+            }
+          },
+          {
+            "features": [
+              "Превосходная защита"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "values": {
+              "focus-points": "18",
+              "martial-arts": "1d12",
+              "unarmored-movement": "+30 фт."
+            }
+          },
+          {
+            "features": [
+              "Эпический дар"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "values": {
+              "focus-points": "19",
+              "martial-arts": "1d12",
+              "unarmored-movement": "+30 фт."
+            }
+          },
+          {
+            "features": [
+              "Тело и разум"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "values": {
+              "focus-points": "20",
+              "martial-arts": "1d12",
+              "unarmored-movement": "+30 фт."
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "str",
+        "dex"
+      ],
+      "startingEquipment": "Выберите А или Б: (А) Копьё, 5 кинжалов, инструменты ремесленника или музыкальный инструмент, выбранные выше, набор путешественника и 11 зм; или (Б) 50 зм"
+    },
+    "subcategory": "base-class"
+  }
+}

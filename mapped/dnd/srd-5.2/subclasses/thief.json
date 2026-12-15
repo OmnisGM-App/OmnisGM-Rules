@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "27441e6637a74437",
+    "ru": "130406737a95113e"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [],
+      "class": "rogue",
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Fast Hands"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Second-Story Work"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 9,
+          "name": "Supreme Sneak"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 13,
+          "name": "Use Magic Device"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 17,
+          "name": "Thief's Reflexes"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [],
+      "class": "rogue",
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Ловкие руки"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Работа на высоте"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 9,
+          "name": "Превосходная скрытность"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 13,
+          "name": "Использование магических устройств"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 17,
+          "name": "Рефлексы вора"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  }
+}

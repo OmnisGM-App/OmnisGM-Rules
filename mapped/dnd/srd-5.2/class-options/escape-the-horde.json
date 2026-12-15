@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e65fceb836739329",
+    "ru": "c2268b490596de83"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "ranger",
+      "feature": {
+        "key": "defensive-tactics",
+        "level": 7,
+        "name": "Defensive Tactics"
+      },
+      "selection": "learned",
+      "subclass": "hunter"
+    },
+    "subcategory": "ranger/defensive-tactics"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "ranger",
+      "feature": {
+        "key": "defensive-tactics",
+        "level": 7,
+        "name": "Защитная тактика"
+      },
+      "selection": "learned",
+      "subclass": "hunter"
+    },
+    "subcategory": "ranger/defensive-tactics"
+  }
+}

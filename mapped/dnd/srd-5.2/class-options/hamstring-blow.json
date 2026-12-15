@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "dc578e48897c556e",
+    "ru": "c642f21b5babb057"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "barbarian",
+      "feature": {
+        "key": "brutal-strike",
+        "level": 9,
+        "name": "Brutal Strike"
+      },
+      "selection": "on-use"
+    },
+    "subcategory": "barbarian/brutal-strike"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "barbarian",
+      "feature": {
+        "key": "brutal-strike",
+        "level": 9,
+        "name": "Жестокий удар"
+      },
+      "selection": "on-use"
+    },
+    "subcategory": "barbarian/brutal-strike"
+  }
+}

@@ -1,0 +1,1956 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e205707f86b2e0cd",
+    "ru": "6c77d9a52a5605c2"
+  },
+  "deps": {
+    "armor/leather-armor": {
+      "en": "a39a4c10357d28dd",
+      "ru": "262ca389d4c33adb"
+    },
+    "equipment/bagpipes": {
+      "en": "7fa66a28f85c1604",
+      "ru": "343d11eb2a085d43"
+    },
+    "equipment/drum": {
+      "en": "8d50598389fc5bc0",
+      "ru": "d2f6db46ffbdef42"
+    },
+    "equipment/dulcimer": {
+      "en": "af55f9ced5ad3f94",
+      "ru": "423009060ca4b556"
+    },
+    "equipment/entertainer-s-pack": {
+      "en": "6ffbf9ee8ccdcafb",
+      "ru": "3e2b5eff51f4315a"
+    },
+    "equipment/flute": {
+      "en": "7f7dd1c050e889e7",
+      "ru": "4411eef410eab04b"
+    },
+    "equipment/horn": {
+      "en": "beab10a781eae195",
+      "ru": "36e816339ac8d09e"
+    },
+    "equipment/lute": {
+      "en": "5db54710f5e43ae4",
+      "ru": "e6a766164e168b08"
+    },
+    "equipment/lyre": {
+      "en": "ad81d34eae886657",
+      "ru": "5976fb29017859e7"
+    },
+    "equipment/pan-flute": {
+      "en": "073238800bc74b34",
+      "ru": "60abc1b09eab05e5"
+    },
+    "equipment/shawm": {
+      "en": "92b1b4af6235fc27",
+      "ru": "8a715598d924fc23"
+    },
+    "equipment/viol": {
+      "en": "dc842503a54e7070",
+      "ru": "2b457d5389b8a9b4"
+    },
+    "weapons/dagger": {
+      "en": "bc78c29f8f41d04b",
+      "ru": "53b93c41aac9012e"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "feature": "Words of Creation",
+          "level": 20,
+          "spells": [
+            "power-word-heal",
+            "power-word-kill"
+          ]
+        }
+      ],
+      "declaredChoices": [
+        {
+          "count": 3,
+          "from": {
+            "filter": {
+              "group": "musical-instrument"
+            },
+            "resource": "equipment"
+          },
+          "id": "instruments",
+          "kind": "tool",
+          "replace": "never"
+        }
+      ],
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Bardic Inspiration"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 4
+                },
+                {
+                  "count": 4,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "bard",
+                  "level": 0
+                },
+                "resource": "spells"
+              },
+              "id": "cantrips",
+              "kind": "spell",
+              "replace": "level"
+            },
+            {
+              "count": 4,
+              "counts": [
+                {
+                  "count": 4,
+                  "level": 1
+                },
+                {
+                  "count": 5,
+                  "level": 2
+                },
+                {
+                  "count": 6,
+                  "level": 3
+                },
+                {
+                  "count": 7,
+                  "level": 4
+                },
+                {
+                  "count": 9,
+                  "level": 5
+                },
+                {
+                  "count": 10,
+                  "level": 6
+                },
+                {
+                  "count": 11,
+                  "level": 7
+                },
+                {
+                  "count": 12,
+                  "level": 8
+                },
+                {
+                  "count": 14,
+                  "level": 9
+                },
+                {
+                  "count": 15,
+                  "level": 10
+                },
+                {
+                  "count": 16,
+                  "level": 11
+                },
+                {
+                  "count": 17,
+                  "level": 13
+                },
+                {
+                  "count": 18,
+                  "level": 15
+                },
+                {
+                  "count": 19,
+                  "level": 17
+                },
+                {
+                  "count": 20,
+                  "level": 18
+                },
+                {
+                  "count": 21,
+                  "level": 19
+                },
+                {
+                  "count": 22,
+                  "level": 20
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "bard",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "level"
+            }
+          ],
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Spellcasting"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 2
+                },
+                {
+                  "count": 4,
+                  "level": 9
+                }
+              ],
+              "from": {
+                "character": "skill-proficiencies",
+                "filter": {}
+              },
+              "id": "skills",
+              "kind": "expertise",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 2,
+          "name": "Expertise"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Jack of All Trades"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "bard"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 3,
+          "name": "Bard Subclass"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 4,
+          "name": "Ability Score Improvement"
+        },
+        {
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 5,
+          "name": "Font of Inspiration"
+        },
+        {
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 7,
+          "name": "Countercharm"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 10,
+          "name": "Magical Secrets"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 18,
+          "name": "Superior Inspiration"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-spell-recall"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 19,
+          "name": "Epic Boon"
+        },
+        {
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 20,
+          "name": "Words of Creation"
+        }
+      ],
+      "hitDie": 8,
+      "kits": [
+        {
+          "coins": {
+            "gp": 19
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Leather Armor",
+              "resource": "armor",
+              "slug": "leather-armor"
+            },
+            {
+              "count": 2,
+              "kind": "item",
+              "name": "Dagger",
+              "resource": "weapons",
+              "slug": "dagger"
+            },
+            {
+              "count": 1,
+              "kind": "choice",
+              "name": "Musical Instrument of your choice",
+              "options": [
+                {
+                  "name": "Bagpipes",
+                  "resource": "equipment",
+                  "slug": "bagpipes"
+                },
+                {
+                  "name": "Drum",
+                  "resource": "equipment",
+                  "slug": "drum"
+                },
+                {
+                  "name": "Dulcimer",
+                  "resource": "equipment",
+                  "slug": "dulcimer"
+                },
+                {
+                  "name": "Flute",
+                  "resource": "equipment",
+                  "slug": "flute"
+                },
+                {
+                  "name": "Horn",
+                  "resource": "equipment",
+                  "slug": "horn"
+                },
+                {
+                  "name": "Lute",
+                  "resource": "equipment",
+                  "slug": "lute"
+                },
+                {
+                  "name": "Lyre",
+                  "resource": "equipment",
+                  "slug": "lyre"
+                },
+                {
+                  "name": "Pan Flute",
+                  "resource": "equipment",
+                  "slug": "pan-flute"
+                },
+                {
+                  "name": "Shawm",
+                  "resource": "equipment",
+                  "slug": "shawm"
+                },
+                {
+                  "name": "Viol",
+                  "resource": "equipment",
+                  "slug": "viol"
+                }
+              ]
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Entertainer's Pack",
+              "resource": "equipment",
+              "slug": "entertainer-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "A"
+        },
+        {
+          "coins": {
+            "gp": 90
+          },
+          "items": [],
+          "key": "B",
+          "letter": "B"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light"
+          ],
+          "other": "",
+          "text": "training with Light armor"
+        },
+        "declaredChoices": [
+          {
+            "count": 1,
+            "from": {
+              "filter": {
+                "group": "musical-instrument"
+              },
+              "resource": "equipment"
+            },
+            "id": "instrument",
+            "kind": "tool",
+            "replace": "never"
+          }
+        ],
+        "skills": {
+          "choose": 1,
+          "text": "proficiency in one skill of your choice"
+        },
+        "tools": "proficiency with one Musical Instrument of your choice",
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "cha"
+        ],
+        "require": "all",
+        "text": "Charisma"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light"
+          ],
+          "other": "",
+          "text": "Light armor"
+        },
+        "skills": {
+          "choose": 3,
+          "text": "Choose any 3 skills (see \"Playing the Game\")"
+        },
+        "tools": "Choose 3 Musical Instruments (see \"Equipment\")",
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "",
+          "text": "Simple weapons"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "bardic-die",
+            "name": "Bardic Die"
+          },
+          {
+            "key": "cantrips",
+            "name": "Cantrips"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Prepared Spells"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Bardic Inspiration",
+              "Spellcasting"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D6",
+              "cantrips": "2",
+              "prepared-spells": "4"
+            }
+          },
+          {
+            "features": [
+              "Expertise",
+              "Jack of All Trades"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D6",
+              "cantrips": "2",
+              "prepared-spells": "5"
+            }
+          },
+          {
+            "features": [
+              "Bard Subclass"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D6",
+              "cantrips": "2",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D6",
+              "cantrips": "3",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Font of Inspiration"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D8",
+              "cantrips": "3",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D8",
+              "cantrips": "3",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [
+              "Countercharm"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D8",
+              "cantrips": "3",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D8",
+              "cantrips": "3",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [
+              "Expertise"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D8",
+              "cantrips": "3",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Magical Secrets"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D10",
+              "cantrips": "4",
+              "prepared-spells": "15"
+            }
+          },
+          {
+            "features": [],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D10",
+              "cantrips": "4",
+              "prepared-spells": "16"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D10",
+              "cantrips": "4",
+              "prepared-spells": "16"
+            }
+          },
+          {
+            "features": [],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D10",
+              "cantrips": "4",
+              "prepared-spells": "17"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "D10",
+              "cantrips": "4",
+              "prepared-spells": "17"
+            }
+          },
+          {
+            "features": [],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "bardic-die": "D12",
+              "cantrips": "4",
+              "prepared-spells": "18"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "bardic-die": "D12",
+              "cantrips": "4",
+              "prepared-spells": "18"
+            }
+          },
+          {
+            "features": [],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "bardic-die": "D12",
+              "cantrips": "4",
+              "prepared-spells": "19"
+            }
+          },
+          {
+            "features": [
+              "Superior Inspiration"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "bardic-die": "D12",
+              "cantrips": "4",
+              "prepared-spells": "20"
+            }
+          },
+          {
+            "features": [
+              "Epic Boon"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "bardic-die": "D12",
+              "cantrips": "4",
+              "prepared-spells": "21"
+            }
+          },
+          {
+            "features": [
+              "Words of Creation"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2,
+              1,
+              1
+            ],
+            "values": {
+              "bardic-die": "D12",
+              "cantrips": "4",
+              "prepared-spells": "22"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "dex",
+        "cha"
+      ],
+      "spellcasting": {
+        "ability": "cha",
+        "caster": "full",
+        "changeCount": "one",
+        "changeOn": "level_up",
+        "feature": "Spellcasting",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "standard"
+      },
+      "startingEquipment": "Choose A or B: (A) Leather Armor, 2 Daggers, Musical Instrument of your choice, Entertainer's Pack, and 19 GP; or (B) 90 GP"
+    },
+    "subcategory": "base-class"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "feature": "Слова творения",
+          "level": 20,
+          "spells": [
+            "power-word-heal",
+            "power-word-kill"
+          ]
+        }
+      ],
+      "declaredChoices": [
+        {
+          "count": 3,
+          "from": {
+            "filter": {
+              "group": "musical-instrument"
+            },
+            "resource": "equipment"
+          },
+          "id": "instruments",
+          "kind": "tool",
+          "replace": "never"
+        }
+      ],
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Вдохновение барда"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 4
+                },
+                {
+                  "count": 4,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "bard",
+                  "level": 0
+                },
+                "resource": "spells"
+              },
+              "id": "cantrips",
+              "kind": "spell",
+              "replace": "level"
+            },
+            {
+              "count": 4,
+              "counts": [
+                {
+                  "count": 4,
+                  "level": 1
+                },
+                {
+                  "count": 5,
+                  "level": 2
+                },
+                {
+                  "count": 6,
+                  "level": 3
+                },
+                {
+                  "count": 7,
+                  "level": 4
+                },
+                {
+                  "count": 9,
+                  "level": 5
+                },
+                {
+                  "count": 10,
+                  "level": 6
+                },
+                {
+                  "count": 11,
+                  "level": 7
+                },
+                {
+                  "count": 12,
+                  "level": 8
+                },
+                {
+                  "count": 14,
+                  "level": 9
+                },
+                {
+                  "count": 15,
+                  "level": 10
+                },
+                {
+                  "count": 16,
+                  "level": 11
+                },
+                {
+                  "count": 17,
+                  "level": 13
+                },
+                {
+                  "count": 18,
+                  "level": 15
+                },
+                {
+                  "count": 19,
+                  "level": 17
+                },
+                {
+                  "count": 20,
+                  "level": 18
+                },
+                {
+                  "count": 21,
+                  "level": 19
+                },
+                {
+                  "count": 22,
+                  "level": 20
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "bard",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "level"
+            }
+          ],
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Сотворение заклинаний"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 2
+                },
+                {
+                  "count": 4,
+                  "level": 9
+                }
+              ],
+              "from": {
+                "character": "skill-proficiencies",
+                "filter": {}
+              },
+              "id": "skills",
+              "kind": "expertise",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 2,
+          "name": "Компетентность"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Мастер на все руки"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "bard"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 3,
+          "name": "Подкласс Барда"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 4,
+          "name": "Увеличение характеристики"
+        },
+        {
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 5,
+          "name": "Источник вдохновения"
+        },
+        {
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 7,
+          "name": "Контрочарование"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 10,
+          "name": "Тайны магии"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 18,
+          "name": "Высшее вдохновение"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-spell-recall"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 19,
+          "name": "Эпическое благо"
+        },
+        {
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 20,
+          "name": "Слова творения"
+        }
+      ],
+      "hitDie": 8,
+      "kits": [
+        {
+          "coins": {
+            "gp": 19
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Кожаный доспех",
+              "resource": "armor",
+              "slug": "leather-armor"
+            },
+            {
+              "count": 2,
+              "kind": "item",
+              "name": "Кинжал",
+              "resource": "weapons",
+              "slug": "dagger"
+            },
+            {
+              "count": 1,
+              "kind": "choice",
+              "name": "Музыкальный инструмент по вашему выбору",
+              "options": [
+                {
+                  "name": "Волынка",
+                  "resource": "equipment",
+                  "slug": "bagpipes"
+                },
+                {
+                  "name": "Барабан",
+                  "resource": "equipment",
+                  "slug": "drum"
+                },
+                {
+                  "name": "Цимбалы",
+                  "resource": "equipment",
+                  "slug": "dulcimer"
+                },
+                {
+                  "name": "Флейта",
+                  "resource": "equipment",
+                  "slug": "flute"
+                },
+                {
+                  "name": "Рожок",
+                  "resource": "equipment",
+                  "slug": "horn"
+                },
+                {
+                  "name": "Лютня",
+                  "resource": "equipment",
+                  "slug": "lute"
+                },
+                {
+                  "name": "Лира",
+                  "resource": "equipment",
+                  "slug": "lyre"
+                },
+                {
+                  "name": "Свирель",
+                  "resource": "equipment",
+                  "slug": "pan-flute"
+                },
+                {
+                  "name": "Шалмей",
+                  "resource": "equipment",
+                  "slug": "shawm"
+                },
+                {
+                  "name": "Виола",
+                  "resource": "equipment",
+                  "slug": "viol"
+                }
+              ]
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор артиста",
+              "resource": "equipment",
+              "slug": "entertainer-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "А"
+        },
+        {
+          "coins": {
+            "gp": 90
+          },
+          "items": [],
+          "key": "B",
+          "letter": "Б"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light"
+          ],
+          "other": "",
+          "text": "владение Лёгкими доспехами"
+        },
+        "declaredChoices": [
+          {
+            "count": 1,
+            "from": {
+              "filter": {
+                "group": "musical-instrument"
+              },
+              "resource": "equipment"
+            },
+            "id": "instrument",
+            "kind": "tool",
+            "replace": "never"
+          }
+        ],
+        "skills": {
+          "choose": 1,
+          "text": "владение одним навыком по вашему выбору"
+        },
+        "tools": "владение одним музыкальным инструментом по вашему выбору",
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "cha"
+        ],
+        "require": "all",
+        "text": "Харизма"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light"
+          ],
+          "other": "",
+          "text": "Лёгкие доспехи"
+        },
+        "skills": {
+          "choose": 3,
+          "text": "Выберите любые 3 навыка (см. «Как играть»)"
+        },
+        "tools": "Выберите 3 музыкальных инструмента (см. «Снаряжение»)",
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "",
+          "text": "Простое оружие"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "bardic-die",
+            "name": "Кость бардического вдохновения"
+          },
+          {
+            "key": "cantrips",
+            "name": "Заговоры"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Подготовленные заклинания"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Вдохновение барда",
+              "Сотворение заклинаний"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d6",
+              "cantrips": "2",
+              "prepared-spells": "4"
+            }
+          },
+          {
+            "features": [
+              "Компетентность",
+              "Мастер на все руки"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d6",
+              "cantrips": "2",
+              "prepared-spells": "5"
+            }
+          },
+          {
+            "features": [
+              "Подкласс Барда"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d6",
+              "cantrips": "2",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d6",
+              "cantrips": "3",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Источник вдохновения"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d8",
+              "cantrips": "3",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d8",
+              "cantrips": "3",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [
+              "Контрочарование"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d8",
+              "cantrips": "3",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d8",
+              "cantrips": "3",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [
+              "Компетентность"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d8",
+              "cantrips": "3",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Тайны магии"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d10",
+              "cantrips": "4",
+              "prepared-spells": "15"
+            }
+          },
+          {
+            "features": [],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d10",
+              "cantrips": "4",
+              "prepared-spells": "16"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d10",
+              "cantrips": "4",
+              "prepared-spells": "16"
+            }
+          },
+          {
+            "features": [],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d10",
+              "cantrips": "4",
+              "prepared-spells": "17"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "bardic-die": "d10",
+              "cantrips": "4",
+              "prepared-spells": "17"
+            }
+          },
+          {
+            "features": [],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "bardic-die": "d12",
+              "cantrips": "4",
+              "prepared-spells": "18"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "bardic-die": "d12",
+              "cantrips": "4",
+              "prepared-spells": "18"
+            }
+          },
+          {
+            "features": [],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "bardic-die": "d12",
+              "cantrips": "4",
+              "prepared-spells": "19"
+            }
+          },
+          {
+            "features": [
+              "Высшее вдохновение"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "bardic-die": "d12",
+              "cantrips": "4",
+              "prepared-spells": "20"
+            }
+          },
+          {
+            "features": [
+              "Эпическое благо"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "bardic-die": "d12",
+              "cantrips": "4",
+              "prepared-spells": "21"
+            }
+          },
+          {
+            "features": [
+              "Слова творения"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2,
+              1,
+              1
+            ],
+            "values": {
+              "bardic-die": "d12",
+              "cantrips": "4",
+              "prepared-spells": "22"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "dex",
+        "cha"
+      ],
+      "spellcasting": {
+        "ability": "cha",
+        "caster": "full",
+        "changeCount": "one",
+        "changeOn": "level_up",
+        "feature": "Сотворение заклинаний",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "standard"
+      },
+      "startingEquipment": "Выберите А или Б: (А) Кожаные доспехи, 2 кинжала, музыкальный инструмент по вашему выбору, набор артиста и 19 зм; или (Б) 90 зм"
+    },
+    "subcategory": "base-class"
+  }
+}

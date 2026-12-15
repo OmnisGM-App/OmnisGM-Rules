@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "cb129692e3363f0b",
+    "ru": "57f636765828f984"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "cleric",
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "filter": {
+              "class": "cleric",
+              "level": 0
+            },
+            "resource": "spells"
+          },
+          "id": "cantrip",
+          "kind": "spell",
+          "replace": "level"
+        }
+      ],
+      "feature": {
+        "key": "divine-order",
+        "level": 1,
+        "name": "Divine Order"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "cleric/divine-order"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "cleric",
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "filter": {
+              "class": "cleric",
+              "level": 0
+            },
+            "resource": "spells"
+          },
+          "id": "cantrip",
+          "kind": "spell",
+          "replace": "level"
+        }
+      ],
+      "feature": {
+        "key": "divine-order",
+        "level": 1,
+        "name": "Божественный орден"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "cleric/divine-order"
+  }
+}

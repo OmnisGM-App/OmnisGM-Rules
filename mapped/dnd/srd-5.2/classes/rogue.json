@@ -1,0 +1,1452 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "8f814f1a2bfc4dad",
+    "ru": "235bef3a37a7604e"
+  },
+  "deps": {
+    "armor/leather-armor": {
+      "en": "a39a4c10357d28dd",
+      "ru": "262ca389d4c33adb"
+    },
+    "choice-lists/languages": {
+      "en": "fa2419fbd3ec2bd5",
+      "ru": "56cdd74300941b98"
+    },
+    "equipment/arrows": {
+      "en": "9dc3317c84af073b",
+      "ru": "adfc565467f079c8"
+    },
+    "equipment/burglar-s-pack": {
+      "en": "5d4b769b1db71d9b",
+      "ru": "2c351e7160be573f"
+    },
+    "equipment/quiver": {
+      "en": "d9a91489ca115f95",
+      "ru": "d73558edb412f500"
+    },
+    "equipment/thieves-tools": {
+      "en": "d4e3c1335847b366",
+      "ru": "2d1bb36672f49a07"
+    },
+    "weapons/dagger": {
+      "en": "bc78c29f8f41d04b",
+      "ru": "53b93c41aac9012e"
+    },
+    "weapons/shortbow": {
+      "en": "9fbefc79e212b962",
+      "ru": "abe3a69ea663ff0f"
+    },
+    "weapons/shortsword": {
+      "en": "fdf00d94708e3dd9",
+      "ru": "f60c14c6839a9c1b"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 4,
+                  "level": 6
+                }
+              ],
+              "from": {
+                "character": "skill-proficiencies",
+                "filter": {}
+              },
+              "id": "skills",
+              "kind": "expertise",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Expertise"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Sneak Attack"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "list": "languages",
+                "members": [
+                  {
+                    "name": "Common",
+                    "slug": "common",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Common Sign Language",
+                    "slug": "common-sign-language",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Draconic",
+                    "slug": "draconic",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Dwarvish",
+                    "slug": "dwarvish",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Elvish",
+                    "slug": "elvish",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Giant",
+                    "slug": "giant",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Gnomish",
+                    "slug": "gnomish",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Goblin",
+                    "slug": "goblin",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Halfling",
+                    "slug": "halfling",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Orc",
+                    "slug": "orc",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Abyssal",
+                    "slug": "abyssal",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Celestial",
+                    "slug": "celestial",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Deep Speech",
+                    "slug": "deep-speech",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Druidic",
+                    "slug": "druidic",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Infernal",
+                    "slug": "infernal",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Primordial",
+                    "slug": "primordial",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Sylvan",
+                    "slug": "sylvan",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Thieves' Cant",
+                    "slug": "thieves-cant",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Undercommon",
+                    "slug": "undercommon",
+                    "type": "language"
+                  }
+                ]
+              },
+              "id": "language",
+              "kind": "language",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "languages": [
+            {
+              "name": "Thieves' Cant",
+              "slug": "thieves-cant"
+            }
+          ],
+          "level": 1,
+          "name": "Thieves' Cant"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "from": {
+                "character": "weapon-proficiencies",
+                "filter": {}
+              },
+              "id": "weapons",
+              "kind": "weapon-mastery",
+              "replace": "long-rest",
+              "replaceCount": "any"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 1,
+          "name": "Weapon Mastery"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Cunning Action"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "rogue"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Rogue Subclass"
+        },
+        {
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 3,
+          "name": "Steady Aim"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                10,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 4,
+          "name": "Ability Score Improvement"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 5,
+          "name": "Cunning Strike"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 5,
+          "name": "Uncanny Dodge"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 7,
+          "name": "Evasion"
+        },
+        {
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 7,
+          "name": "Reliable Talent"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 11,
+          "name": "Improved Cunning Strike"
+        },
+        {
+          "description": {
+            "$text": "/features/13/description_md"
+          },
+          "level": 14,
+          "name": "Devious Strikes"
+        },
+        {
+          "description": {
+            "$text": "/features/14/description_md"
+          },
+          "level": 15,
+          "name": "Slippery Mind"
+        },
+        {
+          "description": {
+            "$text": "/features/15/description_md"
+          },
+          "level": 18,
+          "name": "Elusive"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-the-night-spirit"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/16/description_md"
+          },
+          "level": 19,
+          "name": "Epic Boon"
+        },
+        {
+          "description": {
+            "$text": "/features/17/description_md"
+          },
+          "level": 20,
+          "name": "Stroke of Luck"
+        }
+      ],
+      "hitDie": 8,
+      "kits": [
+        {
+          "coins": {
+            "gp": 8
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Leather Armor",
+              "resource": "armor",
+              "slug": "leather-armor"
+            },
+            {
+              "count": 2,
+              "kind": "item",
+              "name": "Dagger",
+              "resource": "weapons",
+              "slug": "dagger"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Shortsword",
+              "resource": "weapons",
+              "slug": "shortsword"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Shortbow",
+              "resource": "weapons",
+              "slug": "shortbow"
+            },
+            {
+              "count": 20,
+              "kind": "item",
+              "name": "Arrows",
+              "resource": "ammunition",
+              "slug": "arrows"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Quiver",
+              "resource": "equipment",
+              "slug": "quiver"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Thieves' Tools",
+              "resource": "equipment",
+              "slug": "thieves-tools"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Burglar's Pack",
+              "resource": "equipment",
+              "slug": "burglar-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "A"
+        },
+        {
+          "coins": {
+            "gp": 100
+          },
+          "items": [],
+          "key": "B",
+          "letter": "B"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light"
+          ],
+          "other": "",
+          "text": "training with Light armor"
+        },
+        "skills": {
+          "choose": 1,
+          "options": [
+            "acrobatics",
+            "athletics",
+            "deception",
+            "insight",
+            "intimidation",
+            "investigation",
+            "perception",
+            "persuasion",
+            "sleight-of-hand",
+            "stealth"
+          ],
+          "text": "proficiency in one skill of your choice from the Rogue's skill list"
+        },
+        "tools": "proficiency with Thieves' Tools",
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "dex"
+        ],
+        "require": "all",
+        "text": "Dexterity"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light"
+          ],
+          "other": "",
+          "text": "Light armor"
+        },
+        "skills": {
+          "choose": 4,
+          "options": [
+            "acrobatics",
+            "athletics",
+            "deception",
+            "insight",
+            "intimidation",
+            "investigation",
+            "perception",
+            "persuasion",
+            "sleight-of-hand",
+            "stealth"
+          ],
+          "text": "Choose 4: Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Persuasion, Sleight of Hand, or Stealth"
+        },
+        "tools": "Thieves' Tools",
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "Martial weapons that have the Finesse or Light property",
+          "text": "Simple weapons and Martial weapons that have the Finesse or Light property"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "sneak-attack",
+            "name": "Sneak Attack"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Expertise",
+              "Sneak Attack",
+              "Thieves' Cant",
+              "Weapon Mastery"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "values": {
+              "sneak-attack": "1d6"
+            }
+          },
+          {
+            "features": [
+              "Cunning Action"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "values": {
+              "sneak-attack": "1d6"
+            }
+          },
+          {
+            "features": [
+              "Rogue Subclass",
+              "Steady Aim"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "values": {
+              "sneak-attack": "2d6"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "values": {
+              "sneak-attack": "2d6"
+            }
+          },
+          {
+            "features": [
+              "Cunning Strike",
+              "Uncanny Dodge"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "values": {
+              "sneak-attack": "3d6"
+            }
+          },
+          {
+            "features": [
+              "Expertise"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "values": {
+              "sneak-attack": "3d6"
+            }
+          },
+          {
+            "features": [
+              "Evasion",
+              "Reliable Talent"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "values": {
+              "sneak-attack": "4d6"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "values": {
+              "sneak-attack": "4d6"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "values": {
+              "sneak-attack": "5d6"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "values": {
+              "sneak-attack": "5d6"
+            }
+          },
+          {
+            "features": [
+              "Improved Cunning Strike"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "values": {
+              "sneak-attack": "6d6"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "values": {
+              "sneak-attack": "6d6"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "values": {
+              "sneak-attack": "7d6"
+            }
+          },
+          {
+            "features": [
+              "Devious Strikes"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "values": {
+              "sneak-attack": "7d6"
+            }
+          },
+          {
+            "features": [
+              "Slippery Mind"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "values": {
+              "sneak-attack": "8d6"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "values": {
+              "sneak-attack": "8d6"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "values": {
+              "sneak-attack": "9d6"
+            }
+          },
+          {
+            "features": [
+              "Elusive"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "values": {
+              "sneak-attack": "9d6"
+            }
+          },
+          {
+            "features": [
+              "Epic Boon"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "values": {
+              "sneak-attack": "10d6"
+            }
+          },
+          {
+            "features": [
+              "Stroke of Luck"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "values": {
+              "sneak-attack": "10d6"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "dex",
+        "int"
+      ],
+      "startingEquipment": "Choose A or B: (A) Leather Armor, 2 Daggers, Shortsword, Shortbow, 20 Arrows, Quiver, Thieves' Tools, Burglar's Pack, and 8 GP; or (B) 100 GP"
+    },
+    "subcategory": "base-class"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 4,
+                  "level": 6
+                }
+              ],
+              "from": {
+                "character": "skill-proficiencies",
+                "filter": {}
+              },
+              "id": "skills",
+              "kind": "expertise",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Экспертиза"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Скрытая атака"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "list": "languages",
+                "members": [
+                  {
+                    "name": "Общий",
+                    "slug": "common",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Общий язык жестов",
+                    "slug": "common-sign-language",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Драконий",
+                    "slug": "draconic",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Дварфский",
+                    "slug": "dwarvish",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Эльфийский",
+                    "slug": "elvish",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Великаний",
+                    "slug": "giant",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Гномий",
+                    "slug": "gnomish",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Гоблинский",
+                    "slug": "goblin",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Полуросликов",
+                    "slug": "halfling",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Оркский",
+                    "slug": "orc",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Бездны",
+                    "slug": "abyssal",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Небесный",
+                    "slug": "celestial",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Глубинная речь",
+                    "slug": "deep-speech",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Друидический",
+                    "slug": "druidic",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Инфернальный",
+                    "slug": "infernal",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Первичный",
+                    "slug": "primordial",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Сильван",
+                    "slug": "sylvan",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Воровской жаргон",
+                    "slug": "thieves-cant",
+                    "type": "language"
+                  },
+                  {
+                    "name": "Подземный",
+                    "slug": "undercommon",
+                    "type": "language"
+                  }
+                ]
+              },
+              "id": "language",
+              "kind": "language",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "languages": [
+            {
+              "name": "Воровской жаргон",
+              "slug": "thieves-cant"
+            }
+          ],
+          "level": 1,
+          "name": "Воровской жаргон"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "from": {
+                "character": "weapon-proficiencies",
+                "filter": {}
+              },
+              "id": "weapons",
+              "kind": "weapon-mastery",
+              "replace": "long-rest",
+              "replaceCount": "any"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 1,
+          "name": "Мастерство оружия"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Хитрое действие"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "rogue"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Подкласс плута"
+        },
+        {
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 3,
+          "name": "Точный прицел"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                10,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 4,
+          "name": "Увеличение характеристики"
+        },
+        {
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 5,
+          "name": "Хитрый удар"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 5,
+          "name": "Уворот"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 7,
+          "name": "Уклонение"
+        },
+        {
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 7,
+          "name": "Надёжный талант"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 11,
+          "name": "Улучшенный хитрый удар"
+        },
+        {
+          "description": {
+            "$text": "/features/13/description_md"
+          },
+          "level": 14,
+          "name": "Коварные удары"
+        },
+        {
+          "description": {
+            "$text": "/features/14/description_md"
+          },
+          "level": 15,
+          "name": "Скользкий ум"
+        },
+        {
+          "description": {
+            "$text": "/features/15/description_md"
+          },
+          "level": 18,
+          "name": "Неуловимый"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-the-night-spirit"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/16/description_md"
+          },
+          "level": 19,
+          "name": "Эпический дар"
+        },
+        {
+          "description": {
+            "$text": "/features/17/description_md"
+          },
+          "level": 20,
+          "name": "Удачный удар"
+        }
+      ],
+      "hitDie": 8,
+      "kits": [
+        {
+          "coins": {
+            "gp": 8
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Кожаный доспех",
+              "resource": "armor",
+              "slug": "leather-armor"
+            },
+            {
+              "count": 2,
+              "kind": "item",
+              "name": "Кинжал",
+              "resource": "weapons",
+              "slug": "dagger"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Короткий меч",
+              "resource": "weapons",
+              "slug": "shortsword"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Короткий лук",
+              "resource": "weapons",
+              "slug": "shortbow"
+            },
+            {
+              "count": 20,
+              "kind": "item",
+              "name": "Стрелы",
+              "resource": "ammunition",
+              "slug": "arrows"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Колчан",
+              "resource": "equipment",
+              "slug": "quiver"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Воровские инструменты",
+              "resource": "equipment",
+              "slug": "thieves-tools"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор взломщика",
+              "resource": "equipment",
+              "slug": "burglar-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "А"
+        },
+        {
+          "coins": {
+            "gp": 100
+          },
+          "items": [],
+          "key": "B",
+          "letter": "Б"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light"
+          ],
+          "other": "",
+          "text": "владение Лёгкими доспехами"
+        },
+        "skills": {
+          "choose": 1,
+          "options": [
+            "acrobatics",
+            "athletics",
+            "deception",
+            "insight",
+            "intimidation",
+            "investigation",
+            "perception",
+            "persuasion",
+            "sleight-of-hand",
+            "stealth"
+          ],
+          "text": "владение одним навыком на ваш выбор из списка навыков плута"
+        },
+        "tools": "владение воровскими инструментами",
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "dex"
+        ],
+        "require": "all",
+        "text": "Ловкость"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light"
+          ],
+          "other": "",
+          "text": "Лёгкие доспехи"
+        },
+        "skills": {
+          "choose": 4,
+          "options": [
+            "acrobatics",
+            "athletics",
+            "deception",
+            "insight",
+            "intimidation",
+            "investigation",
+            "perception",
+            "persuasion",
+            "sleight-of-hand",
+            "stealth"
+          ],
+          "text": "Выберите 4: Акробатика, Атлетика, Обман, Проницательность, Запугивание, Анализ, Внимательность, Убеждение, Ловкость рук или Скрытность"
+        },
+        "tools": "Воровские инструменты",
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "воинское оружие со свойством Фехтовальное или Лёгкое",
+          "text": "Простое оружие и воинское оружие со свойством Фехтовальное или Лёгкое"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "sneak-attack",
+            "name": "Скрытая атака"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Экспертиза",
+              "Скрытая атака",
+              "Воровской жаргон",
+              "Мастерство оружия"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "values": {
+              "sneak-attack": "1d6"
+            }
+          },
+          {
+            "features": [
+              "Хитрое действие"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "values": {
+              "sneak-attack": "1d6"
+            }
+          },
+          {
+            "features": [
+              "Подкласс плута",
+              "Точный прицел"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "values": {
+              "sneak-attack": "2d6"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "values": {
+              "sneak-attack": "2d6"
+            }
+          },
+          {
+            "features": [
+              "Хитрый удар",
+              "Уворот"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "values": {
+              "sneak-attack": "3d6"
+            }
+          },
+          {
+            "features": [
+              "Экспертиза"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "values": {
+              "sneak-attack": "3d6"
+            }
+          },
+          {
+            "features": [
+              "Уклонение",
+              "Надёжный талант"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "values": {
+              "sneak-attack": "4d6"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "values": {
+              "sneak-attack": "4d6"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "values": {
+              "sneak-attack": "5d6"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "values": {
+              "sneak-attack": "5d6"
+            }
+          },
+          {
+            "features": [
+              "Улучшенный хитрый удар"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "values": {
+              "sneak-attack": "6d6"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "values": {
+              "sneak-attack": "6d6"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "values": {
+              "sneak-attack": "7d6"
+            }
+          },
+          {
+            "features": [
+              "Коварные удары"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "values": {
+              "sneak-attack": "7d6"
+            }
+          },
+          {
+            "features": [
+              "Скользкий ум"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "values": {
+              "sneak-attack": "8d6"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "values": {
+              "sneak-attack": "8d6"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "values": {
+              "sneak-attack": "9d6"
+            }
+          },
+          {
+            "features": [
+              "Неуловимый"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "values": {
+              "sneak-attack": "9d6"
+            }
+          },
+          {
+            "features": [
+              "Эпический дар"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "values": {
+              "sneak-attack": "10d6"
+            }
+          },
+          {
+            "features": [
+              "Удачный удар"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "values": {
+              "sneak-attack": "10d6"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "dex",
+        "int"
+      ],
+      "startingEquipment": "Выберите А или Б: (А) Кожаные доспехи, 2 кинжала, короткий меч, короткий лук, 20 стрел, колчан, воровские инструменты, набор взломщика и 8 зм; или (Б) 100 зм"
+    },
+    "subcategory": "base-class"
+  }
+}

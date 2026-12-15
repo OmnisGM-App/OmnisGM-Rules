@@ -1,0 +1,91 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "fb8efa304bfc5c70",
+    "ru": "456a502e61337543"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "warlock",
+      "declaredChoices": [
+        {
+          "count": 3,
+          "from": {
+            "filter": {
+              "level": 0
+            },
+            "resource": "spells"
+          },
+          "id": "cantrips",
+          "kind": "spell",
+          "replace": "short-rest"
+        },
+        {
+          "count": 2,
+          "from": {
+            "filter": {
+              "level": 1,
+              "ritual": true
+            },
+            "resource": "spells"
+          },
+          "id": "rituals",
+          "kind": "spell",
+          "replace": "short-rest"
+        }
+      ],
+      "feature": {
+        "key": "eldritch-invocations",
+        "level": 1,
+        "name": "Eldritch Invocations"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "warlock/eldritch-invocations"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "warlock",
+      "declaredChoices": [
+        {
+          "count": 3,
+          "from": {
+            "filter": {
+              "level": 0
+            },
+            "resource": "spells"
+          },
+          "id": "cantrips",
+          "kind": "spell",
+          "replace": "short-rest"
+        },
+        {
+          "count": 2,
+          "from": {
+            "filter": {
+              "level": 1,
+              "ritual": true
+            },
+            "resource": "spells"
+          },
+          "id": "rituals",
+          "kind": "spell",
+          "replace": "short-rest"
+        }
+      ],
+      "feature": {
+        "key": "eldritch-invocations",
+        "level": 1,
+        "name": "Таинственные воззвания"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "warlock/eldritch-invocations"
+  }
+}

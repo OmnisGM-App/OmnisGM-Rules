@@ -1,0 +1,298 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "e233e37c97701db2",
+    "ru": "97eec37c851a3496"
+  },
+  "deps": {
+    "choice-lists/damage-types": {
+      "en": "cce418d0734cbd1c",
+      "ru": "9c8dfb11b9d213f3"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "level": 3,
+          "spells": [
+            "alter-self",
+            "chromatic-orb",
+            "command",
+            "dragon-s-breath"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "fear",
+            "fly"
+          ]
+        },
+        {
+          "level": 7,
+          "spells": [
+            "arcane-eye",
+            "charm-monster"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "legend-lore",
+            "summon-dragon"
+          ]
+        }
+      ],
+      "class": "sorcerer",
+      "features": [
+        {
+          "armorClass": {
+            "abilities": [
+              "dex",
+              "cha"
+            ],
+            "armor": false,
+            "base": 10,
+            "shield": true
+          },
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Draconic Resilience"
+        },
+        {
+          "alwaysPrepared": true,
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Draconic Spells"
+        },
+        {
+          "damageBonuses": [
+            {
+              "ability": "cha",
+              "appliesTo": "spell",
+              "damageType": {
+                "choice": "damage-type"
+              },
+              "rolls": "one"
+            }
+          ],
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "list": "damage-types",
+                "members": [
+                  {
+                    "name": "Acid",
+                    "slug": "acid",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Cold",
+                    "slug": "cold",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Fire",
+                    "slug": "fire",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Lightning",
+                    "slug": "lightning",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Poison",
+                    "slug": "poison",
+                    "type": "damage-type"
+                  }
+                ],
+                "values": [
+                  "acid",
+                  "cold",
+                  "fire",
+                  "lightning",
+                  "poison"
+                ]
+              },
+              "id": "damage-type",
+              "kind": "damage-type",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 6,
+          "name": "Elemental Affinity"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 14,
+          "name": "Dragon Wings"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 18,
+          "name": "Dragon Companion"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "level": 3,
+          "spells": [
+            "alter-self",
+            "chromatic-orb",
+            "command",
+            "dragon-s-breath"
+          ]
+        },
+        {
+          "level": 5,
+          "spells": [
+            "fear",
+            "fly"
+          ]
+        },
+        {
+          "level": 7,
+          "spells": [
+            "arcane-eye",
+            "charm-monster"
+          ]
+        },
+        {
+          "level": 9,
+          "spells": [
+            "legend-lore",
+            "summon-dragon"
+          ]
+        }
+      ],
+      "class": "sorcerer",
+      "features": [
+        {
+          "armorClass": {
+            "abilities": [
+              "dex",
+              "cha"
+            ],
+            "armor": false,
+            "base": 10,
+            "shield": true
+          },
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Драконья стойкость"
+        },
+        {
+          "alwaysPrepared": true,
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Драконьи заклинания"
+        },
+        {
+          "damageBonuses": [
+            {
+              "ability": "cha",
+              "appliesTo": "spell",
+              "damageType": {
+                "choice": "damage-type"
+              },
+              "rolls": "one"
+            }
+          ],
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "list": "damage-types",
+                "members": [
+                  {
+                    "name": "Кислота",
+                    "slug": "acid",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Холод",
+                    "slug": "cold",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Огонь",
+                    "slug": "fire",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Электричество",
+                    "slug": "lightning",
+                    "type": "damage-type"
+                  },
+                  {
+                    "name": "Яд",
+                    "slug": "poison",
+                    "type": "damage-type"
+                  }
+                ],
+                "values": [
+                  "acid",
+                  "cold",
+                  "fire",
+                  "lightning",
+                  "poison"
+                ]
+              },
+              "id": "damage-type",
+              "kind": "damage-type",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 6,
+          "name": "Стихийная близость"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 14,
+          "name": "Драконьи крылья"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 18,
+          "name": "Драконий спутник"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  }
+}

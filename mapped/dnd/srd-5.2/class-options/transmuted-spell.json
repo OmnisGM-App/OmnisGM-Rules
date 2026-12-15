@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "2b90719b87e55a5c",
+    "ru": "a26c4266a17a4c64"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "sorcerer",
+      "cost": {
+        "amount": 1,
+        "text": "1 Sorcery Point",
+        "unit": "sorcery-point"
+      },
+      "feature": {
+        "key": "metamagic",
+        "level": 2,
+        "name": "Metamagic"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "sorcerer/metamagic"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "sorcerer",
+      "cost": {
+        "amount": 1,
+        "text": "1 очко чародейства",
+        "unit": "sorcery-point"
+      },
+      "feature": {
+        "key": "metamagic",
+        "level": 2,
+        "name": "Метамагия"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "sorcerer/metamagic"
+  }
+}

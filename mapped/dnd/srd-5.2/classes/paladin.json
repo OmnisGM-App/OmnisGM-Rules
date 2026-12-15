@@ -1,0 +1,1862 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "eea01820c38faae7",
+    "ru": "a9001d486e911541"
+  },
+  "deps": {
+    "armor/chain-mail": {
+      "en": "971f67b00e10f3ec",
+      "ru": "d998595855b7eb2d"
+    },
+    "armor/shield": {
+      "en": "99760dac7044134f",
+      "ru": "e9c214a7e03ac554"
+    },
+    "equipment/amulet": {
+      "en": "caa9d0d00ed93036",
+      "ru": "7e824f55e0bb6ef3"
+    },
+    "equipment/emblem": {
+      "en": "16e5411138fac6c7",
+      "ru": "2ed07c2c285e640a"
+    },
+    "equipment/priest-s-pack": {
+      "en": "9ba40ce003fa7aff",
+      "ru": "80ee8d8e598b4b30"
+    },
+    "equipment/reliquary": {
+      "en": "31416442b0c6e3ea",
+      "ru": "86412e96f9a588a3"
+    },
+    "weapons/javelin": {
+      "en": "dfdb39a42117dfc8",
+      "ru": "1654000329ccad75"
+    },
+    "weapons/longsword": {
+      "en": "7df291de57eb380c",
+      "ru": "c81151bc078d6a3e"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "feature": "Paladin's Smite",
+          "level": 2,
+          "spells": [
+            "divine-smite"
+          ],
+          "uses": {
+            "count": 1,
+            "recharge": "long-rest"
+          }
+        },
+        {
+          "feature": "Faithful Steed",
+          "level": 5,
+          "spells": [
+            "find-steed"
+          ],
+          "uses": {
+            "count": 1,
+            "recharge": "long-rest"
+          }
+        }
+      ],
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Lay On Hands"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 2
+                },
+                {
+                  "count": 4,
+                  "level": 3
+                },
+                {
+                  "count": 5,
+                  "level": 4
+                },
+                {
+                  "count": 6,
+                  "level": 5
+                },
+                {
+                  "count": 7,
+                  "level": 7
+                },
+                {
+                  "count": 9,
+                  "level": 9
+                },
+                {
+                  "count": 10,
+                  "level": 11
+                },
+                {
+                  "count": 11,
+                  "level": 13
+                },
+                {
+                  "count": 12,
+                  "level": 15
+                },
+                {
+                  "count": 14,
+                  "level": 17
+                },
+                {
+                  "count": 15,
+                  "level": 19
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "paladin",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Spellcasting"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "from": {
+                "character": "weapon-proficiencies",
+                "filter": {}
+              },
+              "id": "weapons",
+              "kind": "weapon-mastery",
+              "replace": "long-rest",
+              "replaceCount": "any"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 1,
+          "name": "Weapon Mastery"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "category": "fighting_style"
+                },
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "or": {
+                "filter": {
+                  "class": "paladin",
+                  "feature": "fighting-style"
+                },
+                "resource": "class-options"
+              },
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Fighting Style"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Paladin's Smite"
+        },
+        {
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Channel Divinity"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "paladin"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 3,
+          "name": "Paladin Subclass"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 4,
+          "name": "Ability Score Improvement"
+        },
+        {
+          "attacks": {
+            "count": 2,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 5,
+          "name": "Extra Attack"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 5,
+          "name": "Faithful Steed"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 6,
+          "name": "Aura of Protection"
+        },
+        {
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 9,
+          "name": "Abjure Foes"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 10,
+          "name": "Aura of Courage"
+        },
+        {
+          "description": {
+            "$text": "/features/13/description_md"
+          },
+          "level": 11,
+          "name": "Radiant Strikes"
+        },
+        {
+          "description": {
+            "$text": "/features/14/description_md"
+          },
+          "level": 14,
+          "name": "Restoring Touch"
+        },
+        {
+          "description": {
+            "$text": "/features/15/description_md"
+          },
+          "level": 18,
+          "name": "Aura Expansion"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-truesight"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/16/description_md"
+          },
+          "level": 19,
+          "name": "Epic Boon"
+        }
+      ],
+      "hitDie": 10,
+      "kits": [
+        {
+          "coins": {
+            "gp": 9
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Chain Mail",
+              "resource": "armor",
+              "slug": "chain-mail"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Shield",
+              "resource": "armor",
+              "slug": "shield"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Longsword",
+              "resource": "weapons",
+              "slug": "longsword"
+            },
+            {
+              "count": 6,
+              "kind": "item",
+              "name": "Javelin",
+              "resource": "weapons",
+              "slug": "javelin"
+            },
+            {
+              "count": 1,
+              "kind": "choice",
+              "name": "Holy Symbol",
+              "options": [
+                {
+                  "name": "Amulet",
+                  "resource": "equipment",
+                  "slug": "amulet"
+                },
+                {
+                  "name": "Emblem",
+                  "resource": "equipment",
+                  "slug": "emblem"
+                },
+                {
+                  "name": "Reliquary",
+                  "resource": "equipment",
+                  "slug": "reliquary"
+                }
+              ]
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Priest's Pack",
+              "resource": "equipment",
+              "slug": "priest-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "A"
+        },
+        {
+          "coins": {
+            "gp": 150
+          },
+          "items": [],
+          "key": "B",
+          "letter": "B"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "training with Light and Medium armor and Shields"
+        },
+        "weapons": {
+          "categories": [
+            "martial"
+          ],
+          "other": "",
+          "text": "proficiency with Martial weapons"
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "str",
+          "cha"
+        ],
+        "require": "all",
+        "text": "Strength and Charisma"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "heavy",
+            "shield"
+          ],
+          "other": "",
+          "text": "Light, Medium, and Heavy armor and Shields"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "athletics",
+            "insight",
+            "intimidation",
+            "medicine",
+            "persuasion",
+            "religion"
+          ],
+          "text": "Choose 2: Athletics, Insight, Intimidation, Medicine, Persuasion, or Religion"
+        },
+        "weapons": {
+          "categories": [
+            "simple",
+            "martial"
+          ],
+          "other": "",
+          "text": "Simple and Martial weapons"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "channel-divinity",
+            "name": "Channel Divinity"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Prepared Spells"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Lay On Hands",
+              "Spellcasting",
+              "Weapon Mastery"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "—",
+              "prepared-spells": "2"
+            }
+          },
+          {
+            "features": [
+              "Fighting Style",
+              "Paladin's Smite"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "—",
+              "prepared-spells": "3"
+            }
+          },
+          {
+            "features": [
+              "Channel Divinity",
+              "Paladin Subclass"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "4"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "5"
+            }
+          },
+          {
+            "features": [
+              "Extra Attack",
+              "Faithful Steed"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Aura of Protection"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Abjure Foes"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Aura of Courage"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Radiant Strikes"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Restoring Touch"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Aura Expansion"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Epic Boon"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "15"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "15"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "wis",
+        "cha"
+      ],
+      "spellcasting": {
+        "ability": "cha",
+        "caster": "half",
+        "changeCount": "one",
+        "changeOn": "long_rest",
+        "feature": "Spellcasting",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "standard"
+      },
+      "startingEquipment": "Choose A or B: (A) Chain Mail, Shield, Longsword, 6 Javelins, Holy Symbol, Priest's Pack, and 9 GP; or (B) 150 GP"
+    },
+    "subcategory": "base-class"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "feature": "Кара паладина",
+          "level": 2,
+          "spells": [
+            "divine-smite"
+          ],
+          "uses": {
+            "count": 1,
+            "recharge": "long-rest"
+          }
+        },
+        {
+          "feature": "Верный скакун",
+          "level": 5,
+          "spells": [
+            "find-steed"
+          ],
+          "uses": {
+            "count": 1,
+            "recharge": "long-rest"
+          }
+        }
+      ],
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Возложение рук"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 2
+                },
+                {
+                  "count": 4,
+                  "level": 3
+                },
+                {
+                  "count": 5,
+                  "level": 4
+                },
+                {
+                  "count": 6,
+                  "level": 5
+                },
+                {
+                  "count": 7,
+                  "level": 7
+                },
+                {
+                  "count": 9,
+                  "level": 9
+                },
+                {
+                  "count": 10,
+                  "level": 11
+                },
+                {
+                  "count": 11,
+                  "level": 13
+                },
+                {
+                  "count": 12,
+                  "level": 15
+                },
+                {
+                  "count": 14,
+                  "level": 17
+                },
+                {
+                  "count": 15,
+                  "level": 19
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "paladin",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Сотворение заклинаний"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "from": {
+                "character": "weapon-proficiencies",
+                "filter": {}
+              },
+              "id": "weapons",
+              "kind": "weapon-mastery",
+              "replace": "long-rest",
+              "replaceCount": "any"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 1,
+          "name": "Мастерство оружия"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "category": "fighting_style"
+                },
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "or": {
+                "filter": {
+                  "class": "paladin",
+                  "feature": "fighting-style"
+                },
+                "resource": "class-options"
+              },
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Боевой стиль"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Кара паладина"
+        },
+        {
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Божественный канал"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "paladin"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 3,
+          "name": "Подкласс паладина"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 4,
+          "name": "Увеличение характеристики"
+        },
+        {
+          "attacks": {
+            "count": 2,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 5,
+          "name": "Дополнительная атака"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 5,
+          "name": "Верный скакун"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 6,
+          "name": "Аура защиты"
+        },
+        {
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 9,
+          "name": "Отречение врагов"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 10,
+          "name": "Аура храбрости"
+        },
+        {
+          "description": {
+            "$text": "/features/13/description_md"
+          },
+          "level": 11,
+          "name": "Сияющие удары"
+        },
+        {
+          "description": {
+            "$text": "/features/14/description_md"
+          },
+          "level": 14,
+          "name": "Восстанавливающее касание"
+        },
+        {
+          "description": {
+            "$text": "/features/15/description_md"
+          },
+          "level": 18,
+          "name": "Расширение ауры"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-truesight"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/16/description_md"
+          },
+          "level": 19,
+          "name": "Эпический дар"
+        }
+      ],
+      "hitDie": 10,
+      "kits": [
+        {
+          "coins": {
+            "gp": 9
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Кольчуга",
+              "resource": "armor",
+              "slug": "chain-mail"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Щит",
+              "resource": "armor",
+              "slug": "shield"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Длинный меч",
+              "resource": "weapons",
+              "slug": "longsword"
+            },
+            {
+              "count": 6,
+              "kind": "item",
+              "name": "Метательное копьё",
+              "resource": "weapons",
+              "slug": "javelin"
+            },
+            {
+              "count": 1,
+              "kind": "choice",
+              "name": "Священный символ",
+              "options": [
+                {
+                  "name": "Амулет",
+                  "resource": "equipment",
+                  "slug": "amulet"
+                },
+                {
+                  "name": "Эмблема",
+                  "resource": "equipment",
+                  "slug": "emblem"
+                },
+                {
+                  "name": "Реликварий",
+                  "resource": "equipment",
+                  "slug": "reliquary"
+                }
+              ]
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор жреца",
+              "resource": "equipment",
+              "slug": "priest-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "А"
+        },
+        {
+          "coins": {
+            "gp": 150
+          },
+          "items": [],
+          "key": "B",
+          "letter": "Б"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "владение Лёгкими и Средними доспехами, а также щитами"
+        },
+        "weapons": {
+          "categories": [
+            "martial"
+          ],
+          "other": "",
+          "text": "владение воинским оружием"
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "str",
+          "cha"
+        ],
+        "require": "all",
+        "text": "Сила и Харизма"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "heavy",
+            "shield"
+          ],
+          "other": "",
+          "text": "Лёгкие, Средние и Тяжёлые доспехи, щиты"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "athletics",
+            "insight",
+            "intimidation",
+            "medicine",
+            "persuasion",
+            "religion"
+          ],
+          "text": "Выберите 2: Атлетика, Проницательность, Запугивание, Медицина, Убеждение или Религия"
+        },
+        "weapons": {
+          "categories": [
+            "simple",
+            "martial"
+          ],
+          "other": "",
+          "text": "Простое и воинское оружие"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "channel-divinity",
+            "name": "Божественный канал"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Подготовленные заклинания"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Возложение рук",
+              "Сотворение заклинаний",
+              "Мастерство оружия"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "—",
+              "prepared-spells": "2"
+            }
+          },
+          {
+            "features": [
+              "Боевой стиль",
+              "Кара паладина"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "—",
+              "prepared-spells": "3"
+            }
+          },
+          {
+            "features": [
+              "Божественный канал",
+              "Подкласс паладина"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "4"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "5"
+            }
+          },
+          {
+            "features": [
+              "Дополнительная атака",
+              "Верный скакун"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Аура защиты"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "6"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "7"
+            }
+          },
+          {
+            "features": [
+              "Отречение врагов"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Аура храбрости"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "2",
+              "prepared-spells": "9"
+            }
+          },
+          {
+            "features": [
+              "Сияющие удары"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "10"
+            }
+          },
+          {
+            "features": [],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Восстанавливающее касание"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "11"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "12"
+            }
+          },
+          {
+            "features": [],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Расширение ауры"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "14"
+            }
+          },
+          {
+            "features": [
+              "Эпический дар"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "15"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "channel-divinity": "3",
+              "prepared-spells": "15"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "wis",
+        "cha"
+      ],
+      "spellcasting": {
+        "ability": "cha",
+        "caster": "half",
+        "changeCount": "one",
+        "changeOn": "long_rest",
+        "feature": "Сотворение заклинаний",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "standard"
+      },
+      "startingEquipment": "Выберите А или Б: (А) Кольчуга, щит, длинный меч, 6 дротиков, священный символ, набор священника и 9 зм; или (Б) 150 зм"
+    },
+    "subcategory": "base-class"
+  }
+}

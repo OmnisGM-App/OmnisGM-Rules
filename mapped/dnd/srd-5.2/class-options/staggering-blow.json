@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "3facc9f50855b58e",
+    "ru": "d704962b4595e017"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "barbarian",
+      "feature": {
+        "key": "brutal-strike",
+        "level": 9,
+        "name": "Brutal Strike"
+      },
+      "grantedBy": {
+        "key": "improved-brutal-strike",
+        "level": 13,
+        "name": "Improved Brutal Strike"
+      },
+      "selection": "on-use"
+    },
+    "subcategory": "barbarian/brutal-strike"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "barbarian",
+      "feature": {
+        "key": "brutal-strike",
+        "level": 9,
+        "name": "Жестокий удар"
+      },
+      "grantedBy": {
+        "key": "improved-brutal-strike",
+        "level": 13,
+        "name": "Улучшенный жестокий удар"
+      },
+      "selection": "on-use"
+    },
+    "subcategory": "barbarian/brutal-strike"
+  }
+}

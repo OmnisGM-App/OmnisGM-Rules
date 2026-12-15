@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ec7c2cd4a4cd1e91",
+    "ru": "7ea358ee6d326a16"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "rogue",
+      "cost": {
+        "amount": 1,
+        "text": "1d6",
+        "unit": "sneak-attack-die"
+      },
+      "feature": {
+        "key": "cunning-strike",
+        "level": 5,
+        "name": "Cunning Strike"
+      },
+      "grantedBy": {
+        "key": "supreme-sneak",
+        "level": 9,
+        "name": "Supreme Sneak"
+      },
+      "selection": "on-use",
+      "subclass": "thief"
+    },
+    "subcategory": "rogue/cunning-strike"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "rogue",
+      "cost": {
+        "amount": 1,
+        "text": "1d6",
+        "unit": "sneak-attack-die"
+      },
+      "feature": {
+        "key": "cunning-strike",
+        "level": 5,
+        "name": "Хитрый удар"
+      },
+      "grantedBy": {
+        "key": "supreme-sneak",
+        "level": 9,
+        "name": "Превосходная скрытность"
+      },
+      "selection": "on-use",
+      "subclass": "thief"
+    },
+    "subcategory": "rogue/cunning-strike"
+  }
+}

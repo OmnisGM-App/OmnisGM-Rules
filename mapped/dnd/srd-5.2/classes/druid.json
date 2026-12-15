@@ -1,0 +1,1882 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "af51370c1225a4f1",
+    "ru": "ef6954b88b38a540"
+  },
+  "deps": {
+    "armor/leather-armor": {
+      "en": "a39a4c10357d28dd",
+      "ru": "262ca389d4c33adb"
+    },
+    "armor/shield": {
+      "en": "99760dac7044134f",
+      "ru": "e9c214a7e03ac554"
+    },
+    "choice-lists/languages": {
+      "en": "fa2419fbd3ec2bd5",
+      "ru": "56cdd74300941b98"
+    },
+    "equipment/explorer-s-pack": {
+      "en": "e94d199e1da415a9",
+      "ru": "be45fea4fb78e676"
+    },
+    "equipment/herbalism-kit": {
+      "en": "072e775a0c1730f7",
+      "ru": "97594dc2112ed2be"
+    },
+    "weapons/sickle": {
+      "en": "fa9b50e3a3601d2b",
+      "ru": "1b06dde85bd50a59"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "feature": "Druidic",
+          "level": 1,
+          "spells": [
+            "speak-with-animals"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 4
+                },
+                {
+                  "count": 4,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "druid",
+                  "level": 0
+                },
+                "resource": "spells"
+              },
+              "id": "cantrips",
+              "kind": "spell",
+              "replace": "level"
+            },
+            {
+              "count": 4,
+              "counts": [
+                {
+                  "count": 4,
+                  "level": 1
+                },
+                {
+                  "count": 5,
+                  "level": 2
+                },
+                {
+                  "count": 6,
+                  "level": 3
+                },
+                {
+                  "count": 7,
+                  "level": 4
+                },
+                {
+                  "count": 9,
+                  "level": 5
+                },
+                {
+                  "count": 10,
+                  "level": 6
+                },
+                {
+                  "count": 11,
+                  "level": 7
+                },
+                {
+                  "count": 12,
+                  "level": 8
+                },
+                {
+                  "count": 14,
+                  "level": 9
+                },
+                {
+                  "count": 15,
+                  "level": 10
+                },
+                {
+                  "count": 16,
+                  "level": 11
+                },
+                {
+                  "count": 17,
+                  "level": 13
+                },
+                {
+                  "count": 18,
+                  "level": 15
+                },
+                {
+                  "count": 19,
+                  "level": 17
+                },
+                {
+                  "count": 20,
+                  "level": 18
+                },
+                {
+                  "count": 21,
+                  "level": 19
+                },
+                {
+                  "count": 22,
+                  "level": 20
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "druid",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Spellcasting"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "languages": [
+            {
+              "name": "Druidic",
+              "slug": "druidic"
+            }
+          ],
+          "level": 1,
+          "name": "Druidic"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "druid",
+                  "feature": "primal-order"
+                },
+                "resource": "class-options"
+              },
+              "id": "option",
+              "kind": "option",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 1,
+          "name": "Primal Order"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Wild Shape"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Wild Companion"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "druid"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Druid Subclass"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 4,
+          "name": "Ability Score Improvement"
+        },
+        {
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 5,
+          "name": "Wild Resurgence"
+        },
+        {
+          "damageBonuses": [
+            {
+              "ability": "wis",
+              "appliesTo": "spell",
+              "rolls": "once",
+              "spells": {
+                "class": "druid",
+                "level": 0
+              },
+              "when": {
+                "choice": "option",
+                "value": "druid-potent-spellcasting"
+              }
+            }
+          ],
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "druid",
+                  "feature": "elemental-fury"
+                },
+                "resource": "class-options"
+              },
+              "id": "option",
+              "kind": "option",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 7,
+          "name": "Elemental Fury"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 15,
+          "name": "Improved Elemental Fury"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 18,
+          "name": "Beast Spells"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-dimensional-travel"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 19,
+          "name": "Epic Boon"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 20,
+          "name": "Archdruid"
+        }
+      ],
+      "hitDie": 8,
+      "kits": [
+        {
+          "coins": {
+            "gp": 9
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Leather Armor",
+              "resource": "armor",
+              "slug": "leather-armor"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Shield",
+              "resource": "armor",
+              "slug": "shield"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Sickle",
+              "resource": "weapons",
+              "slug": "sickle"
+            },
+            {
+              "count": 1,
+              "kind": "named",
+              "name": "Druidic Focus (Quarterstaff)"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Explorer's Pack",
+              "resource": "equipment",
+              "slug": "explorer-s-pack"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Herbalism Kit",
+              "resource": "equipment",
+              "slug": "herbalism-kit"
+            }
+          ],
+          "key": "A",
+          "letter": "A"
+        },
+        {
+          "coins": {
+            "gp": 50
+          },
+          "items": [],
+          "key": "B",
+          "letter": "B"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light",
+            "shield"
+          ],
+          "other": "",
+          "text": "training with Light armor and Shields"
+        },
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "wis"
+        ],
+        "require": "all",
+        "text": "Wisdom"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light",
+            "shield"
+          ],
+          "other": "",
+          "text": "Light armor and Shields"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "animal-handling",
+            "arcana",
+            "insight",
+            "medicine",
+            "nature",
+            "perception",
+            "religion",
+            "survival"
+          ],
+          "text": "Choose 2: Animal Handling, Arcana, Insight, Medicine, Nature, Perception, Religion, or Survival"
+        },
+        "tools": "Herbalism Kit",
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "",
+          "text": "Simple weapons"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "wild-shape",
+            "name": "Wild Shape"
+          },
+          {
+            "key": "cantrips",
+            "name": "Cantrips"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Prepared Spells"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Spellcasting",
+              "Druidic",
+              "Primal Order"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "2",
+              "prepared-spells": "4",
+              "wild-shape": "—"
+            }
+          },
+          {
+            "features": [
+              "Wild Shape",
+              "Wild Companion"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "2",
+              "prepared-spells": "5",
+              "wild-shape": "2"
+            }
+          },
+          {
+            "features": [
+              "Druid Subclass"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "2",
+              "prepared-spells": "6",
+              "wild-shape": "2"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "7",
+              "wild-shape": "2"
+            }
+          },
+          {
+            "features": [
+              "Wild Resurgence"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "9",
+              "wild-shape": "2"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "10",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Elemental Fury"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "11",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "12",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "14",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "15",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "16",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "16",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "17",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "17",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Improved Elemental Fury"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "18",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "18",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "19",
+              "wild-shape": "4"
+            }
+          },
+          {
+            "features": [
+              "Beast Spells"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "20",
+              "wild-shape": "4"
+            }
+          },
+          {
+            "features": [
+              "Epic Boon"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "21",
+              "wild-shape": "4"
+            }
+          },
+          {
+            "features": [
+              "Archdruid"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "22",
+              "wild-shape": "4"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "int",
+        "wis"
+      ],
+      "spellcasting": {
+        "ability": "wis",
+        "caster": "full",
+        "changeCount": "any",
+        "changeOn": "long_rest",
+        "feature": "Spellcasting",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "standard"
+      },
+      "startingEquipment": "Choose A or B: (A) Leather Armor, Shield, Sickle, Druidic Focus (Quarterstaff), Explorer's Pack, Herbalism Kit, and 9 GP; or (B) 50 GP"
+    },
+    "subcategory": "base-class"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "feature": "Друидический",
+          "level": 1,
+          "spells": [
+            "speak-with-animals"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 4
+                },
+                {
+                  "count": 4,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "druid",
+                  "level": 0
+                },
+                "resource": "spells"
+              },
+              "id": "cantrips",
+              "kind": "spell",
+              "replace": "level"
+            },
+            {
+              "count": 4,
+              "counts": [
+                {
+                  "count": 4,
+                  "level": 1
+                },
+                {
+                  "count": 5,
+                  "level": 2
+                },
+                {
+                  "count": 6,
+                  "level": 3
+                },
+                {
+                  "count": 7,
+                  "level": 4
+                },
+                {
+                  "count": 9,
+                  "level": 5
+                },
+                {
+                  "count": 10,
+                  "level": 6
+                },
+                {
+                  "count": 11,
+                  "level": 7
+                },
+                {
+                  "count": 12,
+                  "level": 8
+                },
+                {
+                  "count": 14,
+                  "level": 9
+                },
+                {
+                  "count": 15,
+                  "level": 10
+                },
+                {
+                  "count": 16,
+                  "level": 11
+                },
+                {
+                  "count": 17,
+                  "level": 13
+                },
+                {
+                  "count": 18,
+                  "level": 15
+                },
+                {
+                  "count": 19,
+                  "level": 17
+                },
+                {
+                  "count": 20,
+                  "level": 18
+                },
+                {
+                  "count": 21,
+                  "level": 19
+                },
+                {
+                  "count": 22,
+                  "level": 20
+                }
+              ],
+              "from": {
+                "filter": {
+                  "class": "druid",
+                  "level": "slots"
+                },
+                "resource": "spells"
+              },
+              "id": "prepared",
+              "kind": "spell",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Сотворение заклинаний"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "languages": [
+            {
+              "name": "Друидический",
+              "slug": "druidic"
+            }
+          ],
+          "level": 1,
+          "name": "Друидический"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "druid",
+                  "feature": "primal-order"
+                },
+                "resource": "class-options"
+              },
+              "id": "option",
+              "kind": "option",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 1,
+          "name": "Первобытный орден"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Дикий облик"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Дикий спутник"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "druid"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Подкласс друида"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 4,
+          "name": "Увеличение характеристики"
+        },
+        {
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 5,
+          "name": "Дикое возрождение"
+        },
+        {
+          "damageBonuses": [
+            {
+              "ability": "wis",
+              "appliesTo": "spell",
+              "rolls": "once",
+              "spells": {
+                "class": "druid",
+                "level": 0
+              },
+              "when": {
+                "choice": "option",
+                "value": "druid-potent-spellcasting"
+              }
+            }
+          ],
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "druid",
+                  "feature": "elemental-fury"
+                },
+                "resource": "class-options"
+              },
+              "id": "option",
+              "kind": "option",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 7,
+          "name": "Стихийная ярость"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 15,
+          "name": "Улучшенная стихийная ярость"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 18,
+          "name": "Звериные заклинания"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-dimensional-travel"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 19,
+          "name": "Эпический дар"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 20,
+          "name": "Архидруид"
+        }
+      ],
+      "hitDie": 8,
+      "kits": [
+        {
+          "coins": {
+            "gp": 9
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Кожаный доспех",
+              "resource": "armor",
+              "slug": "leather-armor"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Щит",
+              "resource": "armor",
+              "slug": "shield"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Серп",
+              "resource": "weapons",
+              "slug": "sickle"
+            },
+            {
+              "count": 1,
+              "kind": "named",
+              "name": "Друидический фокус (посох)"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор путешественника",
+              "resource": "equipment",
+              "slug": "explorer-s-pack"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор травника",
+              "resource": "equipment",
+              "slug": "herbalism-kit"
+            }
+          ],
+          "key": "A",
+          "letter": "А"
+        },
+        {
+          "coins": {
+            "gp": 50
+          },
+          "items": [],
+          "key": "B",
+          "letter": "Б"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "light",
+            "shield"
+          ],
+          "other": "",
+          "text": "владение Лёгкими доспехами и щитами"
+        },
+        "weapons": {
+          "categories": [],
+          "other": "",
+          "text": ""
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "wis"
+        ],
+        "require": "all",
+        "text": "Мудрость"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light",
+            "shield"
+          ],
+          "other": "",
+          "text": "Лёгкие доспехи и щиты"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "animal-handling",
+            "arcana",
+            "insight",
+            "medicine",
+            "nature",
+            "perception",
+            "religion",
+            "survival"
+          ],
+          "text": "Выберите 2: Уход за животными, Магия, Проницательность, Медицина, Природа, Внимательность, Религия или Выживание"
+        },
+        "tools": "Набор травника",
+        "weapons": {
+          "categories": [
+            "simple"
+          ],
+          "other": "",
+          "text": "Простое оружие"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "wild-shape",
+            "name": "Дикий облик"
+          },
+          {
+            "key": "cantrips",
+            "name": "Заговоры"
+          },
+          {
+            "key": "prepared-spells",
+            "name": "Подготовленные заклинания"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Сотворение заклинаний",
+              "Друидический",
+              "Первобытный орден"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "2",
+              "prepared-spells": "4",
+              "wild-shape": "—"
+            }
+          },
+          {
+            "features": [
+              "Дикий облик",
+              "Дикий спутник"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "2",
+              "prepared-spells": "5",
+              "wild-shape": "2"
+            }
+          },
+          {
+            "features": [
+              "Подкласс друида"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "2",
+              "prepared-spells": "6",
+              "wild-shape": "2"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "spellSlots": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "7",
+              "wild-shape": "2"
+            }
+          },
+          {
+            "features": [
+              "Дикое возрождение"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "9",
+              "wild-shape": "2"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "10",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Стихийная ярость"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "11",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "12",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "3",
+              "prepared-spells": "14",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "15",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "16",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "16",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "17",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "17",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Улучшенная стихийная ярость"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "18",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "18",
+              "wild-shape": "3"
+            }
+          },
+          {
+            "features": [],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "19",
+              "wild-shape": "4"
+            }
+          },
+          {
+            "features": [
+              "Звериные заклинания"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              1,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "20",
+              "wild-shape": "4"
+            }
+          },
+          {
+            "features": [
+              "Эпический дар"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "21",
+              "wild-shape": "4"
+            }
+          },
+          {
+            "features": [
+              "Архидруид"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "spellSlots": [
+              4,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2,
+              1,
+              1
+            ],
+            "values": {
+              "cantrips": "4",
+              "prepared-spells": "22",
+              "wild-shape": "4"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "int",
+        "wis"
+      ],
+      "spellcasting": {
+        "ability": "wis",
+        "caster": "full",
+        "changeCount": "any",
+        "changeOn": "long_rest",
+        "feature": "Сотворение заклинаний",
+        "level": 1,
+        "prepareFrom": "class_list",
+        "slots": "standard"
+      },
+      "startingEquipment": "Выберите А или Б: (А) Кожаные доспехи, щит, серп, друидический фокус (посох), набор путешественника, набор травника и 9 зм; или (Б) 50 зм"
+    },
+    "subcategory": "base-class"
+  }
+}

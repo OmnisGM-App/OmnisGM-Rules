@@ -1,0 +1,524 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "a2ac9074bba9287c",
+    "ru": "ff4de6461dc13685"
+  },
+  "deps": {
+    "choice-lists/lands": {
+      "en": "cc14feea68aa0020",
+      "ru": "d751d1967aca12c3"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "choice": {
+            "key": "arid-land",
+            "name": "Arid Land"
+          },
+          "level": 3,
+          "spells": [
+            "blur",
+            "burning-hands",
+            "fire-bolt"
+          ]
+        },
+        {
+          "choice": {
+            "key": "arid-land",
+            "name": "Arid Land"
+          },
+          "level": 5,
+          "spells": [
+            "fireball"
+          ]
+        },
+        {
+          "choice": {
+            "key": "arid-land",
+            "name": "Arid Land"
+          },
+          "level": 7,
+          "spells": [
+            "blight"
+          ]
+        },
+        {
+          "choice": {
+            "key": "arid-land",
+            "name": "Arid Land"
+          },
+          "level": 9,
+          "spells": [
+            "wall-of-stone"
+          ]
+        },
+        {
+          "choice": {
+            "key": "polar-land",
+            "name": "Polar Land"
+          },
+          "level": 3,
+          "spells": [
+            "fog-cloud",
+            "hold-person",
+            "ray-of-frost"
+          ]
+        },
+        {
+          "choice": {
+            "key": "polar-land",
+            "name": "Polar Land"
+          },
+          "level": 5,
+          "spells": [
+            "sleet-storm"
+          ]
+        },
+        {
+          "choice": {
+            "key": "polar-land",
+            "name": "Polar Land"
+          },
+          "level": 7,
+          "spells": [
+            "ice-storm"
+          ]
+        },
+        {
+          "choice": {
+            "key": "polar-land",
+            "name": "Polar Land"
+          },
+          "level": 9,
+          "spells": [
+            "cone-of-cold"
+          ]
+        },
+        {
+          "choice": {
+            "key": "temperate-land",
+            "name": "Temperate Land"
+          },
+          "level": 3,
+          "spells": [
+            "misty-step",
+            "shocking-grasp",
+            "sleep"
+          ]
+        },
+        {
+          "choice": {
+            "key": "temperate-land",
+            "name": "Temperate Land"
+          },
+          "level": 5,
+          "spells": [
+            "lightning-bolt"
+          ]
+        },
+        {
+          "choice": {
+            "key": "temperate-land",
+            "name": "Temperate Land"
+          },
+          "level": 7,
+          "spells": [
+            "freedom-of-movement"
+          ]
+        },
+        {
+          "choice": {
+            "key": "temperate-land",
+            "name": "Temperate Land"
+          },
+          "level": 9,
+          "spells": [
+            "tree-stride"
+          ]
+        },
+        {
+          "choice": {
+            "key": "tropical-land",
+            "name": "Tropical Land"
+          },
+          "level": 3,
+          "spells": [
+            "acid-splash",
+            "ray-of-sickness",
+            "web"
+          ]
+        },
+        {
+          "choice": {
+            "key": "tropical-land",
+            "name": "Tropical Land"
+          },
+          "level": 5,
+          "spells": [
+            "stinking-cloud"
+          ]
+        },
+        {
+          "choice": {
+            "key": "tropical-land",
+            "name": "Tropical Land"
+          },
+          "level": 7,
+          "spells": [
+            "polymorph"
+          ]
+        },
+        {
+          "choice": {
+            "key": "tropical-land",
+            "name": "Tropical Land"
+          },
+          "level": 9,
+          "spells": [
+            "insect-plague"
+          ]
+        }
+      ],
+      "class": "druid",
+      "features": [
+        {
+          "alwaysPrepared": true,
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "list": "lands",
+                "members": [
+                  {
+                    "name": "Arid Land",
+                    "slug": "arid-land",
+                    "type": "land"
+                  },
+                  {
+                    "name": "Polar Land",
+                    "slug": "polar-land",
+                    "type": "land"
+                  },
+                  {
+                    "name": "Temperate Land",
+                    "slug": "temperate-land",
+                    "type": "land"
+                  },
+                  {
+                    "name": "Tropical Land",
+                    "slug": "tropical-land",
+                    "type": "land"
+                  }
+                ],
+                "values": [
+                  "arid-land",
+                  "polar-land",
+                  "temperate-land",
+                  "tropical-land"
+                ]
+              },
+              "id": "land",
+              "kind": "land",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Circle of the Land Spells"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Land's Aid"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 6,
+          "name": "Natural Recovery"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 10,
+          "name": "Nature's Ward"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 14,
+          "name": "Nature's Sanctuary"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "alwaysPrepared": [
+        {
+          "choice": {
+            "key": "arid-land",
+            "name": "Засушливая земля"
+          },
+          "level": 3,
+          "spells": [
+            "blur",
+            "burning-hands",
+            "fire-bolt"
+          ]
+        },
+        {
+          "choice": {
+            "key": "arid-land",
+            "name": "Засушливая земля"
+          },
+          "level": 5,
+          "spells": [
+            "fireball"
+          ]
+        },
+        {
+          "choice": {
+            "key": "arid-land",
+            "name": "Засушливая земля"
+          },
+          "level": 7,
+          "spells": [
+            "blight"
+          ]
+        },
+        {
+          "choice": {
+            "key": "arid-land",
+            "name": "Засушливая земля"
+          },
+          "level": 9,
+          "spells": [
+            "wall-of-stone"
+          ]
+        },
+        {
+          "choice": {
+            "key": "polar-land",
+            "name": "Полярная земля"
+          },
+          "level": 3,
+          "spells": [
+            "fog-cloud",
+            "hold-person",
+            "ray-of-frost"
+          ]
+        },
+        {
+          "choice": {
+            "key": "polar-land",
+            "name": "Полярная земля"
+          },
+          "level": 5,
+          "spells": [
+            "sleet-storm"
+          ]
+        },
+        {
+          "choice": {
+            "key": "polar-land",
+            "name": "Полярная земля"
+          },
+          "level": 7,
+          "spells": [
+            "ice-storm"
+          ]
+        },
+        {
+          "choice": {
+            "key": "polar-land",
+            "name": "Полярная земля"
+          },
+          "level": 9,
+          "spells": [
+            "cone-of-cold"
+          ]
+        },
+        {
+          "choice": {
+            "key": "temperate-land",
+            "name": "Умеренная земля"
+          },
+          "level": 3,
+          "spells": [
+            "misty-step",
+            "shocking-grasp",
+            "sleep"
+          ]
+        },
+        {
+          "choice": {
+            "key": "temperate-land",
+            "name": "Умеренная земля"
+          },
+          "level": 5,
+          "spells": [
+            "lightning-bolt"
+          ]
+        },
+        {
+          "choice": {
+            "key": "temperate-land",
+            "name": "Умеренная земля"
+          },
+          "level": 7,
+          "spells": [
+            "freedom-of-movement"
+          ]
+        },
+        {
+          "choice": {
+            "key": "temperate-land",
+            "name": "Умеренная земля"
+          },
+          "level": 9,
+          "spells": [
+            "tree-stride"
+          ]
+        },
+        {
+          "choice": {
+            "key": "tropical-land",
+            "name": "Тропическая земля"
+          },
+          "level": 3,
+          "spells": [
+            "acid-splash",
+            "ray-of-sickness",
+            "web"
+          ]
+        },
+        {
+          "choice": {
+            "key": "tropical-land",
+            "name": "Тропическая земля"
+          },
+          "level": 5,
+          "spells": [
+            "stinking-cloud"
+          ]
+        },
+        {
+          "choice": {
+            "key": "tropical-land",
+            "name": "Тропическая земля"
+          },
+          "level": 7,
+          "spells": [
+            "polymorph"
+          ]
+        },
+        {
+          "choice": {
+            "key": "tropical-land",
+            "name": "Тропическая земля"
+          },
+          "level": 9,
+          "spells": [
+            "insect-plague"
+          ]
+        }
+      ],
+      "class": "druid",
+      "features": [
+        {
+          "alwaysPrepared": true,
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "list": "lands",
+                "members": [
+                  {
+                    "name": "Засушливая земля",
+                    "slug": "arid-land",
+                    "type": "land"
+                  },
+                  {
+                    "name": "Полярная земля",
+                    "slug": "polar-land",
+                    "type": "land"
+                  },
+                  {
+                    "name": "Умеренная земля",
+                    "slug": "temperate-land",
+                    "type": "land"
+                  },
+                  {
+                    "name": "Тропическая земля",
+                    "slug": "tropical-land",
+                    "type": "land"
+                  }
+                ],
+                "values": [
+                  "arid-land",
+                  "polar-land",
+                  "temperate-land",
+                  "tropical-land"
+                ]
+              },
+              "id": "land",
+              "kind": "land",
+              "replace": "long-rest"
+            }
+          ],
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 3,
+          "name": "Заклинания Круга Земли"
+        },
+        {
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 3,
+          "name": "Помощь земли"
+        },
+        {
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 6,
+          "name": "Природное восстановление"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 10,
+          "name": "Защита природы"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 14,
+          "name": "Убежище природы"
+        }
+      ]
+    },
+    "subcategory": "subclass"
+  }
+}

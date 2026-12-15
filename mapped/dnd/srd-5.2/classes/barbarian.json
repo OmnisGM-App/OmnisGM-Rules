@@ -1,0 +1,1358 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "5fb0cc2302043412",
+    "ru": "abbc04bf5e32d74e"
+  },
+  "deps": {
+    "choice-lists/skills": {
+      "en": "80bad9a749f9cbf6",
+      "ru": "7d53c86b5db41f29"
+    },
+    "equipment/explorer-s-pack": {
+      "en": "e94d199e1da415a9",
+      "ru": "be45fea4fb78e676"
+    },
+    "weapons/greataxe": {
+      "en": "bbfcce7bd8bc5927",
+      "ru": "0a20be7e3ec58a8e"
+    },
+    "weapons/handaxe": {
+      "en": "b9722af804fd9893",
+      "ru": "7925d437d4e070df"
+    }
+  },
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class",
+    "data": {
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Rage"
+        },
+        {
+          "armorClass": {
+            "abilities": [
+              "dex",
+              "con"
+            ],
+            "armor": false,
+            "base": 10,
+            "shield": true
+          },
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Unarmored Defense"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 4
+                },
+                {
+                  "count": 4,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "type": "melee"
+                },
+                "resource": "weapons"
+              },
+              "id": "weapons",
+              "kind": "weapon-mastery",
+              "replace": "long-rest",
+              "replaceCount": "one"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 1,
+          "name": "Weapon Mastery"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Danger Sense"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Reckless Attack"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "barbarian"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Barbarian Subclass"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "list": "skills",
+                "members": [
+                  {
+                    "name": "Animal Handling",
+                    "slug": "animal-handling",
+                    "type": "skill"
+                  },
+                  {
+                    "name": "Athletics",
+                    "slug": "athletics",
+                    "type": "skill"
+                  },
+                  {
+                    "name": "Intimidation",
+                    "slug": "intimidation",
+                    "type": "skill"
+                  },
+                  {
+                    "name": "Nature",
+                    "slug": "nature",
+                    "type": "skill"
+                  },
+                  {
+                    "name": "Perception",
+                    "slug": "perception",
+                    "type": "skill"
+                  },
+                  {
+                    "name": "Survival",
+                    "slug": "survival",
+                    "type": "skill"
+                  }
+                ],
+                "values": [
+                  "animal-handling",
+                  "athletics",
+                  "intimidation",
+                  "nature",
+                  "perception",
+                  "survival"
+                ]
+              },
+              "id": "skill",
+              "kind": "skill",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 3,
+          "name": "Primal Knowledge"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 4,
+          "name": "Ability Score Improvement"
+        },
+        {
+          "attacks": {
+            "count": 2,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 5,
+          "name": "Extra Attack"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 5,
+          "name": "Fast Movement"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 7,
+          "name": "Feral Instinct"
+        },
+        {
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 7,
+          "name": "Instinctive Pounce"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 9,
+          "name": "Brutal Strike"
+        },
+        {
+          "description": {
+            "$text": "/features/13/description_md"
+          },
+          "level": 11,
+          "name": "Relentless Rage"
+        },
+        {
+          "description": {
+            "$text": "/features/14/description_md"
+          },
+          "level": 13,
+          "name": "Improved Brutal Strike"
+        },
+        {
+          "description": {
+            "$text": "/features/15/description_md"
+          },
+          "level": 15,
+          "name": "Persistent Rage"
+        },
+        {
+          "description": {
+            "$text": "/features/16/description_md"
+          },
+          "level": 17,
+          "name": "Improved Brutal Strike"
+        },
+        {
+          "description": {
+            "$text": "/features/17/description_md"
+          },
+          "level": 18,
+          "name": "Indomitable Might"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-irresistible-offense"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/18/description_md"
+          },
+          "level": 19,
+          "name": "Epic Boon"
+        },
+        {
+          "abilityIncreases": [
+            {
+              "abilities": [
+                "str",
+                "con"
+              ],
+              "amount": 4,
+              "max": 25
+            }
+          ],
+          "description": {
+            "$text": "/features/19/description_md"
+          },
+          "level": 20,
+          "name": "Primal Champion"
+        }
+      ],
+      "hitDie": 12,
+      "kits": [
+        {
+          "coins": {
+            "gp": 15
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Greataxe",
+              "resource": "weapons",
+              "slug": "greataxe"
+            },
+            {
+              "count": 4,
+              "kind": "item",
+              "name": "Handaxe",
+              "resource": "weapons",
+              "slug": "handaxe"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Explorer's Pack",
+              "resource": "equipment",
+              "slug": "explorer-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "A"
+        },
+        {
+          "coins": {
+            "gp": 75
+          },
+          "items": [],
+          "key": "B",
+          "letter": "B"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "shield"
+          ],
+          "other": "",
+          "text": "training with Shields"
+        },
+        "weapons": {
+          "categories": [
+            "martial"
+          ],
+          "other": "",
+          "text": "proficiency with Martial weapons"
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "str"
+        ],
+        "require": "all",
+        "text": "Strength"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "Light and Medium armor and Shields"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "animal-handling",
+            "athletics",
+            "intimidation",
+            "nature",
+            "perception",
+            "survival"
+          ],
+          "text": "Choose 2: Animal Handling, Athletics, Intimidation, Nature, Perception, or Survival"
+        },
+        "weapons": {
+          "categories": [
+            "simple",
+            "martial"
+          ],
+          "other": "",
+          "text": "Simple and Martial weapons"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "rages",
+            "name": "Rages"
+          },
+          {
+            "key": "rage-damage",
+            "name": "Rage Damage"
+          },
+          {
+            "key": "weapon-mastery",
+            "name": "Weapon Mastery"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Rage",
+              "Unarmored Defense",
+              "Weapon Mastery"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "2",
+              "weapon-mastery": "2"
+            }
+          },
+          {
+            "features": [
+              "Danger Sense",
+              "Reckless Attack"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "2",
+              "weapon-mastery": "2"
+            }
+          },
+          {
+            "features": [
+              "Barbarian Subclass",
+              "Primal Knowledge"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "3",
+              "weapon-mastery": "2"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "3",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Extra Attack",
+              "Fast Movement"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "3",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "4",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Feral Instinct",
+              "Instinctive Pounce"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "4",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "4",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Brutal Strike"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "4",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "4",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Relentless Rage"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "4",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "5",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Improved Brutal Strike"
+            ],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "5",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Subclass feature"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "5",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Persistent Rage"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "5",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Ability Score Improvement"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "values": {
+              "rage-damage": "+4",
+              "rages": "5",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Improved Brutal Strike"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "values": {
+              "rage-damage": "+4",
+              "rages": "6",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Indomitable Might"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "values": {
+              "rage-damage": "+4",
+              "rages": "6",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Epic Boon"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "values": {
+              "rage-damage": "+4",
+              "rages": "6",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Primal Champion"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "values": {
+              "rage-damage": "+4",
+              "rages": "6",
+              "weapon-mastery": "4"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "str",
+        "con"
+      ],
+      "startingEquipment": "Choose A or B: (A) Greataxe, 4 Handaxes, Explorer's Pack, and 15 GP; or (B) 75 GP"
+    },
+    "subcategory": "base-class"
+  },
+  "ru": {
+    "category": "class",
+    "data": {
+      "features": [
+        {
+          "description": {
+            "$text": "/features/0/description_md"
+          },
+          "level": 1,
+          "name": "Ярость"
+        },
+        {
+          "armorClass": {
+            "abilities": [
+              "dex",
+              "con"
+            ],
+            "armor": false,
+            "base": 10,
+            "shield": true
+          },
+          "description": {
+            "$text": "/features/1/description_md"
+          },
+          "level": 1,
+          "name": "Защита без доспехов"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 2,
+              "counts": [
+                {
+                  "count": 2,
+                  "level": 1
+                },
+                {
+                  "count": 3,
+                  "level": 4
+                },
+                {
+                  "count": 4,
+                  "level": 10
+                }
+              ],
+              "from": {
+                "filter": {
+                  "type": "melee"
+                },
+                "resource": "weapons"
+              },
+              "id": "weapons",
+              "kind": "weapon-mastery",
+              "replace": "long-rest",
+              "replaceCount": "one"
+            }
+          ],
+          "description": {
+            "$text": "/features/2/description_md"
+          },
+          "level": 1,
+          "name": "Мастерство оружия"
+        },
+        {
+          "description": {
+            "$text": "/features/3/description_md"
+          },
+          "level": 2,
+          "name": "Чувство опасности"
+        },
+        {
+          "description": {
+            "$text": "/features/4/description_md"
+          },
+          "level": 2,
+          "name": "Безрассудная атака"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {
+                  "class": "barbarian"
+                },
+                "resource": "subclasses"
+              },
+              "id": "subclass",
+              "kind": "subclass",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/5/description_md"
+          },
+          "level": 3,
+          "name": "Подкласс Варвара"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "list": "skills",
+                "members": [
+                  {
+                    "name": "Уход за животными",
+                    "slug": "animal-handling",
+                    "type": "skill"
+                  },
+                  {
+                    "name": "Атлетика",
+                    "slug": "athletics",
+                    "type": "skill"
+                  },
+                  {
+                    "name": "Запугивание",
+                    "slug": "intimidation",
+                    "type": "skill"
+                  },
+                  {
+                    "name": "Природа",
+                    "slug": "nature",
+                    "type": "skill"
+                  },
+                  {
+                    "name": "Внимательность",
+                    "slug": "perception",
+                    "type": "skill"
+                  },
+                  {
+                    "name": "Выживание",
+                    "slug": "survival",
+                    "type": "skill"
+                  }
+                ],
+                "values": [
+                  "animal-handling",
+                  "athletics",
+                  "intimidation",
+                  "nature",
+                  "perception",
+                  "survival"
+                ]
+              },
+              "id": "skill",
+              "kind": "skill",
+              "replace": "never"
+            }
+          ],
+          "description": {
+            "$text": "/features/6/description_md"
+          },
+          "level": 3,
+          "name": "Первобытное знание"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "levels": [
+                4,
+                8,
+                12,
+                16
+              ],
+              "replace": "never",
+              "suggest": {
+                "slug": "ability-score-improvement"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/7/description_md"
+          },
+          "level": 4,
+          "name": "Увеличение характеристики"
+        },
+        {
+          "attacks": {
+            "count": 2,
+            "key": "extra-attack"
+          },
+          "description": {
+            "$text": "/features/8/description_md"
+          },
+          "level": 5,
+          "name": "Дополнительная атака"
+        },
+        {
+          "description": {
+            "$text": "/features/9/description_md"
+          },
+          "level": 5,
+          "name": "Быстрое движение"
+        },
+        {
+          "description": {
+            "$text": "/features/10/description_md"
+          },
+          "level": 7,
+          "name": "Дикий инстинкт"
+        },
+        {
+          "description": {
+            "$text": "/features/11/description_md"
+          },
+          "level": 7,
+          "name": "Инстинктивный прыжок"
+        },
+        {
+          "description": {
+            "$text": "/features/12/description_md"
+          },
+          "level": 9,
+          "name": "Жестокий удар"
+        },
+        {
+          "description": {
+            "$text": "/features/13/description_md"
+          },
+          "level": 11,
+          "name": "Неослабевающая ярость"
+        },
+        {
+          "description": {
+            "$text": "/features/14/description_md"
+          },
+          "level": 13,
+          "name": "Улучшенный жестокий удар"
+        },
+        {
+          "description": {
+            "$text": "/features/15/description_md"
+          },
+          "level": 15,
+          "name": "Постоянная ярость"
+        },
+        {
+          "description": {
+            "$text": "/features/16/description_md"
+          },
+          "level": 17,
+          "name": "Улучшенный жестокий удар"
+        },
+        {
+          "description": {
+            "$text": "/features/17/description_md"
+          },
+          "level": 18,
+          "name": "Неукротимая мощь"
+        },
+        {
+          "declaredChoices": [
+            {
+              "count": 1,
+              "from": {
+                "filter": {},
+                "resource": "feats"
+              },
+              "id": "feat",
+              "kind": "feat",
+              "replace": "never",
+              "suggest": {
+                "slug": "boon-of-irresistible-offense"
+              }
+            }
+          ],
+          "description": {
+            "$text": "/features/18/description_md"
+          },
+          "level": 19,
+          "name": "Эпическое благо"
+        },
+        {
+          "abilityIncreases": [
+            {
+              "abilities": [
+                "str",
+                "con"
+              ],
+              "amount": 4,
+              "max": 25
+            }
+          ],
+          "description": {
+            "$text": "/features/19/description_md"
+          },
+          "level": 20,
+          "name": "Первобытный чемпион"
+        }
+      ],
+      "hitDie": 12,
+      "kits": [
+        {
+          "coins": {
+            "gp": 15
+          },
+          "items": [
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Секира",
+              "resource": "weapons",
+              "slug": "greataxe"
+            },
+            {
+              "count": 4,
+              "kind": "item",
+              "name": "Ручной топор",
+              "resource": "weapons",
+              "slug": "handaxe"
+            },
+            {
+              "count": 1,
+              "kind": "item",
+              "name": "Набор путешественника",
+              "resource": "equipment",
+              "slug": "explorer-s-pack"
+            }
+          ],
+          "key": "A",
+          "letter": "А"
+        },
+        {
+          "coins": {
+            "gp": 75
+          },
+          "items": [],
+          "key": "B",
+          "letter": "Б"
+        }
+      ],
+      "multiclass": {
+        "armor": {
+          "categories": [
+            "shield"
+          ],
+          "other": "",
+          "text": "владение щитами"
+        },
+        "weapons": {
+          "categories": [
+            "martial"
+          ],
+          "other": "",
+          "text": "владение воинским оружием"
+        }
+      },
+      "primaryAbility": {
+        "abilities": [
+          "str"
+        ],
+        "require": "all",
+        "text": "Сила"
+      },
+      "proficiencies": {
+        "armor": {
+          "categories": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "other": "",
+          "text": "Лёгкие и Средние доспехи и щиты"
+        },
+        "skills": {
+          "choose": 2,
+          "options": [
+            "animal-handling",
+            "athletics",
+            "intimidation",
+            "nature",
+            "perception",
+            "survival"
+          ],
+          "text": "Выберите 2: Уход за животными, Атлетика, Запугивание, Природа, Внимательность или Выживание"
+        },
+        "weapons": {
+          "categories": [
+            "simple",
+            "martial"
+          ],
+          "other": "",
+          "text": "Простое и воинское оружие"
+        }
+      },
+      "progression": {
+        "columns": [
+          {
+            "key": "rages",
+            "name": "Ярости"
+          },
+          {
+            "key": "rage-damage",
+            "name": "Урон ярости"
+          },
+          {
+            "key": "weapon-mastery",
+            "name": "Мастерство оружия"
+          }
+        ],
+        "rows": [
+          {
+            "features": [
+              "Ярость",
+              "Защита без доспехов",
+              "Мастерство оружия"
+            ],
+            "level": 1,
+            "proficiencyBonus": 2,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "2",
+              "weapon-mastery": "2"
+            }
+          },
+          {
+            "features": [
+              "Чувство опасности",
+              "Безрассудная атака"
+            ],
+            "level": 2,
+            "proficiencyBonus": 2,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "2",
+              "weapon-mastery": "2"
+            }
+          },
+          {
+            "features": [
+              "Подкласс Варвара",
+              "Первобытное знание"
+            ],
+            "level": 3,
+            "proficiencyBonus": 2,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "3",
+              "weapon-mastery": "2"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 4,
+            "proficiencyBonus": 2,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "3",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Дополнительная атака",
+              "Быстрое движение"
+            ],
+            "level": 5,
+            "proficiencyBonus": 3,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "3",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 6,
+            "proficiencyBonus": 3,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "4",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Дикий инстинкт",
+              "Инстинктивный прыжок"
+            ],
+            "level": 7,
+            "proficiencyBonus": 3,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "4",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 8,
+            "proficiencyBonus": 3,
+            "values": {
+              "rage-damage": "+2",
+              "rages": "4",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Жестокий удар"
+            ],
+            "level": 9,
+            "proficiencyBonus": 4,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "4",
+              "weapon-mastery": "3"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 10,
+            "proficiencyBonus": 4,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "4",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Неослабевающая ярость"
+            ],
+            "level": 11,
+            "proficiencyBonus": 4,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "4",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 12,
+            "proficiencyBonus": 4,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "5",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Улучшенный жестокий удар"
+            ],
+            "level": 13,
+            "proficiencyBonus": 5,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "5",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Умение подкласса"
+            ],
+            "level": 14,
+            "proficiencyBonus": 5,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "5",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Постоянная ярость"
+            ],
+            "level": 15,
+            "proficiencyBonus": 5,
+            "values": {
+              "rage-damage": "+3",
+              "rages": "5",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Увеличение характеристики"
+            ],
+            "level": 16,
+            "proficiencyBonus": 5,
+            "values": {
+              "rage-damage": "+4",
+              "rages": "5",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Улучшенный жестокий удар"
+            ],
+            "level": 17,
+            "proficiencyBonus": 6,
+            "values": {
+              "rage-damage": "+4",
+              "rages": "6",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Неукротимая мощь"
+            ],
+            "level": 18,
+            "proficiencyBonus": 6,
+            "values": {
+              "rage-damage": "+4",
+              "rages": "6",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Эпическое благо"
+            ],
+            "level": 19,
+            "proficiencyBonus": 6,
+            "values": {
+              "rage-damage": "+4",
+              "rages": "6",
+              "weapon-mastery": "4"
+            }
+          },
+          {
+            "features": [
+              "Первобытный чемпион"
+            ],
+            "level": 20,
+            "proficiencyBonus": 6,
+            "values": {
+              "rage-damage": "+4",
+              "rages": "6",
+              "weapon-mastery": "4"
+            }
+          }
+        ]
+      },
+      "savingThrows": [
+        "str",
+        "con"
+      ],
+      "startingEquipment": "Выберите А или Б: (А) Секира, 4 ручных топора, набор путешественника и 15 зм; или (Б) 75 зм"
+    },
+    "subcategory": "base-class"
+  }
+}

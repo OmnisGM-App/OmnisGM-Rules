@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "basedOn": {
+    "en": "ac83b460b6e6b600",
+    "ru": "f0b651a18d0e4ddd"
+  },
+  "deps": {},
+  "mapper": {
+    "version": 1
+  },
+  "en": {
+    "category": "class-option",
+    "data": {
+      "class": "druid",
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "filter": {
+              "class": "druid",
+              "level": 0
+            },
+            "resource": "spells"
+          },
+          "id": "cantrip",
+          "kind": "spell",
+          "replace": "level"
+        }
+      ],
+      "feature": {
+        "key": "primal-order",
+        "level": 1,
+        "name": "Primal Order"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "druid/primal-order"
+  },
+  "ru": {
+    "category": "class-option",
+    "data": {
+      "class": "druid",
+      "declaredChoices": [
+        {
+          "count": 1,
+          "from": {
+            "filter": {
+              "class": "druid",
+              "level": 0
+            },
+            "resource": "spells"
+          },
+          "id": "cantrip",
+          "kind": "spell",
+          "replace": "level"
+        }
+      ],
+      "feature": {
+        "key": "primal-order",
+        "level": 1,
+        "name": "Первобытный орден"
+      },
+      "selection": "learned"
+    },
+    "subcategory": "druid/primal-order"
+  }
+}
