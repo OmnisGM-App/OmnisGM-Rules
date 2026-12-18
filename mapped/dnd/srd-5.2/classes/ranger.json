@@ -43,7 +43,7 @@
     }
   },
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "class",
@@ -1085,6 +1085,14 @@
         "level": 1,
         "prepareFrom": "class_list",
         "slots": "standard"
+      },
+      "standardArray": {
+        "cha": 10,
+        "con": 13,
+        "dex": 15,
+        "int": 8,
+        "str": 12,
+        "wis": 14
       },
       "startingEquipment": "Choose A or B: (A) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Druidic Focus (sprig of mistletoe), Explorer's Pack, and 7 GP; or (B) 150 GP"
     },
@@ -2130,6 +2138,14 @@
         "level": 1,
         "prepareFrom": "class_list",
         "slots": "standard"
+      },
+      "standardArray": {
+        "cha": 10,
+        "con": 13,
+        "dex": 15,
+        "int": 8,
+        "str": 12,
+        "wis": 14
       },
       "startingEquipment": "Выберите А или Б: (А) Проклёпанный кожаный доспех, скимитар, короткий меч, длинный лук, 20 стрел, колчан, друидический фокус (веточка омелы), набор путешественника и 7 зм; или (Б) 150 зм"
     },

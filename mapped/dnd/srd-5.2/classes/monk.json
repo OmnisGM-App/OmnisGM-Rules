@@ -131,7 +131,7 @@
     }
   },
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "class",
@@ -1014,6 +1014,14 @@
         "str",
         "dex"
       ],
+      "standardArray": {
+        "cha": 8,
+        "con": 13,
+        "dex": 15,
+        "int": 10,
+        "str": 12,
+        "wis": 14
+      },
       "startingEquipment": "Choose A or B: (A) Spear, 5 Daggers, Artisan's Tools or Musical Instrument chosen for the tool proficiency above, Explorer's Pack, and 11 GP; or (B) 50 GP"
     },
     "subcategory": "base-class"
@@ -1899,6 +1907,14 @@
         "str",
         "dex"
       ],
+      "standardArray": {
+        "cha": 8,
+        "con": 13,
+        "dex": 15,
+        "int": 10,
+        "str": 12,
+        "wis": 14
+      },
       "startingEquipment": "Выберите А или Б: (А) Копьё, 5 кинжалов, инструменты ремесленника или музыкальный инструмент, выбранные выше, набор путешественника и 11 зм; или (Б) 50 зм"
     },
     "subcategory": "base-class"

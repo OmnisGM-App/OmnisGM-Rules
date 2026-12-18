@@ -39,7 +39,7 @@
     }
   },
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "class",
@@ -945,6 +945,14 @@
         "level": 1,
         "prepareFrom": "class_list",
         "slots": "standard"
+      },
+      "standardArray": {
+        "cha": 14,
+        "con": 13,
+        "dex": 10,
+        "int": 8,
+        "str": 15,
+        "wis": 12
       },
       "startingEquipment": "Choose A or B: (A) Chain Mail, Shield, Longsword, 6 Javelins, Holy Symbol, Priest's Pack, and 9 GP; or (B) 150 GP"
     },
@@ -1854,6 +1862,14 @@
         "level": 1,
         "prepareFrom": "class_list",
         "slots": "standard"
+      },
+      "standardArray": {
+        "cha": 14,
+        "con": 13,
+        "dex": 10,
+        "int": 8,
+        "str": 15,
+        "wis": 12
       },
       "startingEquipment": "Выберите А или Б: (А) Кольчуга, щит, длинный меч, 6 дротиков, священный символ, набор священника и 9 зм; или (Б) 150 зм"
     },

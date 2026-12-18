@@ -51,7 +51,7 @@
     }
   },
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "class",
@@ -694,6 +694,14 @@
         "str",
         "con"
       ],
+      "standardArray": {
+        "cha": 12,
+        "con": 13,
+        "dex": 14,
+        "int": 8,
+        "str": 15,
+        "wis": 10
+      },
       "startingEquipment": "Choose A, B, or C: (A) Chain Mail, Greatsword, Flail, 8 Javelins, Dungeoneer's Pack, and 4 GP; (B) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Dungeoneer's Pack, and 11 GP; or (C) 155 GP"
     },
     "subcategory": "base-class"
@@ -1339,6 +1347,14 @@
         "str",
         "con"
       ],
+      "standardArray": {
+        "cha": 12,
+        "con": 13,
+        "dex": 14,
+        "int": 8,
+        "str": 15,
+        "wis": 10
+      },
       "startingEquipment": "Выберите А, Б или В: (А) Кольчуга, двуручный меч, цеп, 8 дротиков, набор исследователя подземелий и 4 зм; (Б) Проклёпанный кожаный доспех, скимитар, короткий меч, длинный лук, 20 стрел, колчан, набор исследователя подземелий и 11 зм; или (В) 155 зм"
     },
     "subcategory": "base-class"
