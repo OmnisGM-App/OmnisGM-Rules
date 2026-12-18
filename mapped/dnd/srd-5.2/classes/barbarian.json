@@ -23,7 +23,7 @@
     }
   },
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "class",
@@ -686,6 +686,14 @@
         "str",
         "con"
       ],
+      "standardArray": {
+        "cha": 8,
+        "con": 14,
+        "dex": 13,
+        "int": 10,
+        "str": 15,
+        "wis": 12
+      },
       "startingEquipment": "Choose A or B: (A) Greataxe, 4 Handaxes, Explorer's Pack, and 15 GP; or (B) 75 GP"
     },
     "subcategory": "base-class"
@@ -1351,6 +1359,14 @@
         "str",
         "con"
       ],
+      "standardArray": {
+        "cha": 8,
+        "con": 14,
+        "dex": 13,
+        "int": 10,
+        "str": 15,
+        "wis": 12
+      },
       "startingEquipment": "Выберите А или Б: (А) Секира, 4 ручных топора, набор путешественника и 15 зм; или (Б) 75 зм"
     },
     "subcategory": "base-class"

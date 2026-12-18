@@ -31,7 +31,7 @@
     }
   },
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "class",
@@ -798,6 +798,14 @@
         "level": 1,
         "prepareFrom": "class_list",
         "slots": "pact"
+      },
+      "standardArray": {
+        "cha": 15,
+        "con": 13,
+        "dex": 14,
+        "int": 12,
+        "str": 8,
+        "wis": 10
       },
       "startingEquipment": "Choose A or B: (A) Leather Armor, Sickle, 2 Daggers, Arcane Focus (orb), Book (occult lore), Scholar's Pack, and 15 GP; or (B) 100 GP"
     },
@@ -1568,6 +1576,14 @@
         "level": 1,
         "prepareFrom": "class_list",
         "slots": "pact"
+      },
+      "standardArray": {
+        "cha": 15,
+        "con": 13,
+        "dex": 14,
+        "int": 12,
+        "str": 8,
+        "wis": 10
       },
       "startingEquipment": "Выберите А или Б: (А) Кожаные доспехи, серп, 2 кинжала, магический фокус (сфера), книга (оккультные знания), набор учёного и 15 зм; или (Б) 100 зм"
     },

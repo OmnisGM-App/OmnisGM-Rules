@@ -23,7 +23,7 @@
     }
   },
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "class",
@@ -874,6 +874,14 @@
         "level": 1,
         "prepareFrom": "class_list",
         "slots": "standard"
+      },
+      "standardArray": {
+        "cha": 15,
+        "con": 14,
+        "dex": 13,
+        "int": 8,
+        "str": 10,
+        "wis": 12
       },
       "startingEquipment": "Choose A or B: (A) Spear, 2 Daggers, Arcane Focus (crystal), Dungeoneer's Pack, and 28 GP; or (B) 50 GP"
     },
@@ -1728,6 +1736,14 @@
         "level": 1,
         "prepareFrom": "class_list",
         "slots": "standard"
+      },
+      "standardArray": {
+        "cha": 15,
+        "con": 14,
+        "dex": 13,
+        "int": 8,
+        "str": 10,
+        "wis": 12
       },
       "startingEquipment": "Выберите А или Б: (А) Копьё, 2 кинжала, магический фокус (кристалл), набор исследователя подземелий и 28 зм; или (Б) 50 зм"
     },

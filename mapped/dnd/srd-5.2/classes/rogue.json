@@ -43,7 +43,7 @@
     }
   },
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "class",
@@ -743,6 +743,14 @@
         "dex",
         "int"
       ],
+      "standardArray": {
+        "cha": 8,
+        "con": 13,
+        "dex": 15,
+        "int": 14,
+        "str": 12,
+        "wis": 10
+      },
       "startingEquipment": "Choose A or B: (A) Leather Armor, 2 Daggers, Shortsword, Shortbow, 20 Arrows, Quiver, Thieves' Tools, Burglar's Pack, and 8 GP; or (B) 100 GP"
     },
     "subcategory": "base-class"
@@ -1445,6 +1453,14 @@
         "dex",
         "int"
       ],
+      "standardArray": {
+        "cha": 8,
+        "con": 13,
+        "dex": 15,
+        "int": 14,
+        "str": 12,
+        "wis": 10
+      },
       "startingEquipment": "Выберите А или Б: (А) Кожаные доспехи, 2 кинжала, короткий меч, короткий лук, 20 стрел, колчан, воровские инструменты, набор взломщика и 8 зм; или (Б) 100 зм"
     },
     "subcategory": "base-class"

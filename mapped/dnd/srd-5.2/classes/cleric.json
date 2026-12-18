@@ -35,7 +35,7 @@
     }
   },
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "class",
@@ -930,6 +930,14 @@
         "level": 1,
         "prepareFrom": "class_list",
         "slots": "standard"
+      },
+      "standardArray": {
+        "cha": 12,
+        "con": 13,
+        "dex": 8,
+        "int": 10,
+        "str": 14,
+        "wis": 15
       },
       "startingEquipment": "Choose A or B: (A) Chain Shirt, Shield, Mace, Holy Symbol, Priest's Pack, and 7 GP; or (B) 110 GP"
     },
@@ -1828,6 +1836,14 @@
         "level": 1,
         "prepareFrom": "class_list",
         "slots": "standard"
+      },
+      "standardArray": {
+        "cha": 12,
+        "con": 13,
+        "dex": 8,
+        "int": 10,
+        "str": 14,
+        "wis": 15
       },
       "startingEquipment": "Выберите А или Б: (А) Кольчужная рубаха, щит, булава, священный символ, набор священника и 7 зм; или (Б) 110 зм"
     },
