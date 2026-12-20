@@ -7,6 +7,9 @@ name: Claude auto-review
 # replaced by a thin call `uses: …@master` + `secrets: inherit`.
 
 # Auto-review of PR commits (#443 process, skill omnisgm-review from the omnisgm plugin).
+# v2.67 (2026-12-20, claude-plugins#148): a reserve subscription token. Before the session, pick_key.py reads the 5-hour
+# and weekly limits of CLAUDE_CODE_OAUTH_TOKEN; a window near its end (REVIEW_KEY_THRESHOLD) or a rejected status sends
+# the round to CLAUDE_CODE_OAUTH_TOKEN_2. An unknown answer, an empty reserve secret or both tokens out keep the primary.
 # v2.66 (2026-12-02, claude-plugins#123): files marked `linguist-generated` (git attributes of the merge commit, the base's
 # when the PR changes no `.gitattributes`) leave 01-diff.patch, 04-files.txt and the fix diff (drop_generated.py, iter_state.py).
 # v2.65 (2026-11-25, claude-plugins#116): the review is published in English — the main-loop prompt and the body strings
@@ -623,6 +626,24 @@ jobs:
           PY
           true
 
+      # v2.67 (claude-plugins#148): primary or reserve token. The step output is the word `primary` or `secondary`.
+      - name: Pick review token
+        id: key
+        if: steps.prep.outputs.skip_claude != '1' && steps.prep.outputs.superseded != '1'
+        continue-on-error: true
+        shell: bash
+        env:
+          PRIMARY_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          SECONDARY_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 }}
+          PICK: ${{ runner.temp }}/omnisgm-marketplace/plugins/omnisgm/skills/omnisgm-review/scripts/pick_key.py
+        run: |
+          [ -f "$PICK" ] || { echo "key=primary" >> "$GITHUB_OUTPUT"; echo "pick_key.py not in this plugin_ref: primary"; exit 0; }
+          key=$(python3 "$PICK" 2> "$RUNNER_TEMP/pick-key.log" | sed -n 's/^key=//p' | tail -1)
+          [ "$key" = secondary ] || key=primary
+          echo "key=$key" >> "$GITHUB_OUTPUT"
+          cat "$RUNNER_TEMP/pick-key.log"
+          { echo "### Review token"; echo '```'; cat "$RUNNER_TEMP/pick-key.log"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Claude review
         if: steps.prep.outputs.skip_claude != '1' && steps.prep.outputs.superseded != '1'
         uses: anthropics/claude-code-action@v1
@@ -633,7 +654,7 @@ jobs:
           ANTHROPIC_DEFAULT_OPUS_MODEL: claude-opus-5-5
           ANTHROPIC_DEFAULT_SONNET_MODEL: claude-sonnet-5-5
         with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          claude_code_oauth_token: ${{ steps.key.outputs.key == 'secondary' && secrets.CLAUDE_CODE_OAUTH_TOKEN_2 || secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ github.token }}
           track_progress: false
           # The marketplace is private — cloned with a fine-grained PAT (contents: read
