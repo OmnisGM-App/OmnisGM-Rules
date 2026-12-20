@@ -3,8 +3,8 @@
   "basedOn": "c89617513472c3dd",
   "contract": {
     "group": "item",
-    "version": 19,
-    "pack": 1
+    "version": 23,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -17,6 +17,7 @@
           "name": "Charm Person",
           "actionType": "action",
           "roll": "none",
+          "summary": "Expend 1 charge to cast charm person using your spell save DC.",
           "cost": {
             "amount": 1
           }
@@ -26,6 +27,7 @@
           "name": "Command",
           "actionType": "action",
           "roll": "none",
+          "summary": "Expend 1 charge to cast command using your spell save DC.",
           "cost": {
             "amount": 1
           }
@@ -35,16 +37,17 @@
           "name": "Comprehend Languages",
           "actionType": "action",
           "roll": "none",
+          "summary": "Expend 1 charge to cast comprehend languages using your spell save DC.",
           "cost": {
             "amount": 1
           }
         },
         {
-          "key": "turn-spell",
-          "name": "Turn the Spell",
+          "key": "turn-spell-back",
+          "name": "Turn Spell Back",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "After succeeding on a saving throw against an enchantment spell that targets only you, turn it back on its caster as if you had cast it.",
+          "summary": "After succeeding on a saving throw against an enchantment spell that targets only you, expend 1 charge to turn the spell back on its caster.",
           "cost": {
             "amount": 1
           }
@@ -68,6 +71,7 @@
           "name": "Очарование личности",
           "actionType": "action",
           "roll": "none",
+          "summary": "Потратьте 1 заряд, чтобы наложить очарование личности, используя вашу СЛ спасброска от заклинаний.",
           "cost": {
             "amount": 1
           }
@@ -77,6 +81,7 @@
           "name": "Приказ",
           "actionType": "action",
           "roll": "none",
+          "summary": "Потратьте 1 заряд, чтобы наложить приказ, используя вашу СЛ спасброска от заклинаний.",
           "cost": {
             "amount": 1
           }
@@ -86,16 +91,17 @@
           "name": "Понимание языков",
           "actionType": "action",
           "roll": "none",
+          "summary": "Потратьте 1 заряд, чтобы наложить понимание языков, используя вашу СЛ спасброска от заклинаний.",
           "cost": {
             "amount": 1
           }
         },
         {
-          "key": "turn-spell",
-          "name": "Обратить заклинание",
+          "key": "turn-spell-back",
+          "name": "Обращение заклинания",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "Преуспев в спасброске от заклинания школы очарования, нацеленного только на вас, обратите его на заклинателя, как если бы вы наложили это заклинание.",
+          "summary": "Преуспев в спасброске от заклинания школы очарования, нацеленного только на вас, потратьте 1 заряд, чтобы обратить заклинание на его заклинателя.",
           "cost": {
             "amount": 1
           }
@@ -121,7 +127,10 @@
           "en": "Charm Person",
           "ru": "Очарование личности"
         },
-        "summary": null,
+        "summary": {
+          "en": "Expend 1 charge to cast charm person using your spell save DC.",
+          "ru": "Потратьте 1 заряд, чтобы наложить очарование личности, используя вашу СЛ спасброска от заклинаний."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -137,7 +146,10 @@
           "en": "Command",
           "ru": "Приказ"
         },
-        "summary": null,
+        "summary": {
+          "en": "Expend 1 charge to cast command using your spell save DC.",
+          "ru": "Потратьте 1 заряд, чтобы наложить приказ, используя вашу СЛ спасброска от заклинаний."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -153,7 +165,10 @@
           "en": "Comprehend Languages",
           "ru": "Понимание языков"
         },
-        "summary": null,
+        "summary": {
+          "en": "Expend 1 charge to cast comprehend languages using your spell save DC.",
+          "ru": "Потратьте 1 заряд, чтобы наложить понимание языков, используя вашу СЛ спасброска от заклинаний."
+        },
         "actionType": "action",
         "roll": "none",
         "ability": null,
@@ -164,14 +179,14 @@
         "costMax": null
       },
       {
-        "key": "turn-spell",
+        "key": "turn-spell-back",
         "name": {
-          "en": "Turn the Spell",
-          "ru": "Обратить заклинание"
+          "en": "Turn Spell Back",
+          "ru": "Обращение заклинания"
         },
         "summary": {
-          "en": "After succeeding on a saving throw against an enchantment spell that targets only you, turn it back on its caster as if you had cast it.",
-          "ru": "Преуспев в спасброске от заклинания школы очарования, нацеленного только на вас, обратите его на заклинателя, как если бы вы наложили это заклинание."
+          "en": "After succeeding on a saving throw against an enchantment spell that targets only you, expend 1 charge to turn the spell back on its caster.",
+          "ru": "Преуспев в спасброске от заклинания школы очарования, нацеленного только на вас, потратьте 1 заряд, чтобы обратить заклинание на его заклинателя."
         },
         "actionType": "reaction",
         "roll": "none",
@@ -199,21 +214,38 @@
   },
   "quotes": [
     {
-      "value": "1",
-      "quote": "expend 1 of its 10 charges"
-    },
-    {
       "value": "10",
       "quote": "10 charges"
     },
     {
+      "value": "1",
+      "quote": "expend 1 of its 10 charges"
+    },
+    {
       "value": "1d8+2",
-      "quote": "1d8 + 2 expended charges"
+      "quote": "regains 1d8 + 2 expended charges"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast *charm person*, *command*, or *comprehend languages*",
+      "reason": "The staff casts spells; their mechanics are not stated in the item text.",
+      "kind": "spell"
+    },
+    {
+      "quote": "turn your failed save into a successful one. You can't use this property of the staff again until the next dawn.",
+      "reason": "The separate once-per-dawn use and its conditional conversion of a failed save cannot be tracked alongside the staff's charges.",
+      "kind": "other"
+    },
+    {
+      "quote": "roll a d20. On a 1, the staff becomes a nonmagical quarterstaff",
+      "reason": "The roll and loss of magic when the last charge is expended cannot be tracked.",
+      "kind": "trigger"
     }
   ],
   "run": {
     "mode": "codex",
-    "at": "2026-12-13",
-    "model": "gpt-6.1-terra"
+    "at": "2026-12-20",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }

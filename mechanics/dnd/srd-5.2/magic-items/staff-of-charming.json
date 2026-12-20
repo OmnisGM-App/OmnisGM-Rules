@@ -3,7 +3,7 @@
   "basedOn": "a6186a264f81ac8c",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,21 +13,21 @@
     "en": {
       "actions": [
         {
-          "key": "cast-spell",
+          "key": "cast_spell",
           "name": "Cast Spell",
           "actionType": "other",
           "roll": "none",
-          "summary": "Expend 1 charge to cast Charm Person, Command, or Comprehend Languages from the staff using your spell save DC.",
+          "summary": "Expend 1 charge to cast Charm Person, Command, or Comprehend Languages using your spell save DC.",
           "cost": {
             "amount": 1
           }
         },
         {
-          "key": "reflect-enchantment",
+          "key": "reflect_enchantment",
           "name": "Reflect Enchantment",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "After succeeding on a saving throw against an Enchantment spell that targets only you, take a Reaction and expend 1 charge from the staff to turn the spell back on its caster as if you had cast it.",
+          "summary": "After succeeding on a save against an Enchantment spell targeting only you, expend 1 charge to turn the spell back on its caster.",
           "cost": {
             "amount": 1
           }
@@ -35,27 +35,33 @@
       ],
       "uses": {
         "max": 10,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d8",
+            "bonus": 2
+          }
+        }
       }
     },
     "ru": {
       "actions": [
         {
-          "key": "cast-spell",
+          "key": "cast_spell",
           "name": "Сотворение заклинания",
           "actionType": "other",
           "roll": "none",
-          "summary": "Израсходовать 1 заряд посоха, чтобы сотворить из него «Очарование личности», «Приказ» или «Понимание языков», используя СЛ спасброска ваших заклинаний.",
+          "summary": "Израсходуйте 1 заряд, чтобы сотворить Очарование личности, Приказ или Понимание языков, используя СЛ спасброска ваших заклинаний.",
           "cost": {
             "amount": 1
           }
         },
         {
-          "key": "reflect-enchantment",
+          "key": "reflect_enchantment",
           "name": "Отражение очарования",
           "actionType": "reaction",
           "roll": "none",
-          "summary": "После успеха в спасброске против заклинания школы Очарования, нацеленного только на вас, реакцией израсходовать 1 заряд посоха и обратить заклинание назад на его заклинателя, как если бы вы сотворили это заклинание.",
+          "summary": "После успешного спасброска против заклинания Очарования, нацеленного только на вас, израсходуйте 1 заряд, чтобы обратить заклинание на его заклинателя.",
           "cost": {
             "amount": 1
           }
@@ -63,12 +69,105 @@
       ],
       "uses": {
         "max": 10,
-        "used": 0
+        "used": 0,
+        "recharge": {
+          "dawn": {
+            "dice": "1d8",
+            "bonus": 2
+          }
+        }
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "cast_spell",
+        "name": {
+          "en": "Cast Spell",
+          "ru": "Сотворение заклинания"
+        },
+        "summary": {
+          "en": "Expend 1 charge to cast Charm Person, Command, or Comprehend Languages using your spell save DC.",
+          "ru": "Израсходуйте 1 заряд, чтобы сотворить Очарование личности, Приказ или Понимание языков, используя СЛ спасброска ваших заклинаний."
+        },
+        "actionType": "other",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      },
+      {
+        "key": "reflect_enchantment",
+        "name": {
+          "en": "Reflect Enchantment",
+          "ru": "Отражение очарования"
+        },
+        "summary": {
+          "en": "After succeeding on a save against an Enchantment spell targeting only you, expend 1 charge to turn the spell back on its caster.",
+          "ru": "После успешного спасброска против заклинания Очарования, нацеленного только на вас, израсходуйте 1 заряд, чтобы обратить заклинание на его заклинателя."
+        },
+        "actionType": "reaction",
+        "roll": "none",
+        "ability": null,
+        "save": null,
+        "range": null,
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [],
+    "uses": {
+      "max": 10,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d8+2"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "10",
+      "quote": "10 charges"
+    },
+    {
+      "value": "1",
+      "quote": "expend 1 of the staff's charges"
+    },
+    {
+      "value": "1d8+2",
+      "quote": "1d8 + 2 expended charges daily at dawn"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "cast Charm Person, Command, or Comprehend Languages from it using your spell save DC",
+      "reason": "The staff casts spells.",
+      "kind": "spell"
+    },
+    {
+      "quote": "If you fail a saving throw against an Enchantment spell that targets only you, you can turn your failed save into a successful one. You can't use this property of the staff again until the next dawn.",
+      "reason": "This property has a separate once-per-dawn use from the staff's charges.",
+      "kind": "other"
+    },
+    {
+      "quote": "If you expend the last charge, roll 1d20. On a 1, the staff crumbles to dust and is destroyed.",
+      "reason": "The roll for destruction cannot be represented.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-20",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
