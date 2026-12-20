@@ -59,7 +59,7 @@
     }
   },
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "class",
@@ -1002,6 +1002,14 @@
         "level": 1,
         "prepareFrom": "class_list",
         "slots": "standard"
+      },
+      "standardArray": {
+        "cha": 15,
+        "con": 12,
+        "dex": 14,
+        "int": 13,
+        "str": 8,
+        "wis": 10
       },
       "startingEquipment": "Choose A or B: (A) Leather Armor, 2 Daggers, Musical Instrument of your choice, Entertainer's Pack, and 19 GP; or (B) 90 GP"
     },
@@ -1948,6 +1956,14 @@
         "level": 1,
         "prepareFrom": "class_list",
         "slots": "standard"
+      },
+      "standardArray": {
+        "cha": 15,
+        "con": 12,
+        "dex": 14,
+        "int": 13,
+        "str": 8,
+        "wis": 10
       },
       "startingEquipment": "Выберите А или Б: (А) Кожаные доспехи, 2 кинжала, музыкальный инструмент по вашему выбору, набор артиста и 19 зм; или (Б) 90 зм"
     },
