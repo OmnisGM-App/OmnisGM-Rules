@@ -3,7 +3,7 @@
   "basedOn": "bbf2edc2e8cb709a",
   "contract": {
     "group": "item",
-    "version": 19,
+    "version": 23,
     "pack": 1
   },
   "by": "codex",
@@ -13,10 +13,11 @@
     "en": {
       "actions": [
         {
-          "key": "hurl",
-          "name": "Hurl the Hammer",
+          "key": "thunderclap",
+          "name": "Thunderclap",
           "actionType": "action",
           "roll": "attack",
+          "summary": "Expend a charge and make a ranged attack with the hammer. On a hit, the target and nearby creatures may be stunned.",
           "range": {
             "kind": "distance",
             "normal": 20,
@@ -28,6 +29,23 @@
         }
       ],
       "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
         {
           "roll": {
             "kind": "action",
@@ -60,10 +78,11 @@
     "ru": {
       "actions": [
         {
-          "key": "hurl",
-          "name": "Метнуть молот",
+          "key": "thunderclap",
+          "name": "Раскат грома",
           "actionType": "action",
           "roll": "attack",
+          "summary": "Израсходуйте заряд и совершите дальнобойную атаку молотом. При попадании цель и находящиеся рядом существа могут быть ошеломлены.",
           "range": {
             "kind": "distance",
             "normal": 20,
@@ -75,6 +94,23 @@
         }
       ],
       "effects": [
+        {
+          "roll": {
+            "kind": "action",
+            "tags": [
+              "attack"
+            ],
+            "slot": "test",
+            "own": true
+          },
+          "op": "add",
+          "value": 0,
+          "terms": [
+            {
+              "const": 1
+            }
+          ]
+        },
         {
           "roll": {
             "kind": "action",
@@ -105,8 +141,137 @@
       }
     }
   },
+  "answer": {
+    "actions": [
+      {
+        "key": "thunderclap",
+        "name": {
+          "en": "Thunderclap",
+          "ru": "Раскат грома"
+        },
+        "summary": {
+          "en": "Expend a charge and make a ranged attack with the hammer. On a hit, the target and nearby creatures may be stunned.",
+          "ru": "Израсходуйте заряд и совершите дальнобойную атаку молотом. При попадании цель и находящиеся рядом существа могут быть ошеломлены."
+        },
+        "actionType": "action",
+        "roll": "attack",
+        "ability": null,
+        "save": null,
+        "range": {
+          "kind": "distance",
+          "normal": 20,
+          "max": 60
+        },
+        "damageParts": [],
+        "cost": 1,
+        "costMax": null
+      }
+    ],
+    "effects": [
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "test",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      },
+      {
+        "target": null,
+        "roll": {
+          "kind": "action",
+          "tags": [
+            "attack"
+          ],
+          "statId": null,
+          "incoming": false,
+          "slot": "effect",
+          "own": true
+        },
+        "defence": null,
+        "op": "add",
+        "value": 1,
+        "dice": null,
+        "stat": null,
+        "when": null,
+        "types": null,
+        "defaultType": null,
+        "incomingCrit": null,
+        "cap": null,
+        "part": null
+      }
+    ],
+    "uses": {
+      "max": 5,
+      "maxFrom": null,
+      "recharge": {
+        "short": null,
+        "long": null,
+        "dawn": "1d4+1"
+      },
+      "maxDice": null,
+      "manual": null
+    },
+    "status": null
+  },
+  "quotes": [
+    {
+      "value": "1",
+      "quote": "+1 bonus"
+    },
+    {
+      "value": "5",
+      "quote": "The weapon has 5 charges"
+    },
+    {
+      "value": "20",
+      "quote": "normal range of 20 feet"
+    },
+    {
+      "value": "60",
+      "quote": "long range of 60 feet"
+    },
+    {
+      "value": "1d4+1",
+      "quote": "1d4 + 1 expended charges daily at dawn"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "The target and every creature within 30 feet of it other than you must succeed on a DC 17 Constitution saving throw or have the Stunned condition until the end of your next turn.",
+      "reason": "The stun is applied to targets on a failed save after the attack hits.",
+      "kind": "condition"
+    },
+    {
+      "quote": "When you roll a 20 on the d20 for an attack roll made with this weapon against a Giant, the creature must succeed on a DC 17 Constitution saving throw or die.",
+      "reason": "Death triggered by a natural 20 against a Giant cannot be represented.",
+      "kind": "crit"
+    },
+    {
+      "quote": "The Strength score bestowed by your Belt of Giant Strength or Gauntlets of Ogre Power increases by 4, to a maximum of 30.",
+      "reason": "The increase applies specifically to a score bestowed by another item.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-20",
+    "model": "author gpt-6.1-terra; critic gpt-6.1-terra; fix gpt-6.1-terra; uses gpt-6-luna"
   }
 }
