@@ -18,8 +18,8 @@ The ruleset of the default branch requires the `Merge gate` check
 | `gate/review-skipped` | the owner paused the review (Actions variable `REVIEW_PAUSED` = `true`): no rounds, `gate/review-passed` is not awaited | the gate; `omnisgm-review-pause on` | `omnisgm-review-pause off` (starts a round); the gate when no pause holds (starts none) |
 
 Required: exactly one matrix label always (a release: not `gate/matrix-partial`); `gate/review-passed` unless the review is paused or the author is
-dependabot or the PR is a release (`release/*` → `master` only; `dev` → `master` needs `gate/review-passed`; a `release/*`
-head being an empty commit on `dev` is not checked); `gate/snapshots-approved` when
+dependabot or the PR is a release (`release/*` → `master` only; `dev` → `master` needs `gate/review-passed`; the shape of a `release/*`
+head is not checked); `gate/snapshots-approved` when
 the PR changes any `*-snapshots/` file (not release PRs: approved in
 feature PRs). Dependabot gets `gate/matrix-not-needed` from `dependabot.yml`. Head-bound labels are bound to the
 head they were applied on (the gate's state comment): `gate/matrix-passed` or `gate/matrix-partial` applied on
@@ -88,8 +88,8 @@ so the verdict never waits for it. It runs `run_pr_checks.py` once per check gro
    no UI file is in the diff and the PR body (or the gate's summary) says so. Two release-only exceptions (Table), both because the labelled head has the very TREE the matrix ran on: (a) the matrix of the
    last feature PR counts for the `dev` head when that PR's head contained the `dev` it was squash-merged
    on and nothing matrix-relevant landed after it (when that PR used the FIXME carry-over below, the release
-   body names that PR's `<matrix head>`, not its final head); (b) a release cut as an empty commit on top of a `dev`
-   head carries that head's matrix. The PR body names the head the matrix ran on and why it carries over.
+   body names that PR's `<matrix head>`, not its final head); (b) a release cut as a commit with a `dev`
+   head's tree (Table: `master` merged into it, its tree kept) carries that head's matrix. The PR body names the head the matrix ran on and why it carries over.
    A third carry-over, for flaky tests: the
    `// FIXME(#N)` lines of "Failed and flaky tests" are written after the run, so they land in a commit the
    matrix never saw. When `git diff <matrix head> <live head>` consists only of comment lines inside the repo's
