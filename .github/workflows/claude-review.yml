@@ -638,7 +638,7 @@ jobs:
           PICK: ${{ runner.temp }}/omnisgm-marketplace/plugins/omnisgm/skills/omnisgm-review/scripts/pick_key.py
         run: |
           [ -f "$PICK" ] || { echo "key=primary" >> "$GITHUB_OUTPUT"; echo "pick_key.py not in this plugin_ref: primary"; exit 0; }
-          key=$(python3 "$PICK" 2> "$RUNNER_TEMP/pick-key.log" | sed -n 's/^key=//p' | tail -1)
+          key=$(python3 "$PICK" 2> "$RUNNER_TEMP/pick-key.log" | sed -n 's/^key=//p' | tail -1) || key=primary
           [ "$key" = secondary ] || key=primary
           echo "key=$key" >> "$GITHUB_OUTPUT"
           cat "$RUNNER_TEMP/pick-key.log"
