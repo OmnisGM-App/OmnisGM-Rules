@@ -85,11 +85,11 @@ so the verdict never waits for it. It runs `run_pr_checks.py` once per check gro
 3. `gate/matrix-passed` only after the full matrix on the exact head you label, with the numbers
    in the PR body, and only under "Failed and flaky tests" below; a targeted run is not the matrix. `gate/matrix-partial`: the same for
    the selected tests plus the targeted run, maps unchanged; only a full matrix carries over to a release. `gate/matrix-not-needed` only when
-   no UI file is in the diff and the PR body (or the gate's summary) says so. Two release-only exceptions (Table), both because the labelled head has the very TREE the matrix ran on: (a) the matrix of the
+   no UI file is in the diff and the PR body (or the gate's summary) says so. Two release-only exceptions (Table), each because the labelled head has the TREE the matrix ran on: (a) the matrix of the
    last feature PR counts for the `dev` head when that PR's head contained the `dev` it was squash-merged
-   on and nothing matrix-relevant landed after it (when that PR used the FIXME carry-over below, the release
-   body names that PR's `<matrix head>`, not its final head); (b) a release cut as a commit with a `dev`
-   head's tree (Table: `master` merged into it, its tree kept) carries that head's matrix. The PR body names the head the matrix ran on and why it carries over.
+   on or, for the top of a merged stack, has its squash's tree, and nothing matrix-relevant landed after it (after the FIXME carry-over below, the release
+   body names that PR's `<matrix head>`); (b) a release cut as a commit with a `dev`
+   head's tree (Table: `master` merged into it, its tree kept) carries that head's matrix. The PR body names the matrix head and why it carries over.
    A third carry-over, for flaky tests: the
    `// FIXME(#N)` lines of "Failed and flaky tests" are written after the run, so they land in a commit the
    matrix never saw. When `git diff <matrix head> <live head>` consists only of comment lines inside the repo's
