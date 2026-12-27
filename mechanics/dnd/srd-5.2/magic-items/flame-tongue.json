@@ -3,7 +3,7 @@
   "basedOn": "a0b6a0d5ab4def39",
   "contract": {
     "group": "item",
-    "version": 23,
+    "version": 24,
     "pack": 1
   },
   "by": "codex",
@@ -28,7 +28,8 @@
               "kind": "action",
               "tags": [
                 "attack"
-              ]
+              ],
+              "own": true
             },
             "op": "addPart",
             "value": 0,
@@ -58,7 +59,8 @@
               "kind": "action",
               "tags": [
                 "attack"
-              ]
+              ],
+              "own": true
             },
             "op": "addPart",
             "value": 0,
@@ -111,7 +113,7 @@
             "statId": null,
             "incoming": false,
             "slot": null,
-            "own": false
+            "own": true
           },
           "defence": null,
           "op": "addPart",
