@@ -7,6 +7,10 @@ name: Claude auto-review
 # replaced by a thin call `uses: …@master` + `secrets: inherit`.
 
 # Auto-review of PR commits (#443 process, skill omnisgm-review from the omnisgm plugin).
+# v2.69 (2026-12-28): the transcript dump counts the usage of an API message once (it was counted once per content block,
+# so the PER AGENT input and cache columns were about twice the real ones) and prints SESSION USAGE: output and thinking
+# tokens and cost per model from the result row. The table header says `(usage per message)`, so probe_replay.py tells the
+# two countings apart. No change to what the review does.
 # v2.68 (2026-12-28): the pinned models move to Opus 5.6 and Sonnet 5.6 on the owner's word (`--effort high` stays explicit:
 # the default of Opus 5.6 is `medium`). The 5.5 pins of v2.43 below are history.
 # v2.67 (2026-12-20, claude-plugins#148): a reserve subscription token. Before the session, pick_key.py reads the 5-hour
@@ -748,11 +752,18 @@ jobs:
                   for c in m.get("message", {}).get("content", []):
                       if c.get("type") == "tool_use" and c.get("name") in ("Agent", "Task"):
                           label[c.get("id")] = f"{(c.get('input') or {}).get('description', '?')} [{(c.get('input') or {}).get('model') or (c.get('input') or {}).get('subagent_type', '-')}]"
+          # v2.69: one API message arrives as one transcript row per content block, each with the same usage: it is counted
+          # once per message id (rows without an id count each). `output_tokens` of a row is the value at the start of the
+          # stream, not the final one: the real output and thinking are in SESSION USAGE below, per model, not per agent.
+          counted = set()
           for m in msgs:
               who = label.get(m.get("parent_tool_use_id"), "main loop")
               t = m.get("type")
               if t == "assistant":
-                  u = m.get("message", {}).get("usage") or {}
+                  mid = m.get("message", {}).get("id")
+                  u = {} if mid in counted else (m.get("message", {}).get("usage") or {})
+                  if mid:
+                      counted.add(mid)
                   stat[who]["in"] += int(u.get("input_tokens") or 0); stat[who]["out"] += int(u.get("output_tokens") or 0)
                   # v2.57: read and write apart — probe_replay.py parses this table (both the 5- and the 6-column form)
                   stat[who]["cache_read"] += int(u.get("cache_read_input_tokens") or 0)
@@ -760,9 +771,21 @@ jobs:
                   stat[who]["calls"] += sum(1 for c in m.get("message", {}).get("content", []) if c.get("type") == "tool_use")
               elif t == "user":
                   stat[who]["denied"] += sum(1 for c in m.get("message", {}).get("content", []) if isinstance(c, dict) and c.get("type") == "tool_result" and c.get("is_error"))
-          print("=== PER AGENT: calls / denied / input / output / cache_read / cache_write tokens")
+          print("=== PER AGENT (usage per message): calls / denied / input / output / cache_read / cache_write tokens")
           for who, s in sorted(stat.items(), key=lambda kv: -(kv[1]["in"] + kv[1]["cache_read"] + kv[1]["cache_write"])):
               print(f"  {who:45s} {s['calls']:4d} {s['denied']:3d} {s['in']:9d} {s['out']:8d} {s['cache_read']:10d} {s['cache_write']:10d}")
+          # v2.69: the session totals of the last result row: output and thinking tokens, the cache write split by lifetime,
+          # and the tokens and cost per model where the CLI reports them (a field it does not report prints as 0).
+          print("=== SESSION USAGE")
+          res = next((m for m in reversed(msgs) if m.get("type") == "result"), None)
+          if res is None:
+              print("  no result row in the transcript")
+          else:
+              print(f"  total_cost_usd {res.get('total_cost_usd')} num_turns {res.get('num_turns')}")
+              for model, mu in sorted((res.get("modelUsage") or {}).items()):
+                  g = lambda k: mu.get(k) or 0
+                  print(f"  {model}: input {g('inputTokens')} output {g('outputTokens')} thinking {g('thinkingTokens')} cache_read {g('cacheReadInputTokens')} "
+                        f"cache_write {g('cacheCreationInputTokens')} (5m {g('cacheCreationEphemeral5mInputTokens')}, 1h {g('cacheCreationEphemeral1hInputTokens')}) cost_usd {g('costUSD')}")
           print("=== CHRONICLE")
           for m in msgs:
               t = m.get("type")
