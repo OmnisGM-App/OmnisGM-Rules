@@ -7,6 +7,8 @@ name: Claude auto-review
 # replaced by a thin call `uses: …@master` + `secrets: inherit`.
 
 # Auto-review of PR commits (#443 process, skill omnisgm-review from the omnisgm plugin).
+# v2.68 (2026-12-28): the pinned models move to Opus 5.6 and Sonnet 5.6 on the owner's word (`--effort high` stays explicit:
+# the default of Opus 5.6 is `medium`). The 5.5 pins of v2.43 below are history.
 # v2.67 (2026-12-20, claude-plugins#148): a reserve subscription token. Before the session, pick_key.py reads the 5-hour
 # and weekly limits of CLAUDE_CODE_OAUTH_TOKEN; a window near its end (REVIEW_KEY_THRESHOLD) or a rejected status sends
 # the round to CLAUDE_CODE_OAUTH_TOKEN_2. An unknown answer, an empty reserve secret or both tokens out keep the primary.
@@ -651,8 +653,8 @@ jobs:
           # v2.59: no GH_PLUGINS_TOKEN here — nothing in the session uses it since v2.11 (the journal is its own step).
           # v2.43: the aliases `opus`/`sonnet` in Agent calls resolve via these variables,
           # not via the CLI version on the runner.
-          ANTHROPIC_DEFAULT_OPUS_MODEL: claude-opus-5-5
-          ANTHROPIC_DEFAULT_SONNET_MODEL: claude-sonnet-5-5
+          ANTHROPIC_DEFAULT_OPUS_MODEL: claude-opus-5-6
+          ANTHROPIC_DEFAULT_SONNET_MODEL: claude-sonnet-5-6
         with:
           claude_code_oauth_token: ${{ steps.key.outputs.key == 'secondary' && secrets.CLAUDE_CODE_OAUTH_TOKEN_2 || secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ github.token }}
@@ -665,7 +667,7 @@ jobs:
             omnisgm@omnisgm
           claude_args: |
             --max-turns 200
-            --model claude-opus-5-5
+            --model claude-opus-5-6
             --effort ${{ inputs.main_effort || 'high' }}
             --add-dir /tmp
             --add-dir ${{ steps.prep.outputs.skill }}
