@@ -32,8 +32,8 @@ The original defects run out by round three or four; after that review picks apa
    default branch outside a PR (in a repo with a release branch the release starts on the owner's word), a
    deploy run by hand where the repo's CLAUDE.md does not grant it, and any external post. Merging a ready PR
    per `merge-gate.md`, with the deploy that merge triggers, is the agent's own.
-2a. **Re-walk the scenario ledger before the push** (`authoring-pitfalls.md` rule 22) and fix the twin of
-   every fix (rule 21): a round that repairs only the named place and breaks a previous round's scenario is
+2a. **Re-walk the scenario ledger before the push** and fix the twin of
+   every fix (`authoring-pitfalls.md` rule 21): a round that repairs only the named place and breaks a previous round's scenario is
    the most expensive round of all. In a stack the twin is also looked for in the PRs above and fixed
    there before their review.
 3. **Fix code, not prose.** The response to a finding is a code or test edit, or an argument in the thread.
