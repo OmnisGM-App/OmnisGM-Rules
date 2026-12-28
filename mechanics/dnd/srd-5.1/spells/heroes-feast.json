@@ -31,6 +31,14 @@
           {
             "defence": {
               "kind": "immunity",
+              "against": "Poisoned"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "immunity",
               "against": "Frightened"
             },
             "op": "add",
@@ -63,6 +71,14 @@
             "defence": {
               "kind": "immunity",
               "against": "Poison"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Poisoned"
             },
             "op": "add",
             "value": 0
@@ -117,6 +133,25 @@
           "defence": {
             "kind": "immunity",
             "against": "Poison",
+            "except": null
+          },
+          "op": "add",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "immunity",
+            "against": "Poisoned",
             "except": null
           },
           "op": "add",
@@ -202,6 +237,11 @@
       "quote": "Its hit point maximum also increases by 2d10, and it gains the same number of hit points.",
       "reason": "The rolled increase to hit point maximum cannot be recorded, and the hit points gained must use the same roll.",
       "kind": "damage-roll"
+    },
+    {
+      "quote": "These benefits last for 24 hours.",
+      "reason": "The 24-hour lifetime of the benefits, separate from the spell's instantaneous duration, cannot be recorded.",
+      "kind": "other"
     }
   ],
   "run": {
