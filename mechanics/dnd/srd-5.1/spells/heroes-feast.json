@@ -3,8 +3,8 @@
   "basedOn": "b08078bafea28424",
   "contract": {
     "group": "spell",
-    "version": 17,
-    "pack": 1
+    "version": 18,
+    "pack": 2
   },
   "by": "codex",
   "reviewed": false,
@@ -18,12 +18,20 @@
         }
       ],
       "status": {
-        "name": "Heroes' Feast benefits",
+        "name": "Heroes' Feast",
         "effects": [
           {
             "defence": {
               "kind": "immunity",
               "against": "Poison"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Poisoned"
             },
             "op": "add",
             "value": 0
@@ -57,12 +65,20 @@
         }
       ],
       "status": {
-        "name": "Преимущества Пира героев",
+        "name": "Пир героев",
         "effects": [
           {
             "defence": {
               "kind": "immunity",
               "against": "Poison"
+            },
+            "op": "add",
+            "value": 0
+          },
+          {
+            "defence": {
+              "kind": "immunity",
+              "against": "Poisoned"
             },
             "op": "add",
             "value": 0
@@ -89,8 +105,149 @@
       }
     }
   },
+  "answer": {
+    "attackType": "none",
+    "saveAbility": null,
+    "saveOnSuccess": "none",
+    "damageParts": [
+      {
+        "dice": "2d10",
+        "bonus": null,
+        "type": "Healing",
+        "typeChoices": null,
+        "spellMod": false
+      }
+    ],
+    "higherLevels": null,
+    "scalesWithLevel": false,
+    "projectiles": null,
+    "status": {
+      "name": {
+        "en": "Heroes' Feast",
+        "ru": "Пир героев"
+      },
+      "effects": [
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "immunity",
+            "against": "Poison",
+            "except": null
+          },
+          "op": "add",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "immunity",
+            "against": "Poisoned",
+            "except": null
+          },
+          "op": "add",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": null,
+          "defence": {
+            "kind": "immunity",
+            "against": "Frightened",
+            "except": null
+          },
+          "op": "add",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        },
+        {
+          "target": null,
+          "roll": {
+            "kind": "stat",
+            "tags": null,
+            "statId": [
+              "saves.wis"
+            ],
+            "incoming": false,
+            "slot": null,
+            "own": false
+          },
+          "defence": null,
+          "op": "advantage",
+          "value": 0,
+          "dice": null,
+          "stat": null,
+          "when": null,
+          "types": null,
+          "defaultType": null,
+          "incomingCrit": null,
+          "cap": null,
+          "part": null
+        }
+      ],
+      "clearsOn": null,
+      "conditions": null,
+      "turnRoll": null,
+      "repeatSave": null,
+      "nested": null
+    }
+  },
+  "quotes": [
+    {
+      "value": "2d10",
+      "quote": "Its hit point maximum also increases by 2d10"
+    }
+  ],
+  "gaps": [
+    {
+      "quote": "Up to twelve creatures can partake of the feast.",
+      "reason": "The number of creatures that can partake cannot be recorded.",
+      "kind": "count"
+    },
+    {
+      "quote": "The creature is cured of all diseases and poison",
+      "reason": "The one-time cure cannot be recorded in the status.",
+      "kind": "other"
+    },
+    {
+      "quote": "Its hit point maximum also increases by 2d10, and it gains the same number of hit points.",
+      "reason": "The rolled increase to hit point maximum cannot be recorded, and the hit points gained must use the same roll.",
+      "kind": "damage-roll"
+    },
+    {
+      "quote": "These benefits last for 24 hours.",
+      "reason": "The 24-hour lifetime of the benefits, separate from the spell's instantaneous duration, cannot be recorded.",
+      "kind": "other"
+    }
+  ],
   "run": {
-    "mode": "seed",
-    "at": "2026-12-13"
+    "mode": "codex",
+    "at": "2026-12-28",
+    "model": "gpt-6.1-terra",
+    "effort": "low"
   }
 }
