@@ -6,13 +6,14 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "attunementCondition": "by a Paladin",
       "baseItem": "Any Simple or Martial",
+      "baseWeapons": "any",
       "rarity": "Legendary",
       "requiresAttunement": true,
       "type": "weapon"
@@ -24,6 +25,7 @@
     "data": {
       "attunementCondition": "паладином",
       "baseItem": "любое простое или воинское",
+      "baseWeapons": "any",
       "rarity": "Legendary",
       "requiresAttunement": true,
       "type": "weapon"

@@ -6,12 +6,21 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Glaive, Greatsword, Longsword, Rapier, Scimitar, Sickle, or Shortsword",
+      "baseWeapons": [
+        "glaive",
+        "greatsword",
+        "longsword",
+        "rapier",
+        "scimitar",
+        "sickle",
+        "shortsword"
+      ],
       "rarity": "Legendary",
       "requiresAttunement": true,
       "spells": [
@@ -25,6 +34,15 @@
     "category": "magic-item",
     "data": {
       "baseItem": "глефа, двуручный меч, длинный меч, рапира, скимитар, серп или короткий меч",
+      "baseWeapons": [
+        "glaive",
+        "greatsword",
+        "longsword",
+        "rapier",
+        "scimitar",
+        "sickle",
+        "shortsword"
+      ],
       "rarity": "Legendary",
       "requiresAttunement": true,
       "spells": [

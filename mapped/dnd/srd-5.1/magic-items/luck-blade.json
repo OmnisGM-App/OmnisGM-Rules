@@ -6,12 +6,19 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Any Sword",
+      "baseWeapons": [
+        "greatsword",
+        "longsword",
+        "rapier",
+        "scimitar",
+        "shortsword"
+      ],
       "rarity": "Legendary",
       "requiresAttunement": true,
       "spells": [
@@ -25,6 +32,13 @@
     "category": "magic-item",
     "data": {
       "baseItem": "любой меч",
+      "baseWeapons": [
+        "greatsword",
+        "longsword",
+        "rapier",
+        "scimitar",
+        "shortsword"
+      ],
       "rarity": "Legendary",
       "requiresAttunement": true,
       "spells": [

@@ -6,12 +6,13 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Any Simple or Martial",
+      "baseWeapons": "any",
       "rarity": "Uncommon",
       "requiresAttunement": true,
       "type": "weapon"
@@ -22,6 +23,7 @@
     "category": "magic-item",
     "data": {
       "baseItem": "любое простое или боевое",
+      "baseWeapons": "any",
       "rarity": "Uncommon",
       "requiresAttunement": true,
       "type": "weapon"

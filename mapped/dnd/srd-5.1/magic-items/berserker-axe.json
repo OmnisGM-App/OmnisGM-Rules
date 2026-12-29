@@ -6,12 +6,17 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Any Axe",
+      "baseWeapons": [
+        "battleaxe",
+        "greataxe",
+        "handaxe"
+      ],
       "rarity": "Rare",
       "requiresAttunement": true,
       "type": "weapon"
@@ -22,6 +27,11 @@
     "category": "magic-item",
     "data": {
       "baseItem": "любой топор",
+      "baseWeapons": [
+        "battleaxe",
+        "greataxe",
+        "handaxe"
+      ],
       "rarity": "Rare",
       "requiresAttunement": true,
       "type": "weapon"

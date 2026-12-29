@@ -6,12 +6,16 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Maul or Warhammer",
+      "baseWeapons": [
+        "maul",
+        "warhammer"
+      ],
       "rarity": "Legendary",
       "requiresAttunement": true,
       "type": "weapon"
@@ -22,6 +26,10 @@
     "category": "magic-item",
     "data": {
       "baseItem": "мол или боевой молот",
+      "baseWeapons": [
+        "maul",
+        "warhammer"
+      ],
       "rarity": "Legendary",
       "requiresAttunement": true,
       "type": "weapon"

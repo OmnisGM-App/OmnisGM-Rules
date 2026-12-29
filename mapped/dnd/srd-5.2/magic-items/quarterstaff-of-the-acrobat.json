@@ -6,12 +6,15 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Quarterstaff",
+      "baseWeapons": [
+        "quarterstaff"
+      ],
       "rarity": "Very Rare",
       "requiresAttunement": true,
       "type": "weapon"
@@ -22,6 +25,9 @@
     "category": "magic-item",
     "data": {
       "baseItem": "боевой посох",
+      "baseWeapons": [
+        "quarterstaff"
+      ],
       "rarity": "Very Rare",
       "requiresAttunement": true,
       "type": "weapon"

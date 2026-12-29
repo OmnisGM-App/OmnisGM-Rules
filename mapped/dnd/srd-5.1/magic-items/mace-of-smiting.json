@@ -6,12 +6,15 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Mace",
+      "baseWeapons": [
+        "mace"
+      ],
       "rarity": "Rare",
       "type": "weapon"
     },
@@ -21,6 +24,9 @@
     "category": "magic-item",
     "data": {
       "baseItem": "булава",
+      "baseWeapons": [
+        "mace"
+      ],
       "rarity": "Rare",
       "type": "weapon"
     },

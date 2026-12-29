@@ -6,12 +6,15 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Trident",
+      "baseWeapons": [
+        "trident"
+      ],
       "rarity": "Uncommon",
       "requiresAttunement": true,
       "spells": [
@@ -25,6 +28,9 @@
     "category": "magic-item",
     "data": {
       "baseItem": "трезубец",
+      "baseWeapons": [
+        "trident"
+      ],
       "rarity": "Uncommon",
       "requiresAttunement": true,
       "spells": [

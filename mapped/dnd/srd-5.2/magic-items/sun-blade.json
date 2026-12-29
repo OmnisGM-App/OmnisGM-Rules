@@ -6,12 +6,15 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Longsword",
+      "baseWeapons": [
+        "longsword"
+      ],
       "rarity": "Rare",
       "requiresAttunement": true,
       "type": "weapon"
@@ -22,6 +25,9 @@
     "category": "magic-item",
     "data": {
       "baseItem": "длинный меч",
+      "baseWeapons": [
+        "longsword"
+      ],
       "rarity": "Rare",
       "requiresAttunement": true,
       "type": "weapon"

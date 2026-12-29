@@ -6,12 +6,22 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Any Axe or Sword",
+      "baseWeapons": [
+        "battleaxe",
+        "greataxe",
+        "handaxe",
+        "greatsword",
+        "longsword",
+        "rapier",
+        "scimitar",
+        "shortsword"
+      ],
       "rarity": "Rare",
       "type": "weapon"
     },
@@ -21,6 +31,16 @@
     "category": "magic-item",
     "data": {
       "baseItem": "любой топор или меч",
+      "baseWeapons": [
+        "battleaxe",
+        "greataxe",
+        "handaxe",
+        "greatsword",
+        "longsword",
+        "rapier",
+        "scimitar",
+        "shortsword"
+      ],
       "rarity": "Rare",
       "type": "weapon"
     },

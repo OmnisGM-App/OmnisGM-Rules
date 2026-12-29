@@ -6,12 +6,15 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Greatclub",
+      "baseWeapons": [
+        "greatclub"
+      ],
       "rarity": "Very Rare",
       "requiresAttunement": true,
       "type": "weapon"
@@ -22,6 +25,9 @@
     "category": "magic-item",
     "data": {
       "baseItem": "дубина большая",
+      "baseWeapons": [
+        "greatclub"
+      ],
       "rarity": "Very Rare",
       "requiresAttunement": true,
       "type": "weapon"

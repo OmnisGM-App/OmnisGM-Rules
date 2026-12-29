@@ -6,12 +6,18 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Glaive, Greatsword, Longsword, or Scimitar",
+      "baseWeapons": [
+        "glaive",
+        "greatsword",
+        "longsword",
+        "scimitar"
+      ],
       "rarity": "Very Rare",
       "requiresAttunement": true,
       "type": "weapon"
@@ -22,6 +28,12 @@
     "category": "magic-item",
     "data": {
       "baseItem": "глефа, двуручный меч, длинный меч или скимитар",
+      "baseWeapons": [
+        "glaive",
+        "greatsword",
+        "longsword",
+        "scimitar"
+      ],
       "rarity": "Very Rare",
       "requiresAttunement": true,
       "type": "weapon"
