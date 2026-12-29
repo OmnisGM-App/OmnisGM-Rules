@@ -503,7 +503,7 @@ jobs:
           fetched=""
           for delay in ${COMMENTS_RETRY_DELAYS:-0 5 15}; do
             sleep "$delay"
-            if gh pr view "$PR" --repo "$REPO" --json comments,reviews --jq '([.comments[] | "--- comment \(.author.login) \(.createdAt)\n\(.body)\n"] + [.reviews[] | select(.body != "") | "--- review \(.author.login) \(.state) \(.submittedAt)\n\(.body)\n"]) | join("\n")' > $OUT/02-pr-comments.md; then
+            if gh pr view "$PR" --repo "$REPO" --json comments,reviews --jq '([.comments[] | select(.body | startswith("<!-- merge-gate-state ") | not) | "--- comment \(.author.login) \(.createdAt)\n\(.body)\n"] + [.reviews[] | select(.body != "") | "--- review \(.author.login) \(.state) \(.submittedAt)\n\(.body)\n"]) | join("\n")' > $OUT/02-pr-comments.md; then
               fetched=1; break
             fi
             echo "::warning::PR comments/reviews not fetched (attempt after ${delay}s), retrying"
@@ -518,7 +518,7 @@ jobs:
           git diff --name-only "origin/${BASE}...HEAD" > $OUT/04-files.txt
           for n in $(grep -oE '#[0-9]+' $OUT/00-pr.md | tr -d '#' | sort -un | head -5); do
             [ "$n" = "$PR" ] && continue
-            gh issue view "$n" --repo "$REPO" --json number,title,body,state,comments --jq '"# Issue #\(.number) (\(.state)): \(.title)\n\n\(.body)\n\n" + ([.comments[] | "--- comment \(.author.login)\n\(.body)\n\n"] | join(""))' > "$OUT/03-issue-$n.md" 2>/dev/null || rm -f "$OUT/03-issue-$n.md"
+            gh issue view "$n" --repo "$REPO" --json number,title,body,state,comments --jq '"# Issue #\(.number) (\(.state)): \(.title)\n\n\(.body)\n\n" + ([.comments[] | select(.body | startswith("<!-- merge-gate-state ") | not) | "--- comment \(.author.login)\n\(.body)\n\n"] | join(""))' > "$OUT/03-issue-$n.md" 2>/dev/null || rm -f "$OUT/03-issue-$n.md"
           done
           { echo "# Run INDEX (context prepared by CI)"; echo; wc -l $OUT/*.md $OUT/*.patch $OUT/*.txt 2>/dev/null; } > $OUT/INDEX.md
           # v2.33: head and file list check — deterministic, done here, not in Claude.
