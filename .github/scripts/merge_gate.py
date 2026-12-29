@@ -28,7 +28,7 @@ head with the live one: `gate/matrix-passed` and `gate/matrix-partial` go on any
 PR's OWN commits since the bound head touched a `*-snapshots/` path (`GitHub.own_paths`: a base merge's baselines do not
 count, a conflict resolution in a baseline does; a push that leaves the baselines alone keeps the approval and re-binds
 it; after a rewritten history (a rebase) it stays when every baseline the PR changes has the approved head's blob,
-`rebased_baselines`; otherwise, or when either head cannot be listed, it goes; an API error keeps it and the run waits). Each entry is `{"sha": head, "tree": the head's tree}` (an old entry that is a bare sha string reads as
+`rebased_baselines`; otherwise, or when the baselines to compare cannot be listed, it goes; an API error keeps it and the run waits). Each entry is `{"sha": head, "tree": the head's tree}` (an old entry that is a bare sha string reads as
 `{"sha": s, "tree": None}`): when the head moved but its TREE equals the recorded one (a retarget or a rebase that only
 drops commits already in the base, the stacked-PR case), both labels are kept and the sha is re-bound — the code
 the matrix ran on, and the baselines the owner looked at, are byte-for-byte the same; an unknown tree (an old entry,
@@ -38,6 +38,21 @@ itself was superseded in the concurrency queue, the label has to be removed and 
 without a record (#91, Table#1759) is bound like a hand-set `gate/matrix-not-needed` (`timeline_bound`): to the last
 `committed` event of the timeline that GitHub had seen strictly before its last `labeled` event — the server's times on both sides:
 the earliest check suite of the commit on the PR's branch (made by the push) against the event's `created_at`; then checked as above.
+The entry of `gate/snapshots-approved` also carries `"snaps": {path: blob | None}`, the PR's own baselines at the bound head,
+taken when the label is bound (claude-plugins#138): after a rewritten history a baseline of the live head is covered only when
+it is both in that record and in the list recomputed for the approved head against the live base tip, with the same blob (the
+list alone also holds the old baselines of a PR below that was rewritten; the record alone, a baseline the base has taken since).
+A re-run of a `labeled` run (attempt > 1) replays its payload against the LIVE base tip, so it never replaces a record; a first
+attempt is the owner's look and binds anew. At every re-bind (the same tree under a new sha, own commits that changed no baseline)
+the record shrinks to what the PR still changes at the new head and never grows (`still_own`); when that head cannot be listed
+the record is dropped. Left open: a bind made
+late (from the timeline, or by a `labeled` run that waited in the queue) or anew (the owner sets the label again) after the base
+was rewritten records the polluted list,
+and so does an entry without the key when it takes its record on a later push; such an entry (written before this, or when the
+list could not be told) is judged by recomputation until then, as before.
+The price: an approved upper PR that is force-pushed while it still carries the commits of a PR below that was rewritten or
+squash-merged loses the approval (those baselines are in its list and not in the record); the gate cannot tell that push from
+one that restores an old baseline of the PR below.
 No commit seen that early, or a force-push at or after the label, removes the approval (a notice with the reason); an unreadable or
 lagging timeline, unreadable check suites or a live head with no suite yet keep it and turn the run red (waiting).
 `gate/snapshots-review-needed` (#91; LABEL_SNAP_REVIEW) is the gate's own marker: on while the PR changes `*-snapshots/` files,
@@ -423,7 +438,7 @@ class GitHub:
             pull = self.pull()
 
     def state(self) -> tuple[int | None, dict]:
-        """The gate's state comment on the PR: {label: {"sha", "tree"}} (plus the gate's own markers)."""
+        """The gate's state comment on the PR: {label: {"sha", "tree"}}, `gate/snapshots-approved` also "snaps" (plus the gate's own markers)."""
         pages = gh_json(f"repos/{self.repo}/issues/{self.pr}/comments", "--paginate")
         for page in pages:
             for c in page:
@@ -458,23 +473,62 @@ class GitHub:
         subprocess.run(["gh", "pr", "edit", self.pr, "--repo", self.repo, "--add-label", name], check=True)
 
 
-def rebased_baselines(gh: GitHub, bound: str, head: str, base_ref: str) -> str | None:
-    """After a rewritten history (a rebase, a force-push): None when every baseline the PR changes at `head` has the blob it
-    had at the approved `bound` (claude-plugins#136); otherwise the reason the approval goes."""
-    was, now = gh.own_snapshots(bound, base_ref), gh.own_snapshots(head, base_ref)
+def rebased_baselines(gh: GitHub, entry: dict, head: str, base_ref: str) -> tuple[str | None, dict | None]:
+    """After a rewritten history (a rebase, a force-push): (None, the baselines of `head`) when every baseline the PR changes
+    at `head` has the blob it had at the approved head (claude-plugins#136); otherwise (the reason the approval goes, None).
+    The approved head's baselines are listed again, and with a record in the entry (#138) only those the record also holds
+    with the same blob count: so a record can only narrow what is kept, and the gate keeps nothing here that it would
+    remove without one."""
+    bound = entry["sha"]
+    was = gh.own_snapshots(bound, base_ref)
+    if "snaps" in entry:
+        was = still_own(entry["snaps"], was)
+    now = gh.own_snapshots(head, base_ref)
     if was is None or now is None:
         return (f"the commits since {bound[:7]} cannot be compared (history rewritten, or too many commits or files to list) "
-                "and the baselines of the two heads cannot be listed")
+                "and the baselines to compare cannot be listed"), None
     for path in sorted(now):
         if path not in was or was[path] != now[path]:
-            return f"the commits since {bound[:7]} cannot be walked and the PR's baseline {path!r} differs from the approved head"
-    return None
+            return f"the commits since {bound[:7]} cannot be walked and the PR's baseline {path!r} differs from the approved head", None
+    return None, now
 
 
-def bound_entry(value) -> dict | None:
-    """A head-bound label's state entry as {"sha", "tree"}: the old form was the bare sha string (tree unknown)."""
+def state_json(value) -> str:
+    """JSON as it is written into the state comment. `>` as an escape: a baseline path with ` -->` in it would end the HTML
+    comment (and the JSON read back) early."""
+    return json.dumps(value, sort_keys=True).replace(">", "\\u003e")
+
+
+def still_own(record: dict, listed: dict | None) -> dict | None:
+    """The record at a re-bind: only the baselines the PR still changes at the new head, with the blob recorded. It never
+    grows (a list taken against the live base may also hold the old baselines of a rewritten PR below), and a baseline the
+    PR gave up (a merge took the base's newer one) leaves it, so a later push that puts the old blob back is not covered.
+    A list that cannot be told gives no record (None: `with_snaps` leaves the key out and the entry is judged by
+    recomputation, as before #138): the old record could still name a baseline the PR gave up in that very push."""
+    return None if listed is None else {p: b for p, b in record.items() if p in listed and listed[p] == b}
+
+
+def with_snaps(entry: dict, snaps: dict | None) -> dict:
+    """`entry` with the record of the PR's own baselines; without the key when they cannot be told (None) or the record would
+    not fit the state comment (the approval is then judged by recomputation, as before #138)."""
+    entry = {k: v for k, v in entry.items() if k != "snaps"}
+    if snaps is None:
+        return entry
+    if len(state_json(snaps)) > SNAPS_CAP:
+        print(f"::notice::the record of {len(snaps)} baselines is over {SNAPS_CAP} characters and is not kept in the gate state")
+        return entry
+    return {**entry, "snaps": dict(snaps)}
+
+
+def bound_entry(value, snaps: bool = False) -> dict | None:
+    """A head-bound label's state entry as {"sha", "tree"}: the old form was the bare sha string (tree unknown). With `snaps`
+    (the entry of `gate/snapshots-approved`) a well-formed `"snaps"` map is kept; a malformed one reads as no record."""
     if isinstance(value, dict):
-        return {"sha": value.get("sha"), "tree": value.get("tree")}
+        out = {"sha": value.get("sha"), "tree": value.get("tree")}
+        got = value.get("snaps")
+        if snaps and isinstance(got, dict) and all(isinstance(k, str) and (v is None or isinstance(v, str)) for k, v in got.items()):
+            out["snaps"] = dict(got)
+        return out
     if isinstance(value, str):
         return {"sha": value, "tree": None}
     return None
@@ -485,7 +539,7 @@ def normalize_state(state: dict) -> dict:
     out = dict(state)
     for name in (*MATRIX_RUNS, LABEL_SNAP):
         if name in out:
-            entry = bound_entry(out[name])
+            entry = bound_entry(out[name], snaps=name == LABEL_SNAP)
             if entry is None:
                 del out[name]
             else:
@@ -502,7 +556,7 @@ def parse_state(body: str) -> dict:
 
 
 def render_state(state: dict) -> str:
-    return (STATE_MARK + json.dumps(state, sort_keys=True) + STATE_END +
+    return (STATE_MARK + state_json(state) + STATE_END +
             "\nMerge gate state: the head each `gate/*` label was applied on (written by the workflow; do not edit).")
 
 
@@ -518,6 +572,8 @@ HAND_NA = "hand:" + LABEL_MATRIX_NA          # state key: the head a hand-set la
 COMPARE_CAP = 250                            # own_paths: unknown at this many own commits, or at this many files in a merge's diff against its base parent (FILES_CAP: in one commit)
 FILES_CAP = 3000                             # `pulls/{pr}/files` lists at most this many; `commits/{sha}` too (own_paths: unknown at this many files in one commit)
 COMPARE_FILES_CAP = 300                      # `compare/{a}...{b}` lists at most this many files
+SNAPS_CAP = 60000                            # the record of the PR's baselines; a comment holds 65536 (COMMENT_MAX). An entry costs its path plus 48 characters: 299 paths of ~150 characters fit; a longer list (renames give two keys per file) is not kept
+COMMENT_MAX = 65536                          # the characters of an issue comment
 
 
 def matrix_free(paths: list[str], spec: str | None) -> bool:
@@ -746,8 +802,8 @@ def awaited_snapshots(pull: dict, files: list[str]) -> int:
 
 def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state: dict,
              event: str = "", event_label: str = "",
-             event_head: str = "") -> tuple[list[str], list[str], dict]:
-    """Returns (labels to remove, failure messages, new state)."""
+             event_head: str = "", replay: bool = False) -> tuple[list[str], list[str], dict]:
+    """Returns (labels to remove, failure messages, new state). `replay`: this run is a re-run (attempt > 1) of its event."""
     labels = {l["name"] for l in pull.get("labels", [])}
     head_ref, head = pull["head"]["ref"], pull["head"]["sha"]
     base_ref = pull["base"]["ref"]
@@ -761,7 +817,14 @@ def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state
             continue
         if event == "labeled" and event_label == name:
             seen = event_head or head  # the head the person saw when applying it, and the tree of THAT head
-            state[name] = {"sha": seen, "tree": gh.tree(seen)}
+            kept = state.get(name) or {}
+            if name == LABEL_SNAP and "snaps" in kept and replay:
+                pass  # a re-run of a `labeled` run: the record was taken against the base of the owner's look, the live base may
+                #       differ. A first attempt is the owner's new look, on the head already recorded too: bound anew
+            elif name == LABEL_SNAP:
+                state[name] = with_snaps({"sha": seen, "tree": gh.tree(seen)}, gh.own_snapshots(seen, base_ref))
+            else:
+                state[name] = {"sha": seen, "tree": gh.tree(seen)}
         entry = state.get(name)
         if (entry is None or entry["sha"] is None) and name == LABEL_SNAP:
             # no record (its `labeled` run was superseded): bound from the timeline like a hand-set matrix label, then checked
@@ -774,7 +837,7 @@ def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state
                 remove.append(name)
                 continue
             try:
-                entry = {"sha": bound, "tree": gh.tree(bound)}
+                entry = with_snaps({"sha": bound, "tree": gh.tree(bound)}, gh.own_snapshots(bound, base_ref))
             except (RuntimeError, ValueError, TypeError, KeyError) as e:
                 fail.append(f"{WAIT}`{name}` not re-checked on this head ({type(e).__name__}: {str(e)[:120]}) — re-run the gate.")
                 continue
@@ -786,7 +849,10 @@ def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state
                 # same tree = the very files the matrix ran on / the owner looked at (a retarget or a rebase that only drops
                 # commits already in the base); an unknown tree (None) is never equal to anything
                 if entry["tree"] is not None and gh.tree(head) == entry["tree"]:
-                    state[name] = {"sha": head, "tree": entry["tree"]}
+                    rebound = {**entry, "sha": head}
+                    if name == LABEL_SNAP and "snaps" in entry:  # the same files, maybe on another base: what is still the PR's
+                        rebound = with_snaps(rebound, still_own(entry["snaps"], gh.own_snapshots(head, base_ref)))
+                    state[name] = rebound  # after the list: an API error leaves the entry on the old head, so the re-run shrinks it
                 elif name in MATRIX_RUNS:
                     print(f"::notice::`{name}` removed by the gate: it was applied on {entry['sha'][:7]}, the live head is {head[:7]}.")
                     remove.append(name)
@@ -794,9 +860,9 @@ def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state
                     # the approval covers the PR's own baselines: it goes only when the PR's OWN commits since the bound head
                     # touched a `*-snapshots/` path (a base merge's baselines are not the PR's); a rewritten history: rebased_baselines
                     own = gh.own_paths(entry["sha"], head, base_ref)
-                    gone = rebased_baselines(gh, entry["sha"], head, base_ref) if own is None else None
+                    gone, now = rebased_baselines(gh, entry, head, base_ref) if own is None else (None, None)
                     if own is None and not gone:
-                        state[name] = {"sha": head, "tree": gh.tree(head)}
+                        state[name] = with_snaps({"sha": head, "tree": gh.tree(head)}, now)
                     elif own is None:
                         print(f"::notice::`{name}` removed by the gate: {gone}. The owner sets it again.")
                         remove.append(name)
@@ -805,7 +871,11 @@ def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state
                               f"baselines: {', '.join(map(repr, hit[:5]))}{f' and {len(hit) - 5} more' if len(hit) > 5 else ''}. The owner looks again.")
                         remove.append(name)
                     else:
-                        state[name] = {"sha": head, "tree": gh.tree(head)}
+                        # the PR's own commits changed no baseline: the record keeps what the PR still changes (a merge may
+                        # have taken the base's newer baseline); an entry without one takes the live head's list here
+                        now = gh.own_snapshots(head, base_ref)
+                        snaps = still_own(entry["snaps"], now) if "snaps" in entry else now
+                        state[name] = with_snaps({"sha": head, "tree": gh.tree(head)}, snaps)
             except (RuntimeError, ValueError, TypeError, KeyError) as e:  # an API error: the label and its binding stay, red
                 if name in MATRIX_RUNS:
                     raise
@@ -935,14 +1005,14 @@ NOT_ROLLED_OUT = ("### PR checks: not rolled out in this repo\n\n`.github/script
 # outer timeout would throw away the findings of the checks that did finish. Its `gh` calls time out after GH_TIMEOUT (30 s), well
 # inside PR_CHECKS_TIMEOUT, so a hung call is that check's `skipped` line and the group still prints; each group's part goes to the
 # summary as soon as it ends, so a cancelled job keeps what finished.
-PR_CHECKS_GROUPS = ("closes", "bot-threads", "hygiene", "ci-lint")
+PR_CHECKS_GROUPS = ("closes", "bot-threads", "hygiene", "ci-lint", "json-parses")
 PR_CHECKS_NOTHING = "PR checks: nothing found."   # run_pr_checks.render() for an empty result
 PR_CHECKS_TIMEOUT = 120
 
 
 def pr_checks_report(script: str | None = None, run_cmd=subprocess.run) -> None:
     """REPORT, not a gate (owner's decision 2026-11-11, claude-plugins#57: turning it into a failure waits for the false-positive
-    rate): run the PR machine gates (closes-with-open-items, unanswered bot threads, hygiene, ci-lint) and put what they find in the
+    rate): run the PR machine gates (closes-with-open-items, unanswered bot threads, hygiene, ci-lint, json-parses) and put what they find in the
     step summary. Runs from `pr-checks-report.yml`, a workflow of its own (claude-plugins#71: inside merge-gate.yml it held the
     verdict's concurrency group), so no verdict ever waits for it. Never raises. A repo that lacks either of the two copies
     (before the sync adds them) gets a visible line instead of a silent skip."""
@@ -1008,7 +1078,7 @@ def run(gh: GitHub, pull: dict) -> int:
     if saved:
         state = auto_state  # already in the state comment
     remove, fail, new_state = evaluate(gh, pull, files, events, auto_state, event=event, event_label=event_label,
-                                       event_head=event_head)
+                                       event_head=event_head, replay=env("GITHUB_RUN_ATTEMPT", "1") != "1")
     for name in remove:
         gh.remove_label(name)
         print(f"::notice::removed {name} by the gate")

@@ -8,8 +8,11 @@ Checks (name — what fails):
   plugin-version  `plugins/omnisgm/**` changed without a version change in its plugin.json
   pyc          a tracked `*.pyc` / `__pycache__`
   test-wiring  a new `test_*.py` / `test_*.mjs` / `*_test.py` / `*.test.{js,jsx,ts,tsx,mjs,cjs,mts,cts}` that no workflow or package.json runs  (authoring-pitfalls.md 7)
-  (`hygiene` selects plugin-version, pyc and test-wiring together)
   ci-lint      ci_lint.py over the changed `.github/workflows/*.yml` and `*.sh`
+  conflict-markers  a line the PR adds that opens, splits or closes a merge conflict (`<<<<<<<`, `|||||||`, `>>>>>>>`)   (claude-plugins#166)
+  json-parses  a changed `*.json` that does not parse (not the files that are JSON with comments by convention)
+  (`hygiene` selects plugin-version, pyc, test-wiring and conflict-markers together. The PR checks report runs json-parses as a
+  group of its own: it reads every changed JSON file through the API, under READ_BUDGET)
 
 Usage:
   run_pr_checks.py --repo R --pr N [--only a,b] [--report]      remote: the PR through the GitHub API (read-only)
@@ -26,6 +29,8 @@ import os
 import re
 import subprocess
 import sys
+import time
+import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ci_lint  # noqa: E402
@@ -34,8 +39,16 @@ PLUGIN_DIR = "plugins/omnisgm/"
 PLUGIN_JSON = "plugins/omnisgm/.claude-plugin/plugin.json"
 BOT_LOGINS = {"github-actions", "github-actions[bot]"}
 TEST_FILE_RE = re.compile(r"(^|/)(test_[^/]+\.(?:py|mjs)|[^/]+_test\.py|[^/]+\.test\.[cm]?[jt]sx?)$")
-ALL = ("closes", "bot-threads", "plugin-version", "pyc", "test-wiring", "ci-lint")
-GROUPS = {"hygiene": ("plugin-version", "pyc", "test-wiring")}
+ALL = ("closes", "bot-threads", "plugin-version", "pyc", "test-wiring", "ci-lint", "conflict-markers", "json-parses")
+SKIP_DIRS_RE = re.compile(r"(^|/)(fixtures|__fixtures__|testdata|node_modules)/")   # a fixture is a deliberate violation; vendored code is not the PR's
+# not diffed for markers. A speed shortcut only (`--text` would print every image): a name missing here costs time, not a finding
+BINARY_EXT_RE = re.compile(r"\.(png|jpe?g|gif|webp|avif|ico|bmp|woff2?|ttf|otf|eot|pdf|zip|gz|tgz|bz2|xz|7z|jar|mp[34]|mov|webm|wav|ogg|wasm|pyc)$", re.I)
+# `=======` alone is a Markdown or RST underline and `|||||||` alone an empty table row: each is listed only next to one of
+# these in the same file
+CONFLICT_RE = re.compile(r"^(<{7}|>{7})( |$)|^\|{7} ")
+# JSON with comments by convention: `json.loads` would refuse a valid file
+JSONC_RE = re.compile(r"(^|/)(tsconfig[^/]*\.json|jsconfig[^/]*\.json|\.eslintrc\.json|\.vscode/[^/]+\.json|\.devcontainer/[^/]+\.json|devcontainer\.json)$")
+GROUPS = {"hygiene": ("plugin-version", "pyc", "test-wiring", "conflict-markers")}
 
 
 class Finding:
@@ -55,6 +68,7 @@ class Skipped(Exception):
 
 GH_TIMEOUT = 30      # one gh call, well under merge_gate.py's PR_CHECKS_TIMEOUT: a hung call is this check's `skipped`
 FILES_TIMEOUT = 40   # the paginated files list (up to 30 pages); fetched once and its failure cached, so a group pays it once
+READ_BUDGET = 45     # json-parses through the API: a read per changed file (0.44 s each, measured); past this the rest is named as not read
 
 
 def run_gh(args, input_text=None, timeout=GH_TIMEOUT):
@@ -78,11 +92,17 @@ def decode_documents(text):
 
 
 class Remote:
+    read_budget = READ_BUDGET   # seconds a check may spend reading files one by one; None: no limit
+
     def __init__(self, repo, pr, gh=run_gh):
         self.repo, self.pr, self.gh = repo, pr, gh
         self._pr = None
         self._files = None
         self._files_error = None
+
+    def patch_of(self, f):
+        """The file's patch as the API sent it ("" when it sent none: a binary file, a very large diff)."""
+        return f.get("patch") or ""
 
     def pull(self):
         if self._pr is None:
@@ -106,7 +126,7 @@ class Remote:
     def read(self, path):
         """Text of `path` at the PR head, or None when it does not exist there."""
         try:
-            return self.gh(["api", "-H", "Accept: application/vnd.github.raw", f"repos/{self.repo}/contents/{path}?ref={self.pull()['head']['sha']}"])
+            return self.gh(["api", "-H", "Accept: application/vnd.github.raw", f"repos/{self.repo}/contents/{urllib.parse.quote(path)}?ref={self.pull()['head']['sha']}"])
         except Skipped as e:
             if "404" in str(e) or "Not Found" in str(e):
                 return None
@@ -115,7 +135,7 @@ class Remote:
     def _contents(self, path):
         """The items of the directory `path` at the PR head ([] when it does not exist there)."""
         try:
-            return decode_documents(self.gh(["api", f"repos/{self.repo}/contents/{path}?ref={self.pull()['head']['sha']}"]))
+            return decode_documents(self.gh(["api", f"repos/{self.repo}/contents/{urllib.parse.quote(path)}?ref={self.pull()['head']['sha']}"]))
         except Skipped as e:
             if "404" in str(e) or "Not Found" in str(e):
                 return []
@@ -166,28 +186,65 @@ class Remote:
 class Local(Remote):
     """Files and file contents from the local checkout; PR-level data from the API when --repo/--pr are given."""
 
+    read_budget = None   # git reads are local
+
     def __init__(self, base, repo=None, pr=None, gh=run_gh, root="."):
         super().__init__(repo, pr, gh)
         self.base, self.root = base, root
+        self._renames = self._symlinks = None
 
-    def git(self, *a):
-        r = subprocess.run(["git", "-C", self.root] + list(a), capture_output=True, text=True)
+    def git(self, *a, errors="strict"):
+        r = subprocess.run(["git", "-C", self.root] + list(a), capture_output=True, encoding="utf-8", errors=errors)
         if r.returncode != 0:
             raise Skipped(f"git {' '.join(a[:3])}: {r.stderr.strip()[:200]}")
         return r.stdout
 
     def files(self):
         if self._files is None:
-            out = self.git("diff", "--name-status", "-z", "--no-renames", f"{self.base}...HEAD").split("\0")
+            out = self.git("diff", "--name-status", "-z", "--no-renames", "--no-relative", f"{self.base}...HEAD").split("\0")
             files = []
             for st, p in zip(out[0::2], out[1::2]):
                 status = {"A": "added", "D": "removed", "M": "modified"}.get(st[:1], "modified")
                 patch = ""
                 if status != "removed" and (p == PLUGIN_JSON or p.endswith((".sh", ".yml", ".yaml"))):   # the patches the checks read
-                    patch = re.sub(r"(?s)^.*?\n(?=@@)", "", self.git("diff", "-U0", "--no-color", f"{self.base}...HEAD", "--", p), count=1)
+                    patch = self._patch(p)
                 files.append({"path": p, "status": status, "patch": patch})
             self._files = files
         return self._files
+
+    def _patch(self, path, old=None):
+        """The `-U0` hunks of `path` against the base (a diff without a hunk, such as a mode change, is returned as git printed
+        it: an empty patch of a changed file means «not available» to ci-lint), read the same way whatever the author's git config
+        and the file's attributes say (an external diff, a textconv or `-diff` would print no hunk), with the path taken
+        literally from the root of the repo (not a glob, not relative to the current directory) and bytes that are not UTF-8
+        replaced. `old`: the name the file was renamed from; its unchanged lines are then no added lines."""
+        spec = [f":(top,literal){p}" for p in ((old, path) if old else (path,))]
+        out = self.git("diff", "-U0", "--no-color", "--no-ext-diff", "--no-textconv", "--no-relative", "--text", "-M" if old else "--no-renames",
+                       f"{self.base}...HEAD", "--", *spec, errors="replace")
+        m = re.search(r"(?m)^@@ ", out)
+        return out[m.start():] if m else out
+
+    def renames(self):
+        """{new name: old name} of the files git reads as renamed on this branch."""
+        if self._renames is None:
+            out = self.git("diff", "--name-status", "-z", "-M", "--no-relative", "--diff-filter=R", f"{self.base}...HEAD").split("\0")
+            self._renames = dict(zip(out[2::3], out[1::3]))   # R<score>, old, new
+        return self._renames
+
+    def symlinks(self):
+        """The changed paths that are symlinks at HEAD: git stores the target's path as their content."""
+        if self._symlinks is None:
+            out = self.git("diff", "--raw", "-z", "--no-renames", "--no-relative", f"{self.base}...HEAD").split("\0")
+            self._symlinks = {p for meta, p in zip(out[0::2], out[1::2]) if meta.split()[1:2] == ["120000"]}
+        return self._symlinks
+
+    def patch_of(self, f):
+        """The file's own `-U0` patch, read on demand: `files()` carries it only for the paths the other checks read. A renamed
+        file is read against its old name; a file with a binary extension is not read."""
+        if BINARY_EXT_RE.search(f["path"]):
+            return ""
+        old = self.renames().get(f["path"])
+        return self._patch(f["path"], old) if old else f["patch"] or self._patch(f["path"])
 
     def read(self, path):
         try:
@@ -658,6 +715,67 @@ def check_ci_lint(src):
     return out
 
 
+def check_conflict_markers(src):
+    """A conflict marker on a line the PR adds. Read from the patch, so a marker the file already had is not this PR's, and no
+    file is fetched. Not read: a file the API sends without a patch (binary, or a very large diff), and in the local mode a
+    file with a binary extension."""
+    out = []
+    for f in src.files():
+        if f["status"] == "removed" or SKIP_DIRS_RE.search(f["path"]):
+            continue
+        added = [(n, text) for n, removed, text in patch_edits(src.patch_of(f)) if not removed]
+        added = [(n, text.rstrip("\r")) for n, text in added]   # a CRLF file: the patch keeps the \r
+        hits = [n for n, text in added if CONFLICT_RE.match(text)]
+        if hits:
+            lines = sorted(set(hits) | {n for n, text in added if text.rstrip() in ("=======", "|||||||")})
+            out.append(Finding("conflict-markers", f"{f['path']}: merge-conflict marker(s) on {len(lines)} added line(s) — resolve the conflict",
+                               [f"{f['path']}:{n}" for n in lines[:10]]))
+    return out
+
+
+def _not_json(name):
+    raise ValueError(f"{name} is not JSON")   # Python reads NaN and Infinity, JSON.parse does not
+
+
+def check_json_parses(src, clock=time.monotonic):
+    """Every changed `*.json` parses: a manifest that does not is found by CI only after the push. A file that cannot be read
+    does not hide the broken ones found: it is named in a line of its own, and with nothing else found the check is `skipped`,
+    never a pass. Through the API the reads stop at the source's `read_budget`."""
+    links = src.symlinks() if hasattr(src, "symlinks") else ()
+    todo = [f["path"] for f in src.files() if f["status"] != "removed" and f["path"].endswith(".json")
+            and not SKIP_DIRS_RE.search(f["path"]) and not JSONC_RE.search(f["path"]) and f["path"] not in links]
+    out, unread, budget = [], [], getattr(src, "read_budget", None)
+    start = clock()
+    if todo and budget is not None:
+        src.pull()   # every read through the API needs the head sha: fetched (and cached) here, inside the budget, so a read is one call
+    for i, p in enumerate(todo):
+        if budget is not None and clock() - start > budget:
+            unread += [(q, f"the {budget} s of the check were spent") for q in todo[i:]]
+            break
+        try:
+            text = src.read(p)
+        except UnicodeDecodeError:
+            out.append(Finding("json-parses", f"{p}: does not parse as JSON (not UTF-8)"))
+            continue
+        except Exception as e:  # noqa: BLE001 - a timeout or an API error of one read (never the file's fault): the others are still read
+            unread.append((p, f"{type(e).__name__}: {str(e)[:80]}"))
+            continue
+        if text is None:
+            unread.append((p, "could not be read"))
+            continue
+        try:
+            json.loads(text.lstrip("\ufeff"), parse_constant=_not_json, parse_int=str)   # parse_int: Python refuses an integer of more than 4300 digits, JSON does not
+        except (ValueError, RecursionError) as e:   # RecursionError: nested too deep for the parser, and not a ValueError
+            out.append(Finding("json-parses", f"{p}: does not parse as JSON ({str(e)[:120]})"))
+    if unread:
+        names = ", ".join(p for p, _ in unread[:5]) + (f" and {len(unread) - 5} more" if len(unread) > 5 else "")
+        line = f"{len(unread)} changed JSON file(s) not read ({unread[0][1]}): {names}"
+        if not out:
+            raise Skipped(line)
+        out.append(Finding("json-parses", line))
+    return out
+
+
 # ---------------------------------------------------------------------------------------------------------------
 
 def run_checks(src, only=None, body=None, include_resolved=False):
@@ -670,6 +788,8 @@ def run_checks(src, only=None, body=None, include_resolved=False):
         "pyc": lambda: check_no_pyc(src.files(), src.tracked()),
         "test-wiring": lambda: check_test_wiring(src, src.files()),
         "ci-lint": lambda: check_ci_lint(src),
+        "conflict-markers": lambda: check_conflict_markers(src),
+        "json-parses": lambda: check_json_parses(src),
     }
     for name in ALL:
         if only is not None and name not in only:

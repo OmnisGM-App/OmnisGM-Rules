@@ -7,6 +7,11 @@ name: Claude auto-review
 # replaced by a thin call `uses: …@master` + `secrets: inherit`.
 
 # Auto-review of PR commits (#443 process, skill omnisgm-review from the omnisgm plugin).
+# v2.70 (2026-12-29, claude-plugins#159): a round started by a PR event (`ready_for_review`, `unlabeled`) on a PR of a GitHub
+# stack is cut against the PR's own base. For such a PR the event names the trunk as its base and `refs/pull/N/merge` holds
+# the whole stack, so the worklist was the whole stack (Table#2632: 112 slices against 30 on the next, `workflow_run` round).
+# The `resolve` job gives out the PR's base as it reads it from the API; when it differs from the event's, Prepare rebuilds
+# the working copy as it does for a `workflow_run` round (the PR's base merged with the PR head).
 # v2.69 (2026-12-28): the transcript dump counts the usage of an API message once (it was counted once per content block,
 # so the PER AGENT input and cache columns were about twice the real ones) and prints SESSION USAGE: output and thinking
 # tokens and cost per model from the result row. The table header says `(usage per message)`, so probe_replay.py tells the
@@ -23,7 +28,7 @@ name: Claude auto-review
 # v2.64 (2026-11-13, stacked PRs): a PR whose base is another PR's branch is reviewed like a PR into the default branch —
 # the `resolve` skip on the PR's base and its DEFAULT_BRANCH env are gone. Drafts stay skipped.
 # The review diff already used the PR's own base (`origin/${BASE}...HEAD`, the RECALC block), so a stacked PR is read
-# against its lower PR, not against the default branch. The round starts after the repo's `CI` run completes: a repo's
+# against its lower PR, not against the default branch (until v2.70 this held for a `workflow_run` round and not for a round started by a PR event). The round starts after the repo's `CI` run completes: a repo's
 # ci.yml must run `pull_request` for any base (no `branches:` filter).
 # v2.63 (2026-11-11, token audit D2 arm, D5b, D17): `main_effort` input (high | medium, default high) sets the main loop's
 # `--effort` on a button run only; every PR-event round stays `high`, so the default is unchanged. It is an ARM for the
@@ -224,6 +229,7 @@ jobs:
     outputs:
       go: ${{ steps.resolve.outputs.go }}
       sha: ${{ steps.resolve.outputs.sha }}
+      base: ${{ steps.resolve.outputs.base }}   # v2.70: the PR's base as the API gives it (a PR event of a stack names the trunk)
       check_id: ${{ steps.check.outputs.id }}
     permissions:
       contents: read
@@ -317,6 +323,7 @@ jobs:
             fi
           fi
           echo "sha=$sha" >> "$GITHUB_OUTPUT"; echo "open=$([ "$state" = open ] && echo 1 || true)" >> "$GITHUB_OUTPUT"
+          echo "base=$base" >> "$GITHUB_OUTPUT"
           if [ -n "$skip" ]; then echo "::notice::review skipped: $skip"; echo "go=" >> "$GITHUB_OUTPUT"; else echo "go=1" >> "$GITHUB_OUTPUT"; fi
 
       # v2.48: workflow_run / workflow_dispatch runs are attached to the default branch, not to the PR —
@@ -441,17 +448,26 @@ jobs:
           DISPATCH: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
           WORKFLOW_RUN: ${{ github.event_name == 'workflow_run' && '1' || '' }}
           RESOLVED_SHA: ${{ needs.resolve.outputs.sha }}
+          PRBASE: ${{ needs.resolve.outputs.base }}
           PLUGIN_REF: ${{ inputs.plugin_ref }}
           # v2.48: unlabeled (a round requested on the same head) forces the full pipeline — otherwise
           # iter_state sees no new commits, picks base-merge and the round re-checks nothing.
           FORCE: ${{ (inputs.force == true || github.event.action == 'unlabeled') && '1' || '' }}
         run: |
+          # begin base (test_review_ci.py runs the lines down to `# end base` in a throwaway clone)
           REPLAY=""
+          # v2.70: a PR event of a GitHub stack names the trunk as the base and checks out a merge ref that holds the whole
+          # stack (its first parent is the merge ref of the PR below). The PR's own base comes from `resolve`; when the two
+          # differ, the working copy is rebuilt below, as for a workflow_run round.
+          STACKED=""
+          if [ -z "$DISPATCH$WORKFLOW_RUN" ] && [ -n "$PRBASE" ] && [ "$PRBASE" != "$BASE" ]; then
+            STACKED=1; echo "::notice::the event's base is $BASE, the PR's base is $PRBASE: the working copy is rebuilt on the PR's base"
+          fi
           # v2.48: a workflow_run event checks out the default branch and carries no head_ref/base_ref —
           # the working copy is rebuilt the same way as a replay (merge commit of base + PR head), REPLAY stays empty.
-          if [ -n "$DISPATCH" ] || [ -n "$WORKFLOW_RUN" ]; then
+          if [ -n "$DISPATCH" ] || [ -n "$WORKFLOW_RUN" ] || [ -n "$STACKED" ]; then
             # v2.38: replay = the button on a NON-open PR; on an open one it is a regular round.
-            [ -n "$WORKFLOW_RUN" ] || [ "$(gh pr view "$PR" --repo "$REPO" --json state --jq .state)" = "OPEN" ] || REPLAY=1
+            [ -n "$WORKFLOW_RUN$STACKED" ] || [ "$(gh pr view "$PR" --repo "$REPO" --json state --jq .state)" = "OPEN" ] || REPLAY=1
             # Replay: working copy = default branch; we recreate what the PR event gives —
             # a merge commit with the PR head as the second parent, base = the merge parent (merged PR)
             # or the live base branch. Branch names go into remote-refs so that `origin/<base>` and
@@ -485,6 +501,7 @@ jobs:
           echo "base=$BASE" >> "$GITHUB_OUTPUT"; echo "headref=$HEADREF" >> "$GITHUB_OUTPUT"; echo "replay=$REPLAY" >> "$GITHUB_OUTPUT"
           # v2.48: the PR head this round reviews (second parent of the merge commit) — gate-label compares it with the live head.
           echo "headsha=$(git rev-parse HEAD^2 2>/dev/null || git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          # end base
           # v2.33: the run directory is unique — branch + UTC stamp. Two PRs of one repo run
           # in parallel (concurrency group per PR); on a persistent self-hosted runner a
           # shared /tmp/review would overwrite the neighbour's context and reports. Old runs are cleaned by
@@ -503,7 +520,7 @@ jobs:
           fetched=""
           for delay in ${COMMENTS_RETRY_DELAYS:-0 5 15}; do
             sleep "$delay"
-            if gh pr view "$PR" --repo "$REPO" --json comments,reviews --jq '([.comments[] | "--- comment \(.author.login) \(.createdAt)\n\(.body)\n"] + [.reviews[] | select(.body != "") | "--- review \(.author.login) \(.state) \(.submittedAt)\n\(.body)\n"]) | join("\n")' > $OUT/02-pr-comments.md; then
+            if gh pr view "$PR" --repo "$REPO" --json comments,reviews --jq '([.comments[] | select(.body | startswith("<!-- merge-gate-state ") | not) | "--- comment \(.author.login) \(.createdAt)\n\(.body)\n"] + [.reviews[] | select(.body != "") | "--- review \(.author.login) \(.state) \(.submittedAt)\n\(.body)\n"]) | join("\n")' > $OUT/02-pr-comments.md; then
               fetched=1; break
             fi
             echo "::warning::PR comments/reviews not fetched (attempt after ${delay}s), retrying"
@@ -518,7 +535,7 @@ jobs:
           git diff --name-only "origin/${BASE}...HEAD" > $OUT/04-files.txt
           for n in $(grep -oE '#[0-9]+' $OUT/00-pr.md | tr -d '#' | sort -un | head -5); do
             [ "$n" = "$PR" ] && continue
-            gh issue view "$n" --repo "$REPO" --json number,title,body,state,comments --jq '"# Issue #\(.number) (\(.state)): \(.title)\n\n\(.body)\n\n" + ([.comments[] | "--- comment \(.author.login)\n\(.body)\n\n"] | join(""))' > "$OUT/03-issue-$n.md" 2>/dev/null || rm -f "$OUT/03-issue-$n.md"
+            gh issue view "$n" --repo "$REPO" --json number,title,body,state,comments --jq '"# Issue #\(.number) (\(.state)): \(.title)\n\n\(.body)\n\n" + ([.comments[] | select(.body | startswith("<!-- merge-gate-state ") | not) | "--- comment \(.author.login)\n\(.body)\n\n"] | join(""))' > "$OUT/03-issue-$n.md" 2>/dev/null || rm -f "$OUT/03-issue-$n.md"
           done
           { echo "# Run INDEX (context prepared by CI)"; echo; wc -l $OUT/*.md $OUT/*.patch $OUT/*.txt 2>/dev/null; } > $OUT/INDEX.md
           # v2.33: head and file list check — deterministic, done here, not in Claude.
