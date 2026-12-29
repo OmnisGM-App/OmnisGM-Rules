@@ -4,7 +4,7 @@ name: PR checks report
 # templates/workflows/pr-checks-report.yml (+ merge_gate.py, run_pr_checks.py, ci_lint.py → .github/scripts/); edit there,
 # roll out as copies. Per-repo knob is `runs-on` only.
 #
-# The PR checks report (claude-plugins#57, run_pr_checks.py: closes-with-open-items, unanswered bot threads, hygiene, ci-lint)
+# The PR checks report (claude-plugins#57, run_pr_checks.py: closes-with-open-items, unanswered bot threads, hygiene, ci-lint, conflict markers, JSON that does not parse)
 # as a job summary, nothing else: no status, no label, no comment, read-only token. It is a workflow of its own on purpose
 # (claude-plugins#71): inside merge-gate.yml it held that workflow's `merge-gate-<PR>` concurrency group, so the verdict of the
 # next event waited for the previous report, and `rerun_one` / sync_recheck.py waited with it. Here the group is
@@ -24,7 +24,7 @@ jobs:
   report:
     name: PR checks report   # NOT a required context: the report goes to the job summary and changes no status
     runs-on: ubuntu-latest
-    timeout-minutes: 12      # > the gh bootstrap (180 s) + four check groups of 120 s each, run one by one
+    timeout-minutes: 14      # > the gh bootstrap (180 s) + five check groups of 120 s each, run one by one
     permissions:
       pull-requests: read
       issues: read

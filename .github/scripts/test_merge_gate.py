@@ -2,6 +2,7 @@
 Run: python3 .github/scripts/test_merge_gate.py (in a repo copy) / python3 templates/workflows/test_merge_gate.py."""
 import contextlib
 import io
+import json
 import os
 import re
 import shutil
@@ -1180,6 +1181,9 @@ class CallerArgv(unittest.TestCase):
         self.assertEqual(len(calls), len(mg.PR_CHECKS_GROUPS))
         self.assertEqual(set().union(*(mod.GROUPS.get(g, (g,)) for g in mg.PR_CHECKS_GROUPS)), set(mod.ALL))   # no check left out
         self.assertLessEqual(mod.FILES_TIMEOUT + 2 * mod.GH_TIMEOUT, mg.PR_CHECKS_TIMEOUT)   # hygiene's worst case: the files list once, a read per other check
+        self.assertNotIn("json-parses", mod.GROUPS["hygiene"])   # a read per changed JSON file: a group of its own, so its time is its own
+        # json-parses' worst case: the files list, the read budget, and one hung read that started inside the budget
+        self.assertLessEqual(mod.FILES_TIMEOUT + mod.READ_BUDGET + mod.GH_TIMEOUT, mg.PR_CHECKS_TIMEOUT)
         for argv in (c[2:] for c in calls):   # [python, script, *argv]
             reached = []
 
@@ -1375,7 +1379,8 @@ class Gate(unittest.TestCase):
         rm, fail, st, _ = self.rebased({"head0": {SNAP: "b1", "e2e/x-snapshots/gone.png": None}, "head1": {SNAP: "b1"}})
         self.assertEqual((rm, fail), ([], []))
         self.assertEqual(self.fake.listed, [("head0", "dev"), ("head1", "dev")])
-        self.assertEqual(st["gate/snapshots-approved"], {"sha": "head1", "tree": "t1"})
+        # re-bound with the record of the new head's baselines (#138): the next rewrite is judged against it
+        self.assertEqual(st["gate/snapshots-approved"], {"sha": "head1", "tree": "t1", "snaps": {SNAP: "b1"}})
 
     def test_snapshot_approval_goes_after_a_rebase_that_changed_a_baseline_and_names_it(self):
         rm, _, st, out = self.rebased({"head0": {SNAP: "b1"}, "head1": {SNAP: "b2"}})
@@ -1394,7 +1399,236 @@ class Gate(unittest.TestCase):
         for snaps in ({"head1": {SNAP: "b1"}}, {"head0": {SNAP: "b1"}}):
             rm, _, _, out = self.rebased(snaps)
             self.assertEqual(rm, ["gate/snapshots-approved"])
-            self.assertIn("the baselines of the two heads cannot be listed", out)
+            self.assertIn("the baselines to compare cannot be listed", out)
+
+    # --- #138: the entry remembers the PR's own baselines of the approved head -------------------------------------------
+    S, LOWER = "gate/snapshots-approved", "tests/e2e/b.spec.ts-snapshots/lower.png"
+    ON138 = ["gate/snapshots-approved", "gate/matrix-not-needed", "gate/review-passed"]
+
+    def ev(self, fake, state, sha="head1", **kw):
+        with mock.patch("sys.stdout", new_callable=io.StringIO) as out:
+            rm, fail, st = mg.evaluate(fake, pull(self.ON138, sha=sha), [SNAP], REVIEW_OK, state, **kw)
+        return rm, fail, st, out.getvalue()
+
+    def test_a_restored_old_baseline_of_the_rewritten_lower_pr_is_not_covered_by_the_approval(self):
+        # the PR below was rewritten under the approved head0: listed again against the new base tip, head0 also "changes"
+        # LOWER (the lower PR's old blob). The upper PR then commits LOWER back to that blob.
+        polluted = {"head0": {SNAP: "b1", self.LOWER: "old"}, "head1": {SNAP: "b1", self.LOWER: "old"}}
+        fake = Fake(own=None, trees={"head1": "t1"}); fake.baselines = polluted
+        rm, _, st, out = self.ev(fake, {self.S: {"sha": "head0", "tree": "t0", "snaps": {SNAP: "b1"}}})
+        self.assertEqual(rm, [self.S])
+        self.assertIn(f"the PR's baseline {self.LOWER!r} differs from the approved head", out)
+        self.assertEqual(fake.listed, [("head0", "dev"), ("head1", "dev")])   # both listed: the record only narrows the old list
+        # an entry written before #138 has no record: judged by the recomputed list, as before
+        fake = Fake(own=None, trees={"head1": "t1"}); fake.baselines = polluted
+        self.assertEqual(self.ev(fake, {self.S: {"sha": "head0", "tree": "t0"}})[0], [])
+        # an EMPTY record is a record: the PR had no baseline of its own when it was approved
+        fake = Fake(own=None, trees={"head1": "t1"}); fake.baselines = {"head0": {self.LOWER: "old"}, "head1": {self.LOWER: "old"}}
+        self.assertEqual(self.ev(fake, {self.S: {"sha": "head0", "tree": "t0", "snaps": {}}})[0], [self.S])
+
+    def test_a_removed_baseline_in_the_record_must_still_be_removed(self):
+        gone = "e2e/x-snapshots/gone.png"
+        rec = {gone: None, SNAP: "b1"}
+        for now, removed in (({gone: None}, []), ({gone: "b9"}, [self.S])):
+            fake = Fake(own=None, trees={"head1": "t1"}); fake.baselines = {"head0": dict(rec), "head1": now}
+            self.assertEqual(self.ev(fake, {self.S: {"sha": "head0", "tree": "t0", "snaps": dict(rec)}})[0], removed, now)
+
+    def test_the_labeled_run_records_the_baselines_of_the_head_the_owner_saw(self):
+        fake = Fake(trees={"head0": "t0", "head1": "t1"}); fake.baselines = {"head0": {SNAP: "b0"}, "head1": {SNAP: "b1"}}
+        _, _, st, _ = self.ev(fake, {}, event="labeled", event_label=self.S, event_head="head1")
+        self.assertEqual(st[self.S], {"sha": "head1", "tree": "t1", "snaps": {SNAP: "b1"}})
+        self.assertEqual(fake.listed, [("head1", "dev")])
+        # the payload head is older than the live one: bound to it with ITS baselines, then checked against the live head
+        fake = Fake(own=[], trees={"head0": "t0", "head1": "t1"}); fake.baselines = {"head0": {SNAP: "b0"}, "head1": {SNAP: "b1"}}
+        rm, _, st, _ = self.ev(fake, {}, event="labeled", event_label=self.S, event_head="head0")
+        self.assertEqual((rm, st[self.S]), ([], {"sha": "head1", "tree": "t1", "snaps": {}}))   # head1 changes SNAP to b1: not the approved b0
+        self.assertEqual(fake.listed, [("head0", "dev"), ("head1", "dev")])
+        # a matrix label is bound without a record
+        fake = Fake(trees={"head1": "t1"}); fake.baselines = {"head1": {SNAP: "b1"}}
+        with mock.patch("sys.stdout", new_callable=io.StringIO):
+            _, _, st = mg.evaluate(fake, pull(["gate/matrix-passed"]), ["src/a.ts"], [], {}, event="labeled",
+                                   event_label="gate/matrix-passed", event_head="head1")
+        self.assertEqual(st["gate/matrix-passed"], {"sha": "head1", "tree": "t1"})
+        self.assertEqual(getattr(fake, "listed", []), [])
+
+    def test_baselines_that_cannot_be_told_at_bind_leave_no_record_and_an_error_is_not_swallowed(self):
+        fake = Fake(trees={"head1": "t1"})                      # own_snapshots: None
+        _, fail, st, _ = self.ev(fake, {}, event="labeled", event_label=self.S, event_head="head1")
+        self.assertEqual((fail, st[self.S]), ([], {"sha": "head1", "tree": "t1"}))
+        fake = Fake(trees={"head1": "t1"}); fake.baselines = {"head1": RuntimeError("HTTP 502")}
+        with self.assertRaises(RuntimeError):                    # as an unreadable tree at the same place: the run is red, re-run it
+            self.ev(fake, {}, event="labeled", event_label=self.S, event_head="head1")
+
+    def test_a_record_over_the_cap_is_not_kept_and_says_so(self):
+        big = {f"tests/e2e/{'s' * 60}.spec.ts-snapshots/{i:03d}-{'n' * 40}.png": "b" * 40 for i in range(299)}
+        self.assertLess(len(json.dumps(big)), mg.SNAPS_CAP)      # 299 changed baselines fit (a list of renames can be twice as long: not kept)
+        self.assertIn("snaps", mg.with_snaps({"sha": "h", "tree": "t"}, big))
+        with mock.patch.object(mg, "SNAPS_CAP", len(json.dumps(big)) - 1), mock.patch("sys.stdout", new_callable=io.StringIO) as out:
+            self.assertEqual(mg.with_snaps({"sha": "h", "tree": "t", "snaps": {"old": "x"}}, big), {"sha": "h", "tree": "t"})
+        self.assertIn("299 baselines", out.getvalue())
+        with mock.patch.object(mg, "SNAPS_CAP", len(json.dumps(big))), mock.patch("sys.stdout", new_callable=io.StringIO):
+            self.assertIn("snaps", mg.with_snaps({"sha": "h", "tree": "t"}, big))   # exactly the cap fits
+        self.assertEqual(mg.with_snaps({"sha": "h", "tree": "t", "snaps": {"old": "x"}}, None), {"sha": "h", "tree": "t"})
+        # a record of exactly the cap, in a state with every other entry the gate writes, still fits a comment
+        full = {"p" * (mg.SNAPS_CAP - len(json.dumps({"": "b" * 40}))): "b" * 40}
+        self.assertEqual(len(json.dumps(full)), mg.SNAPS_CAP)
+        # the cap is on the text as written: a `>` in a path takes six characters there
+        wide = {">" * ((mg.SNAPS_CAP - len(json.dumps({"": "b"}))) // 6): "b"}
+        self.assertIn("snaps", mg.with_snaps({"sha": "h", "tree": "t"}, wide))
+        with mock.patch("sys.stdout", new_callable=io.StringIO):
+            self.assertNotIn("snaps", mg.with_snaps({"sha": "h", "tree": "t"}, {">" + next(iter(wide)): "b"}))
+        sha, state = "0" * 40, {}
+        for name in (*mg.MATRIX_RUNS, mg.LABEL_SNAP):
+            state[name] = {"sha": sha, "tree": sha}
+        state[mg.LABEL_SNAP] = mg.with_snaps(state[mg.LABEL_SNAP], full)
+        state.update({mg.AUTO_NA: sha, mg.HAND_NA: sha})
+        self.assertIn("snaps", state[mg.LABEL_SNAP])
+        self.assertLessEqual(len(mg.render_state(state)), mg.COMMENT_MAX)
+
+    def test_a_replayed_labeled_run_never_replaces_the_record(self):
+        clean = {"sha": "head1", "tree": "t1", "snaps": {SNAP: "b1"}}
+        # A: the lower PR was rewritten, then the `labeled` run of the same head is re-run: the live base gives a polluted list
+        fake = Fake(trees={"head1": "t1"}); fake.baselines = {"head1": {SNAP: "b1", self.LOWER: "old"}}
+        _, _, st, _ = self.ev(fake, {self.S: dict(clean)}, event="labeled", event_label=self.S, event_head="head1", replay=True)
+        self.assertEqual((st[self.S], getattr(fake, "listed", [])), (clean, []))
+        # ... a first attempt on that head is the owner's new look (the label taken off and set again): bound anew
+        _, _, st, _ = self.ev(fake, {self.S: dict(clean)}, event="labeled", event_label=self.S, event_head="head1")
+        self.assertEqual((st[self.S]["snaps"], fake.listed), ({SNAP: "b1", self.LOWER: "old"}, [("head1", "dev")]))
+        # an empty record is a record: a replay keeps it
+        fake = Fake(trees={"head1": "t1"}); fake.baselines = {"head1": {self.LOWER: "old"}}
+        _, _, st, _ = self.ev(fake, {self.S: {"sha": "head1", "tree": "t1", "snaps": {}}}, event="labeled", event_label=self.S, event_head="head1", replay=True)
+        self.assertEqual((st[self.S]["snaps"], getattr(fake, "listed", [])), ({}, []))
+        # B: the record moved on to head1 after an accepted rebase; the old `labeled` run (payload head0) is re-run
+        fake = Fake(trees={"head0": "t0", "head1": "t1"}); fake.baselines = {"head0": {SNAP: "b1", self.LOWER: "old"}}
+        _, _, st, _ = self.ev(fake, {self.S: dict(clean)}, event="labeled", event_label=self.S, event_head="head0", replay=True)
+        self.assertEqual(st[self.S], clean)
+        # a first attempt for another head is the owner's new look: bound anew (and then checked against the live head)
+        fake = Fake(own=[], trees={"head0": "t0", "head1": "t1"}); fake.baselines = {"head0": {SNAP: "b0"}, "head1": {SNAP: "b0"}}
+        _, _, st, _ = self.ev(fake, {self.S: dict(clean)}, event="labeled", event_label=self.S, event_head="head0")
+        self.assertEqual(st[self.S]["snaps"], {SNAP: "b0"})
+        # a replay with nothing recorded (the first attempt was cancelled before it wrote) binds: late, but not worse than before
+        fake = Fake(trees={"head1": "t1"}); fake.baselines = {"head1": {SNAP: "b1"}}
+        _, _, st, _ = self.ev(fake, {self.S: {"sha": "head1", "tree": "t1"}}, event="labeled", event_label=self.S, event_head="head1", replay=True)
+        self.assertEqual(st[self.S], clean)
+
+    def test_an_old_baseline_put_back_over_the_bases_newer_one_is_not_covered(self):
+        # approved with SNAP=b1; the base gets SNAP=b2 and the PR takes it (a merge, or a rebase after its commit landed and the
+        # base moved on): the PR no longer changes SNAP. A force-push that puts b1 back over b2 needs the owner's look.
+        for step2 in (dict(own=["src/a.ts"], trees={"head1": "t1"}), dict(trees={"head1": "t0"})):   # a walked merge; the same tree
+            fake = Fake(**step2); fake.baselines = {"head1": {}}
+            rm, _, st, _ = self.ev(fake, {self.S: {"sha": "head0", "tree": "t0", "snaps": {SNAP: "b1"}}})
+            self.assertEqual((rm, st[self.S]["snaps"]), ([], {}), step2)
+            fake = Fake(own=None, trees={"head2": "t2"}); fake.baselines = {"head1": {}, "head2": {SNAP: "b1"}}
+            rm, _, _, out = self.ev(fake, st, sha="head2")
+            self.assertEqual(rm, [self.S], step2)
+            self.assertIn("differs from the approved head", out)
+
+    def test_a_head_that_cannot_be_listed_at_a_re_bind_drops_the_record(self):
+        # approved with SNAP=b1; one push takes the base's SNAP=b2 and is too large to list: the record must not stay as it was,
+        # or a force-push that drops the large commit and puts b1 back would match it
+        for step2 in (dict(own=["src/a.ts"], trees={"head1": "t1"}), dict(trees={"head1": "t0"})):
+            fake = Fake(**step2)                                  # own_snapshots(head1): None
+            rm, _, st, _ = self.ev(fake, {self.S: {"sha": "head0", "tree": "t0", "snaps": {SNAP: "b1"}}})
+            self.assertEqual((rm, "snaps" in st[self.S]), ([], False), step2)
+            fake = Fake(own=None, trees={"head2": "t2"}); fake.baselines = {"head2": {SNAP: "b1"}}   # head1 still cannot be listed
+            rm, _, _, out = self.ev(fake, st, sha="head2")
+            self.assertEqual(rm, [self.S], step2)
+            self.assertIn("the baselines to compare cannot be listed", out)
+
+    def test_a_record_only_narrows_what_a_rewritten_history_keeps(self):
+        # the rule of the family (three review rounds of #175 each found a path where the record kept what the gate removed
+        # before #138): with a record the approval is kept only if it is kept without one, and only if every baseline of the
+        # new head is in the record with its blob. Every combination of record, old list and new list over two paths.
+        paths, vals, absent = (SNAP, self.LOWER), ("b1", "b2", None), object()
+        dicts = [{p: v for p, v in zip(paths, pick) if v is not absent}
+                 for pick in ((a, b) for a in (*vals, absent) for b in (*vals, absent))]
+        self.assertEqual(len(dicts), 16)
+        n = kept = 0
+        for rec in dicts:
+            for was in (*dicts, None):
+                for now in (*dicts, None):
+                    def keeps(entry):
+                        fake = Fake(own=None, trees={"head1": "t1"}); fake.baselines = {"head0": was, "head1": now}
+                        return self.ev(fake, {self.S: entry})[0] == []
+                    with_rec = keeps({"sha": "head0", "tree": "t0", "snaps": dict(rec)})
+                    without = keeps({"sha": "head0", "tree": "t0"})
+                    in_rec = now is not None and all(p in rec and rec[p] == b for p, b in now.items())
+                    self.assertEqual(with_rec, without and in_rec, (rec, was, now))
+                    n += 1; kept += with_rec
+        self.assertEqual(n, 16 * 17 * 17)
+        self.assertGreater(kept, 0)   # the rule is not «never»: a plain rebase keeps the approval
+
+    def test_the_approved_head_must_still_be_listed_for_a_record_to_count(self):
+        # the base took the PR's commit with SNAP=b1 and moved on to b2; a force-push puts b1 back. The record alone says b1
+        # and would keep it; the approved head listed against the new base no longer changes SNAP (or cannot be listed).
+        for was in ({}, None):
+            fake = Fake(own=None, trees={"head1": "t1"}); fake.baselines = {"head0": was, "head1": {SNAP: "b1"}}
+            self.assertEqual(self.ev(fake, {self.S: {"sha": "head0", "tree": "t0", "snaps": {SNAP: "b1"}}})[0], [self.S], was)
+
+    def test_the_record_moves_with_the_binding(self):
+        rec = {SNAP: "b1"}
+        # the same tree under a new sha: the record keeps what the PR still changes there
+        # (None: the record is dropped, since it could name a baseline the PR gave up in that very push)
+        gone = "e2e/x-snapshots/gone.png"
+        for now, want in (({SNAP: "b1", self.LOWER: "old"}, rec), (None, None), ({}, {}), ({SNAP: "b2"}, {}), ({SNAP: "b1", gone: "b9"}, rec)):
+            fake = Fake(trees={"head1": "t0"}); fake.baselines = {"head1": now}
+            _, _, st, _ = self.ev(fake, {self.S: {"sha": "head0", "tree": "t0", "snaps": dict(rec)}})
+            self.assertEqual((st[self.S], fake.listed), (mg.with_snaps({"sha": "head1", "tree": "t0"}, want), [("head1", "dev")]), now)
+        # ... an API error of that list leaves the entry on the old head (waiting), so the re-run shrinks the record
+        fake = Fake(trees={"head1": "t0"}); fake.baselines = {"head1": RuntimeError("HTTP 502")}
+        was = {"sha": "head0", "tree": "t0", "snaps": dict(rec)}
+        rm, fail, st, _ = self.ev(fake, {self.S: dict(was)})
+        self.assertEqual((rm, st[self.S]), ([], was))
+        self.assertIn("not re-checked on this head (RuntimeError: HTTP 502)", fail[0])
+        fake = Fake(own=["src/a.ts"], trees={"head1": "t1"}); fake.baselines = {"head1": RuntimeError("HTTP 502")}
+        rm, fail, st, _ = self.ev(fake, {self.S: dict(was)})   # the walked re-bind: the same rule
+        self.assertEqual((rm, st[self.S], len(fail)), ([], was, 1))
+        # ... and an entry without a record stays without one there, nothing listed
+        fake = Fake(trees={"head1": "t0"}); fake.baselines = {"head1": dict(rec)}
+        _, _, st, _ = self.ev(fake, {self.S: {"sha": "head0", "tree": "t0"}})
+        self.assertEqual((st[self.S], getattr(fake, "listed", [])), ({"sha": "head1", "tree": "t0"}, []))
+        # own commits walked, none touched a baseline: the same rule; the record never grows
+        for now, want in (({SNAP: "b1", self.LOWER: "old"}, rec), (None, None), ({}, {}), ({SNAP: "b2"}, {})):
+            fake = Fake(own=["src/a.ts"], trees={"head1": "t1"}); fake.baselines = {"head1": now}
+            _, _, st, _ = self.ev(fake, {self.S: {"sha": "head0", "tree": "t0", "snaps": dict(rec)}})
+            self.assertEqual((st[self.S], fake.listed), (mg.with_snaps({"sha": "head1", "tree": "t1"}, want), [("head1", "dev")]), now)
+        # a removal the PR gave up leaves the record too: removing the baseline again by a force-push is not covered
+        for step2 in (dict(own=["src/a.ts"], trees={"head1": "t1"}), dict(trees={"head1": "t0"})):
+            fake = Fake(**step2); fake.baselines = {"head1": {SNAP: "b1"}}
+            _, _, st, _ = self.ev(fake, {self.S: {"sha": "head0", "tree": "t0", "snaps": {gone: None, SNAP: "b1"}}})
+            self.assertEqual(st[self.S]["snaps"], rec, step2)
+            fake = Fake(own=None, trees={"head2": "t2"}); fake.baselines = {"head1": {SNAP: "b1"}, "head2": {gone: None, SNAP: "b1"}}
+            self.assertEqual(self.ev(fake, st, sha="head2")[0], [self.S], step2)
+            # ... and a removal the PR still makes stays in the record: the next plain rebase keeps the approval
+            both = {gone: None, SNAP: "b1"}
+            fake = Fake(**step2); fake.baselines = {"head1": dict(both)}
+            _, _, st, _ = self.ev(fake, {self.S: {"sha": "head0", "tree": "t0", "snaps": dict(both)}})
+            self.assertEqual(st[self.S]["snaps"], both, step2)
+        # an empty record is a record: a walked push does not replace it with the live list
+        fake = Fake(own=["src/a.ts"], trees={"head1": "t1"}); fake.baselines = {"head1": {self.LOWER: "old"}}
+        _, _, st, _ = self.ev(fake, {self.S: {"sha": "head0", "tree": "t0", "snaps": {}}})
+        self.assertEqual(st[self.S]["snaps"], {})
+        # ... and an entry without a record takes the live head's there
+        fake = Fake(own=["src/a.ts"], trees={"head1": "t1"}); fake.baselines = {"head1": {SNAP: "b1"}}
+        _, _, st, _ = self.ev(fake, {self.S: {"sha": "head0", "tree": "t0"}})
+        self.assertEqual((st[self.S], fake.listed), ({"sha": "head1", "tree": "t1", "snaps": rec}, [("head1", "dev")]))
+        # an accepted rebase: the record becomes the new head's list (a baseline dropped by the rebase leaves it)
+        fake = Fake(own=None, trees={"head1": "t1"}); fake.baselines = {"head0": {SNAP: "b1", gone: None}, "head1": {SNAP: "b1"}}
+        _, _, st, _ = self.ev(fake, {self.S: {"sha": "head0", "tree": "t0", "snaps": {SNAP: "b1", gone: None}}})
+        self.assertEqual((st[self.S], fake.listed), ({"sha": "head1", "tree": "t1", "snaps": rec}, [("head0", "dev"), ("head1", "dev")]))
+        # own commits touched a baseline: removed, as before
+        fake = Fake(own=[SNAP], trees={"head1": "t1"})
+        self.assertEqual(self.ev(fake, {self.S: {"sha": "head0", "tree": "t0", "snaps": dict(rec)}})[0], [self.S])
+
+    def test_state_keeps_a_well_formed_record_of_the_snapshot_entry_only(self):
+        ok = {"sha": "h", "tree": "t", "snaps": {SNAP: "b1", "e2e/x-snapshots/gone.png": None}}
+        st = mg.normalize_state({self.S: dict(ok), "gate/matrix-passed": dict(ok)})
+        self.assertEqual(st[self.S], ok)
+        self.assertEqual(st["gate/matrix-passed"], {"sha": "h", "tree": "t"})
+        self.assertEqual(mg.parse_state(mg.render_state(st)), st)
+        self.assertEqual(mg.normalize_state({self.S: {"sha": "h", "tree": "t", "snaps": {}}})[self.S]["snaps"], {})
+        for bad in ([SNAP], "x", 3, {SNAP: 1}, {SNAP: ["b"]}, {1: "b"}):
+            self.assertEqual(mg.normalize_state({self.S: {"sha": "h", "tree": "t", "snaps": bad}})[self.S], {"sha": "h", "tree": "t"}, bad)
 
     def test_snapshot_approval_waits_when_listing_the_baselines_errors(self):
         rm, fail, st, _ = self.rebased({"head0": RuntimeError("HTTP 502"), "head1": {SNAP: "b1"}})
@@ -1852,6 +2086,9 @@ class Gate(unittest.TestCase):
         self.assertEqual(mg.parse_state(mg.render_state(old)),
                          {"gate/matrix-passed": {"sha": "abc", "tree": None}, mg.AUTO_NA: "h"})
         self.assertEqual(mg.parse_state("<!-- merge-gate-state garbage -->"), {})
+        odd = {"gate/snapshots-approved": {"sha": "def", "tree": "t", "snaps": {"e2e/a-snapshots/x --> y.png": "b1", "e2e/a-snapshots/>.png": None}}}
+        body = mg.render_state(odd)                       # a path that would end the HTML comment early
+        self.assertEqual((mg.parse_state(body), body.count("-->")), (odd, 1))
 
     def test_unlabeled_drops_the_state_entry(self):
         _, _, st = mg.evaluate(Fake(), pull(["gate/matrix-not-needed", "gate/review-passed"]), ["src/a.ts"], REVIEW_OK,
@@ -1887,6 +2124,28 @@ class SnapshotApproval(unittest.TestCase):
         return gh, code, out
 
     ON = ["gate/snapshots-approved", "gate/matrix-passed", "gate/review-passed"]
+
+    def test_a_timeline_bind_records_the_baselines_and_the_next_run_keeps_them(self):
+        # #138. Left open on purpose: this bind is late, so after a rewritten base it records what a recomputation would give.
+        with mock.patch.object(self.Rec, "baselines", {"head1": {SNAP: "b1"}, "head2": {SNAP: "b1", "e2e/l-snapshots/lower.png": "old"}}):
+            gh, code, _ = self.gate(self.ON, trees={"head1": "t1", "head2": "t2"})
+            want = {"sha": "head2", "tree": "t2", "snaps": {SNAP: "b1"}}   # bound to head1 with its list, re-bound to the live head: the record does not grow
+            self.assertEqual((code, gh.written[-1][self.S], gh.listed), (0, want, [("head1", "dev"), ("head2", "dev")]))
+            again, code, _ = self.gate(self.ON, state={self.S: want}, trees={"head1": "t1", "head2": "t2"})
+            self.assertEqual((code, again.written[-1][self.S], getattr(again, "listed", [])), (0, want, []))   # unchanged, nothing listed
+
+    def test_a_rerun_of_the_labeled_run_is_told_apart_by_its_attempt(self):
+        clean = {"sha": "head2", "tree": "t2", "snaps": {SNAP: "b1"}}
+        env = {"EVENT": "labeled", "EVENT_LABEL": self.S, "EVENT_HEAD_SHA": "head1"}
+        both = {SNAP: "b1", "e2e/l-snapshots/lower.png": "old"}
+        with mock.patch.object(self.Rec, "baselines", {"head1": both, "head2": both}):
+            for attempt, kept in (("2", True), ("3", True), ("1", False), (None, False)):
+                e = dict(env, **({"GITHUB_RUN_ATTEMPT": attempt} if attempt else {}))
+                with mock.patch.dict(os.environ, e):
+                    os.environ.pop("GITHUB_RUN_ATTEMPT", None) if attempt is None else None
+                    gh, _, _ = self.gate(self.ON, state={self.S: dict(clean)}, trees={"head1": "t1", "head2": "t2"})
+                # a re-run leaves the record; a first attempt for another head binds anew (to head1, then re-bound to the live head)
+                self.assertEqual("e2e/l-snapshots/lower.png" not in gh.written[-1][self.S]["snaps"], kept, attempt)
 
     def test_no_record_and_a_push_without_baselines_keeps_it_and_rebinds(self):
         gh, code, _ = self.gate(self.ON)
@@ -1956,6 +2215,12 @@ class SnapshotApproval(unittest.TestCase):
             self.assertEqual((gh.removed, gh.added, code), ([], (), 1))
             self.assertIn("waiting: `gate/snapshots-approved` not re-checked on this head (RuntimeError: HTTP 502)", out)
             self.assertEqual(gh.written[-1].get(self.S, {}).get("sha"), "head1" if state else None)  # not re-bound
+
+    def test_no_record_and_baselines_that_cannot_be_read_at_the_timeline_bind_wait_with_the_label_kept(self):
+        with mock.patch.object(self.Rec, "baselines", {"head1": RuntimeError("HTTP 502")}):
+            gh, code, out = self.gate(self.ON, trees={"head1": "t1", "head2": "t2"})
+        self.assertEqual((gh.removed, code), ([], 1))
+        self.assertIn("waiting: `gate/snapshots-approved` not re-checked on this head (RuntimeError: HTTP 502)", out)
 
     def test_no_record_and_a_lagging_or_unreadable_timeline_waits_with_the_label_kept(self):
         for tl, why in (([self.TIMELINE[1]],"`labeled` event is not on the timeline yet"), (RuntimeError("HTTP 502"), "timeline unreadable")):
