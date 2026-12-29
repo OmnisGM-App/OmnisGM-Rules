@@ -10,11 +10,13 @@ author removes it before a push). workflow_dispatch
 stays for replays and `force`. Each round is a full auto-review round (6–8 agents), so the price of every
 push before the label is a whole round, not "a minute": batch the fixes, push once.
 
-The original defects run out by round three or four; after that review picks apart fix prose and promises in comments.
-
 ## Order of responding to a round
 
-1. **Decision list first, code second.** For every finding — one of three: «чиню» (fixing), «не чиню:
+1. **Fix plan and critic first, then the decision list, then code.** A round with a ❗ gets a written fix plan: the
+   cause behind each finding, one fix per cause, its twins, the scenarios and decisions of earlier rounds it touches, its
+   test and mutant. The agent `omnisgm:plan-critic` reads it, its findings are applied, and a PR comment says
+   «fix plan passed through a critic agent, N critic rounds», or «no fix plan: reason» (no edit; none with `gate/review-passed`).
+   In the list, for every finding — one of three: «чиню» (fixing), «не чиню:
    причина в одну строку» (not fixing: one-line reason), «отдельной ишьёй #N» (separate issue #N). The list goes to the PR thread as ONE comment before
    the edits. «Не чиню» is legitimate for remarks, for medium ones, and for a ❗ too when the argument is
    substantive and stands in the thread (a grep, a run, the producer that does not exist).
@@ -24,18 +26,15 @@ The original defects run out by round three or four; after that review picks apa
    (`workflow_dispatch` of claude-review.yml with `force`: without it the run finds no new commits and
    re-checks nothing) when there is nothing to push.
 2. **One push per round — without asking.** All edits of the round go into one push: the round's commit, plus a
-   fix commit when the self-check of `authoring-pitfalls.md` rule 26 finds a problem. A second push
-   for "also fixed a comment" is another full round (every push without `gate/review-passed` is reviewed).
+   fix commit when the self-check of `authoring-pitfalls.md` rule 26 finds a problem.
    Fix-round commits, the push, the PR body update and the thread replies need no confirmation («пуш сразу как пофиксил, не жди одобрения»). New work does not ask either: the first commit of a
    feature, the branch and the PR are the agent's own. Confirmation stays for the owner's
    `gate/snapshots-approved` on a PR with changed baselines (`merge-gate.md`, "How to merge"), a push to the
    default branch outside a PR (in a repo with a release branch the release starts on the owner's word), a
    deploy run by hand where the repo's CLAUDE.md does not grant it, and any external post. Merging a ready PR
    per `merge-gate.md`, with the deploy that merge triggers, is the agent's own.
-2a. **Re-walk the scenario ledger before the push** and fix the twin of
-   every fix (`authoring-pitfalls.md` rule 21): a round that repairs only the named place and breaks a previous round's scenario is
-   the most expensive round of all. In a stack the twin is also looked for in the PRs above and fixed
-   there before their review.
+2a. **Before the push re-walk the scenario ledger** and fix the twins (`authoring-pitfalls.md` rule 21; in a stack
+   also in the PRs above, before their review).
 3. **Fix code, not prose.** The response to a finding is a code or test edit, or an argument in the thread.
    Do not add an explanatory comment to the code: every promise phrase ("a test guards this",
    "the only place", "guarantees", "cannot happen") is a candidate finding
@@ -46,7 +45,7 @@ The original defects run out by round three or four; after that review picks apa
    in the thread, do not commit the test.
 5. **PR body and the «Проверено» (Verified) block — from the final head, once.** Strict order: code →
    run → body. Any code push after the snapshot makes the block stale (`authoring-pitfalls`
-   item 4), and review will catch it. Do not re-snapshot while there are no new commits.
+   item 4), and review will catch it.
 6. **Remarks do not spawn a round.** They are fixed in the same commit as ❗ and medium ones, or
    deferred with a word in the thread. A round with no ❗ sets `gate/review-passed` and that is the PR ready
    for the gate; the mediums and remarks taken as «чиню» go into one push, each as its thread describes
