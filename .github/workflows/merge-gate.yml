@@ -16,7 +16,7 @@ name: Merge gate
 # OLDEST check suite of the app on that SHA, and a later run of the same workflow (the `labeled` one)
 # supersedes that suite in the merge box together with the verdict inside it — "Merge gate — Expected,
 # waiting" on Table#1241 with a green record in the API; a shared head (Table#1227) hid it the same way.
-# The `gate/*` labels, who sets them and the merge method: `.claude/rules/merge-gate.md` (same template family).
+# The labels, who sets them and the merge method: `.claude/rules/merge-gate.md` (same template family).
 #   gate/snapshots-approved — required when the PR changes screenshot baselines;
 #                             set by a HUMAN (the owner) only, never by an agent.
 #   gate/matrix-passed      — the full Playwright matrix is green on the current head;
@@ -38,7 +38,7 @@ name: Merge gate
 # a push on purpose: it is the receipt of a 0 ❗ round, and a round costs ~$6 (review-response.md).
 # Exemptions: dependabot PRs are not reviewed (the matrix label comes from dependabot.yml); release
 # PRs (`release/*` → `master`, Table only — a repo without a release branch never matches)
-# are promotions of an already-gated branch (matrix label only). Template-copy PRs (`sync/templates-*` or labelled
+# are promotions of an already-gated branch: a matrix label (not the partial one) and `release/smoke`. Template-copy PRs (`sync/templates-*` or labelled
 # `plugin-copy`, opened by claude-plugins sync-templates.yml, into the default branch) need no labels when every
 # changed file is a copy equal to its template on claude-plugins master outside the repo's settings lines — the
 # script compares the texts itself with TEMPLATES_TOKEN (owner's decisions 2026-11-08 and 2026-11-10, claude-plugins#45). The token is read-only on claude-plugins: like the rest of the
