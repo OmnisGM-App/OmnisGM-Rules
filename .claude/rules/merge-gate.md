@@ -86,16 +86,16 @@ so the verdict never waits for it. It runs `run_pr_checks.py` once per check gro
 3. `gate/matrix-passed` only after the full matrix on the exact head you label, with the numbers
    in the PR body, and only under "Failed and flaky tests" below; a targeted run is not the matrix. `gate/matrix-partial`: the same for
    the selected tests plus the targeted run, maps unchanged; only a full matrix carries over to a release. `gate/matrix-not-needed` only when
-   no UI file is in the diff and the PR body (or the gate's summary) says so. Two release-only exceptions (Table), each because the labelled head has the TREE the matrix ran on: (a) the matrix of the
+   no UI file is in the diff and the PR body (or the gate's summary) says so. Two release-only exceptions (Table), the labelled head having the matrix TREE, root `release-notes/` aside: (a) the matrix of the
    last feature PR counts for the `dev` head when that PR's head contained the `dev` it was squash-merged
    on or, for the top of a merged stack, has its squash's tree, and nothing matrix-relevant landed after it (after the FIXME carry-over below, the release
-   body names that PR's `<matrix head>`); (b) a release cut as a commit with a `dev`
-   head's tree (Table: `master` merged into it, its tree kept) carries that head's matrix. The PR body names the matrix head and why it carries over.
-   A third carry-over, for flaky tests: the
+   body names that PR's `<matrix head>`); (b) a release cut with a `dev`
+   head's tree (Table: `master` merged into it, tree kept; notes commits on top) carries that head's matrix. The PR body names the matrix head and why it carries over.
+   Third carry-over, for flakes: the
    `// FIXME(#N)` lines of "Failed and flaky tests" are written after the run, so they land in a commit the
    matrix never saw. When `git diff <matrix head> <live head>` consists only of comment lines inside the repo's
    Playwright test directory (no spec logic, baseline or product file), the matrix of `<matrix head>` counts for the
-   live head; the PR body names both SHAs. So do the maps that run wrote, as written. Anything else in that diff means a new matrix. A fourth: a lower PR of a stack, its head an ancestor of the matrix head (`--stack`, "Stacked PRs"). The whole step —
+   live head; the PR body names both SHAs. So do the maps that run wrote, as written. Anything else there means a new matrix. A fourth: a lower PR of a stack, its head an ancestor of the matrix head (`--stack`, "Stacked PRs"). The whole step —
    preconditions, run, numbers, label, carry-over — is the skill `omnisgm-matrix` of the omnisgm plugin
    (`matrix_run.sh <PR#> [--stack] [--carry <matrix head>]`, configured by the repo's `.claude/matrix.json`), not hand-run commands.
 4. The gate is a status check, not a reviewer: a green gate is the condition, "How to merge" below says who
