@@ -30,7 +30,7 @@ push before the label is a whole round, not "a minute": batch the fixes, push on
    Fix-round commits, the push, the PR body update and the thread replies need no confirmation («пуш сразу как пофиксил, не жди одобрения»). New work does not ask either: the first commit of a
    feature, the branch and the PR are the agent's own. Confirmation stays for the owner's
    `gate/snapshots-approved` on a PR with changed baselines (`merge-gate.md`, "How to merge"), a push to the
-   default branch outside a PR (in a repo with a release branch the release starts on the owner's word), a
+   default branch outside a PR (in a repo with a release branch a release PR merges only on the owner's word for it), a
    deploy run by hand where the repo's CLAUDE.md does not grant it, and any external post. Merging a ready PR
    per `merge-gate.md`, with the deploy that merge triggers, is the agent's own.
 2a. **Before the push re-walk the scenario ledger** and fix the twins (`authoring-pitfalls.md` rule 21; in a stack

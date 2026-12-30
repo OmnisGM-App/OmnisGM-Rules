@@ -159,9 +159,9 @@ class ReviewPause(unittest.TestCase):
         self.assertIn("does not count", out.getvalue())
 
     def test_exempt_prs_get_no_marker(self):
-        for kw in ({"author": "dependabot[bot]"}, {"head": "release/2026-11-19", "base": "master"}):
+        for kw, want in (({"author": "dependabot[bot]"}, 0), ({"head": "release/2026-11-19", "base": "master"}, 1)):   # the release waits for its smoke
             gh, code, _ = self.gate([], **kw)
-            self.assertEqual((code, gh.added), (0, ()), kw)
+            self.assertEqual((code, gh.added), (want, ()), kw)
 
     def test_the_other_labels_still_hold_during_a_pause(self):
         gh = Recorder(pull([]))
@@ -1338,12 +1338,13 @@ class Gate(unittest.TestCase):
 
     def test_a_release_needs_the_full_matrix_not_a_partial_one(self):
         p = pull(["gate/matrix-partial"], head="release/2026-12-02", base="master")
-        _, fail, _ = mg.evaluate(Fake(), p, ["src/a.ts"], [], {"gate/matrix-partial": "head1"})
+        p["labels"].append({"name": "release/smoke"})
+        _, fail, _ = mg.evaluate(Fake(), p, ["src/a.ts"], [], {"gate/matrix-partial": "head1", "release/smoke": "head1"})
         self.assertEqual(len(fail), 1)
         self.assertTrue(fail[0].startswith(mg.WAIT))
         self.assertIn("a release needs the full matrix", fail[0])
-        _, fail, _ = mg.evaluate(Fake(), pull(["gate/matrix-passed"], head="release/2026-12-02", base="master"), ["src/a.ts"], [],
-                                 {"gate/matrix-passed": "head1"})
+        _, fail, _ = mg.evaluate(Fake(), pull(["gate/matrix-passed", "release/smoke"], head="release/2026-12-02", base="master"), ["src/a.ts"], [],
+                                 {"gate/matrix-passed": "head1", "release/smoke": "head1"})
         self.assertEqual(fail, [])
 
     def test_no_labels_lists_each_missing_requirement(self):
@@ -1731,9 +1732,10 @@ class Gate(unittest.TestCase):
             _, fail, _ = mg.evaluate(Fake(), pull(["gate/matrix-not-needed"], author=login), ["package.json"], [], {})
             self.assertEqual(fail, [], login)
 
-    def test_release_pr_needs_only_the_matrix_label(self):
+    def test_release_pr_needs_the_matrix_label_and_the_smoke(self):
         files = [SNAP, "src/a.ts"]
-        _, fail, _ = mg.evaluate(Fake(), pull(["gate/matrix-not-needed"], head="release/2026-10-20-1", base="master"), files, [], {})
+        _, fail, _ = mg.evaluate(Fake(), pull(["gate/matrix-not-needed", "release/smoke"], head="release/2026-10-20-1", base="master"), files, [],
+                                 {"release/smoke": {"sha": "head1", "tree": "t1"}})
         self.assertEqual(fail, [])
         for head in ("dev", "feat/x"):  # dev -> master is a feature PR since 2026-10-23: release/* only
             _, fail, _ = mg.evaluate(Fake(), pull(["gate/matrix-not-needed"], head=head, base="master"), files, [], {})
@@ -2094,6 +2096,103 @@ class Gate(unittest.TestCase):
         _, _, st = mg.evaluate(Fake(), pull(["gate/matrix-not-needed", "gate/review-passed"]), ["src/a.ts"], REVIEW_OK,
                                {"gate/matrix-passed": "head1"}, event="unlabeled", event_label="gate/matrix-passed")
         self.assertEqual(st, {})
+
+
+class ReleaseSmoke(unittest.TestCase):
+    """Table#2717: a release PR merges only with `release/smoke` of its head; the label means nothing on any other PR."""
+    L = "release/smoke"
+    LABELED = {"event": "labeled", "label": {"name": "release/smoke"}, "created_at": "2026-10-20T10:00:00Z"}
+    OLD = {"event": "committed", "sha": "head1", "committer": {"date": "2026-10-20T09:00:00Z"}}
+
+    def gate(self, on=True, state=None, trees=None, timeline=(), head_ref="release/2027-01-04", base="master", matrix=True, sha="head2", **env):
+        p = pull([self.L] * on + ["gate/matrix-not-needed"] * matrix, sha=sha, base=base, head=head_ref)
+        gh = Recorder(p, state={"hand:gate/matrix-not-needed": sha, **(state or {})})
+        gh.trees, gh.timeline_events, gh.own = dict(trees or {}), timeline, []
+        with mock.patch.dict(os.environ, {"EVENT": "synchronize", "REVIEW_PAUSED": "", **env}):
+            code, out = verdict(gh, lambda: mg.run(gh, gh.pull()))
+        return gh, code, out
+
+    def test_a_release_without_the_label_waits(self):
+        for ref in ("release/2027-01-04", "release/2027-01-04-hotfix"):
+            gh, code, out = self.gate(on=False, head_ref=ref)
+            self.assertEqual((code, gh.removed), (1, []), ref)
+            self.assertIn("waiting: waiting for `release/smoke` on head head2", out)
+
+    def test_the_label_is_recorded_on_the_head_of_its_event_and_opens_the_gate(self):
+        gh, code, _ = self.gate(trees={"head2": "t2"}, EVENT="labeled", EVENT_LABEL=self.L, EVENT_HEAD_SHA="head2")
+        self.assertEqual((code, gh.written[-1][self.L]), (0, {"sha": "head2", "tree": "t2"}))
+        gh, code, _ = self.gate(state={self.L: {"sha": "head2", "tree": "t2"}})
+        self.assertEqual((code, gh.removed, gh.written[-1][self.L]), (0, [], {"sha": "head2", "tree": "t2"}))
+
+    def test_a_label_of_an_event_on_an_older_head_goes(self):
+        gh, code, out = self.gate(trees={"head1": "t1", "head2": "t2"}, EVENT="labeled", EVENT_LABEL=self.L, EVENT_HEAD_SHA="head1")
+        self.assertEqual((code, gh.removed), (1, [self.L]))
+
+    def test_only_the_labeled_event_of_this_label_binds_it(self):
+        gh, code, _ = self.gate(state={self.L: {"sha": "head1", "tree": "t1"}}, trees={"head1": "t1", "head2": "t2"},
+                                EVENT="labeled", EVENT_LABEL="gate/matrix-not-needed", EVENT_HEAD_SHA="head2")
+        self.assertEqual((code, gh.removed), (1, [self.L]))
+        gh, code, _ = self.gate(state={self.L: {"sha": "head2", "tree": "t2"}}, trees={"head1": "t1", "head2": "t2"},
+                                EVENT="unlabeled", EVENT_LABEL=self.L, EVENT_HEAD_SHA="head1")
+        self.assertEqual((code, gh.removed), (0, []))
+
+    def test_a_record_of_the_state_comment_is_normalized(self):
+        self.assertEqual(mg.normalize_state({self.L: "head1"}), {self.L: {"sha": "head1", "tree": None}})
+        self.assertEqual(mg.normalize_state({self.L: 7}), {})
+
+    def test_another_tree_takes_it_off_and_the_same_tree_keeps_it(self):
+        old = {self.L: {"sha": "head1", "tree": "t1"}}
+        gh, code, out = self.gate(state=old, trees={"head2": "t2"})   # no baseline among the changed files: not the approval's rule
+        self.assertEqual((code, gh.removed), (1, [self.L]))
+        self.assertNotIn(self.L, gh.written[-1])
+        self.assertIn("applied on head1, the live head is head2", out)
+        self.assertIn("waiting for `release/smoke`", out)
+        gh, code, _ = self.gate(state=old, trees={"head2": "t1"})
+        self.assertEqual((code, gh.removed, gh.written[-1][self.L]), (0, [], {"sha": "head2", "tree": "t1"}))
+        gh, code, _ = self.gate(state={self.L: {"sha": "head1", "tree": None}})   # unknown trees are never equal
+        self.assertEqual((code, gh.removed), (1, [self.L]))
+
+    def test_without_a_record_it_is_bound_from_the_timeline(self):
+        new = {"event": "committed", "sha": "head2", "committer": {"date": "2026-10-20T11:00:00Z"}}
+        gh, code, _ = self.gate(timeline=[self.OLD, self.LABELED], sha="head1", trees={"head1": "t1"})
+        self.assertEqual((code, gh.removed, gh.written[-1][self.L]), (0, [], {"sha": "head1", "tree": "t1"}))
+        self.assertEqual(gh.seen_ref, "release/2027-01-04")
+        gh, code, _ = self.gate(timeline=[self.OLD, self.LABELED, new], trees={"head1": "t1", "head2": "t2"})
+        self.assertEqual((code, gh.removed), (1, [self.L]))
+        gh, code, out = self.gate(timeline=[self.OLD])
+        self.assertEqual((code, gh.removed), (1, []))
+        self.assertIn("waiting: `release/smoke` not re-checked on this head (its `labeled` event is not on the timeline yet)", out)
+        gh, code, out = self.gate(timeline=[self.LABELED])
+        self.assertEqual((code, gh.removed), (1, [self.L]))
+        self.assertIn("no commit on the timeline is as old as the label", out)
+
+    def test_an_api_error_keeps_the_label_and_its_record(self):
+        old = {self.L: {"sha": "head1", "tree": "t1"}}
+        gh, code, out = self.gate(state=old, trees={"head2": RuntimeError("HTTP 502")})
+        self.assertEqual((code, gh.removed, gh.written[-1][self.L]), (1, [], old[self.L]))
+        self.assertIn("waiting: `release/smoke` not re-checked on this head (RuntimeError: HTTP 502)", out)
+
+    def test_a_label_that_is_gone_leaves_no_record(self):
+        gh, _, _ = self.gate(on=False, state={self.L: {"sha": "head2", "tree": "t2"}})
+        self.assertNotIn(self.L, gh.written[-1])
+
+    def test_an_api_error_on_the_label_event_does_not_keep_the_older_record(self):
+        gh, code, _ = self.gate(state={self.L: {"sha": "head1", "tree": "t1"}}, trees={"head2": RuntimeError("HTTP 502")},
+                                EVENT="labeled", EVENT_LABEL=self.L, EVENT_HEAD_SHA="head2")
+        self.assertEqual((code, gh.removed, gh.written[-1][self.L]), (1, [], {"sha": "head2", "tree": None}))
+
+    def test_the_matrix_label_is_still_asked_for(self):
+        _, code, out = self.gate(state={self.L: {"sha": "head2", "tree": None}}, matrix=False)
+        self.assertEqual(code, 1)
+        self.assertIn("exactly one of", out)
+        self.assertNotIn("waiting for `release/smoke`", out)
+
+    def test_it_means_nothing_on_another_pr(self):
+        for on in (True, False):
+            for base, ref in (("dev", "release/x"), ("master", "feat/x"), ("dev", "feat/x")):
+                gh, _, out = self.gate(on=on, base=base, head_ref=ref, timeline=RuntimeError("HTTP 502"))
+                self.assertEqual(gh.removed, [], (on, base, ref))
+                self.assertNotIn(self.L, out)
 
 
 class SnapshotApproval(unittest.TestCase):

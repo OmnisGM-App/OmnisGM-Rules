@@ -21,6 +21,9 @@ workflow re-runs on a label the newer run supersedes that suite in the merge box
 (Table#1241: "Merge gate — Expected, waiting" with a green record in the API); a shared head (Table#1227) hid it the
 same way. The job's own status lives in its own run and is never hidden.
 
+A release PR (`release/*` into `master`) also waits for `release/smoke` (Table#2717, `release_smoke`), head-bound too; no other PR is
+asked for it. `release/e2e` of the same PR is a mirror of a check, not a condition here: the ruleset holds the check itself.
+
 Head-bound labels are bound to a HEAD SHA, not to a time (review of Table#1179, 3 rounds: committer
 dates are the author's clock, event lists lag, queued runs get superseded; no committer date is compared anywhere). The run of the `labeled`
 event records the head from its payload in a state comment on the PR; every later run compares that
@@ -30,7 +33,7 @@ count, a conflict resolution in a baseline does; a push that leaves the baseline
 it; after a rewritten history (a rebase) it stays when every baseline the PR changes has the approved head's blob,
 `rebased_baselines`; otherwise, or when the baselines to compare cannot be listed, it goes; an API error keeps it and the run waits). Each entry is `{"sha": head, "tree": the head's tree}` (an old entry that is a bare sha string reads as
 `{"sha": s, "tree": None}`): when the head moved but its TREE equals the recorded one (a retarget or a rebase that only
-drops commits already in the base, the stacked-PR case), both labels are kept and the sha is re-bound — the code
+drops commits already in the base, the stacked-PR case), every head-bound label is kept and the sha is re-bound — the code
 the matrix ran on, and the baselines the owner looked at, are byte-for-byte the same; an unknown tree (an old entry,
 a failed read) never counts as equal, so the old rules apply. The base of the PR does not matter to any of this: a PR
 into another PR's branch (a stack) is held to the same labels as a PR into the default branch. A matrix-run label without a recorded head is reported, never guessed — fail-closed: if its `labeled` run
@@ -97,6 +100,8 @@ LABEL_MATRIX_NA = os.environ.get("LABEL_MATRIX_NA", "gate/matrix-not-needed")
 # the tests a coverage map selects, on every project (claude-plugins#123); enough for any PR but a release
 LABEL_MATRIX_PART = os.environ.get("LABEL_MATRIX_PART", "gate/matrix-partial")
 MATRIX_RUNS = (LABEL_MATRIX_OK, LABEL_MATRIX_PART)  # head-bound labels of a matrix run
+# the smoke of a release walked on stage (Table#2717): asked of a release PR only, set by the repo's own script from its evidence
+LABEL_SMOKE = os.environ.get("LABEL_SMOKE", "release/smoke")
 LABEL_REVIEW = os.environ.get("LABEL_REVIEW", "gate/review-passed")
 LABEL_REVIEW_SKIPPED = os.environ.get("LABEL_REVIEW_SKIPPED", "gate/review-skipped")
 SNAPSHOT_RE = re.compile(os.environ.get("SNAPSHOT_RE", r"(^|/)[^/]+-snapshots/"))
@@ -535,9 +540,9 @@ def bound_entry(value, snaps: bool = False) -> dict | None:
 
 
 def normalize_state(state: dict) -> dict:
-    """Head-bound entries (the matrix runs, snapshots-approved) as dicts; every other key (the gate's own markers) as is."""
+    """Head-bound entries (the matrix runs, snapshots-approved, release/smoke) as dicts; every other key (the gate's own markers) as is."""
     out = dict(state)
-    for name in (*MATRIX_RUNS, LABEL_SNAP):
+    for name in (*MATRIX_RUNS, LABEL_SNAP, LABEL_SMOKE):
         if name in out:
             entry = bound_entry(out[name], snaps=name == LABEL_SNAP)
             if entry is None:
@@ -557,7 +562,7 @@ def parse_state(body: str) -> dict:
 
 def render_state(state: dict) -> str:
     return (STATE_MARK + state_json(state) + STATE_END +
-            "\nMerge gate state: the head each `gate/*` label was applied on (written by the workflow; do not edit).")
+            "\nMerge gate state: the head each head-bound label was applied on (written by the workflow; do not edit).")
 
 
 def last_labeled_actor(events: list[dict], name: str) -> str | None:
@@ -800,6 +805,41 @@ def awaited_snapshots(pull: dict, files: list[str]) -> int:
     return 0 if is_release(pull) else sum(1 for f in files if SNAPSHOT_RE.search(f))
 
 
+def release_smoke(gh: GitHub, pull: dict, state: dict, event: str, event_label: str, event_head: str) -> tuple[bool, str | None]:
+    """`release/smoke` of a release PR (Table#2717): (take the label off, the WAIT line or None); `state` is changed in place.
+    Bound to a head like a matrix label: another tree takes it off, the same tree re-binds it. Without a record it is bound from the
+    timeline (`timeline_bound`), as the approval is: the script that sets it does nothing while the label is on, so a hand would
+    have to re-apply it. On any other PR the label means nothing and is left alone."""
+    head = pull["head"]["sha"]
+    entry = bound_entry(state.pop(LABEL_SMOKE, None))
+    if not is_release(pull):
+        return False, None
+    awaited = f"{WAIT}waiting for `{LABEL_SMOKE}` on head {head[:7]}: the smoke of the release is walked on stage (the repo's release skill)."
+    if LABEL_SMOKE not in {l["name"] for l in pull.get("labels", [])}:
+        return False, awaited
+    try:
+        if event == "labeled" and event_label == LABEL_SMOKE:
+            entry = {"sha": event_head or head, "tree": None}  # before the read: an error must not leave an older record
+            entry["tree"] = gh.tree(entry["sha"])
+        if entry is None or entry["sha"] is None:
+            bound, why, gone = timeline_bound(gh, LABEL_SMOKE, pull["head"]["ref"], head)
+            if why:
+                return False, f"{WAIT}`{LABEL_SMOKE}` not re-checked on this head ({why}) — re-run the gate."
+            if gone:
+                print(f"::notice::`{LABEL_SMOKE}` removed by the gate: {gone}.")
+                return True, awaited
+            entry = {"sha": bound, "tree": gh.tree(bound)}
+        if entry["sha"] != head and (entry["tree"] is None or gh.tree(head) != entry["tree"]):
+            print(f"::notice::`{LABEL_SMOKE}` removed by the gate: it was applied on {entry['sha'][:7]}, the live head is {head[:7]}.")
+            return True, awaited
+    except (RuntimeError, ValueError, TypeError, KeyError) as e:  # an API error: the label and its binding stay, red
+        if entry is not None:
+            state[LABEL_SMOKE] = entry
+        return False, f"{WAIT}`{LABEL_SMOKE}` not re-checked on this head ({type(e).__name__}: {str(e)[:120]}) — re-run the gate."
+    state[LABEL_SMOKE] = {**entry, "sha": head}
+    return False, None
+
+
 def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state: dict,
              event: str = "", event_label: str = "",
              event_head: str = "", replay: bool = False) -> tuple[list[str], list[str], dict]:
@@ -884,6 +924,11 @@ def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state
             state[name] = entry  # bound from the timeline to the live head
     for name in remove:
         state.pop(name, None)
+    smoke_gone, smoke_awaited = release_smoke(gh, pull, state, event, event_label, event_head)
+    if smoke_gone:
+        remove.append(LABEL_SMOKE)
+    if smoke_awaited:
+        fail.append(smoke_awaited)
     labels -= set(remove)
 
     review_ok = False

@@ -3,7 +3,7 @@
 <!-- template: claude-plugins/templates/merge-gate.md -->
 
 The ruleset of the default branch requires the `Merge gate` check
-(`.github/workflows/merge-gate.yml`), which turns `gate/*` labels into a merge condition (`snapshots-review-needed` is only a marker). This file says who may set each label and how a PR is merged.
+(`.github/workflows/merge-gate.yml`), which turns `gate/*` labels and `release/smoke` into a merge condition (`snapshots-review-needed` is only a marker). This file says who may set each label and how a PR is merged.
 
 ## The labels
 
@@ -15,21 +15,22 @@ The ruleset of the default branch requires the `Merge gate` check
 | `gate/matrix-partial` | the tests the coverage map selects are green on the current head, every project; not for a release | `matrix_run.sh` | as `gate/matrix-passed` |
 | `gate/matrix-not-needed` | the diff does not touch UI; the PR body or the gate's summary says so | the agent, the owner, or the gate per `.github/matrix-free-paths` | whoever adds UI; the gate: its own, and a hand-set one once later commits leave `matrix-free-paths` (not Dependabot's) |
 | `gate/review-passed` | the last auto-review round ended with 0 ❗ | **claude-review.yml only** | claude-review.yml on a round with ❗; anyone who wants another round (removing it starts one after a green CI) |
+| `release/smoke` | release PR only: its smoke on stage passed | the release skill's script, never a hand | the gate once the tree differs; that script |
 | `gate/review-skipped` | the owner paused the review (Actions variable `REVIEW_PAUSED` = `true`): no rounds, `gate/review-passed` is not awaited | the gate; `omnisgm-review-pause on` | `omnisgm-review-pause off` (starts a round); the gate when no pause holds (starts none) |
 
-Required: exactly one matrix label always (a release: not `gate/matrix-partial`); `gate/review-passed` unless the review is paused or the author is
+Required: exactly one matrix label always (a release: not `gate/matrix-partial`); `release/smoke` on a release PR; `gate/review-passed` unless the review is paused or the author is
 dependabot or the PR is a release (`release/*` → `master` only; `dev` → `master` needs `gate/review-passed`; the shape of a `release/*`
 head is not checked); `gate/snapshots-approved` when
 the PR changes any `*-snapshots/` file (not release PRs: approved in
 feature PRs). Dependabot gets `gate/matrix-not-needed` from `dependabot.yml`. Head-bound labels are bound to the
 head they were applied on (the gate's state comment): `gate/matrix-passed` or `gate/matrix-partial` applied on
-another head is removed. `gate/snapshots-approved` goes when the PR's own baselines changed since the approved head
+another head is removed, `release/smoke` with another tree. `gate/snapshots-approved` goes when the PR's own baselines changed since the approved head
 (a base merge's do not count, a conflict resolution in one does; after a rebase the blobs are compared) or cannot be told; otherwise it stays,
-re-bound, as both labels do on the same tree. With no head recorded (its `labeled` run was
-superseded) the gate binds it to the last commit GitHub saw before the label (its first branch check suite vs the label);
-none or a later force-push removes it; unreadable data waits. `gate/snapshots-review-needed` is only a navigation aid for the owner (find PRs awaiting a
-screenshot look), on while the PR has changed baselines and no approval. Strictly informational: never a failure, a WAIT or a block
-(the "waiting for `gate/snapshots-approved`" line is the gate's); failing to add or remove it is a notice only. It must exist in the repo. `gate/review-passed` counts only when the review workflow applied
+re-bound, as every head-bound label is on the same tree. With no head recorded (its `labeled` run was
+superseded) the gate binds it, and `release/smoke`, to the last commit GitHub saw before the label (its first branch check suite vs the label);
+none or a later force-push removes it; unreadable data waits. `gate/snapshots-review-needed` helps the owner find PRs awaiting a
+screenshot look: on while the PR has changed baselines and no approval, never a failure, a WAIT or a block;
+failing to add or remove it is a notice only. It must exist in the repo. `gate/review-passed` counts only when the review workflow applied
 it — a hand-set one is reported, ignored.
 
 **Template copies.** A `sync/templates-*` PR (label `plugin-copy`, opened by claude-plugins `sync-templates.yml`) needs no other label and gets no review round; never edit or push to it — change the template in claude-plugins and the next sync replaces the PR. The gate blocks it, with the reason, when a changed file is not a MODIFIED copy of a template (`.claude/rules/*.md` or a path of `WORKFLOW_COPIES` in `merge_gate.py`; the sync also ADDS a missing workflow copy, with the settings lines of the repo's `merge-gate.yml`) or differs from it outside the repo's settings lines (`runs-on`, `CI_CHECK`, the Node version); labels do not lift the block. A rule template a repo does not carry yet, a change of its settings lines and the wiring of a new test file into its CI go through an ordinary PR.
@@ -98,7 +99,7 @@ so the verdict never waits for it. It runs `run_pr_checks.py` once per check gro
    preconditions, run, numbers, label, carry-over — is the skill `omnisgm-matrix` of the omnisgm plugin
    (`matrix_run.sh <PR#> [--stack] [--carry <matrix head>]`, configured by the repo's `.claude/matrix.json`), not hand-run commands.
 4. The gate is a status check, not a reviewer: a green gate is the condition, "How to merge" below says who
-   merges (the agent itself; the owner's hand is only `gate/snapshots-approved` on changed baselines).
+   merges (the agent itself; the owner's are `gate/snapshots-approved` on changed baselines and the word for a release).
    Its colours: **green** = every required label holds on this head; **red** = either something is still
    awaited (the job log says `waiting: …` — a review round, a label, a label event the API has not listed yet)
    or a contradiction to fix by hand (two matrix labels, a label applied by the wrong actor, a label without a
@@ -131,24 +132,21 @@ so the verdict never waits for it. It runs `run_pr_checks.py` once per check gro
   is ready: CI and `Merge gate` green on the final head, `gate/review-passed` set by the workflow, an honest
   matrix label (the full or, not for a release, the partial matrix on this head, or `gate/matrix-not-needed` with the one-line reason in the
   body or the gate's summary), every review thread answered and resolved, no round in flight. That covers PRs that edit the gate,
-  the review workflow or the rules, and the release PR once the release skill's checklist holds (the release
-  itself still STARTS on the owner's word — that is scheduling, not approval). The owner's hand is exactly one
-  thing: `gate/snapshots-approved` on a PR with changed `*-snapshots/` baselines — a human looks at the frames
-  and confirms them in GitHub; with that label on the final head the agent merges that PR too. In
+  the review workflow or the rules, and the release PR once the release skill's checklist holds
+  AND the owner has given an explicit word for that release. Any other PR needs the owner's hand only for
+  `gate/snapshots-approved` on changed `*-snapshots/` baselines — a human confirms the frames in GitHub; then the agent merges it. In
   `claude-plugins` the same readiness criteria apply.
 - **A merge command, when the owner does give one, covers one PR**: the PR it was said about — not a stack
   whose order the reviewer suggested, not "the next one" after "merge and take the next task" (that permits
   starting the task, not merging its PR), not an "if it goes green — merge" from an earlier exchange. A PR
   that is not ready is reported as not ready, never merged on a command alone (`--admin` is never used).
-- **Squash, never `--admin`.** `gh pr merge N --squash --delete-branch --match-head-commit <sha>`, or `--auto --squash` so the
-  PR merges itself when the required checks (CI + `Merge gate`) go green. `--auto` is armed only once
+- **Squash, never `--admin`.** `gh pr merge N --squash --delete-branch --match-head-commit <sha>`, or `--auto --squash` to
+  merge on green required checks (CI + `Merge gate`). `--auto` is armed only once
   every review thread is answered and resolved and no round is running (`review-response.md`, merge
-  readiness): the checks do not know about threads. An admin merge bypasses the gate and is reserved
-  for the owner's own hand in an emergency.
+  readiness): the checks do not know about threads. An admin merge is the owner's own, in an emergency.
 - **Stacked PRs.** A slice that does not ship alone goes as a `gh stack` stack, never hand-chained branches. Open PRs as drafts; mark ready one at a time, bottom up, the next once the one below has `gate/review-passed` or `gate/review-skipped`. Each is gated as usual. One matrix runs on the top PR, `matrix_run.sh <top> --stack` copies it down. Merge the stack only whole: `gh stack merge <top> --yes --squash`, never `gh pr merge` a PR whose base is not the default branch. A retarget or rebase that only drops commits already in the base keeps `gate/review-passed` (`git range-diff`, named in the PR body).
 - **`master` is the only branch merged without squash** (Table: the release PR `release/YYYY-MM-DD` →
-  `master`, cut from the `dev` head, see CLAUDE.md "Release flow", is `--merge` so the history of `dev`
-  is kept); everything else — squash.
+  `master`, cut from the `dev` head, see CLAUDE.md "Release flow", is `--merge`: it keeps the history of `dev`); everything else — squash.
   A repo without a release branch (Rules, News) squashes every PR.
 - **A PR that edits the gate itself** (`merge-gate.yml`, `merge_gate.py`, `claude-review.yml`) runs its own version of the check, so the gate's verdict on it is self-reported: it is merged under the ordinary readiness criteria (the agent itself), the author reading its own diff with that in mind.
-- A green check on an old head is not one: after a push wait for CI and the gate on the new head.
+- A green check on an old head is none: after a push wait for CI and the gate.
