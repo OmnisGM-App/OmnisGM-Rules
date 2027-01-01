@@ -6,13 +6,20 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "attunementCondition": "By a Paladin",
       "baseItem": "Any Sword",
+      "baseWeapons": [
+        "greatsword",
+        "longsword",
+        "rapier",
+        "scimitar",
+        "shortsword"
+      ],
       "rarity": "Legendary",
       "requiresAttunement": true,
       "type": "weapon"
@@ -24,6 +31,13 @@
     "data": {
       "attunementCondition": "паладином",
       "baseItem": "любой меч",
+      "baseWeapons": [
+        "greatsword",
+        "longsword",
+        "rapier",
+        "scimitar",
+        "shortsword"
+      ],
       "rarity": "Legendary",
       "requiresAttunement": true,
       "type": "weapon"

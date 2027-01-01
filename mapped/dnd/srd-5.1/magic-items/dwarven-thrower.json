@@ -6,13 +6,16 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "attunementCondition": "By a Dwarf",
       "baseItem": "Warhammer",
+      "baseWeapons": [
+        "warhammer"
+      ],
       "rarity": "Very Rare",
       "requiresAttunement": true,
       "type": "weapon"
@@ -24,6 +27,9 @@
     "data": {
       "attunementCondition": "дварфом",
       "baseItem": "боевой молот",
+      "baseWeapons": [
+        "warhammer"
+      ],
       "rarity": "Very Rare",
       "requiresAttunement": true,
       "type": "weapon"

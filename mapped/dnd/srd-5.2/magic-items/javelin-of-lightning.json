@@ -6,12 +6,15 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Javelin",
+      "baseWeapons": [
+        "javelin"
+      ],
       "rarity": "Uncommon",
       "spells": [
         "lightning-bolt"
@@ -24,6 +27,9 @@
     "category": "magic-item",
     "data": {
       "baseItem": "копьё",
+      "baseWeapons": [
+        "javelin"
+      ],
       "rarity": "Uncommon",
       "spells": [
         "lightning-bolt"

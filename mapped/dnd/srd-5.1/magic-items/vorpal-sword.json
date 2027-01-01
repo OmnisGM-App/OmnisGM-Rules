@@ -6,12 +6,17 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Any Sword That Deals Slashing Damage",
+      "baseWeapons": [
+        "greatsword",
+        "longsword",
+        "scimitar"
+      ],
       "rarity": "Legendary",
       "requiresAttunement": true,
       "type": "weapon"
@@ -22,6 +27,11 @@
     "category": "magic-item",
     "data": {
       "baseItem": "любой меч, наносящий рубящий урон",
+      "baseWeapons": [
+        "greatsword",
+        "longsword",
+        "scimitar"
+      ],
       "rarity": "Legendary",
       "requiresAttunement": true,
       "type": "weapon"

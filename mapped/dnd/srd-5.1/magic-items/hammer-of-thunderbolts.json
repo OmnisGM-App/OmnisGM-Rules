@@ -6,12 +6,15 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Maul",
+      "baseWeapons": [
+        "maul"
+      ],
       "rarity": "Legendary",
       "type": "weapon"
     },
@@ -21,6 +24,9 @@
     "category": "magic-item",
     "data": {
       "baseItem": "молот",
+      "baseWeapons": [
+        "maul"
+      ],
       "rarity": "Legendary",
       "type": "weapon"
     },

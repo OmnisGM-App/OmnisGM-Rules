@@ -6,12 +6,13 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Any Melee Weapon",
+      "baseWeapons": "melee",
       "rarity": "Legendary",
       "requiresAttunement": true,
       "type": "weapon"
@@ -22,6 +23,7 @@
     "category": "magic-item",
     "data": {
       "baseItem": "любое оружие ближнего боя",
+      "baseWeapons": "melee",
       "rarity": "Legendary",
       "requiresAttunement": true,
       "type": "weapon"

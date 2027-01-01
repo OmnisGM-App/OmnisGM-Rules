@@ -6,12 +6,16 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Longbow or Shortbow",
+      "baseWeapons": [
+        "longbow",
+        "shortbow"
+      ],
       "rarity": "Very Rare",
       "requiresAttunement": true,
       "type": "weapon"
@@ -22,6 +26,10 @@
     "category": "magic-item",
     "data": {
       "baseItem": "длинный лук или короткий лук",
+      "baseWeapons": [
+        "longbow",
+        "shortbow"
+      ],
       "rarity": "Very Rare",
       "requiresAttunement": true,
       "type": "weapon"

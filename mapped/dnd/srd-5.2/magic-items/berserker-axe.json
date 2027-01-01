@@ -6,12 +6,17 @@
   },
   "deps": {},
   "mapper": {
-    "version": 1
+    "version": 2
   },
   "en": {
     "category": "magic-item",
     "data": {
       "baseItem": "Battleaxe, Greataxe, or Halberd",
+      "baseWeapons": [
+        "battleaxe",
+        "greataxe",
+        "halberd"
+      ],
       "rarity": "Rare",
       "requiresAttunement": true,
       "type": "weapon"
@@ -22,6 +27,11 @@
     "category": "magic-item",
     "data": {
       "baseItem": "боевой топор, большой топор или алебарда",
+      "baseWeapons": [
+        "battleaxe",
+        "greataxe",
+        "halberd"
+      ],
       "rarity": "Rare",
       "requiresAttunement": true,
       "type": "weapon"
