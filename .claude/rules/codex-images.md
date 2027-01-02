@@ -30,16 +30,15 @@ paths:
 Замерять это по проду через PageSpeed Insights не выйдет: у публичного API общая анонимная
 квота, регулярно исчерпанная (ловил 2026-09-01).
 
-**Ранбук токена codex.** Держателей токена **двое** — CI News и CI Rules, оба от одного
-локального `~/.codex/auth.json`. (Третьим был CI Table, пока там жил свой генератор портретов;
-он снесён вместе с ним — Table#403.) Прогон падает с `refresh_token_reused` / `token_revoked` /
-`401` — значит локальный перелогин обесценил токен в CI. Починка: `codex login` локально,
-затем обновить секрет в ОБОИХ репозиториях:
+**Ранбук токена codex.** Токен один на все репозитории: секрет организации `CODEX_AUTH_JSON`. У CI
+свой вход в папке `~/.codex-ci`, отдельно от локального `~/.codex`; локально под ней ничего не
+запускать. Прогон падает с `refresh_token_reused` / `token_revoked` / `401` — вход CI устарел.
+Починка (секрет с тем же именем в самом репозитории не заводить: он перекроет секрет организации):
 
 ```bash
-for r in OmnisGM-App/OmnisGM-News OmnisGM-App/OmnisGM-Rules; do
-  gh secret set CODEX_AUTH_JSON --repo $r < ~/.codex/auth.json
-done
+mkdir -p ~/.codex-ci && echo 'cli_auth_credentials_store = "file"' > ~/.codex-ci/config.toml
+CODEX_HOME=~/.codex-ci codex login
+gh secret set CODEX_AUTH_JSON --org OmnisGM-App --visibility all < ~/.codex-ci/auth.json
 ```
 
 Значение секрета не читать и не печатать — только перенаправлением из файла.
