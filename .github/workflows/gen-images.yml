@@ -140,7 +140,6 @@ jobs:
         run: node scripts/gen-images.mjs
 
       # Токен протух → отдельный код выхода 78, скрипт уже написал в summary команду починки.
-      # Здесь дублируем её в ::error, чтобы было видно в списке прогонов без захода в summary.
       - name: Explain auth failure
         if: ${{ failure() && steps.gen.outcome == 'failure' }}
         run: |

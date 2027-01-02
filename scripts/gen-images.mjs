@@ -129,6 +129,7 @@ const AUTH_FIX = [
   'CODEX_HOME=~/.codex-ci codex login',
   'gh secret set CODEX_AUTH_JSON --org OmnisGM-App --visibility all < ~/.codex-ci/auth.json',
   '```',
+  'Локальный прогон: только `codex login`, секрет организации не трогать.',
 ].join('\n');
 
 export function isAuthError(/** @type {any} */ err) {
