@@ -2163,6 +2163,15 @@ class Gate(unittest.TestCase):
             self.assertEqual(gh.merge_parent("m"), "p1")
             self.assertEqual(gh.base_tip("release/2026"), "t")
 
+    def test_commit_parents_and_open_pr_of_read_the_api(self):
+        gh = mg.GitHub("o/r", "1")
+        answers = {"repos/o/r/commits/m": {"parents": [{"sha": "p1"}, {"sha": "p2"}]}, "repos/o/r/commits/root": {},
+                   "repos/o/r/pulls?state=open&per_page=1&head=o:feat%2Flow": [{"number": 5}],
+                   "repos/o/r/pulls?state=open&per_page=1&head=o:staging": []}
+        with mock.patch.object(mg, "gh_json", side_effect=lambda path: answers[path]):
+            self.assertEqual((gh.commit_parents("m"), gh.commit_parents("root")), (["p1", "p2"], []))   # in the commit's order
+            self.assertEqual((gh.open_pr_of("feat/low"), gh.open_pr_of("staging")), (True, False))     # open only, this owner's branch
+
     def test_outcome_splits_waiting_from_contradictions(self):
         _, fail, _ = mg.evaluate(Fake(), pull(["gate/matrix-passed", "gate/matrix-not-needed"]), [SNAP], [], {"gate/matrix-passed": "head1"})
         waiting, errors = mg.split_outcome(fail)
@@ -2550,6 +2559,276 @@ class SnapshotApproval(unittest.TestCase):
             gh = self.Rec(pull(["gate/matrix-passed"]))
             mg.snap_review_label(gh, gh.pull(), [SNAP], [])
             self.assertEqual(gh.added, ("x/look",))  # the function reads the constant, not a literal
+
+
+class BaseFake(Recorder):
+    """The reads of the CI base (claude-plugins#82): `parents` {sha: [parent, …]}, `tips` {branch: sha}, `heads` the branches
+    with an open PR; every read is recorded in `asked`."""
+    def __init__(self, pull, parents=None, tips=None, heads=(), **kw):
+        super().__init__(pull, **kw)
+        self.parents, self.tips, self.heads, self.asked = dict(parents or {}), dict(tips or {}), set(heads), []
+    def state(self):
+        return (7, self._state)       # the state comment exists: a write means the state changed
+    def commit_parents(self, sha):
+        self.asked.append(("parents", sha)); return list(self.parents.get(sha, []))
+    def open_pr_of(self, ref):
+        self.asked.append(("open", ref)); return ref in self.heads
+    def base_tip(self, ref):
+        self.asked.append(("tip", ref)); return self.tips[ref]
+
+
+class CiBase(unittest.TestCase):
+    """claude-plugins#82: CI does not run again on a retarget or on a push to the branch a stacked PR is based on, so the gate
+    records the base the CI of a head was started on and is red when the live base is another one."""
+    K = mg.CI_BASE
+    M = {"m1": ["b1", "head1"]}                                   # the test merge of head1 on b1
+    REC = {"head": "head1", "ref": "dev", "sha": "b1", "run": 5}
+    LOW = {"head": "head1", "ref": "feat/low", "sha": "low1", "run": 5}
+
+    def record(self, event="synchronize", head="head1", base="dev", merge="m1", parents=None, state=None, live_base=None,
+               run="5", live="head1"):
+        gh = BaseFake(pull(base=live_base or base, sha=live), parents=self.M if parents is None else parents)
+        return gh, mg.ci_base_record(gh, gh.pull(), dict(state or {}), event, head, base, merge, run)
+
+    def test_each_event_that_starts_ci_records_the_base_of_its_own_test_merge(self):
+        for event in ("opened", "reopened", "synchronize"):
+            gh, st = self.record(event, state={"other": 1})
+            self.assertEqual(st, {"other": 1, self.K: self.REC}, event)
+            self.assertEqual(gh.asked, [("parents", "m1")], event)   # into the default branch: nothing under the first parent is read
+        self.assertEqual(set(mg.CI_EVENTS), {"opened", "reopened", "synchronize"})
+
+    def test_a_new_event_replaces_the_record_of_the_previous_head(self):
+        # whatever the run id of the old one: the ids of two heads are not compared
+        for run in ("9", "5", "1"):
+            _, st = self.record(head="head2", live="head2", merge="m2", parents={"m2": ["b2", "head2"]}, state={self.K: self.REC}, run=run)
+            self.assertEqual(st[self.K], {"head": "head2", "ref": "dev", "sha": "b2", "run": int(run)})
+
+    def test_only_the_newest_ci_event_of_the_live_head_writes(self):
+        # head1 was pushed into feat/low (run 10), the PR was retargeted to dev, then closed and reopened (run 20)
+        reopened = {self.K: {"head": "head1", "ref": "dev", "sha": "d2", "run": 20}}
+        push = {"base": "feat/low", "live_base": "dev", "parents": {"m1": ["low1", "head1"], "low1": ["low0"]}}
+        gh, st = self.record(state=reopened, run="10", **push)            # a re-run of the push's run, after the reopened one
+        self.assertEqual((st, gh.asked), (reopened, []))                  # the record stays, nothing is read
+        _, st = self.record(state=reopened, run="20", merge="m2", parents={"m2": ["d2", "head1"]})
+        self.assertEqual(st, reopened)                                    # a re-run of the recorded run writes the same values
+        _, st = self.record(state=reopened, run="30", merge="m3", parents={"m3": ["d3", "head1"]})
+        self.assertEqual(st[self.K], {"head": "head1", "ref": "dev", "sha": "d3", "run": 30})   # a newer event of this head replaces it
+        # no record of this head yet (its first run was cancelled before it wrote): any run of it records, a re-run too
+        for state in ({}, {self.K: {"head": "head0", "ref": "dev", "sha": "b0", "run": 99}}, {self.K: "junk"},
+                      {self.K: {"head": "head1", "ref": "dev", "sha": "b1"}}, {self.K: {"head": "head1", "ref": "dev", "sha": "b1", "run": "77"}}):
+            _, st = self.record(state=state, run="10", **push)
+            self.assertEqual(st[self.K], {"head": "head1", "ref": "feat/low", "sha": "low1", "run": 10}, state)
+        # a run of an older head, started or re-run after the next push, writes nothing and reads nothing
+        live2 = {self.K: {"head": "head2", "ref": "dev", "sha": "b2", "run": 20}}
+        for state in (live2, {}):
+            gh, st = self.record(state=state, run="30", live="head2")
+            self.assertEqual((st, gh.asked), (state, []), state)
+        # a run id that is not a number counts as the oldest: it records first, and never replaces a numbered record of this head
+        for run in ("", "x1", "-3", "1.5"):
+            self.assertEqual(self.record(run=run)[1][self.K], {**self.REC, "run": 0}, run)
+            self.assertEqual(self.record(run=run, state={self.K: self.REC})[1], {self.K: self.REC}, run)
+            self.assertEqual(self.record(run=run, state={self.K: {**self.REC, "run": 0}}, merge="m2", parents={"m2": ["b2", "head1"]})[1][self.K]["sha"], "b2", run)
+
+    def test_a_stacked_pr_also_records_the_head_under_the_test_merge_of_the_pr_below(self):
+        # a `gh stack` stack: the first parent is the test merge of the PR below (dev tip + its head)
+        gh, st = self.record(base="feat/low", parents={"m1": ["lowmerge", "head1"], "lowmerge": ["d1", "low1"]})
+        self.assertEqual(st[self.K], {"head": "head1", "ref": "feat/low", "sha": "lowmerge", "under": "low1", "run": 5})
+        self.assertEqual(gh.asked, [("parents", "m1"), ("parents", "lowmerge")])
+        # a plain chain: the first parent is the tip of the branch below, an ordinary commit
+        _, st = self.record(base="feat/low", parents={"m1": ["low1", "head1"], "low1": ["low0"]})
+        self.assertEqual(st[self.K], self.LOW)
+
+    def test_the_default_branch_is_the_pulls_own_not_the_payload_base(self):
+        # retargeted to `dev` after the event: the event's base `feat/low` is still not the default branch
+        _, st = self.record(base="feat/low", live_base="dev", parents={"m1": ["lowmerge", "head1"], "lowmerge": ["d1", "low1"]})
+        self.assertEqual((st[self.K]["under"], st[self.K]["ref"]), ("low1", "feat/low"))   # and the ref is the event's, not the live one
+
+    def test_no_record_is_written_from_another_event_or_from_a_guess(self):
+        old = {self.K: {"head": "head0", "ref": "dev", "sha": "b0"}}
+        for why, kw in (("a label event", {"event": "labeled"}), ("a label removal", {"event": "unlabeled"}),
+                        ("ready for review", {"event": "ready_for_review"}), ("no event", {"event": ""}),
+                        ("no payload head", {"head": ""}), ("the payload head is not the live one", {"live": "head2"}), ("no payload base", {"base": "", "live_base": "dev"}), ("no merge commit", {"merge": ""}),
+                        ("GITHUB_SHA is the test merge of another head", {"parents": {"m1": ["b1", "head0"]}}),
+                        ("GITHUB_SHA is not a merge", {"parents": {"m1": ["head1"]}}),
+                        ("three parents", {"parents": {"m1": ["b1", "head1", "x"]}}),
+                        ("the commit has no parents listed", {"parents": {}})):
+            gh, st = self.record(state=old, **kw)
+            self.assertEqual(st, old, why)            # the previous record stays: it is bound to its head and reads as none for a newer one
+        for kw in ({"event": "labeled"}, {"base": "", "live_base": "dev"}, {"merge": ""}):
+            self.assertEqual(self.record(**kw)[0].asked, [], kw)   # and nothing is read: an empty sha is no commit to ask for
+
+    def check(self, state, base="dev", head="feat/x", event_base="", tips=None, heads=(), default="dev", sha="head1"):
+        gh = BaseFake(pull(base=base, head=head, default=default, sha=sha), tips=tips, heads=heads)
+        return gh, mg.ci_base_check(gh, gh.pull(), state, event_base)
+
+    def test_the_recorded_base_ref_of_this_head_is_compared_with_the_live_one(self):
+        gh, line = self.check({self.K: self.REC})
+        self.assertEqual((line, gh.asked), (None, []))               # the same base, the default branch: no read at all
+        gh, line = self.check({self.K: self.REC}, base="feat/low", heads={"feat/low"}, tips={"feat/low": "b1"})
+        self.assertIn("CI ran against another base", line)
+        self.assertIn("a PR into `dev`, and the PR now targets `feat/low`", line)
+        self.assertIn("head1", line)
+        self.assertIn("push a commit. Or close and reopen the PR, wait for its new gate run to finish (re-run it if it was cancelled), "
+                      "then re-run the red gate jobs of this head one at a time: a re-run alone starts no CI on the new base.", line)
+        self.assertEqual(gh.asked, [])                                # a retarget is told without a read
+        self.assertFalse(line.startswith(mg.WAIT))                    # nothing ends it by itself
+        # the record wins over the payload: the run of a later label event carries the NEW base in its payload
+        _, line = self.check({self.K: self.REC}, base="main2", event_base="main2")
+        self.assertIn("a PR into `dev`, and the PR now targets `main2`", line)
+
+    def test_without_a_record_of_this_head_the_payload_base_stands_in(self):
+        stale = {self.K: {"head": "head0", "ref": "old", "sha": "b0"}}
+        for why, state in (("no record", {}), ("a record of another head", stale), ("a bare string", {self.K: "dev"}),
+                           ("no ref", {self.K: {"head": "head1", "sha": "b1"}}), ("no sha", {self.K: {"head": "head1", "ref": "old"}}),
+                           ("an empty ref", {self.K: {"head": "head1", "ref": "", "sha": "b1"}})):
+            self.assertIsNone(self.check(state, event_base="dev")[1], why)           # the same base: nothing is proven, nothing is refused
+            self.assertIsNone(self.check(state)[1], why)                             # no payload base either (an older workflow copy)
+            _, line = self.check(state, base="feat/low", event_base="dev", heads={"feat/low"}, tips={"feat/low": "zzz"})
+            self.assertIn("a PR into `dev`, and the PR now targets `feat/low`", line, why)
+            # and no R2 without a record: a stacked PR older than the rollout is not refused
+            gh, line = self.check(state, base="feat/low", event_base="feat/low", heads={"feat/low"}, tips={"feat/low": "zzz"})
+            self.assertEqual((line, gh.asked), (None, []), why)
+
+    def test_a_stacked_pr_is_red_when_the_branch_below_moved_after_its_ci_started(self):
+        native = {self.K: {**self.LOW, "sha": "lowmerge", "under": "low1"}}
+        for why, state, tip, red in (("a chain on the recorded tip", {self.K: self.LOW}, "low1", False),
+                                     ("a native stack on the recorded head of the PR below", native, "low1", False),
+                                     ("a native stack whose base branch is the test merge itself", native, "lowmerge", False),
+                                     ("a chain whose base got a push", {self.K: self.LOW}, "low2xxxxxxxx", True),
+                                     ("a native stack whose PR below got a push", native, "low2xxxxxxxx", True)):
+            gh, line = self.check(state, base="feat/low", heads={"feat/low"}, tips={"feat/low": tip})
+            self.assertEqual(line is not None, red, why)
+            self.assertEqual(gh.asked, [("open", "feat/low"), ("tip", "feat/low")], why)
+            if red:
+                self.assertIn("CI ran on an older `feat/low`: the PR below moved to low2xxx after the checks of head head1", line, why)
+                self.assertNotIn("low2xxxx", line, why)               # seven characters of the sha
+                self.assertIn("gh stack rebase", line, why)
+                self.assertFalse(line.startswith(mg.WAIT), why)
+
+    def test_a_base_nobody_has_a_pr_from_and_a_release_are_left_as_they_are(self):
+        moved = {"tips": {"feat/low": "other", "master": "other", "dev": "other"}}
+        gh, line = self.check({self.K: self.LOW}, base="feat/low", heads=(), **moved)
+        self.assertEqual((line, gh.asked), (None, [("open", "feat/low")]))            # a long-lived branch: its tip is not even read
+        gh, line = self.check({self.K: self.REC}, heads={"dev"}, **moved)
+        self.assertEqual((line, gh.asked), (None, []))                                # the default branch, even with a PR from it open
+        rel = {self.K: {"head": "head1", "ref": "master", "sha": "m0"}}
+        gh, line = self.check(rel, base="master", head="release/2027-01-04", heads={"master"}, **moved)
+        self.assertEqual((line, gh.asked), (None, []))                                # a release under an open back-merge PR
+        gh, line = self.check(rel, base="master", head="hotfix/x", heads={"master"}, **moved)
+        self.assertIn("CI ran on an older `master`", line)                            # any other PR into `master` is an ordinary stacked one
+        _, line = self.check({self.K: self.REC}, base="master", head="release/2027-01-04", heads={"master"}, **moved)
+        self.assertIn("CI ran against another base", line)                            # a retarget is refused on a release too
+        # the default branch is the repo's own (Rules: `main`), not a name the script knows
+        rec = {self.K: {"head": "head1", "ref": "main", "sha": "m0"}}
+        gh, line = self.check(rec, base="main", default="main", heads={"main"}, tips={"main": "other"})
+        self.assertEqual((line, gh.asked), (None, []))
+        gh = BaseFake(pull(base="main", default="main"), parents=self.M)
+        mg.ci_base_record(gh, gh.pull(), {}, "opened", "head1", "main", "m1", "5")
+        self.assertEqual(gh.asked, [("parents", "m1")])
+
+    def run_gate(self, gh, **env):
+        base = {"EVENT": "synchronize", "EVENT_LABEL": "", "EVENT_HEAD_SHA": "", "EVENT_BASE_REF": "", "GITHUB_SHA": "", "GITHUB_RUN_ID": "5", "REVIEW_PAUSED": ""}
+        with mock.patch.dict(os.environ, {**base, **env}):
+            return verdict(gh, lambda: mg.run(gh, gh.pull()))
+
+    GREEN = ["gate/review-passed", "gate/matrix-passed"]
+    BOUND = {"gate/matrix-passed": {"sha": "head1", "tree": "t1"}}
+
+    def stacked(self, state, tip="low1", base="feat/low", events=REVIEW_OK):
+        return BaseFake(pull(self.GREEN, base=base), events=events, state=state, heads={"feat/low"}, tips={"feat/low": tip},
+                        parents={"m1": ["lowmerge", "head1"], "lowmerge": ["d1", "low1"]})
+
+    def test_the_run_of_a_push_writes_the_record_and_later_runs_judge_by_it(self):
+        native = {**self.LOW, "sha": "lowmerge", "under": "low1"}
+        gh = self.stacked(self.BOUND)
+        code, out = self.run_gate(gh, EVENT_HEAD_SHA="head1", EVENT_BASE_REF="feat/low", GITHUB_SHA="m1")
+        self.assertEqual((code, gh.written), (0, [{**self.BOUND, self.K: native}]), out)
+        # a re-run of that run (sync-recheck, "Re-run jobs") records the same values: nothing is written again
+        gh = self.stacked({**self.BOUND, self.K: native})
+        code, out = self.run_gate(gh, EVENT_HEAD_SHA="head1", EVENT_BASE_REF="feat/low", GITHUB_SHA="m1", GITHUB_RUN_ATTEMPT="2")
+        self.assertEqual((code, gh.written), (0, []), out)
+        # the PR below got a push; a label event of this PR runs the gate: red, the record is kept as it is
+        for event, sha in (("labeled", "m9"), ("synchronize", "m1")):      # a re-run of the push's own run is red too
+            gh = self.stacked({**self.BOUND, self.K: native}, tip="low2xxxxxxxx")
+            code, out = self.run_gate(gh, EVENT=event, EVENT_LABEL="x", EVENT_HEAD_SHA="head1", EVENT_BASE_REF="feat/low", GITHUB_SHA=sha)
+            self.assertEqual((code, gh.written, gh.removed), (1, [], []), event)       # no label is taken off: the matrix ran on this head
+            self.assertIn("## Merge gate: blocked\n- CI ran on an older `feat/low`", out, event)
+            self.assertIn("::error::CI ran on an older", out, event)
+        # retargeted to the default branch with no push: the recorded ref decides, the payload of the label event has the new one
+        gh = self.stacked({**self.BOUND, self.K: native}, base="dev")
+        code, out = self.run_gate(gh, EVENT="labeled", EVENT_LABEL="x", EVENT_HEAD_SHA="head1", EVENT_BASE_REF="dev", GITHUB_SHA="m9")
+        self.assertEqual((code, gh.written), (1, []))
+        self.assertIn("## Merge gate: blocked\n- CI ran against another base", out)
+        # closed and reopened instead (run 20 recorded dev): the review label then re-runs every gate run of the head, the push's
+        # own run 10 among them, with its old payload. It leaves the record alone and is green by it
+        reopened = {**self.BOUND, self.K: {"head": "head1", "ref": "dev", "sha": "d2", "run": 20}}
+        gh = self.stacked(reopened, base="dev")
+        code, out = self.run_gate(gh, EVENT_HEAD_SHA="head1", EVENT_BASE_REF="feat/low", GITHUB_SHA="m1", GITHUB_RUN_ID="10", GITHUB_RUN_ATTEMPT="2")
+        self.assertEqual((code, gh.written, gh.asked), (0, [], []), out)
+        # the same retarget on a PR with no record of this head: the payload of an event older than the retarget tells it
+        gh = self.stacked(self.BOUND, base="dev")
+        code, out = self.run_gate(gh, EVENT="labeled", EVENT_LABEL="x", EVENT_HEAD_SHA="head1", EVENT_BASE_REF="feat/low", GITHUB_SHA="m9")
+        self.assertEqual((code, gh.written), (1, []))
+        self.assertIn("a PR into `feat/low`, and the PR now targets `dev`", out)
+        # closed and reopened after the retarget: the `reopened` run, newer than the recorded one, records the new base: green again
+        gh = self.stacked({**self.BOUND, self.K: native}, base="dev")
+        gh.parents = {"m2": ["d2", "head1"]}
+        code, out = self.run_gate(gh, EVENT="reopened", EVENT_HEAD_SHA="head1", EVENT_BASE_REF="dev", GITHUB_SHA="m2", GITHUB_RUN_ID="20")
+        self.assertEqual((code, gh.written), (0, [{**self.BOUND, self.K: {"head": "head1", "ref": "dev", "sha": "d2", "run": 20}}]), out)
+
+    def test_the_state_comment_says_what_it_holds(self):
+        body = mg.render_state({self.K: self.REC})
+        self.assertIn("the head each head-bound label was applied on and the base CI was started on", body)
+        self.assertEqual(mg.parse_state(body), {self.K: self.REC})       # and the record survives the round trip as it is
+
+    def test_the_payload_of_an_older_head_says_nothing_of_the_live_one(self):
+        # a re-run of head0's label run (its payload: a PR into feat/low) while the live head1 has no record and targets dev
+        gh = BaseFake(pull(self.GREEN, base="dev"), events=REVIEW_OK, state=self.BOUND)
+        code, out = self.run_gate(gh, EVENT="labeled", EVENT_LABEL="x", EVENT_HEAD_SHA="head0", EVENT_BASE_REF="feat/low", GITHUB_SHA="m0")
+        self.assertEqual(code, 0, out)
+        self.assertNotIn("CI ran against another base", out)
+        code, out = self.run_gate(gh, EVENT="labeled", EVENT_LABEL="x", EVENT_HEAD_SHA="head1", EVENT_BASE_REF="feat/low", GITHUB_SHA="m0")
+        self.assertEqual(code, 1, out)                                            # the same payload of the live head does tell
+
+    def test_an_unreadable_base_is_a_wait_and_the_run_still_writes_what_it_decided(self):
+        native = {**self.LOW, "sha": "lowmerge", "under": "low1"}
+        for read in ("open_pr_of", "base_tip"):
+            for boom in (RuntimeError("gh api x: HTTP 502"), KeyError("commit")):
+                # a `labeled` run of the matrix label on a stacked PR: its head must be recorded whatever the base read says
+                gh = self.stacked({self.K: native})
+                gh.trees = {"head1": "t1"}
+                setattr(gh, read, mock.Mock(side_effect=boom))
+                code, out = self.run_gate(gh, EVENT="labeled", EVENT_LABEL="gate/matrix-passed", EVENT_HEAD_SHA="head1",
+                                          EVENT_BASE_REF="feat/low", GITHUB_SHA="m9")
+                self.assertEqual(code, 1, (read, out))
+                self.assertEqual([sorted(w) for w in gh.written], [[self.K, "gate/matrix-passed"]], (read, out))
+                self.assertEqual(gh.written[0][self.K], native, read)
+                self.assertIn("## Merge gate: waiting\n- the base of CI could not be re-checked (" + type(boom).__name__, out, read)
+                self.assertIn("re-run the gate", out, read)
+                self.assertNotIn("## Merge gate: ok", out, read)
+
+    def test_the_record_is_in_the_state_the_auto_label_writes_first(self):
+        gh = BaseFake(pull(["gate/review-passed"]), events=REVIEW_OK, parents=self.M)
+        gh.matrix_free_list, gh.files = "[^/]+\\.md\n", lambda: ["README.md"]
+        code, out = self.run_gate(gh, EVENT_HEAD_SHA="head1", EVENT_BASE_REF="dev", GITHUB_SHA="m1")
+        self.assertEqual(gh.added, ("gate/matrix-not-needed",), out)
+        self.assertEqual(gh.written[0], {mg.AUTO_NA: "head1", self.K: self.REC})     # a run killed after this write has still left the record
+
+    def test_a_run_without_the_new_variables_changes_nothing(self):
+        # a copy of the workflow older than the script (the rollout): no record, no refusal, no read
+        # (it already passes the payload's head, and the runner sets GITHUB_SHA; only EVENT_BASE_REF is new)
+        gh = self.stacked(self.BOUND, tip="low2")
+        code, out = self.run_gate(gh, EVENT_HEAD_SHA="head1", GITHUB_SHA="m1")
+        self.assertEqual((code, gh.written, gh.asked), (0, [], []), out)
+
+    def test_the_workflow_passes_the_base_of_the_event(self):
+        text = WorkflowContract._text(self)
+        self.assertRegex(text, r"(?m)^      EVENT_BASE_REF: \$\{\{ github\.event\.pull_request\.base\.ref \}\}(\s+#.*)?$")
+        self.assertRegex(text, r"(?m)^      EVENT_HEAD_SHA: \$\{\{ github\.event\.pull_request\.head\.sha \}\}(\s+#.*)?$")
+        # the recording events are events of the gate: a push to a PR whose gate does not run would leave no record
+        on, types = WorkflowContract._types(text)
+        self.assertLessEqual(set(mg.CI_EVENTS), types)
+        self.assertIn("\n  pull_request:\n", "\n" + on)      # under `pull_request_target` GITHUB_SHA is the base, not the test merge
 
 
 class StackedPrs(unittest.TestCase):

@@ -11,7 +11,12 @@ name: Merge gate
 # event) or a contradiction / an error. A label event re-runs the job, so a waiting PR goes green once the
 # label lands (a lagging events list is the one case for "Re-run jobs" by hand). A waiting PR is a red run
 # that mails a failure on every push — owner's decision 2026-10-24, replacing the 2026-10-23 "a waiting PR
-# sends no mail" that the API check run bought. CI is not read here — it is its own required check.
+# sends no mail" that the API check run bought. CI is not read here — it is its own required check. What the gate
+# does keep is the base that CI was started on (claude-plugins#82): the runs of `opened`, `reopened` and `synchronize`,
+# the events that start CI, record the payload's base ref and the first parent of their test merge in the state comment;
+# a retarget, or a push to the PR below in a stack, starts no CI, so the gate is red («CI ran against another base» /
+# «on an older base») until a push starts it (or a close and reopen, after which the red gate jobs of the head are re-run).
+# With no record of the head (a PR older than the rollout) only a retarget is told, by the base ref of the event's payload.
 # v3 (2026-10-24): nothing is written through the check-runs API any more. An API check run lands in the
 # OLDEST check suite of the app on that SHA, and a later run of the same workflow (the `labeled` one)
 # supersedes that suite in the merge box together with the verdict inside it — "Merge gate — Expected,
@@ -78,6 +83,7 @@ jobs:
       EVENT: ${{ github.event.action }}
       EVENT_LABEL: ${{ github.event.label.name }}
       EVENT_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+      EVENT_BASE_REF: ${{ github.event.pull_request.base.ref }}   # the base at the time of the event (claude-plugins#82)
       REVIEW_PAUSED: ${{ vars.REVIEW_PAUSED }}
       # Org secret, contents:read on claude-plugins only: lets template-sync PRs prove their copies (merge_gate.py).
       TEMPLATES_TOKEN: ${{ secrets.TEMPLATES_READ_TOKEN }}

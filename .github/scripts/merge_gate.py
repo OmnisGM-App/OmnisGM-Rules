@@ -6,8 +6,9 @@ A COPY of OmnisGM-App/claude-plugins templates/workflows/merge_gate.py lives in 
 Tests: .github/scripts/test_merge_gate.py next to it in every repo, wired into that repo's CI
 (`python3 .github/scripts/test_merge_gate.py`); the template copy is templates/workflows/test_merge_gate.py.
 
-Environment: REPO, PR, EVENT (the pull_request action), EVENT_LABEL and EVENT_HEAD_SHA (the label and
-the head from a labeled/unlabeled payload), plus optional SNAPSHOT_RE and LABEL_*.
+Environment: REPO, PR, EVENT (the pull_request action), EVENT_LABEL (the label of a labeled/unlabeled payload),
+EVENT_HEAD_SHA and EVENT_BASE_REF (the head and the base ref of the payload, on every event), the runner's own GITHUB_SHA
+(the test merge of the event) and GITHUB_RUN_ID (both for the record of the CI base), plus optional SNAPSHOT_RE and LABEL_*.
 The verdict is the status of the job itself (`Merge gate`, the context the ruleset requires): green when every
 label holds on the head, red otherwise — a message that starts with "waiting:" names what is still awaited (a review
 round, a label, a lagging label event), the others are contradictions to fix by hand (two matrix labels, a label by
@@ -68,6 +69,17 @@ review workflow), not by a hand; the events list can lag behind the label, so it
 Review pause (owner's switch, the Actions variable REVIEW_PAUSED = `true`, skill omnisgm-review-pause): no round runs and the
 gate stops waiting for `gate/review-passed`. `gate/review-skipped` is only the trace of that on the PR (review_skip_label
 says when it is on): the verdict never reads it, so a hand-set one opens nothing. A `gate/review-passed` set by a hand is still a contradiction during a pause.
+
+The base of CI (claude-plugins#82; CI_BASE, ci_base_record, ci_base_check): CI itself is not read, it is its own required
+check, but it runs only on `opened`, `reopened` and `synchronize`. A retarget and a push to the branch a stacked PR is based
+on start no CI, so its green result would stand for a tree it never built. The runs of those three events record the base of
+their own test merge, and the gate is red when the live base differs. Holes, named: a recording run superseded in the queue
+(the gate's group holds one running and one pending run, and a newer run cancels the pending one) writes nothing. On a new head
+that leaves no record of it: the payload's base ref then stands in for the retarget alone, and a re-run of that run, or of an
+older run of the head when the newest never wrote, records what it saw. On the same head (a close and reopen after a retarget)
+it leaves the older record, and the gate repeats its refusal until the cancelled run is run again; a push made with GITHUB_TOKEN
+starts no run at all; a PR in conflict has no test merge and no run; in a stack of three the top is not told that the bottom
+moved until the middle is pushed; a base that moved ahead under a PR into a branch nobody has a PR from is no requirement.
 
 One PR exempted by hand (claude-plugins#145): `gate/review-not-needed`, set by the owner, opens the review part of the gate for
 that PR alone and stops its rounds (claude-review.yml reads the same label). It is a label of its own because the pause's
@@ -429,6 +441,14 @@ class GitHub:
         parents = gh_json(f"repos/{self.repo}/commits/{sha}").get("parents") or []
         return parents[0]["sha"] if parents else None
 
+    def commit_parents(self, sha: str) -> list[str]:
+        return [p["sha"] for p in gh_json(f"repos/{self.repo}/commits/{sha}").get("parents") or []]
+
+    def open_pr_of(self, ref: str) -> bool:
+        """Whether a branch of this repo is the head of an open PR (a fork's branch of the same name is another owner's)."""
+        owner = self.repo.split("/")[0]
+        return bool(gh_json(f"repos/{self.repo}/pulls?state=open&per_page=1&head={urllib.parse.quote(f'{owner}:{ref}', safe=':')}"))
+
     def base_tip(self, ref: str) -> str:
         return gh_json(f"repos/{self.repo}/branches/{urllib.parse.quote(ref, safe='')}")["commit"]["sha"]
 
@@ -569,7 +589,8 @@ def parse_state(body: str) -> dict:
 
 def render_state(state: dict) -> str:
     return (STATE_MARK + state_json(state) + STATE_END +
-            "\nMerge gate state: the head each head-bound label was applied on (written by the workflow; do not edit).")
+            "\nMerge gate state: the head each head-bound label was applied on and the base CI was started on "
+            "(written by the workflow; do not edit).")
 
 
 def last_labeled_actor(events: list[dict], name: str) -> str | None:
@@ -786,6 +807,72 @@ def auto_matrix(gh: GitHub, pull: dict, files: list[str], paths: list[str], even
     if auto:
         state[AUTO_NA] = head
     return state, comment_id, False, note
+
+
+CI_BASE = "ci-base"                                  # state key: the base the required CI of this head was started on (claude-plugins#82)
+CI_EVENTS = ("opened", "reopened", "synchronize")    # the events that start CI (`pull_request` without `types:`); each of them starts this gate too
+
+
+def ci_base_record(gh: GitHub, pull: dict, state: dict, event: str, event_head: str, event_base: str, merge_sha: str,
+                   run_id: str = "") -> dict:
+    """The state with the base this event's runs were built on, when the event is one that starts CI: the base ref of
+    the payload and the first parent of the event's own test merge (GITHUB_SHA), the one commit CI and this run share.
+    For a base other than the default branch also that parent's second parent: in a `gh stack` stack the first parent is
+    the test merge of the PR below, whose second parent is that PR's head (measured on Table#2632). Nothing is written
+    without the payload's base ref or when GITHUB_SHA is not the test merge of the payload head: a record is never a guess.
+    A run is not the only one of its head, and any of them can run again: the review workflow re-runs every gate run of the
+    head, the newest first, and "Re-run jobs" re-runs one by hand. So the record also keeps the run id, which grows with
+    every event and stays the same over a re-run, and only the newest CI event of the LIVE head writes: a run of an older
+    head writes nothing (that head's CI vouches for nothing now), and a run older than the recorded one of the same head
+    leaves it (a close and reopen after a retarget must not be undone by a re-run of the push before it)."""
+    if event not in CI_EVENTS or not (event_base and merge_sha) or event_head != pull["head"]["sha"]:
+        return state
+    run, old = int(run_id) if run_id.isdigit() else 0, state.get(CI_BASE)
+    if isinstance(old, dict) and old.get("head") == event_head and isinstance(old.get("run"), int) and old["run"] > run:
+        return state
+    parents = gh.commit_parents(merge_sha)
+    if len(parents) != 2 or parents[1] != event_head:
+        return state
+    entry = {"head": event_head, "ref": event_base, "sha": parents[0], "run": run}
+    if event_base != (pull["base"].get("repo") or {}).get("default_branch"):
+        below = gh.commit_parents(parents[0])
+        if len(below) == 2:
+            entry["under"] = below[1]
+    return {**state, CI_BASE: entry}
+
+
+def ci_base_check(gh: GitHub, pull: dict, state: dict, event_base: str = "") -> str | None:
+    """A failure line when the CI of the live head was started on another base than the PR has now (claude-plugins#82),
+    else None. CI does not run again on a retarget (`edited`) or on a push to the branch a stacked PR is based on, so its
+    green result would vouch for a tree it never built.
+    R1, a retarget: the base ref recorded for this head differs from the live one. With no record of this head (a PR
+    older than the rollout, a recording run superseded in the queue) the payload's base ref stands in: it is the base
+    at the time of this run's own event, so a difference is still a retarget; an equal one proves nothing and passes.
+    R2, a moved base of a stacked PR: the base is the head of an open PR and its tip is neither the recorded first
+    parent nor the head under it. A PR into a branch nobody has a PR from (the default branch above all) is left as it
+    is: a base that merely moved ahead is no new requirement. A release PR is left out (`master` moves under an open
+    back-merge PR by design). Both are contradictions, not waits: only a new CI event (a push, close and reopen) ends them.
+    A new head starts every check anew, which is all the R2 message offers. After a close and reopen the `reopened` run must
+    have written its record (a cancelled one has not), and the gate jobs that were red on this head stay red until they are
+    re-run, one at a time (each run of the head is a check of its own, and they share one queue): the R1 message says so."""
+    head, base_ref = pull["head"]["sha"], pull["base"]["ref"]
+    rec = state.get(CI_BASE)
+    if not (isinstance(rec, dict) and rec.get("head") == head and rec.get("ref") and rec.get("sha")):
+        rec = None
+    was = rec["ref"] if rec else event_base
+    if was and was != base_ref:
+        return (f"CI ran against another base: the checks of head {head[:7]} were started for a PR into `{was}`, and the PR "
+                f"now targets `{base_ref}` — push a commit. Or close and reopen the PR, wait for its new gate run to finish (re-run it if "
+                f"it was cancelled), then re-run the red gate jobs of this head one at a time: a re-run alone starts no CI on the new base.")
+    if rec is None or is_release(pull) or base_ref == (pull["base"].get("repo") or {}).get("default_branch"):
+        return None
+    if not gh.open_pr_of(base_ref):
+        return None
+    tip = gh.base_tip(base_ref)
+    if tip in (rec["sha"], rec.get("under")):
+        return None
+    return (f"CI ran on an older `{base_ref}`: the PR below moved to {tip[:7]} after the checks of head {head[:7]} were started — "
+            "rebase the stack (`gh stack rebase`, then `gh stack push`), or push a commit; re-running a job does not start CI on the new base.")
 
 
 def is_release(pull: dict) -> bool:
@@ -1143,12 +1230,23 @@ def run(gh: GitHub, pull: dict) -> int:
     event, event_label = env("EVENT", ""), env("EVENT_LABEL", "")
     comment_id, state = gh.state()
     files, events, event_head = gh.files(), gh.events(), env("EVENT_HEAD_SHA", "")
-    auto_state, comment_id, saved, auto_note = auto_matrix(gh, pull, files, gh.touched_paths(), events, state, comment_id,
+    event_base = env("EVENT_BASE_REF", "")
+    # first, so that every later write of the state (auto_matrix writes its own) carries the record
+    seen = ci_base_record(gh, pull, state, event, event_head, event_base, env("GITHUB_SHA", ""), env("GITHUB_RUN_ID", ""))
+    auto_state, comment_id, saved, auto_note = auto_matrix(gh, pull, files, gh.touched_paths(), events, seen, comment_id,
                                                            event=event, event_label=event_label, event_head=event_head)
     if saved:
         state = auto_state  # already in the state comment
     remove, fail, new_state = evaluate(gh, pull, files, events, auto_state, event=event, event_label=event_label,
                                        event_head=event_head, replay=env("GITHUB_RUN_ATTEMPT", "1") != "1")
+    try:
+        # the payload's base stands in only for the head it was sent for: the re-run of an older head's run says nothing of this one
+        stale = ci_base_check(gh, pull, new_state, event_base if event_head == pull["head"]["sha"] else "")
+    except (RuntimeError, ValueError, TypeError, KeyError) as e:
+        # unknown is not a pass, and not a crash either: the removals and the state of this run are still written below
+        stale = f"{WAIT}the base of CI could not be re-checked ({type(e).__name__}: {str(e)[:120]}) — re-run the gate."
+    if stale:
+        fail.append(stale)
     for name in remove:
         gh.remove_label(name)
         print(f"::notice::removed {name} by the gate")
