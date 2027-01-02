@@ -12,9 +12,8 @@ push before the label is a whole round, not "a minute": batch the fixes, push on
 
 ## Order of responding to a round
 
-1. **Fix plan and critic first, then the decision list, then code.** A round with a ❗ gets a written fix plan: the
-   cause behind each finding, one fix per cause, its twins, the scenarios and decisions of earlier rounds it touches, its
-   test and mutant. The agent `omnisgm:plan-critic` reads it, its findings are applied, and a PR comment says
+1. **Fix plan and critic first, then the decision list, then code.** A round with a ❗ gets a written fix plan, one fix per cause, a row per
+   fix: cause, fix, twins, inputs whose result changes, earlier scenarios and decisions it touches, test, mutant. The agent `omnisgm:plan-critic` reads it, its findings are applied, and a PR comment says
    «fix plan passed through a critic agent, N critic rounds», or «no fix plan: reason» (no edit; none with `gate/review-passed`).
    In the list, for every finding — one of three: «чиню» (fixing), «не чиню:
    причина в одну строку» (not fixing: one-line reason), «отдельной ишьёй #N» (separate issue #N). The list goes to the PR thread as ONE comment before
