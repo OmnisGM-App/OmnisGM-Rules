@@ -124,7 +124,7 @@ function summary(/** @type {string} */ md) {
 // Токен один на организацию, у CI свой вход в ~/.codex-ci: локальный ~/.codex в секрет не кладём.
 const AUTH_FIX = [
   '### ❌ codex auth протух (`refresh_token_reused` / `token_revoked`)',
-  'Перелогинься под входом CI и обнови секрет организации:',
+  'Перелогинься под входом CI и обнови секрет организации (папки `~/.codex-ci` нет — ранбук в `.claude/rules/codex-images.md`):',
   '```',
   'CODEX_HOME=~/.codex-ci codex login',
   'gh secret set CODEX_AUTH_JSON --org OmnisGM-App --visibility all < ~/.codex-ci/auth.json',
