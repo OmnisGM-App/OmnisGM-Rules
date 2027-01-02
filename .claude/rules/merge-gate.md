@@ -85,7 +85,7 @@ so the verdict never waits for it. It runs `run_pr_checks.py` once per check gro
    Without `.claude/matrix.json`, by hand.
    Not for a release PR or a carried-over matrix (rule 3), nor for Dependabot (`gate/matrix-not-needed`).
 3. `gate/matrix-passed` only after the full matrix on the exact head you label, with the numbers
-   in the PR body, and only under "Failed and flaky tests" below; a targeted run is not the matrix. `gate/matrix-partial`: the same for
+   in the PR body, and only under "Failed and flaky tests" below; a targeted run alone is not it. `gate/matrix-partial`: the same for
    the selected tests plus the targeted run, maps unchanged; only a full matrix carries over to a release. `gate/matrix-not-needed` only when
    no UI file is in the diff and the PR body (or the gate's summary) says so. Two release-only exceptions (Table), the labelled head having the matrix TREE, root `release-notes/` aside: (a) the matrix of the
    last feature PR counts for the `dev` head when that PR's head contained the `dev` it was squash-merged
