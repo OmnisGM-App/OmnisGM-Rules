@@ -15,10 +15,11 @@ The ruleset of the default branch requires the `Merge gate` check
 | `gate/matrix-partial` | the tests the coverage map selects are green on the current head, every project; not for a release | `matrix_run.sh` | as `gate/matrix-passed` |
 | `gate/matrix-not-needed` | the diff does not touch UI; the PR body or the gate's summary says so | the agent, the owner, or the gate per `.github/matrix-free-paths` | whoever adds UI; the gate: its own, and a hand-set one once later commits leave `matrix-free-paths` (not Dependabot's) |
 | `gate/review-passed` | the last auto-review round ended with 0 ❗ | **claude-review.yml only** | claude-review.yml on a round with ❗; anyone who wants another round (removing it starts one after a green CI) |
+| `gate/review-not-needed` | the owner exempted this PR from the review: no rounds, `gate/review-passed` is not awaited; holds until the merge | **the owner only, by hand** | the owner; removing it starts a round |
 | `release/smoke` | release PR only: its smoke on stage passed | the release skill's script, never a hand | the gate once the tree differs; that script |
 | `gate/review-skipped` | the owner paused the review (Actions variable `REVIEW_PAUSED` = `true`): no rounds, `gate/review-passed` is not awaited | the gate; `omnisgm-review-pause on` | `omnisgm-review-pause off` (starts a round); the gate when no pause holds (starts none) |
 
-Required: exactly one matrix label always (a release: not `gate/matrix-partial`); `release/smoke` on a release PR; `gate/review-passed` unless the review is paused or the author is
+Required: exactly one matrix label always (a release: not `gate/matrix-partial`); `release/smoke` on a release PR; `gate/review-passed` unless the review is paused, the owner set `gate/review-not-needed`, or the author is
 dependabot or the PR is a release (`release/*` → `master` only; `dev` → `master` needs `gate/review-passed`; the shape of a `release/*`
 head is not checked); `gate/snapshots-approved` when
 the PR changes any `*-snapshots/` file (not release PRs: approved in
@@ -44,7 +45,7 @@ so the verdict never waits for it. It runs `run_pr_checks.py` once per check gro
 1. **Never set `gate/snapshots-approved`.** The token cannot tell the agent from the owner, so the
    rule is procedural: new or changed baselines are reviewed by a human eye, and the agent's job ends
    at "baselines regenerated, here is what changed" in the PR body. The gate's message says the
-   same: it waits for a human.
+   same: it waits for a human. **Never set `gate/review-not-needed`** — the owner's.
 2. **Never set `gate/review-passed`** — the review workflow owns it. **Never touch `REVIEW_PAUSED`** without the owner's word for this repo. To ask for another round, remove
    the label (a round starts after a green CI) or push: a push without the label starts a round after CI by itself.
    **When to remove it yourself:** the label was earned by the head
@@ -129,7 +130,7 @@ so the verdict never waits for it. It runs `run_pr_checks.py` once per check gro
 ## How to merge
 
 - **Who merges.** The agent merges its own PR itself once it
-  is ready: CI and `Merge gate` green on the final head, `gate/review-passed` set by the workflow, an honest
+  is ready: CI and `Merge gate` green on the final head, `gate/review-passed` set by the workflow (or the owner's `gate/review-not-needed`), an honest
   matrix label (the full or, not for a release, the partial matrix on this head, or `gate/matrix-not-needed` with the one-line reason in the
   body or the gate's summary), every review thread answered and resolved, no round in flight. That covers PRs that edit the gate,
   the review workflow or the rules, and the release PR once the release skill's checklist holds
@@ -144,7 +145,7 @@ so the verdict never waits for it. It runs `run_pr_checks.py` once per check gro
   merge on green required checks (CI + `Merge gate`). `--auto` is armed only once
   every review thread is answered and resolved and no round is running (`review-response.md`, merge
   readiness): the checks do not know about threads. An admin merge is the owner's own, in an emergency.
-- **Stacked PRs.** A slice that does not ship alone goes as a `gh stack` stack, never hand-chained branches. Open PRs as drafts; mark ready one at a time, bottom up, the next once the one below has `gate/review-passed` or `gate/review-skipped`. Each is gated as usual. One matrix runs on the top PR, `matrix_run.sh <top> --stack` copies it down. Merge the stack only whole: `gh stack merge <top> --yes --squash`, never `gh pr merge` a PR whose base is not the default branch. A retarget or rebase that only drops commits already in the base keeps `gate/review-passed` (`git range-diff`, named in the PR body).
+- **Stacked PRs.** A slice that does not ship alone goes as a `gh stack` stack, never hand-chained branches. Open PRs as drafts; mark ready one at a time, bottom up, the next once the one below has `gate/review-passed`, `gate/review-skipped` or `gate/review-not-needed`. Each is gated as usual. One matrix runs on the top PR, `matrix_run.sh <top> --stack` copies it down. Merge the stack only whole: `gh stack merge <top> --yes --squash`, never `gh pr merge` a PR whose base is not the default branch. A retarget or rebase that only drops commits already in the base keeps `gate/review-passed` (`git range-diff`, named in the PR body).
 - **`master` is the only branch merged without squash** (Table: the release PR `release/YYYY-MM-DD` →
   `master`, cut from the `dev` head, see CLAUDE.md "Release flow", is `--merge`: it keeps the history of `dev`); everything else — squash.
   A repo without a release branch (Rules, News) squashes every PR.

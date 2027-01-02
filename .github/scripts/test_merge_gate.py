@@ -190,6 +190,98 @@ def verdict(gh, call):
     return code, out.getvalue()
 
 
+class ReviewNotNeeded(unittest.TestCase):
+    """claude-plugins#145: `gate/review-not-needed`, set by a hand, exempts one PR from the review; it holds until the merge."""
+    NA, SKIP = "gate/review-not-needed", "gate/review-skipped"
+
+    def gate(self, labels=(NA,), events=None, paused="", author="Nemo", head="feat/x", base="dev", lagging=None):
+        gh = Recorder(pull(["gate/matrix-not-needed", *labels], author=author, head=head, base=base),
+                      events=[labeled(self.NA, actor="Nemo")] if events is None else events)
+        if lagging is not None:   # the first read of the events shows nothing of the label, the re-reads show `lagging`
+            gh._events, gh.rereads = [], 0
+            def again():
+                gh.rereads += 1
+                return lagging
+            gh.events_again = again
+        with mock.patch.dict(os.environ, {"REVIEW_PAUSED": paused, "EVENT": "synchronize"}):
+            code, out = verdict(gh, lambda: mg.run(gh, gh.pull()))
+        return gh, code, out
+
+    def test_a_hand_set_label_opens_the_review_part_without_a_pause(self):
+        gh, code, out = self.gate()
+        self.assertEqual((code, gh.added, gh.removed), (0, (), []))
+        self.assertNotIn("waiting for `gate/review-passed`", out)
+        self.assertIn("review not needed: `gate/review-not-needed` was set by `Nemo`", out)
+        self.assertFalse([k for w in gh.written for k in w if self.NA in k])   # nothing is bound: it holds until the merge
+
+    def test_without_the_label_the_pr_waits_as_before(self):
+        gh, code, out = self.gate(labels=(), events=[])
+        self.assertEqual(code, 1)
+        self.assertIn("waiting for `gate/review-passed`", out)
+        self.assertNotIn("review not needed", out)
+
+    def test_the_last_labeled_event_decides_whose_it_is(self):
+        later = "2026-10-21T10:00:00Z"
+        for events, counts in (([labeled(self.NA)], False),                                           # the workflow's token
+                               ([labeled(self.NA, actor="Nemo"), labeled(self.NA, at=later)], False),   # a hand, then the bot
+                               ([labeled(self.NA), labeled(self.NA, actor="Nemo", at=later)], True),    # the bot, then a hand
+                               ([labeled(self.NA, actor="claude[bot]")], False),                        # another App is not a hand either
+                               ([{**labeled(self.NA), "actor": None}], False)):                         # an event that names nobody
+            gh, code, out = self.gate(events=events)
+            self.assertEqual(code, 0 if counts else 1, events)
+            self.assertEqual("not by a hand — it does not count" in out, not counts, events)
+            self.assertEqual("## Merge gate: blocked" in out, not counts, events)   # a contradiction, never «waiting»: it does not resolve by itself
+            # a label that does not count leaves the PR an ordinary one: it still waits for the round
+            self.assertEqual("waiting for `gate/review-passed`" in out, not counts, events)
+            self.assertEqual(gh.removed, [])              # the gate reports, the hand that set it removes it
+
+    def test_a_label_event_of_another_label_says_nothing(self):
+        gh, code, out = self.gate(events=[labeled("gate/matrix-not-needed", actor="Nemo")])
+        self.assertEqual(code, 1)
+        self.assertIn("`gate/review-not-needed` is set but its `labeled` event is not on record yet", out)
+
+    def test_a_lagging_events_list_is_read_again_then_waited_for(self):
+        gh, code, out = self.gate(lagging=[labeled(self.NA, actor="Nemo")])
+        self.assertEqual((code, gh.rereads), (0, 1))      # found on the first re-read
+        gh, code, out = self.gate(lagging=[])
+        self.assertEqual((code, gh.rereads), (1, 5))
+        self.assertIn("Merge gate: waiting", out)
+        self.assertIn("`gate/review-not-needed` is set but its `labeled` event is not on record yet", out)
+        self.assertIn("waiting for `gate/review-passed`", out)   # until the event is read the PR is an ordinary one
+
+    def test_it_stands_next_to_a_passed_review(self):
+        gh, code, out = self.gate(labels=(self.NA, "gate/review-passed"), events=REVIEW_OK + [labeled(self.NA, actor="Nemo")])
+        self.assertEqual((code, gh.removed), (0, []))
+
+    def test_a_hand_set_review_passed_next_to_it_is_still_a_contradiction(self):
+        gh, code, out = self.gate(labels=(self.NA, "gate/review-passed"),
+                                  events=[labeled("gate/review-passed", actor="Nemo"), labeled(self.NA, actor="Nemo")])
+        self.assertEqual(code, 1)
+        self.assertIn("not by the review workflow — it does not count", out)
+
+    def test_a_pause_puts_no_marker_next_to_it_and_takes_a_stale_one_off(self):
+        gh, code, _ = self.gate(paused="true")
+        self.assertEqual((code, gh.added, gh.removed), (0, (), []))
+        gh, code, _ = self.gate(labels=(self.NA, self.SKIP), paused="true")
+        self.assertEqual((code, gh.added, gh.removed), (0, (), [self.SKIP]))
+        gh, code, _ = self.gate(labels=(self.NA, self.SKIP))          # after the pause: the hand label still holds
+        self.assertEqual((code, gh.added, gh.removed), (0, (), [self.SKIP]))
+
+    def test_the_pauses_marker_alone_opens_nothing(self):
+        gh, code, out = self.gate(labels=(self.SKIP,), events=[labeled(self.SKIP, actor="Nemo")])
+        self.assertEqual((code, gh.removed), (1, [self.SKIP]))        # the owner's token on the pause's label is not his hand
+        self.assertIn("waiting for `gate/review-passed`", out)
+
+    def test_an_exempt_pr_does_not_read_the_label(self):
+        for kw in ({"author": "dependabot[bot]"}, {"head": "release/2026-12-01", "base": "master"}):
+            gh, code, out = self.gate(events=[labeled(self.NA)], **kw)   # even a bot-set one: nothing to exempt
+            if "head" not in kw:               # a release PR is red here for its own reason: no `release/smoke`
+                self.assertEqual(code, 0, kw)
+            self.assertNotIn("gate/review-passed", out, kw)
+            self.assertNotIn("review not needed", out)
+            self.assertNotIn("does not count", out)
+
+
 class JobVerdict(unittest.TestCase):
     """The exit code is the job status the ruleset reads: 0 = labels ok, 1 = waiting or blocked (v3, Table#1241)."""
 
@@ -2605,6 +2697,7 @@ class StackedPrs(unittest.TestCase):
             "", "draft", "dependabot", "template sync (merge gate checks the copies)",
             "plugin-copy (merge gate checks the copies)", "release PR (exempt from gate/review-passed)", "PR is not open",
             "gate/review-passed is set — remove the label to request a round",
+            "gate/review-not-needed is set (the owner exempted this PR) — remove the label to request a round",
             "CI check '$CI_CHECK' on the head is '$c', not success"})
         self.assertIn('[ "$draft" = "false" ] || skip="draft"', step)  # a draft still gets no round
         # the base may only matter together with a release head (merge_gate.py: base master + release/*); never alone

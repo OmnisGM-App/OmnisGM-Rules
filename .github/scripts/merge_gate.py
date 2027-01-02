@@ -66,9 +66,15 @@ owner (to find PRs whose screenshots await a look) and strictly informational: n
 review workflow), not by a hand; the events list can lag behind the label, so it is re-read with a backoff.
 
 Review pause (owner's switch, the Actions variable REVIEW_PAUSED = `true`, skill omnisgm-review-pause): no round runs and the
-gate stops waiting for `gate/review-passed`. `gate/review-skipped` is only the trace of that on the PR: the gate keeps it on
-while the pause holds for a PR without `gate/review-passed` and takes it off otherwise, and the verdict never reads it, so a
-hand-set one opens nothing. A `gate/review-passed` set by a hand is still a contradiction during a pause.
+gate stops waiting for `gate/review-passed`. `gate/review-skipped` is only the trace of that on the PR (review_skip_label
+says when it is on): the verdict never reads it, so a hand-set one opens nothing. A `gate/review-passed` set by a hand is still a contradiction during a pause.
+
+One PR exempted by hand (claude-plugins#145): `gate/review-not-needed`, set by the owner, opens the review part of the gate for
+that PR alone and stops its rounds (claude-review.yml reads the same label). It is a label of its own because the pause's
+`gate/review-skipped` is put on and taken off with the owner's token by review_pause.sh, also after the pause has ended, so the
+actor of that label says nothing. It counts when its latest `labeled` event was made by a user: not by an App (a login ending in
+`[bot]`; no workflow sets the label) and not by an event with no actor. It holds until the merge, as `gate/review-passed` does: a later push does not remove it. An agent with the
+owner's token cannot be told from the owner; the rule is in merge-gate.md and the local guard refuses the command.
 
 Template copies (owner's decisions 2026-11-08 for rule files, 2026-11-10 for workflow copies, claude-plugins#45): a PR
 from a `sync/templates-*` branch or labelled `plugin-copy` (sync-templates.yml sets both) needs neither
@@ -104,6 +110,7 @@ MATRIX_RUNS = (LABEL_MATRIX_OK, LABEL_MATRIX_PART)  # head-bound labels of a mat
 LABEL_SMOKE = os.environ.get("LABEL_SMOKE", "release/smoke")
 LABEL_REVIEW = os.environ.get("LABEL_REVIEW", "gate/review-passed")
 LABEL_REVIEW_SKIPPED = os.environ.get("LABEL_REVIEW_SKIPPED", "gate/review-skipped")
+LABEL_REVIEW_NA = os.environ.get("LABEL_REVIEW_NA", "gate/review-not-needed")  # the owner's hand: this PR is not reviewed (claude-plugins#145)
 SNAPSHOT_RE = re.compile(os.environ.get("SNAPSHOT_RE", r"(^|/)[^/]+-snapshots/"))
 SYNC_PREFIX = "sync/templates-"
 LABEL_COPY = os.environ.get("LABEL_COPY", "plugin-copy")
@@ -947,6 +954,22 @@ def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state
             fail.append(f"`{LABEL_REVIEW}` was applied by `{actor}`, not by the review workflow — it does not count; "
                         "remove it and let a review round set it.")
 
+    review_na = False
+    if LABEL_REVIEW_NA in labels and not review_exempt(pull):
+        actor = last_labeled_actor(events, LABEL_REVIEW_NA)
+        for _ in range(5):  # the events list lags behind a just-applied label
+            if actor is not None or not hasattr(gh, "events_again"):
+                break
+            events = gh.events_again()
+            actor = last_labeled_actor(events, LABEL_REVIEW_NA)
+        if actor is None:
+            fail.append(f"{WAIT}`{LABEL_REVIEW_NA}` is set but its `labeled` event is not on record yet — press \"Re-run jobs\" on this gate run (Checks tab).")
+        elif not actor or actor.endswith("[bot]"):   # an App is told from the owner by its login; an event with no actor names nobody
+            fail.append(f"`{LABEL_REVIEW_NA}` was applied by `{actor or 'an event with no actor'}`, not by a hand — it does not count; remove it.")
+        else:
+            review_na = True
+            print(f"::notice::review not needed: `{LABEL_REVIEW_NA}` was set by `{actor}`; no round runs and the review label is not awaited")
+
     sync_branch = head_ref.startswith(SYNC_PREFIX)
     copy_pr = sync_branch or LABEL_COPY in labels
     if copy_pr:
@@ -999,7 +1022,8 @@ def evaluate(gh: GitHub, pull: dict, files: list[str], events: list[dict], state
     elif LABEL_MATRIX_PART in labels and is_release(pull):
         fail.append(f"{WAIT}a release needs the full matrix: `{LABEL_MATRIX_PART}` does not count here — run the full "
                     f"matrix for `{LABEL_MATRIX_OK}`.")
-    if not review_exempt(pull) and not review_ok and not review_paused() and not any(LABEL_REVIEW in f for f in fail):
+    if (not review_exempt(pull) and not review_ok and not review_na and not review_paused()
+            and not any(LABEL_REVIEW in f for f in fail)):
         fail.append(f"{WAIT}waiting for `{LABEL_REVIEW}` — claude-review.yml sets it when a round ends with zero ❗; "
                     "it runs after CI on every push of a non-draft PR while the label is absent (removing the label starts a round too).")
     return remove, fail, state
@@ -1022,10 +1046,11 @@ def snap_review_label(gh: GitHub, pull: dict, files: list[str], removed: list[st
 
 
 def review_skip_label(gh: GitHub, pull: dict) -> None:
-    """`gate/review-skipped`: on while the review is paused and this PR would otherwise wait for a round, off otherwise. A trace
-    for the reader, never part of the verdict; a label the repo does not have is a notice, not a red run."""
+    """`gate/review-skipped`: on while the review is paused and this PR would otherwise wait for a round, off otherwise (a PR
+    the owner exempted with `gate/review-not-needed` waits for none). A trace for the reader, never part of the verdict; a
+    label the repo does not have is a notice, not a red run."""
     labels = {l["name"] for l in pull.get("labels", [])}
-    want = review_paused() and LABEL_REVIEW not in labels and not review_exempt(pull)
+    want = review_paused() and not ({LABEL_REVIEW, LABEL_REVIEW_NA} & labels) and not review_exempt(pull)
     if want == (LABEL_REVIEW_SKIPPED in labels):
         return
     try:
