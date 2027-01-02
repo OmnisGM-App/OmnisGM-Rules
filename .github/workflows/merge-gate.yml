@@ -25,7 +25,8 @@ name: Merge gate
 #   gate/matrix-not-needed  — the diff does not touch UI (say so in the PR body; the gate sets it per .github/matrix-free-paths);
 #                             exactly one of the three matrix labels is required.
 #   gate/review-passed      — set by claude-review.yml when a round ends with 0 ❗;
-#                             not awaited while the Actions variable REVIEW_PAUSED is `true` (gate/review-skipped marks the PR).
+#                             not awaited while the Actions variable REVIEW_PAUSED is `true` (gate/review-skipped marks the PR),
+#                             nor on a PR the owner exempted by hand with gate/review-not-needed (holds until the merge).
 # Head-bound labels are bound to a HEAD SHA: the run of the `labeled` event records the head from its
 # payload in a state comment on the PR (`<!-- merge-gate-state … -->`), and every later run compares
 # it with the live head — `gate/matrix-passed` and `gate/matrix-partial` go on any difference, `gate/snapshots-approved` only when
