@@ -121,15 +121,15 @@ function summary(/** @type {string} */ md) {
   console.log(md);
 }
 
-// Держателей токена двое — News-CI и Rules-CI от одного ~/.codex/auth.json: перелогин синкать разом.
+// Токен один на организацию, у CI свой вход в ~/.codex-ci: локальный ~/.codex в секрет не кладём.
 const AUTH_FIX = [
   '### ❌ codex auth протух (`refresh_token_reused` / `token_revoked`)',
-  'Перелогинься локально (`codex login`) и обнови секрет во ВСЕХ репозиториях-держателях:',
+  'Перелогинься под входом CI и обнови секрет организации (папки `~/.codex-ci` нет — ранбук в `.claude/rules/codex-images.md`):',
   '```',
-  'for r in OmnisGM-App/OmnisGM-News OmnisGM-App/OmnisGM-Rules; do',
-  '  gh secret set CODEX_AUTH_JSON --repo $r < ~/.codex/auth.json',
-  'done',
+  'CODEX_HOME=~/.codex-ci codex login',
+  'gh secret set CODEX_AUTH_JSON --org OmnisGM-App --visibility all < ~/.codex-ci/auth.json',
   '```',
+  'Локальный прогон: только `codex login`, секрет организации не трогать.',
 ].join('\n');
 
 export function isAuthError(/** @type {any} */ err) {
